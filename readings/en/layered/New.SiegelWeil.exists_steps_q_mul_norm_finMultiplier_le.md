@@ -9,7 +9,7 @@
 - A family of steps (`exists_family_mapsNeighbour`): at each finite place `w` there are elements of `G_f` supported on `w` and its conjugate, one for each step at `w`, such that for every neighbour vector at `w` one of them maps its neighbour into `Ô^n`. {lean New.SiegelWeil.exists_family_mapsNeighbour}
 - A neighbour vector (`exists_isNeighbourVector_mulVec`): if `g ∈ G_f` is not in `K₀`, then at some place `w` where `g` has a component other than `1`, `g z` is a neighbour vector at `w` for some `z ∈ Ô^n`. {lean New.SiegelWeil.exists_isNeighbourVector_mulVec}
 - One step lowers the index (`q_mul_norm_finMultiplier_mul_sq_le`): if `z ∈ Ô^n`, `g z` is a neighbour vector at `w` and `ρ` maps its neighbour into `Ô^n`, then `q_w |Δ_f(ρ g)|² ≤ |Δ_f(g)|²`. {lean New.SiegelWeil.q_mul_norm_finMultiplier_mul_sq_le}
-- The conclusion: there are points `ρ_σ ∈ G_f`, one for each step `σ` at a place `w` of `A` or its conjugate, such that every coset `γ ≠ 1` has a step `σ`, at `w`, with `q_w |Δ_f(g_{ρ_σ γ})|² ≤ |Δ_f(g_γ)|²`. {lean New.SiegelWeil.exists_steps_q_mul_norm_finMultiplier_le}
+- The conclusion: there are points `ρ_σ ∈ G_f`, one for each step `σ` at a place `w` of `A` or its conjugate, such that every coset `γ ≠ 1` has a step `σ`, at some place `w` of `A` or its conjugate, with `q_w |Δ_f(g_{ρ_σ γ})|² ≤ |Δ_f(g_γ)|²`. {lean New.SiegelWeil.exists_steps_q_mul_norm_finMultiplier_le}
 
 ## Proof
 1. At each place `w` choose a family of steps, and let `ρ_σ` be its member for the step `σ` at `w`. {lean lines 575-580}

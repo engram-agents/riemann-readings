@@ -21,17 +21,17 @@
     "574708e74facd12f9de49efa868a3b14fc58f088e499ae1e658119e296f2dfa6",
     "804b63cf192f63748596102debf7f9b852de15f1c1d093efe0005d2d6d694e76",
     "2e20613b381b0fca95d7bdcee4e30bac725b1de89d7c71128b0fe417ff0444a7",
-    "0c4365bdcbd28940a41497162250e6780f9fd9e7ba825bdfd6a11484d2703fac"
+    "7e4875988ac3d7a46fff25ed3fc10f6faaf7863ad15aedc7691ad054d14b7891"
   ],
   "not_opened": [
     "b3cdde9356a209b083ec3992a181fe5c65f9e7eaacbca1bc41c2c05b552c0ba1",
     "d12a9b16f85e66d0d7613e102daf061c716d326bb4ffbfa4d071f9bd938d22b1"
   ],
   "about": "63f5cb92e2f4f37040adb821744a33956777e322f8ef6e5d23a887a05fcc6c63",
-  "statement": "Let `E` be a CM field with Weil data, `n` a finite set, `A` a set of finite places of `E`, `G_f` the finite adelic unitary group, and `K_A` its points integral with integral inverse at each place of `A`. Then there are `ρ_σ ∈ G_f`, one for each step `σ` (a line in the `n`-space over the residue field at `w` with a neighbour class) at a place `w` in `A` or its conjugate, such that every coset `γ ≠ 1` of `K_A` in `G_f` has a step `σ`, at `w`, with `q_w |Δ_f(g_{ρ_σ γ})|² ≤ |Δ_f(g_γ)|²`. Here `q_w` is the order of the residue field at `w`, `|Δ_f(g)|²` is the index of `Ô^n ∩ g⁻¹ Ô^n` in `Ô^n`, `Ô` the integral finite adeles, and `g_γ` is the chosen representative of `γ`, equal to `1` outside `A` and its conjugates.",
+  "statement": "Let `E` be a CM field with a CM type and Weil data, `n` a finite set, `A` a set of finite places of `E`, `G_f` the finite adelic unitary group, and `K_A` its points integral with integral inverse at each place of `A`. Then there are `ρ_σ ∈ G_f`, one for each step `σ` (a line in the `n`-space over the residue field at `w` with a neighbour class) at a place `w` in `A` or its conjugate, such that every coset `γ ≠ 1` of `K_A` in `G_f` has a step `σ`, at some place `w` of `A` or its conjugate, with `q_w |Δ_f(g_{ρ_σ γ})|² ≤ |Δ_f(g_γ)|²`. Here `q_w` is the order of the residue field at `w`, `|Δ_f(g)|²` is the index of `Ô^n ∩ g⁻¹ Ô^n` in `Ô^n`, `Ô` the integral finite adeles, and `g_γ` is the chosen representative of `γ`, equal to `1` outside `A` and its conjugates.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-04",
-    "sha256": "1281e169317cd00677eba1228cf11df6d9e2ddf2dba814135f9ffa079d97b856"
+    "sha256": "ca2739a0863921aa7da42d86db7208d2b5b04540147612979a690e6d37b98bb3"
   }
 }
