@@ -18,10 +18,10 @@
     "fa6d61442fd57e9c88b4cea61aa513da3448eba2837aa475c9509a967a4ee378"
   ],
   "not_opened": [
-    "373ce335e854a58d3f7badcb266480e54f594b24f978a8104ad7c70290b39029",
+    "194389029caf19a0c9a16204ef539be7e4416af1f157075d76badc21f2463b82",
     "ba9111957621d1fd06106eb1db9ce5cfb3195ff550500684bfdf8b091a29625b"
   ],
-  "about": "5fbc54f613eb91d510ba699b3f5a6e114ba62a8cad424dc5a83b61366f9c59de",
+  "about": "b014f039330992e3cdd16ff98c5094aed8aec29eaac241814149b3cc47e8f43f",
   "statement": "Let `A` be a finite place with ring of integers `R`, `F` a large lattice datum at `A` with `ℓ + 1` further hyperbolic pairs, and `p = 2ℓ + 4` the rank of its blocks. The volume of `A^p` disintegrates along the standard form `v ↦ v* v` into an s-finite kernel `l` over the skew elements `ε`, and for every skew `ε` and unit `u` of `A`, `l_ε` gives the points `y` with every `u y_i` in `R` mass at most `ζ_R(ℓ) |u|^(−(2ℓ + 3))`, where `ζ_R(ℓ) = Σ [R : I]^(−ℓ)` over the ideals `I` of `R` of finite index and `|u|` is the factor by which multiplication by `u` scales the volume of `A`.",
   "statement_compared": {
     "by": "Halley",

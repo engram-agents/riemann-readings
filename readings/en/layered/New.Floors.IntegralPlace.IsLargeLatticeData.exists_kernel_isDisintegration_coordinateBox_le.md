@@ -13,8 +13,8 @@
 2. Take for `J` the `2ℓ + 4` indices of a block, so that `s = 2ℓ + 3`; then `2ℓ + 1 ≤ 2ℓ + 3`. {lean lines 557-557}
 
 ## About this proof
-This is the mass bound on the quadrics `v* v = δ⁻¹ ε` of one block, at a large lattice datum: the general bound for the standard form, with its rank and zeta hypotheses read off the datum. The points with every `u y_i` in `R` form the box `u⁻¹ R^p`, whose volume the proof of the bound computes as `|u|^(−(2ℓ + 4))`, so the bound is `ζ_R(ℓ) |u|` times the volume of the box: a quadric, one dimension lower, costs at most that factor. Its users are the gauge of scale `α` (4.7.466), whose block kernel bounds the vectors of size `j` by taking `u = α^j`, and the bound on the box of integral isometries (4.7.472), where each floor contributes at most `ζ_R(ℓ)`.
+This is the mass bound on the quadrics `v* v = δ⁻¹ ε` of one block, at a large lattice datum: the general bound for the standard form, with its rank and zeta hypotheses read off the datum. The points with every `u y_i` in `R` form the box `u⁻¹ R^p`, whose volume the proof of the bound computes as `|u|^(−(2ℓ + 4))`, with `R` of volume `1`, so the bound is `ζ_R(ℓ) |u|` times the volume of the box. Its users are the gauge of scale `α` (4.7.466), whose block kernel bounds the vectors of size `j` by taking `u = α^j`, and the bound on the box of integral isometries (4.7.472), where each floor contributes at most `ζ_R(ℓ)`.
 
 ## Not opened
-- The proof of the disintegration bound.
+- The proof of the disintegration bound, including its computation of the box's volume.
 - The definitions of lattice data, the skew unit, the volume and the measure on the skew elements, beyond the words above.
