@@ -13,7 +13,7 @@
 
 ## Proof
 1. Joining the representations for each embedding gives a continuous `r` whose image spans the diagonal matrices, spherical with the jumps of `κ` occurring above the places of most Frobenius data and eventually along `F`. {lean lines 333-333}
-2. Every set of `F` contains `ε`'s place, where `r` is good, `κ`'s jumps occurring; at most Frobenius data `ℓ` is a unit and `P(w)` kills `r`, so the rank lemma gives rank `a` and characteristic polynomial `P(w)` at those data. Along `F`, `r` stays good and `P(w)` kills Frobenius. {lean lines 334-346}
+2. Every set of `F` contains `ε`'s place, where `r` is good, `κ`'s jumps occurring; at most Frobenius data `ℓ` is a unit and `P(w)` kills `r`, so the rank lemma gives rank `a`, and characteristic polynomial `P(w)` at those data. Along `F`, `r` stays good and `P(w)` kills Frobenius. {lean lines 334-346}
 3. Along `F`, at each place over it and each embedding of the coefficients, the `a` jumps of `κ` are distinct and occur among the jumps of `r`, which number `a`, so they are exactly the jumps of `r`. {lean lines 347-354}
 
 ## About this proof
