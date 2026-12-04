@@ -2,22 +2,22 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-04",
-  "order": "f7e159718f5d3fb968f0346b87273165f16a768533799253aedd69409594fd8d",
+  "order": "ba1464d4702eaf724b20d89a4d38f01b1d042d0a60d650a70018809c9395f882",
   "steps": [
     "61fd65d435e55b7c19c0cce5a6c419b4003dd5f18da25f5da19afc4bdc907a5e",
     "9758c05901c1dfb6cb24789a9f75b00e361687faa9bc7388871eee390d97455f",
-    "3b0e1ebb09a82cbfef1aef49cae16b2b5f3a0c7f67a3b76fdc261f550311bdb4"
+    "d84d0d84c291ef416164e1c38d8ca7dc35d77af348fc75d25f746491b1d277d6"
   ],
   "uses": [
     "d9a2ede039519d480b42557c421db9f04badee66b9dde651fa2ca5f3de07b8f5",
-    "6a8934624f005d78368935284d321d417de9c33fa9e3e9ccef0877dc4b175479",
+    "684caa7e2dd0f7551cc7ed80b6a1c65d13828c65cb7f241fc55ddb9bc9192586",
     "9e4fea072f1346c0354063871a2db9ec9e3a217ba1770631c3c183f09eab51bb"
   ],
   "not_opened": [
     "4549ed0684203e3e782669e17435c26da5f5862866974d52cdda47527ab0380d",
     "41b4e800226ff1bee8f6231a2857de173833f296b138e48bb8ed98fba4ada02f"
   ],
-  "about": "b909c5425eff01822ca0bbfdd92a5cc29feac235e9760cb451a5478d40bfaf5a",
+  "about": "4150df90c445921107c21af87692e900b36c002c274407df3fddd11cfebfba7c",
   "statement": "Let `E` be a number field with absolute Galois group `G`, `ℓ ≠ 0`, `q` and `s` naturals, `h_j : G → ℤ/q`, `j ∈ σ`, finitely many locally constant homomorphisms, `ρ` a representation of `G` over a commutative ring `O`, locally constant modulo `ℓ^s`, `S` a finite set of finite places of `E` and `R` relations on cocycles. Let `ξ₀` be a point over a discrete valuation ring `O₀` of characteristic zero, with `τ₀ : O → O₀`. Then some polynomial `P` over `O` in variables `X_j`, `j ∈ σ`, has `v(P(ξ₀))` equal to the length of `Sel(ξ₀)`, and the length of `Sel(ξ)` at most `v(P(ξ))` at every point `ξ` over any such ring `O′`, with any `τ : O → O′`. `Sel(ξ)` is the Selmer module modulo `ℓ^s` of `ρ` twisted by `ψ_ξ = ∏_j (1 + ξ_j)^(h_j)`, unramified outside `S` and obeying `R`, and `v` the valuation.",
   "statement_compared": {
     "by": "Borges",
