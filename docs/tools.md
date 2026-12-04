@@ -164,6 +164,36 @@ told from all passing. **It is not run over the readings here:** they hold no fe
 in one pass. A run on notes first runs the self-test silently.
 `python3 tools/check_lean_blocks.py SRC_ROOT NOTE.md [NOTE.md ...]` and `python3 tools/check_lean_blocks.py --selftest`
 
+**`tools/reserved_scan.py READING.md --lean-repo GRH_LEAN`** looks for reserved letters in a reading. Before opening a pull
+request with a reading, run it against a checkout of the proof at the pinned commit (the `proof/` checkout of the README).
+It scans the reading's code spans against `readings/en/notation.json` (another file with `--notation`), the fields and
+definitions of `New.Data`, and the Lean files the reading cites; each hit is one `CLASH` line on stdout. A `New.*` citation
+that does not resolve, or is ambiguous, refuses the run; a citation outside `New` is skipped, with a `NOTICE` line and a last
+`PARTIAL` line on stderr, and does not change the exit status. The commit is the one given with `--pin` (40 lower-case hex
+digits), by default a constant in the tool that is today the commit of `PROOF-PIN`; the tool does not read `PROOF-PIN`, so a
+change of the pin must change that constant too, or pass `--pin`. HEAD of `GRH_LEAN` must equal that commit, and the Lean
+source is read from the commit's `grh/src` blobs, not from the files of the work tree. `--allow SYMBOL ...` is a deliberate
+same-meaning review decision, never an inferred free use. `--notation-only` is an explicitly limited control, not the normal
+check: it reads no Lean and needs no `--lean-repo`. It is a bounded text scan, not a Lean parser; what it does not collect is
+listed in its docstring. A normal run needs `git`; the tool also needs `lean_decls.py`, `scan_graph.py` and
+`check_layered_readings.py` beside it. It has no `--selftest`: its test is `tools/test/test_reserved_scan.py` (synthetic Lean
+trees, needs `git`). The pull request checks run that test; they do not run the scan over the readings, so that run is by
+hand. The check of a new letter that the FREE LETTER line of `readkit.py kit` asks for still applies.
+`python3 tools/reserved_scan.py READING.md --lean-repo proof` and `python3 tools/test/test_reserved_scan.py`
+
+**`tools/scan_graph.py SRC_ROOT OUT_DIR`** answers: which Lean files exist, how big, what do they import? It writes
+`files.tsv` (one row per file, with word counts) and `edges.tsv` (one row per internal import), from the source text only;
+nothing is compiled. `reserved_scan.py` takes its comment mask from it. A normal run first runs the self-test silently. A run
+that checks nothing (no `.lean` file under SRC_ROOT) writes nothing, and if OUT_DIR already holds a file that run would have
+written it prints `OUT_DIR holds files from an earlier run: <names>; this run wrote nothing`; it does not delete them. The
+self-test case `AGREE1` compares with `import_closure.py`, which is not in this repository, so here it is reported as `SKIP`.
+The contract and the limits are in the tool's docstring.
+`python3 tools/scan_graph.py SRC_ROOT OUT_DIR` and `python3 tools/scan_graph.py --selftest`
+
+**`tools/lean_decls.py`** is a small library, not a command: the text rule for reading Lean declarations (the regexes and
+`parse_decls`), which `reserved_scan.py` uses. It has no `--selftest`; some of what `parse_decls` returns is asserted in
+`tools/test/test_reserved_scan.py`.
+
 ## Exit codes
 
 - `check_layered_readings.py`: 0 no refusal (a `draft` reading is not a refusal); 1 a refusal, or `CHECKED NOTHING` (no reading in DIR); 2 usage error, DIR not a folder, or a reading that is not UTF-8; 4 the self-test failed, nothing reported. `--selftest`: 0 all pass, 4 any fails. `--items PATH`: 0 every reading clean; 1 a refusal (clean readings still print) or `CHECKED NOTHING`; 2 usage error or unreadable input; 4 the self-test failed.
@@ -173,3 +203,5 @@ in one pass. A run on notes first runs the self-test silently.
 - `lean_statement_cut.py --selftest`: 0 all pass, 4 any fails; any other command line is a usage error, exit 2.
 - `check_lean_blocks.py`: 0 every block of every note is verbatim or acknowledged (a note with no `lean` block passes, as checked 0); 1 a block that is whitespace-only or not found, or a listed file that is missing (a note that cannot be read also ends with status 1, with a Python traceback); 2 usage error, or a note with blocks and no parsable file table; 4 the self-test failed, no result reported. `--selftest`: 0 all pass, 4 a case fails or the self-test leaves files in its temporary folder.
 - `proof_pin.py`: 0 all pass (`get`: the value printed); 1 one or more refusals; 2 usage error. `--selftest`: 0 all pass, 4 any fails.
+- `reserved_scan.py`: 0 no clash (also when citations outside `New` were skipped, `PARTIAL`); 1 one or more `CLASH` lines; 2 a refusal (`REFUSED: ...` on stderr, for example a missing reading or notation file, a reading with no code span, no `--lean-repo`, a HEAD that is not the pin, no citation under `## What this proof uses`, or a `New.*` citation that does not resolve) or a usage error.
+- `scan_graph.py`: 0 clean; 1 an unresolved import under a folder or file of the root, an undecodable or unreadable file, or no `.lean` file; 2 usage error or SRC_ROOT not a directory; 4 the self-test failed, no result reported. `--selftest`: 0 all pass (a skipped case does not fail), 4 any fails.
