@@ -1,0 +1,37 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "3bdc55d24e3c0099378751dd169ad9f81472cc16b31dee429fdb6169f7217eca",
+  "steps": [
+    "ef88ff921019cb0d3eb6e4e381bca59e165f93fa16b7b716a4d80a737d053ad6",
+    "1c7acbb9f109c7315773ea1691bf1b4d8a36f7877a14080f7f07b7b61acf29c8",
+    "c5c87f47d2a458545e171497b90d8e584cdb8575ad7eb1e87241e7080e0972bb"
+  ],
+  "uses": [
+    "62400ec954a7c5fd088910add3c6d25a8b64cd3c905888dfc9c16102595f9bd5",
+    "69db82e249fab3562773466aa21677e323ee49b40f5857cb1fd7c2f389ab453b",
+    "e40b549a1408a07b37ed35136a57eeeda500d4df55103d76f544278895022822",
+    "36cfc01acbbcc7c99424f7f0527254fd656777eabf99c32fac3465189ec63c99",
+    "a3ff56ba972287e3aa05957d797dda0f77669aa495dfd7fcbdfc4a0f860d86aa",
+    "43dad22b0e27330f4424ca9dbbff413352e248cd480cce543199a508cb626bfe",
+    "e570c90072c6aecdabce8edf28f36714a2b17837d53dcbe7ccef19beb1f1d1e1",
+    "6fa73e3023dd1500b693c6d61235bf3d741ffa60ab3e73404566f54cd5cc5181",
+    "3184931af569b08a29d7661535edd22836a586fe4df36a1f949a8aea8f126868",
+    "17b6f3141cb12c1ed8fe4e25103843595bd48d859a15d61ea2cc6370962f246b",
+    "b364f882085a6e2574ebd4266af70a8a732064fafd0ed81bb6e963fc8948f895",
+    "7e5215e344c52f3dd07669647eab25608c0fe0022a7a19376a4e2e637366a918",
+    "db31983f8ffab0a05f835e849a7fac81eb1412d920aaa55b9f78aeb06950fcc3"
+  ],
+  "not_opened": [
+    "212541f04e37fc644e0d57d0dfb8660df2c5bd105eb76002158d8254a3437825",
+    "ef1d6de4f99a6d4f617914f420a11130b0be47f7916fc84c3c95171fde43884c"
+  ],
+  "about": "e045417caa60073c65c5d38202c43a00c1a72d34c4a16090fbbe0bf09336f356",
+  "statement": "Let `O` be a descent pair over a CM field `E` with Weil data: spaces `W`, `V` of ranks `r`, `n`, an embedding `ι : r → n`, chosen places, a set `Q` of places and characters `χ_w`, with `χ_w ≠ 1` on `Q`. Let the hyperplane sums annihilate a form `y` on `V` of `O`'s weight and level, and `B(Ψ, y)` be the value at an adelic `g ∈ U(W)` of the descent by `v_P ⊗ Ψ ⊗ vac` of `y`'s conjugate matrix coefficient for a linear functional `u`, `v_P` the Fock vector of a polynomial `P`. If at a place `w` of `O` not all hold: the rows `z′` at `ι` of the finite adelic `n × r` matrix `z` are invertible, `z″ z′⁻¹` is integral and, if `w` is chosen, `≡ 0` mod `w`, `z″` the other rows, then `B(1_C, y) = 0` for the indicator `1_C` of the class `C` of `z` modulo any finite idele at the places of `O`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "79c218b0a390a0e1ab09751fedd6c9a52336a87cefb660f379c2b35d206906ad"
+  }
+}
