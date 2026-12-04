@@ -443,7 +443,7 @@ def _t_format(tmp):
            "missing": "\n".join((a, b)) + "\n", "two spaces": good.replace("repo: ", "repo:  "), "no space": good.replace("repo: ", "repo:"),
            "tab": good.replace("repo: ", "repo:\t"), "tab after space": good.replace("repo: ", "repo: \t"),
            "empty value": good.replace(a, "repo: "), "space before colon": good.replace("repo:", "repo :"),
-           "indented": "  " + good, "BOM": "﻿" + good, "unknown key": good.replace("toolchain:", "chain:"),
+           "indented": "  " + good, "BOM": "\ufeff" + good, "unknown key": good.replace("toolchain:", "chain:"),
            "key case": good.replace("repo:", "Repo:"), "trailing text line": good + "x"}
     for i, (name, text) in enumerate(sorted(bad.items())):
         _refused(["check", "--root", _root(tmp, "f%d" % i, pin=text)], ["PIN-FORMAT"], name)
@@ -474,7 +474,7 @@ def _t_fullmatch(tmp):
 
 @_case("PP-ESCAPE")
 def _t_escape(tmp):
-    for i, ch in enumerate(("\x1b", " ", "\x0b", "\x00", "\x85")):
+    for i, ch in enumerate(("\x1b", "\u2028", "\x0b", "\x00", "\x85")):
         v = "a/b" + ch + "PIN-FORGED x"
         err = _refused(["check", "--root", _root(tmp, "e%d" % i, pin=_pin_text(repo=v))], ["PIN-VALUE"], "a control character %r" % ch)
         _true(repr(v) in err and ch not in err[:-1], "escaped (%r)" % err)
