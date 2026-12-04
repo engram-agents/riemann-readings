@@ -1,0 +1,38 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "1f20fea157830b73c2857e8d829acafa90d42b62c6ed8a57c40772d094f5e298",
+  "steps": [
+    "c79aa781184275643cb20534dd6b579bc6ffcbd5550591e7fcd1095e9c5f460e",
+    "0101215cdd09ed10abee86331228047cca95ef52f7f9f2d5042f8736919b3e48",
+    "d7e2bc5628e5b10b22ee7019169ecd444a07caf68959517ae3363df7e2e2e31e",
+    "0daaef34bf8350250c1875ea3e11a4c96ad649c366ce03c61b2ecfd74ab6ce10",
+    "8cc312c45fbbd6fe6d25e85db0e7be4c501383d1dd93e909055b699e6ad359a5",
+    "3a1581e0d89691b55bdd582d64f0453ccdd4e0f8fc313542223125cbb0b82562",
+    "ce7cab4224e0a59cd9dca0d034af6c624be66b7904287a7b7b3c2aefc4bba92c",
+    "fd38891988c03ac487518c248b57071b685c94e60a2dd4a2bd3610ef3b24f2d3"
+  ],
+  "uses": [
+    "7a4067f25967c45683656e7205e4772a13e1a59ba01b1cb2441114cad7837d12",
+    "7c299a9f934c2cbd3126ab86340a2013716c128691ed7110e63005adb6a4de14",
+    "6aa5599cdb97909a72dd26d5277a034d764c83af5586500855623e02d7b25be7",
+    "55e00292ce637fe64c0256eacae6251efafac22ae24711aee2acfb3cf15d535b",
+    "96d0aede5d4ccedcd1152ee55eca7282b2d07e1fe96ed5e431310a5ea626984c",
+    "fc4d757d484b131dda18cdd138d49b6ee5c99c6dd5e76595f2299633781e2b55",
+    "b5b17d8320115a8f4bf5641fee7c9cbc2f4e326701f39d91f53c50cffc858eb7",
+    "32c975b37f5068f43e95bb6c94bed0acdb45fd925b65ad0b6ec3f7c3dab0447c",
+    "c7c7127cf5245556d0600c61f5e5f983bdb1ee0984bfc9dbc064838b387ef022"
+  ],
+  "not_opened": [
+    "54daeff312ba3ea0296c06c1e2a47b5325f9af1d0f3d3119b1515ddf40380cb9",
+    "165e4332d7168b4544f2270a9e3f0be9ef9a698bbe7d288241d5aaf3ab51b67c"
+  ],
+  "about": "060e77b3537ba95c0006169e6a97ce4dab4ac6e3078b6d049f6c1ffde729e3ed",
+  "statement": "Let `E` be a CM field with a primitive 5040th root of unity and `f` infinite places, and `S` filling data with prime `N` and `ϱ` hyperbolic planes. Let `γ` be a term of cell rank `j ≤ ϱ + 1` over classes `c`, `c′` with reduction `s`, where `S.Agrees s`, and let `h ≤ S.meetNorm s` be a natural number. Let `u` be `r` independent columns in `link γ`, with `r ≤ 2`, `r ≤ 1` unless `j = ϱ + 1`, and `r = 2` unless `h = 1`, such that the two `z`-forms are injective on their span. Let `b` be an invertible finite adelic matrix such that the `z`-forms take on `u b` the values they take on some columns `ω` with integral lifts. Then `h² μ² ≤ D(u; b) G²`, where `μ = S.minorNorm j γ`, `G` is the larger of `S.termDiscNorm γ` and `N^f μ`, and `D(u; b) = S.linkDiscSq u b`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "75eb45ec576f5a4c789396f47eec93afa8ff226a31ddbc01cb181506be2b48b9"
+  }
+}
