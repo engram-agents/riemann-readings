@@ -30,6 +30,12 @@ names the proof repository, the commit and the Lean toolchain. `tools/proof_pin.
 version, and with `--proof` a checkout that is at another version. The checks on each pull request into `main` fetch the proof at
 the pinned commit and run that comparison.
 
+## Edition tags
+
+The website's build reads the readings at an edition tag. Exactly one tag of the form `YYYY.MM.DD` or `YYYY.MM.DD.N` (a real
+date; `N` positive, with no leading zero) must point at the commit it reads. The tag may be lightweight or annotated; other
+tags are ignored.
+
 ## Running the checks
 
 Python 3.12 or newer, standard library only; some self-tests also need `git`.
