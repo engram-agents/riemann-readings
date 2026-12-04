@@ -1,0 +1,38 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "33200b93d0dcc90c1fe1762a5951d0b53c9cfa11a2a9dec282c1e9e01b69648a",
+  "steps": [
+    "e6ca9fe9d98ce88f9dff321aff126b19487002c2607c8bc5b7b4d3a297d3efde",
+    "b0f8c64ad2dfd7efed3e256e3199438aaaddd53b3381b6f92006f1a87088fb37",
+    "08cc41bb33303cba956cc8b4dfb332e089805807c9053bee86af020f98a5f7c5",
+    "8fd6671b21dfdc8f4d9d8ec0dfd60ef7af4592e5e791d92ada062c109495c697",
+    "98a68a8c48c118ee58479a83e172ffcae3deac28e2fa716088c4780a9075390e",
+    "07afc715c0055a2b642691ae1b5748d6b595898996b418b4e02fdb8526d1c616"
+  ],
+  "uses": [
+    "7392aa28d1ca364d1004c95196b59db9d6c38cab0d9bb5e6bc2cbc81fbf84ced",
+    "343f46d13e8e3475fdaae0d3944f9ab0ff56ed94dbe1d617def9cfaec9815a71",
+    "edf36fc6746488b2e3e56e37d22046f3e0a24ca0e0e17a847786848cee09d8b6",
+    "1f9cb54edeab8b757d287032ff7b6af08cfc6e58c78101f141da622068522d1d",
+    "59b321f01e489931a059483105dbcbdea1d75a2e2630d477dad6c92e71601d5d",
+    "312029f89f426d1f366f28b23e27dd7636aad4fb4a60759f120063c8d868f072",
+    "3c829462448c90622e4330a064f0ac700d3b64d107b8a88228567e9bd5c89d4c",
+    "9ca763cf290a8de50ef0b476f3411f164237c52348c448019587563401a790c7",
+    "b83bda0c3668c5c889a9da9105524cef83d316e8086e11890d351feaa943d2b6",
+    "1e8997ebed1b327b1971a07472ed0a49df536cfb458354028c7c8ffce32e4c2b",
+    "a48997798b379687175410b0ecf9a34c57dc358087d177823e93232682e3b462"
+  ],
+  "not_opened": [
+    "c2ec3a1cd87dccb89b8499b91af961183f2ecbd066aee62415198df87660dd02",
+    "a7f15102f8ba7390dd433e4f1627651c7a0617687155e41604217c9aa49718c5"
+  ],
+  "about": "f8c138bc2b839d22b6b299907e0ca19376127d15cdf60046a1dcf7d539619166",
+  "statement": "Let `p` be a prime, `O` the integers of a finite extension of `ℚ_p`, and `Γ` a group with a topology and a surjective open embedding into `Gal(ℚ̄_p/ℚ_p)`. For each `s ∈ Γ` in inertia, let `K(s)` be a tame type for `r` and `N`. Let `L` lie in the class for a filter `F`, the relation `s ↦ K(s⁻¹)` and jump sets `U′`. At every embedding `g : O → ℂ_p`, let `U(g)` fit the windows `[−η, η] ∪ −ε[b, b + W]` and `U′(g)` the windows `[−η, η] ∪ ε[b, b + W]`, for a sign `ε`. Let `p > b + 6(W + η) + r²(N + 1)² + 2`. Then `p^(3r²(N + 1)² + 150(η + W + 1))` is a cup exponent of `L` for the class for `F`, `K` and `U`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "a567f0355570f27f005981f8dd25e75665d847ff36d0cc6c633860cf5514c4f5"
+  }
+}
