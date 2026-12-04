@@ -64,7 +64,8 @@ CONTRACT (cases are named by these tags; the self-test plants one small reading 
      unit deeper than the last (the first nesting fixes the unit; anything else is `inconsistent indentation`), no byte order
      mark (LREAD-SHAPE); `{cite X}` with X the reading's own statement id (LREAD-CITE).
  X   LREAD-SIDECAR only for: malformed JSON, a value that is not an object, a missing key among `by`, `second_read_by`,
-     `date`, `order`, `steps`, `uses`, `not_opened`, `about`, an empty or non-string `by`, `second_read_by` or `date`, a `by` or `second_read_by` over 80 characters or holding a control
+     `date`, `order`, `steps`, `uses`, `not_opened`, `about`, a `by`, `second_read_by` or `date` that is empty, white space only (blank after
+     `str.strip()`, non-ASCII white space such as U+3000 included) or not a string, a `by` or `second_read_by` over 80 characters or holding a control
      or format character (Unicode category Cc, U+0000-001F and U+007F-009F, or Cf, such as U+00AD, U+200B-200F, U+202A-202E, U+2060-2064,
      U+FEFF; the message says `holds a control or format character`), a `date` that is not a real day written `YYYY-MM-DD` (ASCII digits, a year of at
      least 100, no other format; `2024-02-29` and `0100-01-01` are real days, `2026-02-30`, `2026-2-3` and `0099-12-31` are not) (each names the key; these are the
@@ -2471,6 +2472,26 @@ def _selftest_cases():
         bad = ["2026-02-30", "2023-02-29", "2026-2-3", "2026-02-3", "20261128", "2026-11-28T00:00", " 2026-11-28", "2026-11-28 ", "2026-11-28\n", "2026-11-28\t", "0000-01-01", "\u0662\u0660\u0662\u0666-11-28"]
         line = ["LREAD-SIDECAR toy#sidecar key `date` is not a real YYYY-MM-DD day"]
         return _eq((ok, [side(date=d) for d in bad]), ([[], []], [line] * len(bad)))
+
+    BLANK_NAMES = [" ", "   ", "\u3000", "\u3000\u3000", "\u00a0\u2003 \u3000"]
+
+    def blank_line(k):
+        return "LREAD-SIDECAR toy#sidecar key `%s` must be a non-empty string" % k
+
+    @case("SCL4", "[X] a `by` of white space only (plain spaces, U+3000 and other non-ASCII white space) is exactly one line, `LREAD-SIDECAR toy#sidecar key `by` must be a non-empty string`. "
+                  "Catches: a test for the empty string only, a strip of ASCII spaces only")
+    def _():
+        return _eq([side(by=v) for v in BLANK_NAMES], [[blank_line("by")]] * len(BLANK_NAMES))
+
+    @case("SCL5", "[X] a `second_read_by` of white space only is exactly one line, `LREAD-SIDECAR toy#sidecar key `second_read_by` must be a non-empty string`. "
+                  "Catches: a test for the empty string only, a strip of ASCII spaces only, a strip applied to `by` only")
+    def _():
+        return _eq([side(second=v) for v in BLANK_NAMES], [[blank_line("second_read_by")]] * len(BLANK_NAMES))
+
+    @case("SCL6", "[X] a `date` of white space only is exactly one line, `LREAD-SIDECAR toy#sidecar key `date` must be a non-empty string`, not the not-a-real-day line. "
+                  "Catches: a test for the empty string only, a strip of ASCII spaces only, a strip applied to `by` only")
+    def _():
+        return _eq([side(date=v) for v in BLANK_NAMES], [[blank_line("date")]] * len(BLANK_NAMES))
 
     # ---- X again: the optional `statement`
     def said(value):
