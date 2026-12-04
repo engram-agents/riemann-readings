@@ -1,0 +1,34 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "c048afdaa665d17d30e92f7efde29fdf9ecaa1d7064fe08da4b9daf82b211e55",
+  "steps": [
+    "ff61b341dd9e4f566eda090e6b96a32c14f700e6dce0e4670d7987fd8323a915",
+    "ccef4769d5fff8ac1234dff32eae1328484b5b3af788d9a20c3626a5573a5c7a",
+    "7ab7faa89a83b037c1d34fcfebcacf84884250163822dfe4adca80e110cace8a",
+    "8f9c9d748c75db9e7cbc9b386222ab6bcd35609205de3a9a0a8b2f23bbf4da83",
+    "5fd8e5901fa77920ce5e5eb27c177a9a6b4ac0ecbd245fc4e2719fd507a7326c",
+    "cc9787a3440e8b3488ba6516e07de4bb2f26468bdc5cee3ebb020014fa25fe6f"
+  ],
+  "uses": [
+    "236ff607b400f9e94ec6944575bc86e411e50f9d1cee8a02faa9725afaf588de",
+    "9db3f9a7428b68ffae7811662b96037680372b29b91d79ea5f59d39c6c7fe342",
+    "d51405c5255f801f493e7c9c8f35de42b97b251f45799b787ef7275979c9f13d",
+    "c258046f532c784652f0df6df8404bddcf8e9e3a366bd7ce5dc4b71a9c6ed968",
+    "78c70125865a9081452221239ddc5828a13adfc9205b8ab5ef2b5c650c6451b2",
+    "5ee94e3f38077313d1431f02657e2494b43fb139b930ae077c36e9741534b567",
+    "b0cff8b1457ca3230552ca03908adfe7fa0d8b30d928512d049f890d7c07cd40"
+  ],
+  "not_opened": [
+    "f35731cbfbdb5984df764781729f6c2aa11bcf84edf532974c6a0639eee06e62",
+    "b9145649ef2b16a9bc04815647fdb3a84eeedfeb772a74184aa3f0be31a16902"
+  ],
+  "about": "6e5dbb49f166b42090d3a9b18e5bba5f3fc82b806e658efca668fcb0155e4c30",
+  "statement": "Let `L` be a period pair with lattice `Λ` in `ℂ`, `A` the area of its period parallelogram, `Δ = g₂³ − 27 g₃²` its discriminant, and `λ > 0`. There is a real function `F` with `F(1) = πλ`, with right derivative `F(1)(2γ − log(A / (λπ²)) − log |Δ| / 6)` at `1`, `γ` Euler's constant, and with the series `(s − 1) Σ_(l∈Λ) (|l|² / (λA))^(−s)` converging to `F(s)` for real `1 < s < 2`, the term `l = 0` being `0`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "123055683b84e1fb4342c07e48beeaace2494251b3a1bb17b5be1f7c29aad83a"
+  }
+}
