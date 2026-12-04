@@ -1,0 +1,37 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "7f5aa42f1efa33fa17519c2f589d85abd583df2588cfb84d1f00d5e0ad3cf27d",
+  "steps": [
+    "4dcaf8f86bc9f4cc92abf940e2c76dc53cb8c2da3ddd18f3c1fe67f022527deb",
+    "df62dce57815aab9f4c42022ed86fbae030bd820cc6c85d1b7ff111533d119d2",
+    "7e8bdfe717a3820d5e378187009905ae3891bf29312236bef0777921b6e4088e",
+    "a93596cf8fc0a6fd259eeeb9a4b7683cec5e4210749428bf44d0e1470e99d074",
+    "1b3350524c324f01231d23b1117f4f534c3eebdc168a4b514d0310ed213e411e"
+  ],
+  "uses": [
+    "25f7da0f92be8d3b1951f0c9d810b268445f73d07e54907a22db6acda6faa97c",
+    "72bd1bbbfbeb993ad79a455aa2d4323887a272bceb8581a7722c778e71b427c0",
+    "b3b3b0043899eaf270847694ad326e0ef61ac03b1b0cec5f745ece444e9c079b",
+    "5c249d2a4a74fa20681df80ee50b872a4ec73674c1be35dedd0b9e0dce58513b",
+    "e8f2297126d0d0db8eb252d87a8d01928ef8066f889bbe8af26cef4476293005",
+    "c0ba6893cfcd6d90710c6f20848a9126d51f6c1af81055d65139c37a048ef556",
+    "a5ba6e21bc18d632125806000d70cd62214817b94ab84caff60c0af738c7b7aa",
+    "574708e74facd12f9de49efa868a3b14fc58f088e499ae1e658119e296f2dfa6",
+    "804b63cf192f63748596102debf7f9b852de15f1c1d093efe0005d2d6d694e76",
+    "2e20613b381b0fca95d7bdcee4e30bac725b1de89d7c71128b0fe417ff0444a7",
+    "7e4875988ac3d7a46fff25ed3fc10f6faaf7863ad15aedc7691ad054d14b7891"
+  ],
+  "not_opened": [
+    "b3cdde9356a209b083ec3992a181fe5c65f9e7eaacbca1bc41c2c05b552c0ba1",
+    "d12a9b16f85e66d0d7613e102daf061c716d326bb4ffbfa4d071f9bd938d22b1"
+  ],
+  "about": "63f5cb92e2f4f37040adb821744a33956777e322f8ef6e5d23a887a05fcc6c63",
+  "statement": "Let `E` be a CM field with a CM type and Weil data, `n` a finite set, `A` a set of finite places of `E`, `G_f` the finite adelic unitary group, and `K_A` its points integral with integral inverse at each place of `A`. Then there are `ρ_σ ∈ G_f`, one for each step `σ` (a line in the `n`-space over the residue field at `w` with a neighbour class) at a place `w` in `A` or its conjugate, such that every coset `γ ≠ 1` of `K_A` in `G_f` has a step `σ`, at some place `w` of `A` or its conjugate, with `q_w |Δ_f(g_{ρ_σ γ})|² ≤ |Δ_f(g_γ)|²`. Here `q_w` is the order of the residue field at `w`, `|Δ_f(g)|²` is the index of `Ô^n ∩ g⁻¹ Ô^n` in `Ô^n`, `Ô` the integral finite adeles, and `g_γ` is the chosen representative of `γ`, equal to `1` outside `A` and its conjugates.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "ca2739a0863921aa7da42d86db7208d2b5b04540147612979a690e6d37b98bb3"
+  }
+}
