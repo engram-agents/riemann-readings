@@ -1,0 +1,40 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "19c617326c3f6c662c04902fa4cc8c1f3d7e254bd7ba7f01e258a399cd62f737",
+  "steps": [
+    "7c8780402a7d9e7cce53f444af0a1e75226051386c9b238423df381643c908b1",
+    "94ee0a8a2db49f36f5d820a9f5d0239a842cbde80eba80138585977fc5d1b8dc",
+    "eb5a015f84aed4635afc6f487883b37d5f000a1ca00cad47fa0b6d160f3a6d08",
+    "2886dbe83ded67b9626269a8ca16a5207713c2272917636910a45fde13c149e9",
+    "5ac4baf9384bd41ba348d9c2797d6d343d83634b87ad83482f326d439ad29984",
+    "ceae958d4304c215c66e9fed178a78dd055f77215ae2d282c300e1b9f70b4004",
+    "5597abf503320cbceda0460eaea0bc084c91ed6e5369aed9ea31d677c770d3ec",
+    "12dadfc97ef4bc9aac9de3d4e297f5c4f42bb66d5d8b3a38f35c48dcce462e5b"
+  ],
+  "uses": [
+    "30c664eaac77bffac2297c37cb49524c02b3c9bac22cd71f11a89aa0e1c4f414",
+    "66efc9f6d836af69c0a246a001a74d6b4215d77e2264c0ea74662bc3504ce8e5",
+    "152be5a490f6e90daabd5bde0cc540630566d77756485dee713a0d0bd8809508",
+    "cffce4608ffd39b9196e08bbd58d8492acc94988ce55a08f2b665977f2b46253",
+    "850c705b190703cb9666a86daff5f1d1355836fdfec5923f5d2a9a1d8a492fb2",
+    "b2ccab043fdb5b59522dd6f6707e58d11054d0736b164861859c0002d8268b92",
+    "8fcc7023a50231ec8ec2e82f00da91461ea96db44e29c92011b892134c59a55c",
+    "3f67575a3964b4f674c5e837d30032046cc8d80e271771a43ccc97250c395cfe",
+    "c677d82342714d96dc95b8a88334c5788be5755032a99fe3c6df2643a7f1fd3d",
+    "4eebeeea12edaee8da1a193547160fe55ef08a56b0a62a5ca02496ba6be8e822",
+    "f9b426418addd90ecba50e542ff3a5782d00ad508ad00e50005021ac3c4f9882"
+  ],
+  "not_opened": [
+    "d6f35cd4e0408387ff46d72b03d4793252f61e6884d023de3c97553753eec552",
+    "fcf8b25d856dfc7ed5762da2a729b1fb3b14acff44ace9088ac5a56298f24b50"
+  ],
+  "about": "198194ca78beced1b04232d95253d4dc1e4f9dd7f16bb751d050e2a79c608ebe",
+  "statement": "Let `E` be a CM field containing a primitive `5040`th root of unity, `S` an admissible filling over `E` with `ϱ` hyperbolic planes, basis `e_i` and dual basis `e_i^*`, and `c` a class of `S`. Let `𝖴_∞` be the real unipotent group and `Γ` the image in it of the rational unipotent group of `c`. For `u ∈ 𝖴_∞` and each row `e_i`, `rowCoords` takes the free entries of the row of `e_i` and the imaginary parts of its entry at `(e_i, e_i^*)`, at all infinite places. Then there are measurable sets `F_i` of free entries and `F′_i` of imaginary parts, for `i < ϱ`, the product of all of whose volumes is `S.unipotentCovolume`, such that for every `u ∈ 𝖴_∞` exactly one `γ ∈ Γ` has `rowCoords(u γ)` in the box `∏ F_i × ∏ F′_i`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "e657bf7fa272bf7402079de2d6e5bb7e4859628f075810ff72068a1bf16b84cd"
+  }
+}
