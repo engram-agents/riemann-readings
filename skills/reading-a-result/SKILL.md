@@ -93,8 +93,8 @@ either name the intermediate result, or write "through <result>".
 
 **The statement on the site, and how long it may be.** The restatement is what the
 site shows as the result's statement. It is kept in the sidecar's `statement` (one
-paragraph, at most 800 characters; see `docs/tools.md`), and the second reader
-compares it with the Lean and records that in `statement_compared` (section 10).
+paragraph, at most 800 characters; see `docs/tools.md`), and it is compared with
+the Lean before the reading is read (section 10).
 On a phone a long statement can push the proof below the first screen, so keep it
 short, but only in these ways:
 
@@ -372,7 +372,7 @@ As read at commit `72fead10`; verify against the current pin.
   other side: every Uses line is a direct use, every cited name states what the
   reading says it states, and About claims nothing the statements do not. They
   compare the `statement` with the Lean, including the Uses line of every
-  hypothesis it names, and record `statement_compared`. They also read the
+  hypothesis it names. They also read the
   `CLASH` lines whose label starts `New.Data` and those that end in a notation
   row, and rename a letter only where the reading gives it a different meaning.
 - **Mark it in the paper trail.** In the pull request, say which results you read
