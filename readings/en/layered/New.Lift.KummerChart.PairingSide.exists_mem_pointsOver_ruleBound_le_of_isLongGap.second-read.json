@@ -1,0 +1,40 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "c7231b0bf447d361f3cff5d3a146aa22a6b08c2ca93e52be9446619b2a6d9d3d",
+  "steps": [
+    "e07433d4883d4c9f7bd0320a975295b66dbaa68b18d37aeabb3a2bb893363cd0",
+    "2e610d96b87093ed76b59382c5b374b056d0377c6176c183af3a0ae700c031f8",
+    "5734b0ae288b9ddf5047cbd29e9b077632428d9365a6a195a845a23fbcca22b2",
+    "cc4466c3a592e7476a9ba83328bcb2138c6517613a346278636c9a0b357d8e19",
+    "7a353692ea5a54eecaa585e92c2790e791591a54294eb6b5b65d72e1d35a637f"
+  ],
+  "uses": [
+    "a1edd882c36d1242ec39e8a34204b812caba5480fdca222a5b74fb14eae3d2e7",
+    "c6509d444966befe7517d589f6ef2363425ab4b9ea2b26474107827e4dae5917",
+    "e4732a0457feac2e53d7613574301a58f96eb143153edd382bf45c95504a7c81",
+    "fa9a05e4b687875bc0234ab162d84e5e8d3a824852c346f6265962a490d4c142",
+    "685dab3f06f7ab0db4273af2c65a8bd434abd97bacf2e55bfdcb893c079c8353",
+    "5ba0ef562df2948c0c3da35e9baa4a918e65fc3d61cf3e721c041afc935570cc",
+    "c69097e226059c2261dd84604c7dcc61d56ccac34f0b958d3e22529e58e4dcdc",
+    "6de9d17c9e7b76a0d3ea1490630393bc79c25f9da06d0c78b3f2e3da6173737b",
+    "c38b43b7cfd316e33f2448ea6aceee01b688682e6484eed8e44007159a9f4eed",
+    "6b13a951cc250e0e84ee397bc123fea38a590cc965d92c3e34da2fc73588e847",
+    "f3c5e44b3c6348464d00d3b01d7190f6f61aa4f8b137cc3d0563df19f3a7fd14",
+    "66f5eb5994b1b98c868d353dddd7a922558f36890b8cfb4945c778dee9acb709",
+    "4990d88cced7411d6d95d0b4e61173035a8635d63987c70c09f87193434ced5c",
+    "cc89be1bf5e7edb1b5b2c25e092a7792e5e745b59b8a6e9a369e310388d04f9b"
+  ],
+  "not_opened": [
+    "7257e9caef17e28203444f9ffc33485898e9b9fcb30aba878f553983b85209e8",
+    "742c870fa4e3c7c834f508352468db87edde9fbf24f79a3dc5f81e6ff5f80f94"
+  ],
+  "about": "2987f36d4e57a5caf0840407dba3802ddc8dbdfcedce8104f2d99bce1db0d184",
+  "statement": "For a Kummer chart over `Gal(ℚ̄_ℓ/ℚ_ℓ)`, `ℓ` prime, let `R`, `R′` be sides whose jumps at each letter `j` lie in `[−η, η]` or in `±σ(j)[λ(j), λ(j) + V]` (`+` for `R`). Suppose `η ≥ 1`, `V + 4η ≤ W`, `CutSizes`, `s(i) + W ≤ ℓn` and `l ≤ 2J + 1`; that the letter `l` steps before `i` is a killing cut, then a long gap to `i` with pivot `t` steps back; `σ = −1` at the pivot; and each other letter under `l` back has `σ = 1` or `λ + V ≤ η`. Then for all `c`, `l₀`, `R` has a point over `ℓ^(25κ) c` at `i` with stop orders for `η`, `l` and long-gap depth for `l`, `t`, `2b`, such that for each level `a`, jump `u` of `R′` there and `v`, the rule bound for `l`, `0` on `u + v` is at most the min of the cut orders for `s(i)`, `η`, `l` and for `0`, `η`, `l₀` shifted by `l` at `u`, plus the depth at `v`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "b77091176cf19cb65b99972a139f46a90ff5804cdf0f706a2f7e6c6c5164d8b9"
+  }
+}
