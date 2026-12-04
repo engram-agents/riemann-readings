@@ -8,19 +8,19 @@
     "d586ab708b2562a4e206d45243ab6d1f3ce8f3dab9b96302fc32c4fce2142322"
   ],
   "uses": [
-    "513b010a32b9f4309109ab31c35d4da7a08450634103fd87433236205f865fe2",
+    "60f4b7d5cd25513892d3b7767f6ff06d13de7c75dd51ee593c8b211348c5182c",
     "349c4158c7bc78964ae9f5042354a185ef1d4ab5afc36e37baf2fc62ab06999a",
     "f64f6b0fb8b1fc23eda1dd8ac4e20325026426f203c1214b2f46e55509653212",
     "d6668a9c30c34d48c4c2cbde0fef880f717e30bc44e6ef952e1b11cac63e7d3e",
     "b411038205456694caeaebbcccf44245e02a7fc23be808882b05064492132b65",
     "bd10a8bda24edc75196cb0f50300b2745e9f6649067a91170a586c80ae806929",
-    "ad2b6f47788842371419a575928aea4030e3366ed57cdcba8377015b8ef6282a"
+    "e3b2bfd8671388811b67a284744de2dfcd385ac8c778c56116bfb2feed101250"
   ],
   "not_opened": [
     "a5b4c611300471f11baefc12b3e72feab32d7894b818f783b0883a501a57b028",
     "8e7695b0456cbd7585955ca51fc8dbc65155a4b7dfd35d0cfcc504c2c357298d"
   ],
-  "about": "27080a3e0d2cf02b1f73f754d5a4fc0ebcfb0dd67f7b073f6d7343df5fae7247",
+  "about": "9718ba5127d821c1ff2fd4233c3420736832a93782f3797dfd00b850f70b3894",
   "statement": "For admissible data `D` with CM field `E` and `ϱ`, and `k` with `k + 1 ≤ 2ϱ + 1`: the finite string map `sh` from the grading of `Y_k` to that of `Y_{k+1}`, over `Ô`, sends `Λ_k⁺`, the projection to the span of the string of the lattice of `1` in `Y_k` (the vectors with integral coordinates in its finite frame), onto `𝔞 Λ_{k+1}⁻`: `𝔞` times the intersection of the lattice of `1` in `Y_{k+1}` with the span of its string, where `𝔞 = α/c̄` is the finite idele `D.ideleA`.",
   "statement_compared": {
     "by": "Borges",
