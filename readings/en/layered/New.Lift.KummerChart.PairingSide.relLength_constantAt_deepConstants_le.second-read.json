@@ -10,7 +10,7 @@
     "ccf810f2b2c5f525be5a339216082bd7f471caeadd076f7ec8a4723814df1db7"
   ],
   "uses": [
-    "3cb1a048c43885fb75e5541082d73cf5f888857f25e779eb2edbc06becb39d62",
+    "68412a400cd10c1abb187e301e107b29ada0ce6db4323fb73b2d76c49d730955",
     "5814044a84da1c778d4ccba7c9df14ed84bc344971af10a02342ae98263337fb",
     "282475e33b8c7a3218f8e7b62f81879a92381d52a96c620767f87a34560ed123",
     "46b2bb50b22e6faf01ea6913ed3245abc4c162770c1de8a993b3114035b43917",
@@ -25,11 +25,11 @@
     "064e53c5bcba7039379990bedd6ac7503cb2ccb22853029058e57400b4d538df",
     "d8886d9c2f05abfc89f17dc5e15acf3f17a4320312b0275aa56b1362ce3dc8a3"
   ],
-  "about": "51572982755ec21e419efafc3d686a581fb67189ee716239ea66e0c323436e2e",
-  "statement": "Let `ℓ ≥ 5` be prime, `Γ` a group over `G_ℓ` with an unramified Kummer chart of residue degree `f`, `S` a side, `c`, `η`, `W` natural numbers, and at each letter `j` a natural number `B_j` and a sign `ε_j` with `B_j + W + η ≤ (ℓ − 3)c`, `6(c + η + W) < B_j`, `ℓ` dividing no nonzero integer within `6(c + η + W)` of `0` or `±B_j`, and the jumps of `S` at `j` in `[−η, η]` or `ε_j [B_j, B_j + W]`. Let `n_j`, `r_j` bound `f` times the numbers of jumps of `S` at `j` in `[−η, η]` and in all, with multiplicity. Then for each letter `i`, with `m` the letter before, the parts at `i` of `1 ⊗ ξ`, `ξ` a parameter, have length at most `(2c + 1)n_i + 3(W + 1)r_m + 6c n_m` modulo those below a point of the side's extension with no pole and of the depth for few low jumps.",
+  "about": "e65544ea67a6cccd56d7c57dc35607e1281110f0575195b2a43972f589c94570",
+  "statement": "Let `ℓ ≥ 5` be prime, `Γ` a group over `G_ℓ` with an unramified Kummer chart of residue degree `f`, `S` a side, `c`, `η`, `W ∈ ℕ`, and at each letter `j` `B_j ∈ ℕ` and `ε_j = ±1` with `B_j + W + η ≤ (ℓ − 3)c`, `6(c + η + W) < B_j`, `ℓ` dividing no nonzero integer within `6(c + η + W)` of `0` or `±B_j`, and the jumps of `S` at `j` in `[−η, η]` or `ε_j [B_j, B_j + W]`. Let `n_j`, `r_j` bound `f` times the numbers of jumps of `S` at `j` in `[−η, η]` and in all, with multiplicity. Then for each letter `i`, with `m` the letter before, the parts at `i` of `1 ⊗ ξ`, `ξ` a parameter, have length at most `(2c + 1)n_i + 3(W + 1)r_m + 6c n_m` modulo those below a point of `S`'s extension with no pole whose differences with its translates by the chart's group have orders the depth for few low jumps.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-04",
-    "sha256": "5b4319fff99f0f6b66f0eec2441855ac82c17211a77f422509ed13bfa51811cc"
+    "sha256": "943f01bdfc9f33ddefa9e2974c8f1c3ae6257fea9db6c69c918b7a2b28ba20fe"
   }
 }

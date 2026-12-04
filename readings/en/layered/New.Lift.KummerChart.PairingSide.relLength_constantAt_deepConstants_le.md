@@ -1,5 +1,5 @@
 ## What this proof uses
-- Standing assumptions: a prime `ℓ ≥ 5`, a group `Γ` over `G_ℓ`, an unramified Kummer chart of `Γ` with letters and residue degree `f`, coefficients `O`, and a side `S` with its lattice of parameters; natural numbers `c`, `η`, `W`; at each letter `j` a natural number `B_j` and a sign `ε_j`. {lean New.Lift.KummerChart.PairingSide.relLength_constantAt_deepConstants_le} {lean New.Lift.KummerChart.IsUnramified}
+- Standing assumptions: a prime `ℓ ≥ 5`, a group `Γ` over `G_ℓ`, an unramified Kummer chart of `Γ` with letters and residue degree `f`, coefficients `O`, and a side `S` with its lattice of parameters; natural numbers `c`, `η`, `W`; at each letter `j` a natural number `B_j` and a sign `ε_j`; and a letter `i`. {lean New.Lift.KummerChart.PairingSide.relLength_constantAt_deepConstants_le} {lean New.Lift.KummerChart.IsUnramified}
 - Constants and steps back: the constant of a parameter `ξ` at `i` is the part at `i` of `1 ⊗ ξ`; the letter before `i` is the letter one step back. {lean New.Lift.KummerChart.PairingSide.constantAt} {lean New.Lift.KummerChart.Letter.stepBack}
 - The hypotheses (as in 7.6.386): at each `j`, `B_j + W + η ≤ (ℓ − 3)c`, `6(c + η + W) < B_j`, `ℓ` divides no nonzero integer within `6(c + η + W)` of `0` or `±B_j`, and the jumps of `S` at `j` lie in `[−η, η]` or in `ε_j [B_j, B_j + W]`. {lean New.Lift.NoMultipleNear} {lean New.Lift.FitsWindows}
 - The counts: `n_j` and `r_j` bound `f` times the number of jumps of `S` at `j` in `[−η, η]` and in all, counted with multiplicity. {lean New.Lift.KummerChart.JumpLattice.jumpMultiplicity}
@@ -17,7 +17,7 @@
 4. Otherwise `ε_i = −1`, and the negative window adds `(c + 1)n_i + 3(W + 1)r_m + 6c n_m` along the chain. The sum with `c n_i` is the claimed bound. {lean lines 755-757}
 
 ## About this proof
-The cost of asking for a deep constant at one letter has two parts. Removing the pole, at the price `c n_i` of the low jumps at `i`, always comes first. When the far window at `i` is positive (`ε_i = 1`), that already gives the depth wanted. When it is negative, 7.6.380 pays for the deeper negative-window depth, charging the jumps at the letter before `i` as well. The bound is the larger of the two cases, which is the second. Its user is 7.6.386, which sums this bound over the letters.
+The cost of asking for a deep constant at one letter has two parts. Removing the pole, at the price `c n_i` of the low jumps at `i`, always comes first. When the far window at `i` is positive (`ε_i = 1`), that already gives the depth wanted. When it is negative, 7.6.380 pays for the deeper negative-window depth, charging the jumps at the letter before `i` as well. The stated bound is the second case's total, and the first case fits under it. Its user is 7.6.386, which sums this bound over the letters.
 
 ## Not opened
 - The proofs of 7.6.375 and 7.6.380, and of the length lemma.
