@@ -1,0 +1,52 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "e6264cfdb1a701c056049afffae8c3dde5d5f9c93a565aaff48071f49ae6ab31",
+  "steps": [
+    "7ed5fe5e073a37fa55272e45e867d7e1a6adf9f2b456d8e41bf45f038df4b54e",
+    "35c5e84161a2420cc47f99b28928cc5cd3ffe156f19428c4e05337f44838b8f4",
+    "71ad9d6730db51a8480a4bcf53cda6384d16f3a6053bb460dbf1a1ff7ad03bac",
+    "b3bd1994ba6b1787e9508a6622c50490e2439dc3cd6ed687ada1908a13008814",
+    "ef573a2dc91e30e5b2ad5ab0ec2dffc6dec5e049e23eb33ca609786be093df4e",
+    "1946425f321bf441101e9762f202c60d40d4ddce77253552fb29d957e5ad1709",
+    "a24258ae99089485f007325fe7f8f62302bbad4bbd83144675b6864f01f0d79b",
+    "04a61278c5f87f06e581706f114edf4716a67e8ef4bf0491a9bcb3ddd93030e6",
+    "223f6c8170e804062684e78b60c1687aa59c7e29c88aa51178d22ebbbd933dd4",
+    "0a341be27ea8abc24611c4f3b7e0e779f835d2aae1c3b7c225d860308c99f292",
+    "79b0ecad46cf440eedd6a5c04831063a997ee9a86745fef523a7bc99968edba7",
+    "fc2fb536f3ddcf99faf25eec483efa30433d19e3c6213078c1a86ef913bbac63",
+    "75c9d3f89021897fca0e7c0e51a71b5aca9f150be4ef7196048a3681617a4201",
+    "c6aa531a65ddc9f46ad1856c0b53729580e1bb8a5a5c6e54d0c7ae57dc8213db"
+  ],
+  "uses": [
+    "d37b780328cd43fd64a4f07ed927b19050d34cd8d7e294e953701f2efde895ab",
+    "b6a891ef8c5b5d4615ef240396dbfd433389804a10afcb0a802f3b55a77e2f01",
+    "5f26ffe853a9f25689bc72e18156a71e16bebad78e74585561ad01f496485f3d",
+    "c6c1ca347051160b929e53c60a8eacc353b86a33263ad915463a2c1e0ceae787",
+    "e6b76f31fc5daac819af91a040633bb35a9e322f8532bb8fba94db3c563695c2",
+    "b32b234e94bb83e2c6c5813306575e47eba07b768f1d23b045efd0b38a499aa6",
+    "b89c7f1891b377238585fd776964d705296c846923409c18780182126dfc8c8e",
+    "a2fb3b13f4da28782983d04cb3a310233232fa37de3a39d5c88eee3c418cbabc",
+    "dd92a4612e776366ce0f85ea3d6a6199aaf1da32199824f32f4c68ee36761610",
+    "25bb53f54cc9b96a9cc9adb775a97aa902a9efccd73ceb81062ec93a256c2cb0",
+    "f7749bb23899bb74e5e09aed87f5f8476ddcaaf509c6c3f28802243cf80ff7f8",
+    "ee722cae4a03e92ec34f24b92815055a15919659c21cc71fb3a5ad9e9c6f7f15",
+    "3aec33f2e816b913d362a37eed926a84dc5db8b84b3e8f5cf1a94016f130e3e4",
+    "26574fb6cdab0e87110a1c6eb8728a56275f934cb1b40c3829110ee3e3b863c5",
+    "c5ef893fd67f949694d0824f0adb968cc998116234e9bf10a1506587ec98a5fc",
+    "9d0aad4837fb687bd42b54eed3c9cd7c783f26919f0f7abc5bf0fe91a04fbc99",
+    "e6014f10272abb407802eb9d535cf7e2d6fe88957364fc986c3994e7cb47489a"
+  ],
+  "not_opened": [
+    "d6f35cd4e0408387ff46d72b03d4793252f61e6884d023de3c97553753eec552",
+    "0afa296b4ab914a59c960f9520e154c65c40eecf08dae54faf5edd8d93075377"
+  ],
+  "about": "297c7df0b7c998594356388b682d6af668b7767cc56f3cb19c98e1051d14edbe",
+  "statement": "Let `K` be a totally complex number field, `G = Gal(Ω/K)`, `ℓ` a prime, `r ≠ 0` and `q ≥ 1`, and let `s` be split places for an open normal subgroup `U` of `G` at levels `ℓ^r` and `q` (so `ℓ^r ∣ q`), at primes `v_i` indexed by a finite set `ι`, with Frobenii `φ_i`, and `I` the union of the inertia groups above the primes prime to `q` other than the `v_i`. Let `V` be a discrete `G`-module over a commutative ring, finite, killed by `ℓ^r` and fixed by `U`, and let `σ` in `G` have `ℓ`-adic cyclotomic character `1`, every commutator `[σ, g]` in `U`, and `ρ(σ) − 1` injective on `V`. If the `φ_i` detect roots, then `V` has at least one and at most `#V^(#ι + 1)` pairs of a cocycle vanishing on `I` and a trivialisation of it at the places of `Ω` above `q` and infinity.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "8a85f682545aea7580e1391a58cc85958e2a8189d23594a187a7f2381d8be83e"
+  }
+}
