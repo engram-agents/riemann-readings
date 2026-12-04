@@ -2,9 +2,9 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-04",
-  "order": "97d5c6761fdb52f53f978029f38b00b82b6b5c46f46ab8fe37fcc0ff35f7e0d2",
+  "order": "b73b68691be8dd8dd1cc2bb49205e30ba504122c741dbd31e12b49324973f473",
   "steps": [
-    "53f1f688fa861c594cf90f4bad82c3a4d5bd517000ea1643b5e93b19a52343de",
+    "88fefe25193e924b1178412f4cf34e60e2a948ee353efcc18c0dd5b04b68add0",
     "fe2e80202506013a6379584388293dfbff065bd6b576d0ed748d71f0f562bf19",
     "c9228f056918da651a1975b30c955d090eb971b14fff8304942944bc99eb032f",
     "0b177cbc698216daa01d3a6abbdd61d5f63cb937ea543c52d31dd0ef58e86e7d",
@@ -19,24 +19,24 @@
     "5ba0ef562df2948c0c3da35e9baa4a918e65fc3d61cf3e721c041afc935570cc",
     "7718e7887176bb117e5e4527d44f9124930e67035931e6742d74904415bf63c1",
     "e92359854e80e48482a0f5569de2735499e9b8101ffc0271efabfd29c9e5d6c5",
-    "a04fb7b78d68fbb43f50eb06deebf27470f1a89abb7944d5f98dece9f961d6e4",
+    "c6d1db5c2d7d5f85dd2591e8e3b5eb2820593401b7e7b0407885f867dcd25d45",
     "d307b02905e4b768a8a94ca035cfc65e5894315bcb979ca1bdb545c4bc5d0eff",
     "a0e5e074d937c4d1a6b353d4ade55867dd8593bdfe5f4a47c514f45f3c990c75",
     "d9bd11cdff6901d8eb2fe34c67b9d44004ff398198ffbc87b7774fddf6c73a79",
     "c38b43b7cfd316e33f2448ea6aceee01b688682e6484eed8e44007159a9f4eed",
     "2383cde243273870848d1db8da799945d035ea16720a4f4b7429dacf6b90932e",
-    "179150ff7e839444321dad144b90fdaafb0b971223dbbe16cabce6b38bbebd48",
-    "16f8e476bdcfbdfd16d7a05fc3bbf242e4516d421143b826c2555a10325176f7"
+    "146f45af65ed82893b498ac2b6c83ca82348431d57593b51ce0c917d364eddd9",
+    "ed576f48a408d385782bb6ca73e5e0604a30742ad4ed773586b80ebae1e77144"
   ],
   "not_opened": [
     "439ac9c358f2adde12141a414fcc59182307b3b191a73e291389faf06d9afe2f",
     "dfa63eb6b2a33794d02a1406ee96ef1c9912da6d11ea1b70c39577c8d77af581"
   ],
   "about": "3c79b134d635c1ab559af3dcf4f55fa0d92e71ce444b211eada508a7d591b128",
-  "statement": "Let `ℓ` be a prime, `Γ` a group over `Gal(ℚ̄_ℓ/ℚ_ℓ)` with a Kummer chart and Frobenius `φ`, and `S`, `S′` sides paired by `P`, whose jumps at each letter `j` lie in `[−η, η]` or in `∓ε(j)[λ(j), λ(j) + V]` (`−` for `S`). Suppose `η ≥ 1`, `V + 4η ≤ W`, `CutSizes`, `s(i) + W ≤ ℓn` and `l ≤ 2J + 1`; that the letter `l` steps before `i` is a killing cut, where `ℓ^κ` kills the Tate dual cokernel, then a long gap to `i`. Let `x`, `x′` at `i` and `x₀`, `x₀′` at that cut be points of `S`, `S′` over `ℓ^(25κ) c`, `ℓ^(25κ) c′`, with the cut orders for `s(i)`, `η`, `l` and for `0`, `η`, `l₀`, each pair of one depth. Then one side has a stop at `i` over `ℓ^(25κ)` times its constant such that, with it at rest, the other side's move by `φ^l` of its point at the cut minus its point at `i` is safe.",
+  "statement": "Let `ℓ` be a prime, `Γ` a group over `Gal(ℚ̄_ℓ/ℚ_ℓ)` with a Kummer chart and Frobenius `φ`, and `S`, `S′` sides paired by `P`, whose jumps at each letter `j` lie in `[−η, η]` or in `∓ε(j)[λ(j), λ(j) + V]` (`−` for `S`). Suppose `η ≥ 1`, `V + 4η ≤ W`, `CutSizes`, `s(i) + W ≤ ℓn` and `l ≤ 2J + 1`; that the letter `l` steps before `i` is a killing cut, where `ℓ^κ` kills the Tate dual cokernel, then a long gap to `i`. Let `x`, `x′` at `i` and `x₀`, `x₀′` at that cut be points of `S`, `S′` over `ℓ^(25κ) c`, `ℓ^(25κ) c′`, with the cut orders for `s(i)`, `η`, `l` and for `0`, `η`, any `l₀`, each pair of any one depth. Then one side has a stop at `i` over `ℓ^(25κ)` times its constant such that, with it at rest, the other side's move by `φ^l` of its point at the cut minus its point at `i` is safe.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-04",
-    "sha256": "1907f317f14a20d82681c483f43ad56d8fcb93723c86dc3808dcc0200b936339"
+    "sha256": "2410250d6ba99b747697a8a81fcc21c0620c8a9d0aeef13c5ffe262005568c02"
   }
 }
