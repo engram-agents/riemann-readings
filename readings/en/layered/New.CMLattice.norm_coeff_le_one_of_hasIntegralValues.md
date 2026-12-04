@@ -17,7 +17,7 @@
 6. Interpolation at the nodes `ξ(v_i)` gives the coefficients of `P₀` and of `P₁`. {lean lines 425-426}
 
 ## About this proof
-This is the interpolation half of the integrality principle in one variable: a function written as `θ^m (P₀(ξ) + η P₁(ξ))` off `t + Λ`, with integral torsion values, has `P₀` and `P₁` with integral coefficients. The values at the halving points carry the argument: there `θ[v_i]` and `ξ′(v_i)` are units, so the even and odd parts of the function separate, `P₁` first through `F(v_i) − F(−v_i)`, then `P₀`. The interpolation lemma needs the nodes `ξ(t_{i+1})` integral and pairwise distinct modulo the maximal ideal; that is its input, not this proof's.
+This is the interpolation half of the integrality principle in one variable: a function written as `θ^m (P₀(ξ) + η P₁(ξ))` off `t + Λ`, with integral torsion values, has `P₀` and `P₁` with integral coefficients. The values at the halving points carry the argument: there `θ[v_i]` and `ξ′(v_i)` are units, so the even and odd parts of the function separate, `P₁` first through `F(v_i) − F(−v_i)`, then `P₀`. The interpolation lemma needs the nodes `ξ(t_{i+1})` integral and pairwise distinct modulo the maximal ideal; the lemma gets both from the unit lemmas, so this proof does not argue them.
 
 ## Not opened
 - The proofs of the unit lemmas, of interpolation and of integrality at a unit point.
