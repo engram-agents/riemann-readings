@@ -27,7 +27,7 @@
     "41de359ba91fc52131516dab65b15aab041496a153f416b4110b5c7f317f86fb",
     "05ef87e1fe9b01180e678624608e6269fc5b5f0b8dd927e11b990e1845aff82d"
   ],
-  "about": "fc835d9d1dda6754bda5a73bd682cbc4832ac00bc726732df33712f96133222a",
+  "about": "9f74735b26fba875d13ca509327901ca150ebf207b685cd7cac3d0da0992f83f",
   "statement": "Let `d ≡ 7 mod 8` be prime, `C` a CM lattice for `ℚ(√−d)`, `p` a prime with a fixed `p`-adic place `ι_p : ℂ → ℂ_p`, and `𝒪` the valuation ring of `ℂ_p`. Let `q_p` be `p²` if `(p/d) = −1` and `p` otherwise, `π_p` be `√−d` if `p = d` and `p` otherwise, read in `𝒪` through `ι_p`, and `T` the part in degrees `≡ 1` mod `q_p − 1` of `y`, the `p`-adic Taylor series in `z` of the translated second coordinate of `C`. Then `T(π_p z) = g(T)` for a power series `g` over `𝒪` whose nonzero coefficients sit in degrees `1 + i(q_p − 1)`, `i ∈ ℕ`, with linear coefficient `π_p` and a unit coefficient of `z^(q_p)`.",
   "statement_compared": {
     "by": "Borges",

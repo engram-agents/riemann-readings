@@ -19,7 +19,7 @@
 8. The unit lemma then makes the coefficient of `z^(q_p)` a unit. {lean lines 214-214}
 
 ## About this proof
-As the source puts it, after Lubin and Tate, `g` is multiplication by `π_p` on the formal group with parameter `T`. The proof finds `g` from two facts: `𝒪[[y]]` is stable under `z ↦ π_p z`, because `π_p` is an integer of `K` and `C` has complex multiplication by it, and `T` generates `𝒪[[y]]`. The shape of `g` follows from the shape of `T`: `T` lives in degrees `≡ 1` mod `q_p − 1`, so `T(π_p z)` does too, and so does `g`, as `f ↦ f(T)` is injective. The unit coefficient is a separate lemma. Its user is the scaled parameter, `exists_scaled_formalParam`, which scales `T` by a root of `ϖ^(q_p − 1) = −π_p/b₁`, `b₁` the coefficient of `z^(q_p)`.
+As the source puts it, `g` is multiplication by `π_p`, an endomorphism in the sense of Lubin and Tate. The proof finds `g` from two facts: `𝒪[[y]]` is stable under `z ↦ π_p z`, because `π_p` is an integer of `K` and `C` has complex multiplication by it, and `T` generates `𝒪[[y]]`. The shape of `g` follows from the shape of `T`: `T` lives in degrees `≡ 1` mod `q_p − 1`, so `T(π_p z)` does too, and so does `g`, as `f ↦ f(T)` is injective. The unit coefficient is a separate lemma. Its user is the scaled parameter, `exists_scaled_formalParam`, which scales `T` by a root `ϖ` of `ϖ^(q_p − 1) = −π_p/b₁`, `b₁` the coefficient of `z^(q_p)` in `g`.
 
 ## Not opened
 - The proofs of the unit lemma, of `y(αz) ∈ 𝒪[[y]]` and of the generator properties.
