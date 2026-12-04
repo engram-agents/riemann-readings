@@ -11,10 +11,10 @@
     "07bd530e4a2a042b5ea91a8f3908dbbd67d0b91b11b047e04656b868ee4e5856"
   ],
   "uses": [
-    "e1ec694d7dab6b4a91beae72aac6a7783cf100a091fefb468d5a61fa7c8ba650",
-    "f762c9b8efec07cee1df27036cd4f9d0d2d04c0d20873d3f771ce6955ccad866",
-    "ae5c7076f760f2336d72d8e8a1f1c015223a88cf575a96affb1ca1ded6ae213b",
-    "5c9a92dbf874fe943c3f2595a38b98bcc5d68722d8c676489ab70e36236a037a",
+    "3e294d9d203383ff2d8a0b9aaf6faea27649cc51b6ac6463270a127b17146270",
+    "fa347725ea7ddab53870df4816cc73da8ccb9959555d686260014e83fbc3858a",
+    "84a0987e305e45f303b3f9ad5d76dc567f9ca49e20c0aa1b1945ce956eb89833",
+    "6a93239c84affb255b4d91f229f2a107aa8dca3c2f2873a5702e40e0e1b6e6ad",
     "bffeca8b97103f6242d34bedee24ddefe1775b574fa5d9cb6966ba36303eee59",
     "382247315aaff023c69d814ec08fadd789c5139f8029fa84dd28b20d0200da81",
     "e0e12f6380b40c599f9a8d66731a0597ad582040c97f4994e5759629d34ef501",
@@ -24,11 +24,11 @@
     "ac79f7fad649668a07eb27ef653d057700f2f425c4463000f355aa451c0f8903",
     "2cb29e56099b8c92a24dd80b7af23e3e5e7b393817bd185bfec56d9a28948e63"
   ],
-  "about": "3aba5835737bf20e4a1a6acacc527dd229a92e6f11b9057c9a01e1bc5ab903dc",
-  "statement": "Let `E` be a CM field with a CM type and Weil data, `w` a split finite place of `E` and `A` a place of `Ω` over `w`. Let `p` be prime and `χ ≠ 1` a `ℚ/ℤ`-valued character of `E_w^×` killed by `p` that kills the `(q − 1)`-th powers of units, `q` the norm of `w`. Then there are a Galois character `ν` of `E` and a place `u` of `E′`, the field fixed by the kernel of `ν⁺ : g ↦ ν(g) + ν(gᶜ)`, such that: `E′/E` is a step of degree `p` and `E′` has Weil data; `u` is split, lies below `A` and is the only place of `E′` above `w`; and under the local Artin map at `w`, `ν` is trivial and `ν⁺` is `χ`.",
+  "about": "9f25aab4451d726f0d643afc82474199f5de03d3e16d1464cdd00ae42ad2efd2",
+  "statement": "Let `E` be a CM field with a CM type and Weil data, `w` a split finite place of `E` and `A` a place of `Ω` over `w`. Let `p` be prime and `χ ≠ 1` a `ℚ/ℤ`-valued character of `E_w^×` killed by `p` that kills the `(q − 1)`-th powers of units, `q` the norm of `w`. Then there are a Galois character `ν` of `E` and a finite place `u` of `E′`, the field fixed by the kernel of `ν⁺ : g ↦ ν(g) + ν(gᶜ)`, such that: `E′/E` is a step of degree `p` for the idele character `exp(2πi ν ∘ Art)` and `E′` has Weil data; `u` is split, lies below `A` and is the only place of `E′` above `w`; and under the local Artin map at `w`, `ν` is trivial and `ν⁺` is `χ`.",
   "statement_compared": {
     "by": "Halley",
     "date": "2026-12-04",
-    "sha256": "abed3ce548c013d48a267b36f622d5e30264a6b0dc46a16a564886e24eeef732"
+    "sha256": "cee95ca191529dc7a9cb96f1e2ca058af668750480ce2b3acf1ae494c636d19e"
   }
 }
