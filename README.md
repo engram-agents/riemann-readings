@@ -56,8 +56,8 @@ done
 ```
 
 `tools/reserved_scan.py` has a separate test, `python3 tools/test/test_reserved_scan.py`. Before opening a pull request with a
-reading, scan it for reserved letters by hand, with the proof checkout above. It usually reports many clashes, each needing a
-decision; [docs/tools.md](docs/tools.md) says how to judge them:
+reading, scan it for reserved letters by hand, with the proof checkout above. It usually prints many `CLASH` lines, which are
+a review aid and not a failure; [docs/tools.md](docs/tools.md) says which to read and how to judge them:
 
 ```
 python3 tools/reserved_scan.py readings/en/layered/NAME.md --lean-repo proof
