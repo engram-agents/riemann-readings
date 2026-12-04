@@ -1,0 +1,35 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "eb959b7b8411680a3398ebf86d0a2b8dd8fc15bbf40512f85be249669897d64f",
+  "steps": [
+    "203640da3236dd80651e2931dc66ae49669f6814bd5d911817e347f4a86e546e",
+    "1871c4ceeccbd80b235b1b0875141135f01ec6d9d4ba25dc130f5975e2244d9c",
+    "71e8534a1b6f453ccbae79fabe7d7af969787cffa026cf9eec5532cd66440743",
+    "eaf81fc842d9bec6a69c3fb17ab53be19778b80b19c147b53f2a326844ca6207",
+    "83ee7e4e86d154ee101e2c77304970de0c8491a9f590ed64ed971e71fa059baf",
+    "8f5e8fed0ce3a23e4dcc234ae1b576e9ea7bec490179ae5f482fbf611b6fb0d9"
+  ],
+  "uses": [
+    "4c6f7e9dcda851f314bce0f47b2173e42653eb73b910a7c1163a4785fcfaf977",
+    "100e5e030496b523a822bf1c85c1019d201ac42630b069095a58049a2d781643",
+    "ba0f0f1c5e22a8153d9a173447b4aff215cf956386824534e0a84b01c14f4955",
+    "f48d99b6a5e72a61c791e390a734bda58d0ff5b0586334c6b7939946e83db905",
+    "f426cf5185cbfe876bb6a68a59d9da977547037e62234c004d228d2d3b506e5b",
+    "c4654c8dc09653d2c9e614f9250b111f8f8ff538641b77dfb84d1623dfba72d7",
+    "186d58ca89d2fc97d62eeaff3b5d020ec5bc28c72d18a6720690cd72753f181e",
+    "b5ffbaa028b8bd25e3a75f35cbc112526a1af8250c64d972b9528dfa71ed1c0b"
+  ],
+  "not_opened": [
+    "710000586955f9ad3d229269828e162a99e19b3caa9de0447748f6dc6bdc4bbc",
+    "ac31e395560443541b72223bfa5268ef9a7e1b7cb21da6c19949ef7249ca6843"
+  ],
+  "about": "00f9903b1f6560ba2c8cb1d16ba884b003f913e300623df71fd76d12ef2501a8",
+  "statement": "Let `d ≡ 7` mod `8` be a prime, `C` a lattice with complex multiplication by the integers of `ℚ(√−d)`, and `p` a prime that does not split in `ℚ(√−d)`, with `ℂ_p` embedded by `ιₚ` and `𝒪` its integers. Let `π_p`, `q_p`, `i₀`, `ρ_p` be `√−d`, `p`, `2`, `1/(2p − 2)` if `p = d`, and `p`, `p²`, `p + 1`, `1/(p² − 1)` if `p` is inert. Let `ϖ ∈ ℂ_p` have norm `p^(−ρ_p)` and let `T(ϖ z) = ϖ Y` with `Y` a series over `𝒪`, `T` the formal parameter of `C`. Let `Ξ₁(z) = −g^♭(ϖ z) / c_ϖ`, with `c_ϖ = ϖ^(p+1) / p` and `g^♭` the part of `−log θ` in degrees `≡ p + 1` mod `q_p − 1`. Then some `λ ∈ 𝒪` has `‖(1 − π_p^n / q_p) [z^n] Ξ₁ − λ [z^n] Y^(i₀)‖ ≤ ‖π_p‖` for every `n`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "74b15210e1641ae4d1ae20d11403891470e3a309b74cc8bd1d7c6c5bcbeb9b52"
+  }
+}
