@@ -1,0 +1,37 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "c16c0c563a78380b0e7d368493be29a9cc9df9989bea8355eefea63d1726329e",
+  "steps": [
+    "03a6aa2202d8946d805a88b330aea92613946f5b0716a6a92e99f302abd131e0",
+    "7d65bdb65fb36178fb7bae9969967781da174dcc3949144515f0fa047f44bce0",
+    "d82ad61f557330a2f87de7624c912978e1a5ed02012a345301d477c4ce030e45",
+    "b2c5da643c06a2b50092745caa67d3caaa5265154584e63155feda2f05bae702",
+    "79d2178bfbb169d682c0addbb19c49e6817d238b763296dfde147ebc501632dd"
+  ],
+  "uses": [
+    "ec00c455e1e95c98fd4886056e60c37b22864d168d2af3429f30c830b32faa11",
+    "650fabab172da84f71715be83f304e8756f9b49987bb454d1de2106d3c48e5b0",
+    "7baf11e5024ae5b64d402fa6a13ed14f1cdd601f2b976c0f60a768b8cf18fa76",
+    "335fe8d782ea05a11f33d70a0f4c710a99ab615f0c3d822b1332a2bf20251908",
+    "3032cb46bc97d46cab82046e47ec1ae1b9ba4df2ec0a73a048aad450162872de",
+    "01e7ae9b9dd809ff1432b503f8346484e8f742dc559c59a3c148f87d50f9216e",
+    "b08e78aa24ffeb3c837126cece3510034b500a877868832d43faef200afbb7e1",
+    "7ddbf34dbf16ebc900f3b61dd402fa96783a4dacebd4274c66e088a4644ceda3",
+    "c41c37d296692446e7dd17700724ce6c399b1fb08f0702c0c8bde90dd7af2b30",
+    "31ffb1ecc178eaa31b3bf01b75f3860264a038a82da88af8eefdab5cce90b230",
+    "2f36b11faed9d909670e405828cc3dad935cd85074d74d3e160e0236a3c8bb82"
+  ],
+  "not_opened": [
+    "66b0622a9346fa4974a45d39bf18b161df2b6903816dcc08dea955dfdf62cd01",
+    "53dbded23724166f420dd5d7f40546b1cdaba5a06c3badcb1b462d229b8b964e"
+  ],
+  "about": "250234d10b9986576cb01724769a2433201cb153cf06e5bdf652f7bdecd57ae9",
+  "statement": "Let `D` be data with `m` lifts and `i + n + 1 < m`, in the twisted triangle, with `F_{i′,j}` the forms at the node `(i′, j)` and `λ : F_{i′,j} → F_{i′,j+1}` the theta lift for an `m`-fold twist `ϑ`. Let `Φ₀`, `Φ₁` make edges along the left pairs at `(i, n)` and `(i, n + 1)`, and write `δ_{Φ,Ψ}` for the transposed lift with polynomial `Φ` and finite datum `Ψ`, from `(i, j + 1)` to `(i + 1, j)`. Then some `c` with `|c(ϑ)|² = C N(ϑ)^s`, `N(ϑ)` the norm of the modulus of `ϑ` and a real `C` and an integer `s` independent of `ϑ`, has `⟪δ_{Φ₀,Ψ} v′, y⟫ = c(ϑ) ⟪δ_{Φ₁,Ψ₊} v, λ y⟫` for all `ϑ`, data `Ψ` for column `n` with extension `Ψ₊ = nextDatum Ψ` to the next column, `v ∈ F_{i,n+2}`, `v′ ∈ F_{i,n+1}` with `⟪λ u, v⟫ = ⟪u, v′⟫` for all `u ∈ F_{i,n+1}`, and `y ∈ F_{i+1,n}`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "27528ab9e1571608f8a828f77e9ce1df31b33f649e605a1077541523e70717b9"
+  }
+}
