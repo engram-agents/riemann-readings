@@ -1,0 +1,35 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "a93893997fb38c7ebbad8555351ffe719e1a9b83d775a52533e0cf02eb32bab3",
+  "steps": [
+    "ff6b07c7ff2dc075f3d3fffd279dd0716518f462cde34f7286849e398dc9917d",
+    "83b966d40eceb8d77f645591c6c687822582e30cbb3c46513a159764b27603ee",
+    "9f8336790dfdf9c69f2c33941da6a82135e277e9468da1e71ed354b05b71db06",
+    "285426aac42c0cb42adaaf4512f0708a838d79577c2d38b3247f817cb6f37f02",
+    "eb32b418210d0ed0c747845523c110e795347231fe868b93d3761c9e9d8183dd",
+    "e3f037103a313302cd9ab9c19c2f394e5fa9d705b33696775ca9d5c1c4a5abbf",
+    "64a6813967396c9ddbe78009e2bf68289e5916b790d44a972f0593e7916e8e30"
+  ],
+  "uses": [
+    "216007e06eb3f13c5707ae8054426a14240cc990179ab7916c46e9cf72c3e320",
+    "132b52119607a536610c916606fa45abaf81db14168c4edfdcfa1fa5586e000e",
+    "2b9229e2186cfd189bbc468c839e6fe108278c510d966370c47a049705116e44",
+    "460ef56b616ad23c53686d771b46b2e47bc3a1ed85da46104df827e9fa2e3790",
+    "a0fa3f433fc18b6bf083ded3b201260615059471e37068efb3b1599ea7bc09dc",
+    "a1b9ae1ec4627e6277e693f72879ffb392578221597e09af28b522577ca21d43",
+    "757d2a7a176591e95083344e856a836da4dac62d52ced5095fcf8f07367eb395"
+  ],
+  "not_opened": [
+    "23da37d5e469fe403bf198095db851d2928fec8cb76f2650486c559687a9ed2f",
+    "bc32d07aaa78909f2bf30ab23ab254c782dd7c8a34a5049ee9005f79c3af71c2"
+  ],
+  "about": "b29be5952810fdfbbd8d0b0b55fe502b170a3bed46df44c172f8684c054b3d72",
+  "statement": "Let `ℓ` be a prime, `v` the valuation on `ℚ̄_ℓ` with `v(ℓ) = 1`, and `ℤ̄_ℓ` its ring of integral elements. Let `δ < 1` and `B` be nonnegative reals, `ρ ≥ 0` rational and `h₀` natural, with `B < δ ∑_h 1/(h + 1)` over the `h` with `1 ≤ h ≤ h₀` and `1/φ(ℓ^h) ≤ ρ`, `φ` Euler's totient. For `i` in a finite set, let `P_i` be polynomials over `ℤ̄_ℓ` in variables indexed by `σ` and `u_i` points with coordinates in `ℤ̄_ℓ`, with `v(u_i j) ≥ ρ` at one coordinate `j`, the same for every `i`, and `∑_i v(P_i(u_i)) ≤ B`. Then there is `ζ ∈ ℤ̄_ℓ` with `ζ^(ℓ^(h₀)) = 1` and `v(ζ − 1) ≤ ρ` such that, with `u_i′` the point `u_i` with its coordinate `j` replaced by `ζ − 1`, `v(P_i(u_i′)) ≤ v(P_i(u_i)) + δ` for each `i`, and `∑_i v(P_i(u_i′)) ≤ ∑_i v(P_i(u_i)) + δ`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "75e1a4b47fa64d494b0b27d9e643e815fa62453f3b1032ff01293d6c7279e98b"
+  }
+}
