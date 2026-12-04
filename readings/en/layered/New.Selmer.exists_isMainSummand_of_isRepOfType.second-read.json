@@ -11,24 +11,25 @@
     "ba6880e273595151db1c121d1093a0c4e7768d703b6fb8db0317719e90b1434c"
   ],
   "uses": [
-    "a63f303f8266e1ed734097b8b523167620cc9857efa55ffc564c69c8016595a0",
+    "29b28d60e88233814399cbe38e3cad084e1636cffccd5d10dbba5dac00f12b89",
     "73e133c6d486cffeebeb6be27004c63d30d40fe5a08455be50f7445bf39cfbcb",
-    "11d5d218366cb0eacba42b1eb28f0ec548c7dcd277b8c00203242a5ac0b72cdb",
+    "fa0eda99d9ccb031e0535b7aab550350d0c265b5b167df95469ce9061a090212",
+    "eb470476dee82832afd6de461021403b98951ad4237e729f688d1d1eea2eac52",
     "b115934a773ffeede4706ad3a8cc8e9f6261e2f46ecf6dfe8e26c88ec4e97152",
     "a44f7bfec0a74dc0c9591a072f1eb0fc5d8931c9ca11b3059ba7986ad4a5ed86",
-    "18ca14dce62700de30e4f947f7587fbf0723a78cbcbb98449a8c116b7bdc4119",
-    "d3c0b4a77f2e4805feb7ee2eb2ebb5e8008283011f797cff5df4ed795c47836c",
-    "da390b387c7495388af86345041779800c347a34b3581883ef47a95692e939c2"
+    "d99d3610b0f0700a8f179645f070b0c38e73796468d74faf6d587194b4c88ac6",
+    "0bac7ca166e7cd1d8fce86c7f2e5fb3e8b44a8af2ac5fa27591a3fe008c095fc",
+    "4037ff8a4297b31a0cfca8b7e4c3dd78809b48cbab151944bd71b694a24ff892"
   ],
   "not_opened": [
     "14254df9b23698154047f054fe90d2570aaf2669eb3fda1ec384361366083ad7",
     "e4630f4350cde42ad61244763781f94677281ec714b9a42b4cf70789366e173f"
   ],
-  "about": "09185a24c96d2ce97a62c10c39477dfd5dff4111bcc686b464af4e3f9ed99f25",
-  "statement": "Let `O` be a descent pair over the CM field `E` of admissible data `D`, of ranks `#r < #n`, with character `μ` of weight `O.weight` and `t′ = #n − #r`, let labels `c` make `O` a lift setting for the trivial twist, and let `ι : ℂ ≅ ℚ̄_ℓ` and `b(v, i) ∈ ℂ`. Let `R` be a Galois representation of `E` over `ℚ̄_ℓ` of rank `#r` and type `(O, c)`, with jumps `J` and empty level, whose trace at each `g` is the limit of `ι(b(v, 1))` along most Frobenius elements at `v` tending to `g`. Suppose the jumps `J σ`, lowered by `(#r − t′)/2 − ε O.weight(v_σ)` (`ε = cmSign σ`, `v_σ` its place) satisfy the main-summand weight conditions. Then some `T` of rank `#r` is a main summand for `O` and `b`: like a main summand, giving the traces of representations attached to lifts of `b` for every tame twist of `O`.",
+  "about": "e882904219d007f6e3dbf6b1d143ccc803815dd66813cca16448e7f09437cfdd",
+  "statement": "Let `O` be a descent pair over a CM field `E` of admissible data `D`, of ranks `#r < #n`, with character `μ` of weight `O.weight`, `t′ = #n − #r`, let labels `c` make `O` a lift setting for the trivial twist, and let `ι : ℂ ≅ ℚ̄_ℓ`, `b(v, i) ∈ ℂ`. Let `R` be a Galois representation of `E` over `ℚ̄_ℓ` of rank `#r` and type `(O, c)`, with jumps `J` and empty level, whose trace at each `g` is the limit of `ι(b(v, 1))` along most Frobenius elements tending to `g`, `v` their place. Suppose the jumps `J σ` lowered by `(#r − t′)/2 − ε O.weight(v_σ)` (`ε = cmSign σ`, `v_σ` its place) satisfy the main-summand weight conditions. Then some `T` of rank `#r` is a main summand for `O` and `b`: like a main summand, giving the traces of representations attached to lifts of `b` for every tame twist of `O`.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-04",
-    "sha256": "5c9e8adb3fc83d94c5840d83f4128deff02e623c2593b8639f9491a978c7bce3"
+    "sha256": "9d566b842207e74a11a61b23fe13d9560c82726cfd871eb3d3612e5e3690037e"
   }
 }
