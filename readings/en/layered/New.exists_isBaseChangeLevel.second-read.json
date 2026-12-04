@@ -1,0 +1,42 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "0011a091340d13c634073ad23d7b3dd0cdbb42f833cf1758f545f7093fd2f8f8",
+  "steps": [
+    "755f35d23e29af255201f0e811b557ea1a95fd01f9938da42956bab455d48e7f",
+    "aa79594c804019d0bc834cb48ae933b765ede057864e0366aa94b661f5b74079",
+    "dd36feedfd1abb47fe7d73c7641d61a4b97f8f0a403c13ed9da828c7a791d6a8",
+    "77ac745e0e73f25abc505a491e3513b4d246376ab133cbf9c9edc451416927fc",
+    "78d084819335d20f02878c4491ddc206f4b13cf3ae036e68894f4d921b8496fa",
+    "aeeeda206fdc39c390a27ddbe9b6209f7b24326c13d867c98239515e0892744b"
+  ],
+  "uses": [
+    "8b157922622862b23621d6f387f2d2c47d0ee798aa940af274748db749ad6746",
+    "3db3ac3ec5169ab9282c5c72a060612078a4b2e4a9ac0d43b8b983ac0fa694ac",
+    "35feafed5b682519c1b44eaa00808a92109415cd08c282264d9e71abf7909131",
+    "2a768f829a65668b22dad6cf134e3e408922270981bd7239bc753fa996fc0586",
+    "dc9fa1663a91e980085edb2b612efe408945159c0d3bcb21c495075a7ee396fe",
+    "f4b935b7d7f653f1ceb035c5c20cbc4bfbb004226f326f95789ac4e48bf33a7b",
+    "5dd0d87f1c7e516dccb0f18fd20b68ae90e3b0dc96455ba614eefd5b1ee1171e",
+    "892c92208c68d452a1d27ce0a71f7073a5fff7c29c0d206f8cea2781f03ad3ca",
+    "716ccf5bb84786e8d0f2362ce4e2fcd807df7e8a181302f522d5a1b3ac04001e",
+    "150b2bef5ca9c34ce2a764aea789f2fda125b7f26a6824caa1d6fab15c85c39d",
+    "2388b0775cf3cf7501b6faf90e25c21c43197f6710a5a225999a0d407c9121b8",
+    "8b651d5d8b7b2cc7468088848490468e1ad6739c683b5ff6d8c02fe7e6ee9c45",
+    "c5d0d8b30f5e1a900f6b8dd74bc7ff97fff71b36c90255502ad4ae5d52f3bada",
+    "9e0a31138b9cf572c1e2c0422b5f1c26fc2bebb64fa20b4bdbb8ed657ac76acd",
+    "c7a96ea9153f33f863633a321a2ff66632ed27a1c34dab7439c524830b4b1837"
+  ],
+  "not_opened": [
+    "b90188a49f285b4cce16c220ca7b119aa322d8bc5159b2c6caa3a32233bc9e57",
+    "178dede38c8481d7cd6218a8ebaa0313ca53dafa02128680074e66a3ca64860b"
+  ],
+  "about": "10d8690892528999b4b29547b67f5836d2fb08e8edf7cadbf315c4933b14c39d",
+  "statement": "Let `E′/E` be a step with character `μ` (among other conditions, `E` is CM with a primitive `5040`-th root of unity and `E′` is CM, Galois over `E` of prime degree). Let `σ ≠ 1` be in `Gal(E′/E)`, `n` a finite index set and `H` an open subgroup of the finite adelic unitary group over `E`. Then there are subgroups `K(u)` of `GL_n(O_u)`, `u` running over the finite places of `E′`, such that: for every set `S` of finite places of `E`, the points over `E′` lying in `K(u)` at the places `u` above `S` and its conjugates form a matching level for `σ` and `μ` above `S`; every point over `E` whose base change lies in all `K(u)` lies in `H`; and `K(u) = GL_n(O_u)` at the places `u` above each place `w` unramified for the step for which `H` contains the integral points supported at `w` and `w̄`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "0272833bef0c741b85f777b536e1c5775c7e024b3d411cf629d78eac1a0b27b4"
+  }
+}
