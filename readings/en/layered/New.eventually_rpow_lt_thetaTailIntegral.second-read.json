@@ -1,0 +1,32 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "7123b04d88b3c8210a4152269678fe0f7928c3dbbe3ecd0d6d57a702f774b2f0",
+  "steps": [
+    "37bf74cfcd5dda62754ff4c262e17f038dd43f1d6aa5bc747e790274325aa207",
+    "b798de9b56a02af3c9a09138208a1bf30df98276b43cc7b0fe83c0f279f22097",
+    "0589fd15b7caac2cabd5f3c63b8a5e71f63634da2853effb5bb337332d343bac",
+    "a920b48fb10dfa24b63cf796c69cdce825a9f7f10f76c17685a140a755e388c3",
+    "2c274c14f69b22752dd0ace04c8f187ac83c007a4bb73a69e0053bf101a98103"
+  ],
+  "uses": [
+    "2f970729c1f23031a6489b55f0ead3bd4ae8294faf439e56bd741c7c31099e16",
+    "4b436c0805c82125b06fa060fe1453b276348204a8e75cff2b27c5b45f4548a6",
+    "d09bf468c079b53d86364cae5df6d485d88fc90e1ecf2f450eae93043ccbfddc",
+    "bcd416ac62b41c2e69798c0da7d0acd26690e2f2372d9d1c5b697ee95e721b30",
+    "649d3188edbb3fda7200365646e08f1bcb898aa1253aff8ce174c7beb1f6e318",
+    "01075d10bc3ce6cff23391940e6dbcd3c9664ff9a90b7214ad44f2ded1411ca7"
+  ],
+  "not_opened": [
+    "ded7291e236b22726bc25b11d7fcb8ff0590c1dabd672ef1dad9fcd406990cde",
+    "18d043823887ffcb67b106024b6e058747e926fe53f79895ca964499996f52db"
+  ],
+  "about": "d9d7350fda1ede6aa1a4b86ebc3e31a64a650f788929289f0633bbd947f4ee1b",
+  "statement": "Let `j ∈ {0, 1}` be a parity, `δ > 0` and `H` real. Let `w(z) = z^j e^(−π z²)`, let `θ_c(u) = u^(1/2) ∑_{n ≥ 1} c(n) w(n u)` for coefficients `c(n)`, and let `J(χ, T) = ∫_{1/T}^∞ (|θ_χ(u)| + |θ_{μχ}(u)|) du / u`, where `μχ` has the coefficients `χ(n) μ(n)` and `μ` is the Möbius function. Then for every large enough `T` the following holds: for every primitive Dirichlet character `χ ≠ 1` of conductor `q ≤ T²` with `χ(−1) = (−1)^j`, and every `s` with `1/2 + 9δ ≤ re s`, `|im s| ≤ H` and `L(s, χ) = 0`, `T^(2δ) < J(χ, T)`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "89d883cca669751781487d5fedef263357af36bb972300de80f3ae75e307cf8f"
+  }
+}
