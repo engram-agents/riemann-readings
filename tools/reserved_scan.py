@@ -10,13 +10,23 @@ names, simple declaration binders and structure fields, plus code spans and
 non-ASCII mathematical letters in cited declaration docstrings.  It is not a
 Lean parser. It collects simple grouped binders `(x : T)`, `{x : T}`, `⦃x : T⦄`, `∀ x`, `fun x`,
 `∃ x`, `∃! x`, `∑ x ∈`, and `∏ x ∈`; it does not parse arbitrary Lean syntax.
-An unresolved or ambiguous `New.*` citation is an error, never a pass. Non-`New` citations are reported
-as partial coverage without changing the exit status.  Existential binders may be a simple whitespace-separated
+An unresolved or ambiguous `New.*` citation is an error, never a pass, with the one exception below. Non-`New`
+citations are reported as partial coverage without changing the exit status.  Existential binders may be a simple whitespace-separated
 sequence before `,`, `:` or `∈`; arbitrary Lean syntax remains outside this scanner's grammar. Structure-field
 collection masks comments plus ordinary/raw strings and character literals while preserving physical line numbers.
 It does not collect binders introduced by tactic `obtain`, `rcases`, or `rintro` angle-bracket patterns; `set`,
 `let`, or `have`; big ∑/∏ binders without `∈` (for example `∏ τ,`); or relation existentials other than `∈`
-(for example `∃ C₀ ≠ …`). Generated anonymous instance names are not resolved by the text index.
+(for example `∃ C₀ ≠ …`).
+
+A cited name may start with the letters Lean accepts at the start of an identifier. This holds for citations only;
+binder and field collection use a narrower pattern.
+
+A generated anonymous instance name is not resolved by the text index. A `New.*` citation that does not resolve
+may be skipped as partial coverage when its last component is `inst` plus a capitalised suffix, the namespace
+(and the cited file, if given) has an unnamed `instance`, and the suffix starts with the class name at the head
+of that instance's result type. This is a text heuristic: a mistyped generated name whose suffix still starts
+with the class name is skipped with PARTIAL, not caught. A header whose head or `:=`/`where` the scan cannot
+find does not count, so the citation is refused.
 """
 import sys
 if sys.version_info[:2] < (3, 12):
@@ -35,6 +45,21 @@ from check_layered_readings import _mask
 DEFAULT_PIN = "72fead102f663d5c7a407964a13dc0cf9d977207"
 HERE = Path(__file__).resolve().parent
 NAME = r"(?:[A-Za-z_][\w'′]*|[\u0370-\u03ff][\w'′]*)"
+# Citation names only (NAME above stays as it is for binders and fields).  The two classes transcribe
+# isLetterLike and isSubScriptAlnum of Lean's Init/Meta/Defs.lean (v4.35.0).
+LETTER_LIKE = (r"\u03b1-\u03ba\u03bc-\u03c9"                  # lower Greek but lambda
+               r"\u0391-\u039f\u03a1\u03a2\u03a4-\u03a9"      # upper Greek but Pi and Sigma
+               r"\u03ca-\u03fb\u1f00-\u1ffe\u2100-\u214f"
+               r"\U0001d49c-\U0001d59f"
+               r"\u00c0-\u00d6\u00d8-\u00f6\u00f8-\u00ff"     # Latin-1 letters but × and ÷
+               r"\u0100-\u017f")
+SUBSCRIPT = r"\u2080-\u2089\u2090-\u209c\u1d62-\u1d6a\u2c7c"
+CITE_NAME = r"(?:[A-Za-z_" + LETTER_LIKE + r"][\w'′" + LETTER_LIKE + SUBSCRIPT + r"]*)"
+CITE_DOTTED = CITE_NAME + r"(?:\." + CITE_NAME + r")*"
+INSTANCE = re.compile(r"([ \t]*)(?:@\[[^\]]*\][ \t]*)*(?:(?:private|protected|noncomputable|nonrec|unsafe|partial|scoped|local)[ \t]+)*"
+                      r"instance(?![\w'′.])")
+PLACEHOLDER = "reserved_scan_instance"
+OPENERS = {"(":")", "{":"}", "[":"]", "⦃":"⦄", "⟨":"⟩"}
 MARK = re.compile(r"\{lean\s+([^}]*)\}")
 CODE = re.compile(r"`([^`]*)`")
 SHORT = re.compile(r"^[^\W\d_](?:[₀-₉]*['′]*)$", re.UNICODE)
@@ -107,12 +132,12 @@ def citations(reading):
             if body.startswith("lines "): continue
             if not body: die("malformed citation at reading line %d" % no)
             parts = body.split(" in ")
-            if len(parts) > 2 or not re.fullmatch(NAME + r"(?:\." + NAME + r")*", parts[0]):
+            if len(parts) > 2 or not re.fullmatch(CITE_DOTTED, parts[0]):
                 die("malformed citation at reading line %d: %s" % (no, body))
             hint = None
             if len(parts) == 2:
                 hint = parts[1]
-                if not re.fullmatch(r"New(?:/(?:[A-Za-z0-9_.'′-]+|" + NAME + r"))*\.lean", hint): die("malformed cited file at reading line %d: %s" % (no, hint))
+                if not re.fullmatch(r"New(?:/(?:[A-Za-z0-9_.'′-]+|" + CITE_NAME + r"))*\.lean", hint): die("malformed cited file at reading line %d: %s" % (no, hint))
             item = (parts[0], hint, no)
             all_.append(item)
             if in_rests: rests.append(item)
@@ -309,14 +334,92 @@ def fields_in_structures(raw, declarations):
             field=_field_name(lines[no-1])
             if field: yield field, no, name
 
+def at_depth_zero(text):
+    """Yield (position, character) outside all brackets; stop after an unmatched closer."""
+    stack=[]
+    for i,char in enumerate(text):
+        if char in OPENERS:
+            if not stack: yield i, char
+            stack.append(OPENERS[char])
+        elif char in OPENERS.values():
+            if not stack or stack.pop() != char: return
+        elif not stack: yield i, char
+
+def instance_header(text):
+    """Text before the first `:=` or `where` outside brackets, or None if there is none."""
+    for i,char in at_depth_zero(text):
+        if text.startswith(":=", i): return text[:i]
+        if char=="w" and re.match(r"where(?![\w'′.])", text[i:]) and not (i and (blocked(text[i-1]) or text[i-1]==".")):
+            return text[:i]
+    return None
+
+def result_head(header):
+    """Last component of the identifier at the head of an instance header's result type, or None."""
+    colon=next((i for i,char in at_depth_zero(header) if char==":"), None)
+    if colon is None: return None
+    kind=header[colon+1:].strip()
+    while kind.startswith("∀"):
+        comma=next((i for i,char in at_depth_zero(kind) if char==","), None)
+        if comma is None: return None
+        kind=kind[comma+1:].strip()
+    kind=kind.removeprefix("@")
+    if kind.startswith("("):
+        # `(forget C).Full`: the head is the name after the matching closer, which is where
+        # the next position outside brackets is.
+        ends=[i for i,char in at_depth_zero(kind) if i]
+        if not ends or not kind.startswith(".", ends[0]): return None
+        kind=kind[ends[0]+1:]
+    m=re.match(CITE_DOTTED, kind)
+    return m.group(0).rsplit(".",1)[-1] if m else None
+
+def unnamed_instances(raw):
+    """[(namespace, result-type head)] for the unnamed `instance`s of one Lean source text."""
+    if "instance" not in raw: return []
+    lines=mask_structure_fields(raw).split("\n")
+    marked, after = list(lines), {}
+    for k,line in enumerate(lines):
+        m=INSTANCE.match(line)
+        if m:
+            after[k]=line[m.end():]
+            # A placeholder name lets parse_decls supply the namespace and extent.
+            marked[k]=m.group(1) + "instance " + PLACEHOLDER
+    if not after: return []
+    got=[]
+    for line,kind,name,end,namespaces in parse_decls(raw, "\n".join(marked)):
+        k=line-1
+        if k not in after or name.rsplit(".",1)[-1] != PLACEHOLDER: continue
+        text="\n".join([after[k], *lines[k+1:end]]).lstrip()
+        if re.match(r"\(\s*priority\b", text):
+            ends=[i for i,char in at_depth_zero(text) if i]
+            if not ends: continue
+            text=text[ends[0]:].lstrip()
+        if not text.startswith(("(", "{", "[", "⦃", ":")): continue  # named
+        header=instance_header(text)
+        head=None if header is None else result_head(header)
+        if head: got.append((".".join(namespaces), head))
+    return got
+
+def generated_instance(name, hint, raws):
+    """Whether NAME looks like the generated name of an unnamed instance in the pinned source (text heuristic)."""
+    space, _, last = name.rpartition(".")
+    suffix=last.removeprefix("inst")
+    if suffix == last or len(suffix) < 2 or not suffix[0].isupper(): return False
+    for rel in ([hint] if hint else sorted(raws)):
+        for namespace,head in unnamed_instances(raws[rel]):
+            if namespace == space and head[0].isupper() and suffix.startswith(head): return True
+    return False
+
 def cited_origins(cited, index, raws, origin):
-    files, outside=set(), []
+    files, skipped=set(), []
     for name,hint,reading_line in cited:
         if not name.startswith("New."):
-            outside.append((name, reading_line))
+            skipped.append(("outside-New", name, reading_line))
+            continue
+        if hint and hint not in raws: die("missing cited file %s at reading line %d" % (hint,reading_line))
+        if name not in index and generated_instance(name, hint, raws):
+            skipped.append(("generated-instance", name, reading_line))
             continue
         if hint:
-            if hint not in raws: die("missing cited file %s at reading line %d" % (hint,reading_line))
             rows=[row for row in index.get(name,[]) if row[0] == hint]
             if not rows: die("cited file %s at reading line %d does not contain %s" % (hint,reading_line,name))
         else:
@@ -337,7 +440,7 @@ def cited_origins(cited, index, raws, origin):
             add(origin,decl_short(parent) + "." + token,rel,line,2,"cited-file structure field projection",all_names=True)
         for no,line in enumerate(mask_comments(raw).splitlines(),1):
             for token in binder_tokens(line): add(origin,token,rel,no,2,"cited-file binder")
-    return outside
+    return skipped
 
 def main(argv=None):
     p=argparse.ArgumentParser(description=__doc__)
@@ -357,7 +460,7 @@ def main(argv=None):
             if span: spans.append((no,span))
     if not spans: die("reading has no code spans, so a scan checks nothing")
     origin={}
-    outside=[]
+    skipped=[]
     if ns.notation_only:
         print("reserved_scan: notation-only mode is limited; Lean-side collection was bypassed",file=sys.stderr)
     else:
@@ -368,7 +471,7 @@ def main(argv=None):
         index,raws=pinned_declaration_index(ns.lean_repo, ns.pin)
         cited=citations(reading)
         data_origins(index,raws,origin)
-        outside = cited_origins(cited,index,raws,origin)
+        skipped = cited_origins(cited,index,raws,origin)
     hits=[]
     for no,span in spans:
         for token in sorted(set(symbols)|set(origin), key=lambda x:(len(x),x)):
@@ -384,13 +487,16 @@ def main(argv=None):
             _,rel,line,label=origin[token]
             print("CLASH %s:%d %r reserved by %s:%d (%s)" % (ns.reading,no,token,rel,line,label))
         else: print("CLASH %s:%d %r reserved by %s" % (ns.reading,no,token,symbols[token]))
-    if not ns.notation_only and outside:
+    if not ns.notation_only and skipped:
         # stdout may be block-buffered when callers combine streams.  Flush it
         # before the final partial-coverage diagnostic so PARTIAL remains last.
         sys.stdout.flush()
-        for name, line in outside:
-            print("NOTICE: skipped outside-New citation %s at reading line %d" % (name, line), file=sys.stderr)
-        print("PARTIAL: %d outside-New citation(s) skipped" % len(outside), file=sys.stderr)
+        for kind, name, line in skipped:
+            print("NOTICE: skipped %s citation %s at reading line %d" % (kind, name, line), file=sys.stderr)
+        generated=sum(kind == "generated-instance" for kind, name, line in skipped)
+        summary="PARTIAL: %d outside-New citation(s) skipped" % (len(skipped) - generated)
+        if generated: summary+=", %d generated-instance citation(s) skipped" % generated
+        print(summary, file=sys.stderr)
     return 1 if hits else 0
 
 if __name__ == "__main__":

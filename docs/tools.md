@@ -171,8 +171,19 @@ Lean files the reading cites; each hit is one `CLASH` line on stdout. Every symb
 `New.Data`, every field is reserved, and a `def` or `abbrev` only if its short name is a single letter (with subscripts or
 primes). In a cited file the same single-letter rule covers declarations, fields and binders, and the letters in a cited
 declaration's docstring are reserved; a field written `Parent.field` is reserved whatever its length. A `New.*` citation
-that does not resolve, or is ambiguous, refuses the run; a citation outside `New` is skipped, with a `NOTICE` line and a last
-`PARTIAL` line on stderr, and does not change the exit status. The commit is the one given with `--pin` (40 lower-case hex
+that does not resolve, or is ambiguous, refuses the run, with one exception below. A citation outside `New` is skipped,
+with a `NOTICE` line and a last `PARTIAL` line on stderr, and does not change the exit status. A cited name may start with
+the letters Lean accepts at the start of an identifier, such as `𝒮`.
+
+The exception is the name Lean generates for an unnamed `instance`, such as `instNonemptyReducedClosure`. The tool does not
+resolve it. It skips the citation in the same way (`NOTICE`, `PARTIAL`, nothing read for it) only if the name is not found,
+its last part is `inst` and a capitalised rest, the pinned source has an unnamed `instance` in that namespace (and in that
+file, if the citation names one), and the rest starts with the class name at the head of that instance's result type.
+Otherwise the run is refused. The limit: this is a text heuristic. A mistyped generated name whose rest still starts with
+the class name is skipped with `PARTIAL`, not caught. An instance whose head or `:=`/`where` the scan cannot find does not
+count.
+
+The commit is the one given with `--pin` (40 lower-case hex
 digits), by default a constant in the tool that is today the commit of `PROOF-PIN`; the tool does not read `PROOF-PIN`, so a
 change of the pin must change that constant too, or pass `--pin`. HEAD of `GRH_LEAN` must equal that commit, and the Lean
 source is read from the commit's `grh/src` blobs, not from the files of the work tree. `--allow SYMBOL ...` is a deliberate
@@ -216,5 +227,5 @@ The contract and the limits are in the tool's docstring.
 - `lean_statement_cut.py --selftest`: 0 all pass, 4 any fails; any other command line is a usage error, exit 2.
 - `check_lean_blocks.py`: 0 every block of every note is verbatim or acknowledged (a note with no `lean` block passes, as checked 0); 1 a block that is whitespace-only or not found, or a listed file that is missing (a note that cannot be read also ends with status 1, with a Python traceback); 2 usage error, or a note with blocks and no parsable file table; 4 the self-test failed, no result reported. `--selftest`: 0 all pass, 4 a case fails or the self-test leaves files in its temporary folder.
 - `proof_pin.py`: 0 all pass (`get`: the value printed); 1 one or more refusals; 2 usage error. `--selftest`: 0 all pass, 4 any fails.
-- `reserved_scan.py`: 0 no clash (also when citations outside `New` were skipped, `PARTIAL`); 1 one or more `CLASH` lines; 2 a refusal (`REFUSED: ...` on stderr, for example a missing reading or notation file, a reading with no code span, no `--lean-repo`, a HEAD that is not the pin, no citation under `## What this proof uses`, or a `New.*` citation that does not resolve) or a usage error.
+- `reserved_scan.py`: 0 no clash (also when citations outside `New`, or of generated instance names, were skipped, `PARTIAL`); 1 one or more `CLASH` lines; 2 a refusal (`REFUSED: ...` on stderr, for example a missing reading or notation file, a reading with no code span, no `--lean-repo`, a HEAD that is not the pin, no citation under `## What this proof uses`, or a `New.*` citation that does not resolve and is not skipped as a generated instance name) or a usage error.
 - `scan_graph.py`: 0 clean; 1 an unresolved import under a folder or file of the root, an undecodable or unreadable file, or no `.lean` file; 2 usage error or SRC_ROOT not a directory; 4 the self-test failed, no result reported. `--selftest`: 0 all pass (a skipped case does not fail), 4 any fails.

@@ -29,7 +29,8 @@ end New.Variety
 def run(*args): return subprocess.run([PY, str(TOOL), *map(str,args)], text=True, capture_output=True)
 def run_combined(*args): return subprocess.run([PY, str(TOOL), *map(str,args)], text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
 def help_text():
-    r=subprocess.run([PY,str(TOOL),"--help"],text=True,capture_output=True)
+    # A wide COLUMNS keeps argparse from splitting a hyphenated term across two lines.
+    r=subprocess.run([PY,str(TOOL),"--help"],text=True,capture_output=True,env={**os.environ,"COLUMNS":"100000"})
     ok(r.returncode==0,(r.returncode,r.stdout,r.stderr))
     return " ".join(r.stdout.split())
 def write(p,s): p.parent.mkdir(parents=True,exist_ok=True); p.write_text(s,encoding="utf-8")
@@ -144,9 +145,153 @@ def real_draft_checks(root, lean):
         ok(not limited_found, (rel, limited.returncode, limited.stdout, limited.stderr))
     print("reserved_scan real-draft target checks: PASS")
 
+def commit(lean):
+    subprocess.run(["git","add","."],cwd=lean,check=True); subprocess.run(["git","commit","-qm","more"],cwd=lean,check=True)
+    return subprocess.check_output(["git","rev-parse","HEAD"],cwd=lean,text=True).strip()
+
+def citation_name_checks():
+    with tempfile.TemporaryDirectory() as td:
+        lean,_,note,reading=fixture(td)
+        write(lean/"grh/src/New/Script.lean","""namespace New
+/-- ordinary prose only. -/
+def 𝒮 : Nat := 0
+end New
+""")
+        write(lean/"grh/src/New/Binders.lean","""namespace New.Binders
+def real (x : ℝ) : Prop := ∀ x ∈ ℝ, True
+def named (𝒯 : Nat) : Prop := ∃ 𝒰, True
+def summed := ∑ 𝒱 ∈ s, 1
+structure Fields where
+  ℳ : Nat
+end New.Binders
+""")
+        args=("--notation",note,"--lean-repo",lean,"--pin",commit(lean))
+        def cite(c): return run(reading("cite.md",c,"free `w`"),*args)
+        # A script-letter declaration resolves and the scan proceeds.
+        for c in ("New.𝒮","New.𝒮 in New/Script.lean"):
+            r=cite(c); ok(r.returncode==0 and "REFUSED" not in r.stderr,(c,r.returncode,r.stdout,r.stderr))
+        r=run(reading("script-hit.md","New.𝒮","free `𝒮`"),*args); ok(r.returncode==1 and "New/Script.lean:3" in r.stdout,(r.returncode,r.stdout,r.stderr))
+        # Initials Lean's isIdFirst accepts, at the ends of each range: parsed, then not resolved.
+        accepted=["a","z","A","Z","_"]+[chr(n) for n in (0x3b1,0x3ba,0x3bc,0x3c9,0x391,0x39f,0x3a1,0x3a4,0x3a9,0x3ca,0x3fb,0x1f00,0x1ffe,0x2100,0x2118,0x214f,0x1d49c,0x1d4ae,0x1d59f,0xc0,0xd6,0xd8,0xf6,0xf8,0xff,0x100,0x17f)]
+        for ch in accepted:
+            name="New.Zz."+ch+"x"
+            r=cite(name); ok(r.returncode==2 and "missing declaration "+name in r.stderr,(hex(ord(ch)),r.returncode,r.stderr))
+        # Initials Lean rejects are malformed, including λ, Π and Σ inside the Greek block.
+        rejected=["∑","λ","Π","Σ","×","÷","1","'","′","₀","!"]+[chr(n) for n in (0xbf,0x180,0x390,0x3aa,0x3b0,0x3fc,0x1eff,0x1fff,0x20ff,0x2150,0x1d49b,0x1d5a0)]
+        for ch in rejected:
+            for name in ("New.Zz."+ch+"x","New."+ch+".x",ch+"x.y"):
+                r=cite(name); ok(r.returncode==2 and "malformed citation" in r.stderr,(hex(ord(ch)),name,r.returncode,r.stderr))
+        # Later characters keep what was accepted and add letter-like and subscript ones; not ! or ?.
+        for ch in ["0","_","'","′","λ","Π","Σ","℘","℀"]+[chr(n) for n in (0x2080,0x2089,0x2090,0x209c,0x1d62,0x1d6a,0x2c7c)]:
+            name="New.Zz.x"+ch
+            r=cite(name); ok(r.returncode==2 and "missing declaration "+name in r.stderr,(hex(ord(ch)),r.returncode,r.stderr))
+        for ch in ("!","?","∑","×","÷","-"):
+            r=cite("New.Zz.x"+ch); ok(r.returncode==2 and "malformed citation" in r.stderr,(ch,r.returncode,r.stderr))
+        # Cited-file path components.
+        for part in ("ℳ","℘x","𝒮/Deep","Ωmega℘"):
+            r=cite("New.Zz.x in New/"+part+".lean"); ok(r.returncode==2 and "missing cited file" in r.stderr,(part,r.returncode,r.stderr))
+        for part in ("λ","Πx","Σ","×","÷","∑"):
+            r=cite("New.Zz.x in New/"+part+".lean"); ok(r.returncode==2 and "malformed cited file" in r.stderr,(part,r.returncode,r.stderr))
+        # Binder and field collection are not widened.
+        r=run(reading("not-widened.md","New.Binders.real","`ℝ` `𝒯` `𝒰` `𝒱` `ℳ`"),*args); ok(r.returncode==0 and "CLASH" not in r.stdout,(r.returncode,r.stdout,r.stderr))
+        r=run(reading("binder-control.md","New.Binders.real","`x`"),*args); ok(r.returncode==1 and "cited-file binder" in r.stdout,(r.returncode,r.stdout,r.stderr))
+
+GEN_SOURCE = """namespace New.Variety
+structure ReducedClosure where
+  q : Nat
+/-- Every family has a closure. -/
+instance : Nonempty (ReducedClosure F) := by
+  exact thing
+instance (C : ReducedClosure F) : AlgebraicGeometry.IsReduced C.scheme.left :=
+  C.property
+@[simp] noncomputable instance (priority := 100) {α : Type}
+    [Inhabited α] (n : Nat := 3) :
+    Small.{0} α where
+  x := 1
+instance : ∀ i : ι, AddCommMonoid (M i) := fun i => inferInstance
+instance : (forget C).Full := inferInstance
+scoped instance : Zero Foo := ⟨0⟩
+instance (priority := 50) namedOne : Countable Foo := inferInstance
+instance instNamed : Finite Foo := inferInstance
+-- instance : Commented Foo := inferInstance
+/-
+instance : Blocked Foo := inferInstance
+-/
+def text : String := "
+instance : Stringy Foo := inferInstance
+"
+instance : DecidableEq Foo
+  | a, b => isTrue rfl
+instance : Fintype Foo :=
+  inferInstance
+instance : Nonempty Dup := inferInstance
+instance instNonemptyDup : Nonempty Dup := inferInstance
+end New.Variety
+namespace New
+namespace Variety
+section
+instance : Inv Foo := inferInstance
+end
+end Variety
+end New
+namespace New.Other
+instance : Unique Foo := inferInstance
+end New.Other
+"""
+
+def generated_instance_checks():
+    with tempfile.TemporaryDirectory() as td:
+        lean,_,note,reading=fixture(td)
+        write(lean/"grh/src/New/Gen.lean",GEN_SOURCE)
+        write(lean/"grh/src/New/GenTwo.lean","""namespace New.Variety
+instance instNonemptyDup : Nonempty Dup := inferInstance
+instance : Finite Foo := inferInstance
+end New.Variety
+""")
+        args=("--notation",note,"--lean-repo",lean,"--pin",commit(lean))
+        def cite(c,body="free `w`"): return run(reading("gen.md",c,body),*args)
+        def skipped(c):
+            r=cite(c); name=c.split(" in ")[0]
+            ok(r.returncode==0 and "REFUSED" not in r.stderr and "NOTICE: skipped generated-instance citation %s at reading line 2" % name in r.stderr and r.stderr.splitlines()[-1].startswith("PARTIAL: "),(c,r.returncode,r.stdout,r.stderr))
+        def refused(c,want):
+            r=cite(c); ok(r.returncode==2 and want in r.stderr and "NOTICE" not in r.stderr,(c,r.returncode,r.stdout,r.stderr))
+        for c in ("New.Variety.instNonemptyReducedClosure","New.Variety.instNonemptyReducedClosure in New/Gen.lean","New.Variety.instIsReducedLeftScheme","New.Variety.instSmall","New.Variety.instAddCommMonoid","New.Variety.instFullForget","New.Variety.instZeroFoo","New.Variety.instFintypeFoo","New.Variety.instInvFoo","New.Other.instUniqueFoo"):
+            skipped(c)
+        # Misspellings: a named declaration, and the class in a generated-looking name.
+        for c in ("New.Variety.ReducedClosur","New.Variety.instNamd","New.Variety.instNonemtpyReducedClosure","New.Variety.instnonemptyReducedClosure","New.Variety.NonemptyReducedClosure"):
+            refused(c,"missing declaration "+c)
+        # Only the head of the result type counts, not binder classes, arguments or qualifiers.
+        for c in ("New.Variety.instReducedClosure","New.Variety.instInhabited","New.Variety.instAlgebraicGeometry"):
+            refused(c,"missing declaration "+c)
+        # Named instances, comments, strings and a header with no `:=`/`where` do not count.
+        for c in ("New.Variety.instCountableFoo","New.Variety.instCommentedFoo","New.Variety.instBlockedFoo","New.Variety.instStringyFoo","New.Variety.instDecidableEqFoo"):
+            refused(c,"missing declaration "+c)
+        # No unnamed instance in the namespace, or one only in another namespace.
+        refused("New.Target.instNonemptyReducedClosure","missing declaration New.Target.instNonemptyReducedClosure")
+        refused("New.Variety.instUniqueFoo","missing declaration New.Variety.instUniqueFoo")
+        refused("New.instNonemptyReducedClosure","missing declaration New.instNonemptyReducedClosure")
+        # A file hint must hold the unnamed instance.
+        refused("New.Variety.instNonemptyReducedClosure in New/Target.lean","cited file New/Target.lean at reading line 2 does not contain")
+        refused("New.Variety.instNonemptyReducedClosure in New/Absent.lean","missing cited file New/Absent.lean")
+        # A resolving name is used normally, and is never turned into a skip.
+        r=cite("New.Variety.instNamed"); ok(r.returncode==0 and "NOTICE" not in r.stderr and "PARTIAL" not in r.stderr,(r.returncode,r.stdout,r.stderr))
+        r=cite("New.Variety.instNamed","`q`"); ok(r.returncode==1 and "New/Gen.lean:3" in r.stdout,(r.returncode,r.stdout,r.stderr))
+        refused("New.Variety.instNamed in New/Target.lean","does not contain New.Variety.instNamed")
+        refused("New.Variety.instNonemptyDup","ambiguous declaration New.Variety.instNonemptyDup")
+        # A name that resolves elsewhere stays refused under a wrong hint, even if that file has a matching unnamed instance.
+        refused("New.Variety.instNonemptyDup in New/Target.lean","does not contain New.Variety.instNonemptyDup")
+        skipped("New.Variety.instFiniteFoo in New/GenTwo.lean")
+        refused("New.Variety.instFiniteFoo in New/Gen.lean","does not contain New.Variety.instFiniteFoo")
+        # A reading whose only citation is skipped scans like one with only outside-New citations.
+        r=run_combined(reading("only.md","New.Variety.instNonemptyReducedClosure","`k`"),*args); ok(r.returncode==1 and "'k'" in r.stdout and r.stdout.splitlines()[-1]=="PARTIAL: 0 outside-New citation(s) skipped, 1 generated-instance citation(s) skipped",(r.returncode,r.stdout))
+        mixed=Path(td)/"mixed.md"; mixed.write_text("## What this proof uses\n- {lean Mathlib.Foo.bar} {lean New.Variety.instNonemptyReducedClosure} {lean New.Target.foo}\n\n## Proof\n`w`\n",encoding="utf-8")
+        r=run(mixed,*args); ok(r.returncode==0 and r.stderr.splitlines()==["NOTICE: skipped outside-New citation Mathlib.Foo.bar at reading line 2","NOTICE: skipped generated-instance citation New.Variety.instNonemptyReducedClosure at reading line 2","PARTIAL: 1 outside-New citation(s) skipped, 1 generated-instance citation(s) skipped"],(r.returncode,r.stdout,r.stderr))
+        # --notation-only reads no citation.
+        r=run(reading("limited.md","New.Variety.instNonemtpy","free `w`"),"--notation",note,"--notation-only"); ok(r.returncode==0 and "NOTICE" not in r.stderr and "PARTIAL" not in r.stderr,(r.returncode,r.stdout,r.stderr))
+
 def main(real_root=None, public_repo=None, lean_repo=None):
   help=help_text()
-  for term in ("`obtain`", "`rcases`", "`rintro` angle-bracket patterns", "`set`", "`let`", "`have`", "big ∑/∏ binders without `∈`", "`∏ τ,`", "relation existentials other than `∈`", "`∃ C₀ ≠ …`", "Generated anonymous instance names are not resolved by the text index"):
+  for term in ("`obtain`", "`rcases`", "`rintro` angle-bracket patterns", "`set`", "`let`", "`have`", "big ∑/∏ binders without `∈`", "`∏ τ,`", "relation existentials other than `∈`", "`∃ C₀ ≠ …`", "A generated anonymous instance name is not resolved by the text index", "may be skipped as partial coverage"):
     ok(term in help,(term,help))
   root_rows=parse_decls(ROOT_CLASS_SOURCE,mask_comments(ROOT_CLASS_SOURCE))
   ok(root_rows == [(2,"class","New.Variety.P",3,("New","Variety")),(4,"inductive","New.Variety.HasProjEmbedding",5,("New","Variety"))],root_rows)
@@ -206,6 +351,8 @@ def main(real_root=None, public_repo=None, lean_repo=None):
     write(lean/"grh/src/New/Another.lean","namespace New.Side\ndef pointsOver : Nat := 0\nend New.Side\n")
     subprocess.run(["git","add","."],cwd=lean,check=True); subprocess.run(["git","commit","-qm","duplicate"],cwd=lean,check=True); pin2=subprocess.check_output(["git","rev-parse","HEAD"],cwd=lean,text=True).strip()
     r=run(mu,"--notation",note,"--lean-repo",lean,"--pin",pin2); ok(r.returncode==2 and "ambiguous" in r.stderr,(r.returncode,r.stdout,r.stderr))
+  citation_name_checks()
+  generated_instance_checks()
   print("reserved_scan contract tests: PASS")
   if real_root is not None: real_draft_checks(real_root, lean_repo)
   if public_repo is not None: public_history_checks(public_repo, lean_repo)
