@@ -8,13 +8,13 @@
 
 ## Proof
 1. The three-lines bound gives the constant `C` for the parity `j`. {lean lines 280-280}
-2. The rectangle `1/2 ≤ re s ≤ 1`, `|im s| ≤ H` is compact and lies in `re s > 0`, so `|Γ_j| ≥ c` on it for some `c > 0`. {lean lines 281-285}
-3. As `δ > 0`, `C T^(−2δ)` tends to `0`, so every large enough `T` has `C T^(−2δ) < c²` and `T > 0`. Fix such a `T`, and `q`, `χ`, `s` with the hypotheses of the statement. {lean lines 286-289}
+2. The rectangle `1/2 ≤ re s ≤ 1`, `|im s| ≤ H` is compact, a product of closed intervals, and lies in `re s > 0`, so `|Γ_j| ≥ ε` on it for some `ε > 0`. {lean lines 281-285}
+3. As `δ > 0`, `T^(−2δ)` tends to `0`, so every large enough `T` has `C T^(−2δ) < ε²` and `T > 0`. Fix such a `T`, and `q`, `χ`, `s` with the hypotheses of the statement. {lean lines 286-289}
 4. Then `re s ≤ 1`, as `L(s, χ)` has no zero with `re s ≥ 1`. {lean lines 290-291}
-5. Suppose, for a contradiction, that `J(χ, T) ≤ T^(2δ)`. Then `s` lies in the rectangle, and `c² ≤ |Γ_j(s)|² ≤ C T^(−2δ)` by step 2 and the three-lines bound, against step 3. {lean lines 292-296}
+5. Suppose, for a contradiction, that `J(χ, T) ≤ T^(2δ)`. Then `s` lies in the rectangle, as `re s ≥ 1/2 + 9δ > 1/2`, and `ε² ≤ |Γ_j(s)|² ≤ C T^(−2δ)` by step 2 and the three-lines bound, against step 3. {lean lines 292-296}
 
 ## About this proof
-The three-lines bound does the analytic work: a zero of `L(s, χ)` with `re s ≥ 1/2 + 9δ` forces `|Γ_j(s)|²` down to `C T^(−2δ)`, unless the theta tail `J(χ, T)` exceeds `T^(2δ)`. This proof only adds that `|Γ_j|` cannot be that small on a fixed rectangle, where it has no zero, so for large `T` the tail must be large. The height `H` fixes the rectangle, which is why `T` must be large in terms of `H` as well as `δ`. Its user is `exists_card_zero_quadTwist_le`, which bounds the number of quadratic twists of a fixed primitive character by primes `≡ 7 mod 8` that have a zero in the box.
+The three-lines bound does the analytic work: a zero of `L(s, χ)` with `1/2 + 9δ ≤ re s ≤ 1` forces `|Γ_j(s)|²` down to at most `C T^(−2δ)`, unless the theta tail `J(χ, T)` exceeds `T^(2δ)`. This proof only adds that `|Γ_j|` cannot be that small on a fixed rectangle, where it has no zero, so for large `T` the tail must be large. The height `H` fixes the rectangle, which is why `T` must be large in terms of `H` as well as `δ`. Its user is `exists_card_zero_quadTwist_le`, which applies it to each quadratic twist of a fixed primitive character by a prime `≡ 7 mod 8` that has a zero with `re s ≥ 1/2 + 9δ`, `|im s| ≤ H`, and so bounds the number of such primes by `O(T^(2−δ))`.
 
 ## Not opened
 - The proof of the three-lines bound.
