@@ -18,7 +18,7 @@
 2. Without labels the left side is `0`. Otherwise all left classes equal one class `c`. {lean lines 669-671}
 3. For each pair, let its position be the inverse at `T` of its translate; it lies in the floor group, with orbit point `e`. {lean lines 672-680}
 4. Two positions in one coset of `K` come from the same pair, by separation (4.6.190). {lean lines 681-686}
-5. By 4.7.614, once the mass of `K` in the fixer of `z` is taken out of both sides, it suffices to bound, for each pair, the squared mass of `K` times its number of cosets in `Z` times the terms of its labels by the positive part of the real part of its head sum. {lean lines 687-688}
+5. The mass of `K` in the fixer of `z` stands on the left of this bound and of 4.7.614; taking it out, it suffices to bound, for each pair, the squared mass of `K` times its number of cosets in `Z` times the terms of its labels by the positive part of the real part of its head sum. {lean lines 687-688}
 6. For a pair, the reductions of its `n_i` are distinct, since the labels are, and `R` is the Gram matrix for its `γ_i`; so 4.6.192 at that pair bounds its terms. {lean lines 689-698}
 
 ## About this proof
