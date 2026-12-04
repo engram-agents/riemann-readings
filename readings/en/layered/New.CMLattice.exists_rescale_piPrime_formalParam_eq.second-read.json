@@ -16,22 +16,22 @@
   "uses": [
     "39ee79c646dbe91ee48623be54fe934c96667de69751c770a2b697ba92c72147",
     "5d70762778c9c7e6f377b435d0cf2e13653277b832132f2b25e219a6590d7f14",
-    "e02a42737f4789fc72bc18032d81e99457464df26879af6db01afee56aa4611b",
-    "c41201fe6521730851d9f31873f61c3239ac7c307e3b8612184885941ab2a258",
-    "30370ff3259c61b2a80b23c16d7c04d0d85f5dc80a082c1041438a887203feb1",
-    "a17c866e416a6f26d1cb7f9281901308875ba15dc8b0370a9392dea2a7602f66",
+    "347eae64774bac4471f4935f9f54a5f3b5334457496fe7ba81a21ae8770a138f",
+    "47dc24cca5a33bd37b6a40109f1b46fbc212ceec417b5a6bebdf6e53296eff67",
+    "3f79abef0b64d6362623bc9d827935e47edd644a40e6d12a836cfc5e75a95bb0",
+    "470600020bdede2dced6312a4d78317152a5c8dde98662ea420effc2a714ac7a",
     "5131ba24648535843365753871244372ea38a42d69846284f2195c95b5ce25bf",
     "c64d00956bee5b2e3c7034ca99b35e3d585bc2fb9eb40174592d20a561d36cef"
   ],
   "not_opened": [
     "41de359ba91fc52131516dab65b15aab041496a153f416b4110b5c7f317f86fb",
-    "d1e224b994fb20fbcb987588caf7a971bc085d20f2b879700bf34b06337ce756"
+    "4af00accafc621ef4f7fccf441b8718a0d3afddd567c4fe221476ba23e64eb97"
   ],
-  "about": "30e0cf6e85458b3a426bd6be4e89fca4e50dcae9ea70eb33fd5d42d80b5f37c5",
-  "statement": "Let `d ≡ 7 mod 8` be prime, `C` a CM lattice for `ℚ(√−d)`, `p` a prime with a fixed `p`-adic place `ι_p : ℂ → ℂ_p`, and `𝒪` the valuation ring of `ℂ_p`. Let `q_p` be `p²` if `(p/d) = −1` and `p` otherwise, `π_p` be `√−d` if `p = d` and `p` otherwise, read in `𝒪` through `ι_p`, and `T` the part in degrees `≡ 1` mod `q_p − 1` of `y`, the `p`-adic Taylor series in `z` of the translated `y` of `C`. Then `T(π_p z) = g(T)` for a power series `g` over `𝒪` whose nonzero coefficients sit in degrees `1 + i(q_p − 1)`, `i ∈ ℕ`, with linear coefficient `π_p` and a unit coefficient of `z^(q_p)`.",
+  "about": "fc835d9d1dda6754bda5a73bd682cbc4832ac00bc726732df33712f96133222a",
+  "statement": "Let `d ≡ 7 mod 8` be prime, `C` a CM lattice for `ℚ(√−d)`, `p` a prime with a fixed `p`-adic place `ι_p : ℂ → ℂ_p`, and `𝒪` the valuation ring of `ℂ_p`. Let `q_p` be `p²` if `(p/d) = −1` and `p` otherwise, `π_p` be `√−d` if `p = d` and `p` otherwise, read in `𝒪` through `ι_p`, and `T` the part in degrees `≡ 1` mod `q_p − 1` of `y`, the `p`-adic Taylor series in `z` of the translated coordinate of `C`. Then `T(π_p z) = g(T)` for a power series `g` over `𝒪` whose nonzero coefficients sit in degrees `1 + i(q_p − 1)`, `i ∈ ℕ`, with linear coefficient `π_p` and a unit coefficient of `z^(q_p)`.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-04",
-    "sha256": "e7c597d02ef3972a5e525cfc6db4c4b262f1cd5984c5d0ca794b032b7cfdeecb"
+    "sha256": "ba07e39e0952610b56517a0c3e21b0b776f911150dd4bb6e171816ed298c33e8"
   }
 }
