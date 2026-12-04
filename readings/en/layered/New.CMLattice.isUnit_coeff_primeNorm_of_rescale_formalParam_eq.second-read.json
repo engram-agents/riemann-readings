@@ -1,0 +1,35 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "0418c986ad9d1a538c0c53c0dc37631ffd5d945e0e80a414bea770b9169b8c6d",
+  "steps": [
+    "7262fe55acfa407f6622a53cb2bd45c2eacc1a836274dc0301e9d99af2182c91",
+    "7091f45c883c101507b3f762c0616da7e0dbeef00535fef3c725e37b3e6cc750",
+    "640de0b64d9c2f3f652057c3097a5dc154aad8cd3977e56e6fb089c1e4a182fd",
+    "11bddf17676068ae09b9ca57f799a0996b86fd41190953d402d45545493a02c9",
+    "b03f05ca2703ebe5d917c75cf8669978a16d60e719404d51bf5d6fe23774ea4b"
+  ],
+  "uses": [
+    "0f966693508316b8c90feaaefe10644580220f73ca33c0a2028c454278ecc74b",
+    "861bfecf51041d2c4eaebb05255a545fca57066d1491357717f3ff3b643a018c",
+    "f31ea09a56ad416f36cb68b9d3495b82a8516a63842d38f38edc2f31b53d1248",
+    "ca624ea76e54084b3e726d0f607c9ffa0f514009afad8b34ded89918d365567f",
+    "1ba4ae9a5af369e326dcc1bd379bf975524a9fcb5042e4ed460f507b3e02c379",
+    "395844dd81499735b5e8151eaeb9160392d30e131a8f80103c4647310fe59e40",
+    "da9c15119830037efc31f8d9b04f60357ccbe499711fa968b8f17d2733dfc06e",
+    "c44dcf8889c566a5f50d35965b2d2bf0400c235ac2647f60db5cd0d2f87e028d",
+    "660bd48110a98d4df2019cfaf86e058afa3560aa6a0f3089efd225c6a0c7af2c"
+  ],
+  "not_opened": [
+    "50c114034b3117ab716c0ed0eb30e4ec50c48d1fea29456d709602ab1db8ed30",
+    "d1e224b994fb20fbcb987588caf7a971bc085d20f2b879700bf34b06337ce756"
+  ],
+  "about": "0aaa7c45b8bf14339bf3ec257c1b3e310a28745cb9e9006fa2f8a2b6552ce436",
+  "statement": "Let `d ≡ 7 mod 8` be prime, `C` a CM lattice for `ℚ(√−d)`, and `p` a prime with a fixed place `ι_p : ℂ → ℂ_p`; let `𝒪` be the valuation ring of `ℂ_p`. Let `q_p` be `p²` if `(p/d) = −1` and `p` otherwise, and `π_p` be `√−d` if `p = d` and `p` otherwise, read in `𝒪` through `ι_p`. Let `T` be the part in degrees `≡ 1` mod `q_p − 1` of the `p`-adic Taylor series of the translated `y` of `C`. If a series `g` with coefficients in `𝒪` has `T(π_p z) = g(T)`, its nonzero coefficients only in degrees `1 + i(q_p − 1)` with `i ≥ 0`, and coefficient `π_p` at `z`, then its coefficient of `z^(q_p)` is a unit of `𝒪`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "145ddfad1464058d13ea0c3e65fd616026f1f25b117e3c374edbb3d0bc60785c"
+  }
+}
