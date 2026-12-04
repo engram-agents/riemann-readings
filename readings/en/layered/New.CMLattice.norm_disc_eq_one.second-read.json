@@ -1,0 +1,32 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "b11f85ee42f31a355cc3ea8e1f0135da033ac975f4aab5491c19a32257ef84aa",
+  "steps": [
+    "551bd4a076d6749c3b5bf0b66bdec49842178a6958a1030e556f78fbb3813836",
+    "02485133ec543f3ab19c6c4a07d00a72f05bc77ee162546ecf91ab5577ac2c45",
+    "5459149e16ce097f8b80194a7c650cec8f856ace0081b76dd038470837e36fd8",
+    "05687c24316949899dc715654e049b50c23071cfb52784ca7f4f00c4c3a29168",
+    "98a5e77cc2c58240f55e4485cf75b39d947e456e4eade315a02a6979949206ab"
+  ],
+  "uses": [
+    "3797b5b49f45a3ddf9734c9381f9db2e214fc6177f46b67166302b788568e7b3",
+    "f61df74a8a297f66224d0c2ed442df78ebbaa87534d013a03e1ee7aa0ab4c741",
+    "d6d7c7277bcb04c03df46e460c3a4177e48b9a5d3f179aebce23bc0ac4d44bef",
+    "8b1e2820c49a9b2679a27f5e47375a687b8f862ec5906554fcdfd088d79fef84",
+    "f7c636acd1b55cfadb248a1943adb232b4b6f3873fc5ae295e66cb1ecc851aeb",
+    "bbaf5d0c9c781c412f34212af59378d3fe926f3476e22ee39d21e9d6d514d883"
+  ],
+  "not_opened": [
+    "e6d2d64510820a2a9653b6cdacbb7bd2fa4ecfdf286de56807baa8db2b92c192",
+    "0d58fa3af79018435e280ed9c87259d28eedef77ea0577d552651fd0bc9b11bc"
+  ],
+  "about": "a9c1eaf7462cf6aa97127883eac2cef4bb2207716a77733a827c3850d9b89867",
+  "statement": "Let `d` be a prime `≡ 7 mod 8`, `p` a prime and `ι : ℂ → ℂ_p` a ring homomorphism. Let `C` be a CM lattice for `d`: a lattice `Λ` stable under the integers of `ℚ(√−d)`, with a point of order two modulo `Λ` at which `℘'' = 2`, such that neither `ω` nor `ω̄` times that point lies in `Λ` (`ω = (1 + √−d)/2`), and with a square root `a₁` of `12 ℘` at that point. Then `|ι(a₁)⁴ − 64| = 1`: the discriminant `a₁⁴ − 64` of `C` has norm `1` under `ι`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "05d220b8470e36d6d4465a927289e106d8729d302081dce73b2a817cc29015c3"
+  }
+}
