@@ -76,5 +76,8 @@ jobs:
       - name: Self-test scan_graph
         run: python3 -B tools/scan_graph.py --selftest
 
+      - name: Test scan_graph case AGREE1
+        run: python3 -B tools/test/test_scan_graph_agree1.py
+
       - name: Test reserved_scan
         run: python3 -B tools/test/test_reserved_scan.py
