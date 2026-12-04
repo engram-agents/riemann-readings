@@ -13,11 +13,11 @@
 
 ## Proof
 1. Joining the representations for each embedding gives a continuous `r` whose image spans the diagonal matrices, spherical with the jumps of `κ` occurring above the places of most Frobenius data and eventually along `F`. {lean lines 333-333}
-2. As `F` contains `ε`'s place, `r` is good there with the jumps of `κ` occurring, and at most Frobenius data `ℓ` is a unit, so `P(w)` kills `r`. By the rank lemma `r` has rank `a` and characteristic polynomial `P(w)` there, and along `F` it stays good with `P(w)` killing Frobenius. {lean lines 334-346}
+2. Every set of `F` contains `ε`'s place, where `r` is good with `κ`'s jumps occurring; at most Frobenius data `ℓ` is a unit, so `P(w)` kills `r`, and the rank lemma gives rank `a` and characteristic polynomial `P(w)` there. Along `F`, `r` stays good with `P(w)` killing Frobenius. {lean lines 334-346}
 3. Along `F`, at each place over it and each embedding of the coefficients, the `a` jumps of `κ` are distinct and occur among the jumps of `r`, which number `a`, so they are exactly the jumps of `r`. {lean lines 347-354}
 
 ## About this proof
-Representations built one complex embedding at a time each see the jumps of `κ` at one embedding only. This lemma joins them into one continuous representation and uses the `a` free jumps at the single embedding `ε` to cut its rank to `a`. With the rank known, the characteristic polynomials are `P(w)`, and counting turns 'the jumps occur' into 'the jumps are exactly those of `κ`'. Its user is the representation of a cuspidal type, `exists_rep_of_cuspidal_type`.
+Representations built one complex embedding at a time each see the jumps of `κ` at one embedding only. This lemma joins them into one continuous representation and uses the `a` free jumps at the single embedding `ε` to cut its rank to `a`. The rank lemma gives the rank and the characteristic polynomials `P(w)` together, and counting turns 'the jumps occur' into 'the jumps are exactly those of `κ`'. Its user, the representation of a cuspidal type (`exists_rep_of_cuspidal_type`), applies it with `F` made of the place of `ε` and one further place that avoids the bad set with its conjugate, and keeps the characteristic polynomials and the exact jumps at that place.
 
 ## Not opened
 - The proofs of the joining lemma and of the rank lemma (the Hodge–Tate frame and the Zariski closure of the image).
