@@ -91,6 +91,25 @@ either name the intermediate result, or write "through <result>".
   non-split prime) takes one line to check at an inert prime. A wrong constant in a
   reading is worse than a missing one.
 
+**The statement on the site, and how long it may be.** Your restatement is what the
+site shows as the result's statement (a sidecar's `statement`: one paragraph, at
+most 800 characters; see `docs/tools.md`). On a phone a long statement pushes the
+proof below the first screen, so keep it short, but only in these ways:
+
+1. **Never shorten it by trimming.** Dropping or weakening a condition to reach a
+   length changes what the result says, and trims of this kind have been found in
+   readings. If the statement does not fit, use 2 or 3; never cut a clause.
+2. **Name a hypothesis instead of unpacking it,** when a line of "What this proof
+   uses" defines it. Use the same words as that Uses line's label, one name to one
+   label. The second reader checks that Uses line against the Lean as part of
+   comparing the statement.
+3. **For a result about a structure, use two levels:** name the parts in the
+   statement, and state each in full in the first step.
+4. **Aim near 450 characters.** That is about the longest statement with which a
+   phone screen (390 by 844) still shows the first proof step when a reader opens
+   the result. It is a target, not a check: nothing fails above it, and the 800
+   limit is unchanged.
+
 ## 4. Read the proof by its own outline
 
 - Split the proof window into steps along its top-level blocks, usually at its
@@ -268,6 +287,10 @@ your citations against the sources is worth more than a second re-read of your o
   are fine; a name of the development that does not resolve is a mistake. The
   format check cannot know whether a name exists; `tools/resolve_lean_names.py`
   checks every marker against the build's index. See `docs/tools.md`.
+- Run `tools/reserved_scan.py` on the reading before opening the pull request (see
+  `docs/tools.md`). Each `CLASH` line names a letter of the reading that the Lean or
+  the notation table already uses. It is a review aid, not a failure: rename the
+  letter only where the reading gives it a different meaning.
 - When a check of yours **passes everything** or **flags everything**, check the
   check first. A script that reads the wrong field returns an empty list, and an
   empty list looks like "nothing wrong" or "everything wrong", depending on the
@@ -343,7 +366,9 @@ As read at commit `72fead10`; verify against the current pin.
   approved it on GitHub at its current head and the format check passes.
 - **What a second reader checks.** The same things as sections 6 to 8, from the
   other side: every Uses line is a direct use, every cited name states what the
-  reading says it states, and About claims nothing the statements do not.
+  reading says it states, and About claims nothing the statements do not. They
+  also read the `CLASH` lines that `docs/tools.md` names, by the same
+  different-meaning test.
 - **Mark it in the paper trail.** In the pull request, say which results you read
   and which you only named, so the next reader knows where to start.
 
