@@ -1,0 +1,33 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "56b9738d6e49c65578b864943acbc5aa9eb5ea0b7b960f2be43eb488ba1630b1",
+  "steps": [
+    "fc9b1d13ed48e876104edec9d03589db2fa902880258d1b7aa48b4f40bc3c64a",
+    "feaea3a86cb435777d244f4bc0d6689f3fb112029004b5bbd5e47255193a5962",
+    "69dab817d62291d5cc1af41c17108bbe8ced817fe4336091004307ac0df9fc8a",
+    "0587f24f55df4e3b20e517b2fcf4edc8062b7955a0a856c93eb9d000c87ac859",
+    "e49f38ad279b598a99da9d903d9b315d32a8951d887c7e5474cc676dcbabf2e7"
+  ],
+  "uses": [
+    "6077faff5f49a740c144f2ca7b4393b5f5ee5f27efea6c22ed9c14c1d98bc22f",
+    "53c1c8f6d25d54e9fea33659f18ffcc2ffc5cdd5683e641548f1d62089f8c6aa",
+    "29ec95eebff6457809ed4c8d9b55a8bd6b23828d65627689646cadbddf85a85f",
+    "f9d4e27a0e0bdf39764948c1ce3062287faf4f4ab95d1ff8285f217171bffbaf",
+    "fc1433ba1614e5ddc7dcc9d873ece856db6ff27c1c76bfbcfa587b8fe67ed364",
+    "c6223988fccee6f64d1e8240856b6ea20507d0e490890ff1f223c044ceb012eb",
+    "114801e884ed4610c0249026ec8d2998acde25ecb9793d5a4d7d3491ecba7e5a"
+  ],
+  "not_opened": [
+    "66aad6554506cbcc5e915491dfa78f86b77a89a635be21773d85b8f2ed56bb7d",
+    "643960e9675415014046f08a8cf315ba81153e409401755aea29cc09bfc4b069"
+  ],
+  "about": "d7689e7a51157806377ed7ada76bf997c9d77c031226019ecf4427b05dd1cdc4",
+  "statement": "Let `D` be admissible data, `ℓ` a prime, `ℂ → ℂ_ℓ` an embedding, `p` a main pair for `j` with point `z`, `ϑ` a twist of norm prime to `ℓ`, and `𝒳` the lift data of `p` at `ϑ`, of row length `λ_τ` at each infinite place `τ`. Let the pairs `q₁`, `q₂`, `q₃` have empty rows on blocks of `2z − 20`, `4`, `4` indices, `α` a monomial in 12 rows of degree `λ_τ` at each `τ`, `y₀` a column of 12 classes modulo the chosen places, and `χ` a character that times those of `q₂` at `ϑ`, `q₃`, `q₁` gives that of `𝒳`. Then a test form `Ξ` on `U(2z)` at `ℓ` has, at `g ∈ U(1)(𝔸_f)`, `⟨Ξ, 𝒳.kernelForm g⟩ h₀³ V^(2z − 12) = (∏_τ λ_τ! / α!) I_{q₁}(1) I_{q₃}(1) I_{q₂}(ϑ) θ_χ(g)`, with `θ_χ` the theta kernel of `χ`, the indicator of `y₀` and `α`, `h₀` the class sum of `1` at the chosen level, `V` the vacuum scale.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "4ce2ba8aef1beb207dede2723012de58e9076b8237e60529e8016f7306e84c87"
+  }
+}
