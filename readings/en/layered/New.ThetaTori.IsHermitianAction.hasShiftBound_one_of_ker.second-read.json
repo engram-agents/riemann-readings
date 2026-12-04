@@ -14,7 +14,7 @@
   ],
   "uses": [
     "37c219344cfa0d8db4d8f63e22a5fa4f4acedf1cff9bb472f3a441ef0320afbd",
-    "1d085294b46dd6282de64290bf43535e0644827c6074734b8a5ab97ac1bf7d47",
+    "1a9a67040d9c97868aad9c777f8e41afd5b51a40f5b791de32455cb9a839774c",
     "daca4f1e1edd657cf31f6b5f21ddfd620e48564ccef20bb5aea420e962f8b912",
     "65443dc7761c7607ef5a361e1fa6f4e0eecc5e592494a38342c61318dfaa745f",
     "b302857a454a445a31eefdb0ff8ed4a3232ccedf06b98dc92fb40f71a2a7ac0a",
@@ -31,7 +31,7 @@
     "75e74bf804e508379e00ba12da387eefb49f5a3c3be672beb45af41229610d8a",
     "a75ff16dca038e8ba786c44d4fd05d4fdcdfda39ddfeb78b9dd3dd056ca6e9a6"
   ],
-  "about": "2c0e25d78b84fd8c5e2d50d08c2ff5a03e01ea08f4e2135af02b7070a2b412a5",
+  "about": "f198a497dd37519ffe845eb677ea97010cdc9453dd429648df908148b95c4649",
   "statement": "Let `R` be a commutative domain with an involution `c ↦ c̄`, finite over `ℤ`, acting through `F` on a finite-dimensional complex space `V` with a full-rank lattice `L`, forming hermitian data with a form `B`, and let `A` be a form on `L` and `v` a valuation on `ℂ`. Let `c ≠ 0` with `c ≠ c̄` and `c`, `c̄` coprime and acting as the identity on the dual lattice of `B` modulo `L`, `p` a prime with `v(p) < 1`, `v(det F(c̄)) = 1`, and `B − A` of positive Riemann form. Then each torsion point `y` with `c y ∈ L` and `p^j y ∈ L` for some whole number `j` has the constant `1` in degree `A`: `(sup φ)² ≤ sup_z φ(z) φ(z + y)`, over torsion points `z`, for the size `φ` taken with `v` of every twisted theta function of degree `A`.",
   "statement_compared": {
     "by": "Borges",
