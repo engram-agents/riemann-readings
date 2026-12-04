@@ -13,22 +13,22 @@
     "ddd84d728a57fe3109667d0950070d2f1f81cd5deba7c7df4183505999a14c61"
   ],
   "uses": [
-    "43e7666af0bc023a9429464986a48e153c534fc5016a1e62d86da2667acb268e",
+    "02794527b63a40dedd27f881801a1395ade69b1d933c62c75e0264a73e35ef87",
     "a5b0272aff5278a25a3d67a46b503dd09211216a421aee32c38af42082d6d8e8",
     "e351dba82fab7195b0a504ae2964ee702333e37afde88a079aa164eb45d0a7b3",
     "ab40ddc8702af85cc94d4535469d37ff810b1642e33f3542a9abf49b6faeed13",
-    "42005f0fe6b7918b370947035223cf681c407dd745874f1aacccaef1416b0f65",
+    "23a4306adcbd9f07b4945e8f130f7743c209917e052f89bdc01829bd7db64f8b",
     "90ef92738aa42bc0364cf47c8ede2f78576e204018e22fe36e05402dde23b399",
-    "e1cedb543eb07c6cd6e6dab3ac6cca9176058533dda8709ec5969b6b9c5971ee",
-    "40b40b54d0407f55a546f8e62f53f946b52c83d4bdc56d05389de33f046cc213",
-    "2e18b1aae909151d530926fdd69fdab879e257cd9cf5e7636aedb2047107e3f8",
+    "834314464048492424e3c90f433b705c29de7df169874020319b6ae0494ca4e4",
+    "4e2997079e0db701e6078775402ded654baa0cb857a3b22f47af33b56cadc2f6",
+    "016d7172a567ceb2b91e466ef95ebed5929c3931d50328152328968e66fd0116",
     "76dd9c88cb581a9507fb570db21f58992e3dde0e7129df924c7ef94ffc7a8690"
   ],
   "not_opened": [
     "790e5dd29c59e2ec046a8421257b6c392452ac52f8d3ff9474ecef2be2e10272",
     "97611e0cac6ebb04f06f6363b9e68f5ca9e884d4c175351d26bb1b10c1416860"
   ],
-  "about": "c6f13e7a34bca512976ed348cdc6abe4284352f17347fcb6bab477e1886ed680",
+  "about": "a980971e464cb2ba4902a54d8b15ce148a94def6f84d0301cd32113029aaa6f7",
   "statement": "Let `A′, A, U₁, U₂` be spaces over a CM field `E` with Weil data, with index sets `n, n′, n₁, n₂`, and let `σ` order the index set of `W = U₁ ⊕ U₂` as `n` then `n′`. Let the family be a square (5.3.236), with rank gap `h`, and `ν_i` tame for `(𝔪_i, χ_i)` for `i ∈ I`. Let `Θ_i(X)` lift forms from `U₁` to `A`, then transpose them to `U₂`, by the column blocks of `X` over `𝒪_E/𝔪_i`, and `Θ′_i(Y)` transpose from `U₁` to `A′`, then lift to `U₂`, by the row blocks of `Y`. Then for some `C > 0` and `ξ`, each `i` has a `c` with `‖c‖² = C L_*(h) ≠ 0`, `L_*(h) = ∏_{𝔭 ∈ S} q_𝔭^(h²) ∏_{1 ≤ z ≤ h} |L^S(z, ν_i)|²`, `S` the primes of `𝔪_i`, `q_𝔭` the norm of `𝔭`, `L^S` the Euler product of `ν̃_i` off `S ∪ S̄`, and `Σ_Y Ψ′(Y) Θ′_i(Y) = (ξ / c) Σ_X Ψ(X) Θ_i(X)` for `Ψ`, `Ψ′` matched for `σ` and `χ_i`.",
   "statement_compared": {
     "by": "Borges",
