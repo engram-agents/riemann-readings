@@ -1,0 +1,30 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "057f678f06ef8f56a95576ab6c5e1a5f8e0396153310e8f95bd9871c30f6895d",
+  "steps": [
+    "998e0f57af85d1097da48865ae691a6e0ca19712061931a5ac2f32b70e7c3849"
+  ],
+  "uses": [
+    "eb5c89200bddaec3b710ac73f64c711d930f63914f4518beca2e6afafbc54397",
+    "341c5a9d38a9f2959180cb2bfa321da2611280922549e6642a23dffbd11fea1b",
+    "6551463b3c376c000714981a0f2ed269544d0c57bf5f64ff8b0440d073462beb",
+    "a2be20014daa9375d873f6a71e71ad944952641a3f1d89ae27505335d406480f",
+    "67232520058dc64868b76ba10148fec4d994c3624b399e39caa1ceab58fa7d09",
+    "71a459b8b99aa7bf742ba5e4704f30271c92d94693523dc064a54987d41d6966",
+    "6918e8e1ce60b62113fc5c011601ba774bc4bb1425bb8420ab140ff21a704e48",
+    "61fec9896fb8e103de10d7f02949e08e7ab8e88443b6486489a061c238d2851d"
+  ],
+  "not_opened": [
+    "fb0cdd854f4dc6c262bccbad66c365896d4c2051e48d3db8bcd769efa2927aba",
+    "cc46039e603312ce428e627858de72b48e2ed250816e7c231dc0056510e9d167"
+  ],
+  "about": "31b859b14844b9aec740a5960df046901ae5f563c6325122c26f39dacbeeae4e",
+  "statement": "Let `F` be a level with group `G` and its Haar measure, with a shape of `ϱ` hyperbolic planes, and `Γ` a gauge. Let `K` be a pairing kernel at a floor `j ≤ ϱ`, and `Q_j(K, h)` its second moment at `h`: the integral over the floors below `j` of the weighted squared correlations of `K` from floor `j` on. Then the integral of `Q_j(K, ·)` over the position ball of `Γ` is at most `(ϱ + 1) ∏_(l<ϱ) γ_l` times the integral of `|K|²` over `U∖G` in each variable, `γ_l` the cost of floor `l` for `Γ` and `U` the Bessel unipotent group.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "988f214a9aeb1b695249b076c603bb77902047f0ab9c5986593985e43474010c"
+  }
+}
