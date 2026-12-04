@@ -2,22 +2,22 @@
   "by": "Borges",
   "second_read_by": "Halley",
   "date": "2026-12-04",
-  "order": "0796996977bd4942eac7e51472bf4ffe79ffc57f8d8fc3e73055acf3962dcf67",
+  "order": "11d35c8fdd793f6edf87c2fa43467d9ba229abbac6c1b05ddc6f895e37690e7b",
   "steps": [
     "c6c9c76404d1e9f6aaca3ae45ea21987ca60c53babc9558da20572f69d984904",
     "9806f0f6919790e6095e94db1cbc91d0c8c4dfb9bc3f1426f90af51e9cc649dc",
     "4d34b6ea5babaef4ee8f21458a44c8883f80f785b586ebbacd88ff8d4bbf1d93",
-    "20a48b22d7a2046a3180a2cb135498ff7631a269afa426c4eb710ad4f51cbaac",
+    "07f300041de4e6e750088c28c1fb6532f4cf36ca436f08ed17dcebbd0b092cc0",
     "a4840a56366deb06351f1a12ef31898e62e4252d823ff7cb419eef26242b93b6"
   ],
   "uses": [
     "4352c954cb60de068702de8663fbd25edf3b345c13409ff03310b7e65f9ab8f4",
-    "7d43c659d3b2d69c0d0e52db10e86e338c47e60b2b180f97943560a4f33d83d7",
+    "2d4ad2d285eb39309f8fb103f1ef9fe0491a4a7c7476fbf1398a9d4c07e58224",
     "88d614cda26ec738dc4cd37db9c8bd3dc89038b6819656799b942507c2eb14ca",
     "15b7781e631f85a70e92288ffcbe29f776f5319e850ce1eb4f2ffbbf6a6dfe16",
     "0299d3613b8084b4b2391029b6c0c2aaeba9102629dbd491535f46420cc9aa38",
     "e9e47b70b14107d1ec80fd1eb64f3f76e1190a8b39063cd7ec8e5a8229e3a1d7",
-    "9fbde001886212dea2be7c8a3382983b7f2922dab010ee2599b9df4ed82e6181",
+    "045b8fcf903ae53d490c1be5c6e47d95f2ed4b612efabeac1e92cce03ec40982",
     "214a00f0f1c48182050aff3fc98988f5c5e5228d3c64fca24ecbdc736ed79d59",
     "97ea8042e4e6994b6d0e5db410df7ab65050d1226bbc347a1cb1c5188623aa2b",
     "a2f7e6ee588d26a613e09354fb0f189c03102e160dbb43e1d5e95a8237fcf42b"
@@ -27,10 +27,10 @@
     "25ad72fc1e1400f054735fe487396e77a0958fe46cd72fb91200b35d333bfcee"
   ],
   "about": "b42ff2acfaf0d352e474c1ed1209c2da54dd7edab1341e88d21dbc9de5b14207",
-  "statement": "For a CM field `E` with Weil data, let `W`, `V′` be hermitian of ranks `n`, `b` with signs `−1` exactly on `l` via `j : m ⊕ l ≃ n`, `f : p ⊕ l ≃ b`; let `σ : b ⊕ a ≃ n`, `e : p ⊕ a ≃ m`, `a = b + 2d`, `2l + 2 ≤ n`, and finite sets `ι(τ)` (`τ` infinite). Then some real `C` has: each character `α` of `U(1)` of weight `l − #ι(τ)`, tame for a modulus `𝔪` and `χ` on `O_E/𝔪`, has `c` with `|c|² = C / L_*(d)`, the `L`-value product at `𝔪` of `α⁻¹ υ^(b+d)` (`υ` of the Weil data), such that for all `p × m` matrices `η`, `Φ`, `Ψ` matched for `χ⁻¹`, `β` and `g`: `c` times the class sum over `U(I_a)` at the standard level of the `(W, I_a)` kernel with `α`, `β`, `Φ` and the stacked determinants is the integral over `[U(V′)]` of the `(V′, W)` kernel with `α/β`, `α`, `Ψ` and the matched polynomial.",
+  "statement": "For a CM field `E` with Weil data, let `W`, `V′` be hermitian of ranks `n`, `b` with signs `−1` exactly on `l` via `j : m ⊕ l ≃ n`, `f : p ⊕ l ≃ b`; let `σ : b ⊕ a ≃ n`, `e : p ⊕ a ≃ m`, `a = b + 2d`, `2l + 2 ≤ n`, and finite `ι(τ)`, `τ` infinite. Then some `C ∈ ℝ` has: each character `α` of `U(1)` of weight `l − #ι(τ)`, tame for a modulus `𝔪` and `χ` on `O_E/𝔪`, has `c` with `|c|² = C / L_*(d)`, the `L`-value product at `𝔪` of `α⁻¹ υ^(b+d)` (`υ` of Weil data), such that for all `p × m` matrices `η` over each `ι(τ)`, `Φ`, `Ψ` matched for `χ⁻¹`, `β` and `g ∈ U(W)(𝔸)`: `c` times the standard-level class sum over `U(I_a)` of the `(W, I_a)` kernel with `α`, `β`, `Φ`, the stacked determinants is the integral over `[U(V′)]` of the `(V′, W)` kernel with `α/β`, `α`, `Ψ`, the matched polynomial.",
   "statement_compared": {
     "by": "Halley",
     "date": "2026-12-04",
-    "sha256": "38826095f7d07d807877226e09c3b9e027428aca9f1ada3f2f58a7031e5bddd2"
+    "sha256": "93de8e36dc4c3d15df43025c15b742b2be1bfd9c8ccd0f76235d57c0644bfa09"
   }
 }
