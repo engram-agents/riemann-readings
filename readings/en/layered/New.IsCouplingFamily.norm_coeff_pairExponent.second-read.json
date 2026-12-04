@@ -1,0 +1,38 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "80744a5576e24b18238d8332dd2b98bd94c9d22418d287ef9ebdc39e1b44643a",
+  "steps": [
+    "5631f376101316fd40f61012d865a28f81c55c7f49d0a331cc0b9002f8da3739",
+    "d6021e8df4ae1fb1e9efdb27b0087ca0361458272b7586735125bc0a46dc5d7d",
+    "823ff41d38ad91ac59e6a5d53844739302bc0b68f1610e64961717579b2c3de5",
+    "eaa41b2d5faa94edf36493bf364684b96911bc5e960da468cd2c4a5b5e2513b1",
+    "0c84de8ddc97108b17de814fbbe6cd0182f41de9061b624dfbe0495d2fb28885"
+  ],
+  "uses": [
+    "2c8561d9f09734f57d7616f76bb74313dcd33a728b16faa2ba699acc2ad948b2",
+    "f2efff95e137756a2b7e66224287b333a689268d7b526730f04458648680ee0a",
+    "f1c891346a6dc5c315f818d1463cd57006357c44c8a10ca7697c5f85509c6b25",
+    "14041a1475b32f1bedccde054b9c2be4027596f7e620d9afcf902866fb4c38eb",
+    "26d364f2932c71c279fc5448a8d1bbc5a83ead97ec5a5410a7be8d2520499e95",
+    "344bed66276246adf87f2003ec3d6117e36dacd7a6fb9b3aa265e23de075a55c",
+    "9c38753dcbc8b56c58d1a7e064b03560bbe1798cf3f62a2021cceb03a0cf4955",
+    "95b0853e3a22fb74547c8a740870f3e1bb4b0f0cc336eb611793614f49a730ab",
+    "be635b09d881753eb5660de8c9f82907c073dfd8e5d1fe17605989bba60e6c26",
+    "536a7a482b0dd5643a4e5d9b7499f33cf888a861fae6599768862db8fc3fe889",
+    "dfb26f55c10cdeb39fad0467a384495dcd3231a58d98db0ea16c313a1e3cf367",
+    "4c3781881c043a8c48f69c9327fd6f73663deb96413b736fa53d80d591f9ee55"
+  ],
+  "not_opened": [
+    "138f9eef03cdc9d45bf6419a03da5aa3d5238c94888c1fc22bb974a2fe335c18",
+    "4aae2badae32686acfa4e16ff3ebf8e79e8942cf8956e136811eba1ccc56db50"
+  ],
+  "about": "6695eee1bcc6f7ceb80d101919efd1efe91d75154e4e160d49185e2d923fb7d4",
+  "statement": "Let `p` be prime, `𝒪` and `v` the integers and valuation of `ℂ_p`, `Φ₀` a subset of finite `Φ` with partners `pr_s τ ∈ Φ`, and odd `e_τ` making each `z_τ^(p^(e_τ)) z_(τ⁺)`, `τ⁺ = pr_(e_τ) τ`, of strictly lowest degree among the `z_(τ₁)^(p^s) z_(τ⁺)` with `τ₁ ∈ Φ₀`, `s` odd and `pr_s τ₁ = τ⁺`. Let `Ξ = Σ_s Σ_b l_(s,b) Γ_s^(p^b)` over odd `s`, `l_(s,b) ∈ 𝒪`, `l_(s,0)` units, and `Γ_s = Σ_(τ∈Φ) z_τ^(p^s) z_(pr_s τ)`. Let `F = W exp(η Ξ)` with `W` a unit over `𝒪` and `v(η) < 0`, and finitely many `δ_c ∈ ℂ_p`, `δ_0 = 1`, with `∏_c F(δ_c z)` integral of constant term `1`. Then for `j_τ ∈ ℕ`, the coefficient of `z′^ν′ z″^ν″` in `F(z′ + z″) ∏_(c≠0) F(δ_c z′)`, with `z′^ν′ = ∏_(τ∈Φ₀) z′_τ^(p^(e_τ) j_τ)` and `z″^ν″ = ∏_(τ∈Φ₀) z″_(τ⁺)^(j_τ)`, has valuation `Σ_(τ∈Φ₀) j_τ v(η) − Σ_(u∈Φ) v(ν″_u!)`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "47e918b32c3deeb8f1f7e0664a4f9476fef3a5b6b4ef117fff2dcd75cc596e0b"
+  }
+}
