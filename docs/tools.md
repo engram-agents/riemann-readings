@@ -197,7 +197,7 @@ hand. The check of a new letter that the FREE LETTER line of `readkit.py kit` as
 
 Judging the output: a `CLASH` line gives the reading's line, the letter and what reserves it. If the reading uses the letter
 for something else, rename it in the reading; if it means the same thing, name it after `--allow`. Expect exit status 1 and many
-lines: on 2026-12-04, of the 341 layered readings here, 339 exited 1 (a median of 100 lines), 2 were refused and none exited 0.
+lines: on 2026-12-04, all 341 layered readings here exited 1 (a median of 100 lines), so none was refused or exited 0.
 
 The test has an optional history control that replays four earlier versions of two readings. Those commits are in
 [engram-agents/riemann-explained](https://github.com/engram-agents/riemann-explained), not here. In a clone of that repository run
