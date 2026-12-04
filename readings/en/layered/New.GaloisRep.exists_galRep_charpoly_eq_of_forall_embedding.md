@@ -1,0 +1,25 @@
+## What this proof uses
+- Standing assumptions: a prime `ℓ` with an isomorphism from `ℂ` to the algebraic closure of `ℚ_ℓ`; a CM field `E` with its CM type and an embedding in `Ω`, the algebraic closure of `ℚ`; a rank `a ≥ 1`; a weight `κ` of `E`. {lean New.GaloisRep.exists_galRep_charpoly_eq_of_forall_embedding} {lean New.Ω}
+- Jumps of a weight: at each complex embedding of `E`, the weight `κ` has `a` jumps in rank `a`, integers built from its highest weight at that place (reflected when the embedding is in the CM type), and they are distinct. {lean New.jumps} {lean New.Weight.nodup_jumps}
+- Free jumps: integers `e_i`, `i < a`, are free if two vectors of natural numbers with the same sum, at most `(a + 1)²`, and the same weighted sum against `e` are equal. {lean New.HasNoSmallRelations}
+- Most Frobenius data: a Frobenius datum is a place of `E` of prime norm, a place of `Ω` over it and a geometric Frobenius element there. A set of data is large if every nonempty open set of the Galois group has a nonempty open part whose data, at almost all places, all lie in it. {lean New.FrobeniusDatum} {lean New.mostFrobenii}
+- Spherical above a place, with a relation: at every place of `Ω` over `w`, the representation is good (trivial on inertia where `ℓ` is a unit, crystalline at every local datum), its jump multiplicities are related to the given ones, and `P(w)` kills every geometric Frobenius element there. {lean New.GaloisRep.IsSphericalAbove} {lean New.GaloisRep.IsGoodAt}
+- Occurs in, or equal: with the relation 'occurs in', a multiplicity that is nonzero in the given jumps is nonzero in those of the representation; with equality, the jumps are exactly the given ones. {lean New.GaloisRep.OccursIn} {lean New.GaloisRep.JumpsRelAt}
+- Killing a Frobenius element: if `P(w)` kills one at a place where `ℓ` is a unit, then `P(w)` vanishes at its matrix. A natural number is a unit at a place of `Ω` over `w` exactly when it does not lie in `w`. {lean New.GaloisRep.PolyKillsAt} {lean New.IsPlaceOver.valuation_natCast_eq_one_iff}
+- The place of `ε`: an embedding `ε` of `Ω` in the algebraic closure of `ℚ_ℓ` gives a place of `Ω`, the elements `ε` sends to integers, lying over the place of `E` that `ε` induces. {lean New.isPlaceOver_placeOfEmb} {lean New.placeOfEmb}
+- One representation for all embeddings: if for each complex embedding `τ₀` some continuous `ρ` is spherical along a filter of places, with the jumps of `κ` at `τ₀` occurring and no condition at other embeddings, then one continuous `r` of some rank has every diagonal matrix in the span of its image and is spherical along the filter with all the jumps of `κ` occurring. {lean New.GaloisRep.exists_rep_span_diagonal}
+- Rank and characteristic polynomials: if the image of `r` spans the diagonal matrices, `P(w)` is monic of degree `a` and kills `r` at most Frobenius data, and at the place of `ε` `r` is good with the jumps of `κ` occurring among its own and the free `e_i` among the jumps of `κ` at `ε`, then `r` has rank `a` and characteristic polynomial `P(w)` at most Frobenius data. {lean New.GaloisRep.card_eq_and_eventually_charpoly_eq_of_hasNoSmallRelations}
+- Counting jumps: a crystalline representation is potentially crystalline, and a potentially crystalline one that is finite and free has, at each embedding of its coefficients, as many jumps with multiplicity as its rank. {lean New.Period.IsCrystalline.isPotentiallyCrystalline} {lean New.Period.IsPotentiallyCrystalline.exists_hasJumps}
+
+## Proof
+1. Joining the representations for each embedding gives a continuous `r` whose image spans the diagonal matrices, spherical with the jumps of `κ` occurring above the places of most Frobenius data and eventually along `F`. {lean lines 333-333}
+2. As `F` contains `ε`'s place, `r` is good there with the jumps of `κ` occurring, and at most Frobenius data `ℓ` is a unit, so `P(w)` kills `r`. By the rank lemma `r` has rank `a` and characteristic polynomial `P(w)` there, and along `F` it stays good with `P(w)` killing Frobenius. {lean lines 334-346}
+3. Along `F`, at each place over it and each embedding of the coefficients, the `a` jumps of `κ` are distinct and occur among the jumps of `r`, which number `a`, so they are exactly the jumps of `r`. {lean lines 347-354}
+
+## About this proof
+Representations built one complex embedding at a time each see the jumps of `κ` at one embedding only. This lemma joins them into one continuous representation and uses the `a` free jumps at the single embedding `ε` to cut its rank to `a`. With the rank known, the characteristic polynomials are `P(w)`, and counting turns 'the jumps occur' into 'the jumps are exactly those of `κ`'. Its user is the representation of a cuspidal type, `exists_rep_of_cuspidal_type`.
+
+## Not opened
+- The proofs of the joining lemma and of the rank lemma (the Hodge–Tate frame and the Zariski closure of the image).
+- The proof that a potentially crystalline representation has as many jumps as its rank.
+- The definitions of crystalline, of local data at a place and of the jump multiplicities, beyond the words above.
