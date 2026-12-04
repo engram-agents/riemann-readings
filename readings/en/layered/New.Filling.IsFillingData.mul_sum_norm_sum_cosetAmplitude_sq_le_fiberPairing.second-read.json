@@ -13,14 +13,14 @@
   ],
   "uses": [
     "e69ac54835f4fc77b11df05c2d4e63c0b6409557cecc99fd2041ed5fadc7e984",
-    "7526145ab0bb619294d50b4e13c565965a36e1b92b8ac6e7738fc766836fa901",
+    "00da4f83b6f8f12b159d4f820315d72c59bb523684667875ed5b01a3783cdb38",
     "adc9ed4375c997fa61e72877229f0721bad7a953401edd927f454070860cb5ef",
     "ae9b12facaf3262b85c012f47d851b6850b7c5b2622d9fb7b77ded7cae40debb",
     "278f1ad04d70198bf82c910a2fd0b3ab9cd3c8c769ee39f77fad9d037e49b1b4",
     "cc95a819d81cca71193cb3fdd057ab9206c7ac6ecd0d8b73a7ce42a6fd124dba",
-    "915f5dda3da5efc52d266404b762ef2de4f12ef70a0b00d23080a259deabe0ff",
+    "37d9c0694556d49c16ac7819716e9949624db4ba98afde9517ea210045f394ef",
     "dde4c7e4e480ed1f7f11e0c33fe2ab392ff902387bee64bc7a10b0a5b8280161",
-    "05d0c352e2636fbdf028498d2244ce1995a3cdc1e906a168b14f9a8d14077c60",
+    "222504bea541f6cdc295cc2556f9d445294c169b241214b95bcfd2cb63d9b4d6",
     "0e26091229ce993d2894ff531631605dcbf9baa0e5ae01bf2a21f6f8808f0678",
     "906212e4027454d25a13a340fd19d89533e2649fe46064da0a284c9470c07d6d",
     "6a518a43542902a186de719edb417e0d36a7530b8b27f266e620c00d77e4039f",
@@ -30,11 +30,11 @@
     "9e495831f6c55bbcb9c6368418801fd9763970e18b7110827c7a36abf29618e3",
     "08724c5acc53c605d8afe28c9bbab19a2c4ecc1615864e0e04cccf09ee3bc78c"
   ],
-  "about": "9a6dd0e7c17a386f70f29c2226ca1d5ac3a8053fab4cd9b809edd17960cfc7ff",
-  "statement": "For an admissible filling `S` over CM `E` with Weil data, level inverse integral off a conjugation-stable finite set `T` of finite places, a filling datum `F` at `T` of congruence group `K`, `K ≤ Z ≤` integral isometries, `W` the Bessel function or cut, distinct labels `(c′_i, n_i reduced, γ_i)` with one left class, `γ_i` rational in the floor group with common `⟨z, γ_i z⟩`, `X₀`-part of `γ_i z`, `n_i` in `Z` at `T`, translates integral off `T` sending `z` to `e` at `T`: if heads `a_p` (Weyl elements `ν_p`) are units off `T` below `ϱ`, `ρ_p` times head density is `w`, and `R ≥ 0` is, at each `i`, the Gram matrix of `ρ_p` times `W`'s orbital integrals at `ν_p γ_i`, then `K`'s masses times `Σ_i w² |Σ_p coset sum at ν_p γ_i|²` are at most `(Re Σ R_pq 𝒫_pq)⁺`, `𝒫` the fiber pairings at `e`.",
+  "about": "7487f8132c728b85b4481f570da1d06ec8b07cdbc5272e3959b014a6fca7e997",
+  "statement": "For an admissible filling `S` over CM `E` with Weil data, level inverse integral off a conjugation-stable finite place set `T`, a filling datum `F` at `T` of congruence group `K`, `K ≤ Z ≤` integral isometries, `W` the Bessel function or cut, distinct labels `(c′_i, n_i reduced, γ_i)` with one left class, rational `γ_i` in the floor group, common `⟨z, γ_i z⟩` and `X₀`-part of `γ_i z`, `n_i` in `Z` at `T`, translates integral off `T` sending `z` to `e` at `T`: if heads `a_p` (Weyl elements `ν_p`) are units off `T` below `ϱ`, `ρ_p` × head density is `w`, and `R ≥ 0` is at each `i` the Gram matrix of `ρ_p` × `W`'s orbital integrals at `ν_p γ_i`, then `K`'s fixer mass × its squared mass × `|Z/K|` × `Σ_i w² |Σ_p coset sum at ν_p γ_i|²` is at most `(Re Σ R_pq 𝒫_pq)⁺`, `𝒫` fiber pairings at `e`.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-04",
-    "sha256": "2018aeb3765b65844ff5f44746006d9801ee6addef89a52adfc887b590bb49a5"
+    "sha256": "53187acbc8f45186a0366357797acba1f6fa905c0aef9b074f40a104f7da0e66"
   }
 }
