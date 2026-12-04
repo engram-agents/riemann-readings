@@ -34,10 +34,10 @@
     "70b1ad7735a6ab83651ad1360a420df95ab237ab9c82ca1f7c89d99da23d5801"
   ],
   "about": "8419ad9332ea285ab0bd45e505fc1d05dc7b4d4d567700b3b87ba567ed3a7196",
-  "statement": "Let `ℓ` be prime, `Γ` a group over `G_ℓ` with Kummer chart subgroup `Γ′` and Frobenius `φ`, `m ∈ ℕ`, `S`, `S′` sides with vectors over `W(ℂ_ℓ^♭)` in `Y × C`, `Y′ × C′`, `P` pairing `Y`, `Y′`, `c ∈ C`, `c′ ∈ C′`. A pair `(y, y′)` is safe if `ℓ^m P(y_Y, y′_Y)` is in `W(𝔪^♭)`'s image; a move of the first side by `y` (second by `y′`) at `q` is safe if all `(y, gq − q)` (`(gq − q, gy′)`), `g ∈ Γ′`, are. Let `v`, `w` have `C`-part `ℓ^b c`, `v′`, `w′` `C′`-part `ℓ^b′ c′`. Suppose second-side moves by `hv′ − v′` at `v`, `h ∈ Γ′`, and the moves `(φv, φv′) → (w, φv′) → (w, w′) → (v, w′) → (v, v′)` are safe. Then for `n ≥ b + b′ + m` and any topology with `Γ → G_ℓ` an open embedding, the cup product under `P` of the cocycles of `c` and `ℓ^n c′` is the coboundary of a continuous cochain to `ℚ̄_ℓ^×`.",
+  "statement": "Let `ℓ` be prime, `Γ` a group over `G_ℓ` with Kummer chart subgroup `Γ′` and Frobenius `φ`, `m ∈ ℕ`, `S`, `S′` sides with vectors over `W(ℂ_ℓ^♭)` in `Y × C`, `Y′ × C′`, `P` pairing `Y`, `Y′`, `c ∈ C`, `c′ ∈ C′`. A pair is safe if `ℓ^m` times `P` of its `Y`-parts is in `W(𝔪^♭)`'s image; moving the first side by `y` at `q′` (second by `y′` at `q`) is safe if all `(y, gq′ − q′)` (`(gq − q, gy′)`), `g ∈ Γ′`, are. Let `v`, `w` have `C`-part `ℓ^b c`, `v′`, `w′` `C′`-part `ℓ^b′ c′`. Suppose second-side moves by `hv′ − v′` at `v`, `h ∈ Γ′`, and moves `(φv, φv′) → (w, φv′) → (w, w′) → (v, w′) → (v, v′)` are safe. Then for `n ≥ b + b′ + m` and any topology with `Γ → G_ℓ` an open embedding, the `P`-cup product of the cocycles of `c` and `ℓ^n c′` is the coboundary of a continuous cochain to `ℚ̄_ℓ^×`.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-04",
-    "sha256": "901b24fa3c454d83c113139d1efdb71d34194a4c5e6e7c8685a9a47e93b0f259"
+    "sha256": "466c27d9a9cc97deb14d7b2feee5cf33bf199021f613a586a200d108aeda1559"
   }
 }
