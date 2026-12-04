@@ -2473,7 +2473,7 @@ def _selftest_cases():
         line = ["LREAD-SIDECAR toy#sidecar key `date` is not a real YYYY-MM-DD day"]
         return _eq((ok, [side(date=d) for d in bad]), ([[], []], [line] * len(bad)))
 
-    BLANK_NAMES = [" ", "   ", "\u3000", "\u3000\u3000", "\u00a0\u2003 \u3000"]
+    BLANK_NAMES = [" ", "   ", "\u3000", "\u3000\u3000", "\u00a0\u2003 \u3000", "\t", "\u2028"]
 
     def blank_line(k):
         return "LREAD-SIDECAR toy#sidecar key `%s` must be a non-empty string" % k
