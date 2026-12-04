@@ -1,0 +1,38 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "292b685b4e559802c51ced2762d4f924dc148829613e532ebc7df650ceee7bea",
+  "steps": [
+    "04e216dc11c3f36842f207715a67385ee733bd2ed345911ed97c28b4cd53bd4d",
+    "81820e07b506f15e59e25b1ed2c29c2c517df2468198d3940991b4661fa07ca3",
+    "dbb3d85f1017a3628d000a4d6c861a3e0a5024177ce167d882c00e0bcadd4717",
+    "88b91279c19d0ba626df6f474de70de4ebfffd71eb90ddabe39bc2527d313bf3",
+    "adba2d36f7eeccb09f88fc0edc01ffed19b7c2925f1ff59e12ab4f30e31050ec",
+    "25ba0fa938951a6ca17a7b4505951e32d42ac1018b1d7060c46db9cb2292ef78"
+  ],
+  "uses": [
+    "63c47364ae1099b9565d5384c743fd92ae8a563d770b05bfccf09119dff9c9ad",
+    "b556ff602cfb429ce4ac50bb8189236e32d07bbf4cd345a5ac45cffab63332cd",
+    "278565f2a13d7e00a3ff6ccf55fbc18424e350f7f59033997b7538f49e6db1a5",
+    "9e22d7359d5e1e9be00165651901c28da95c4e4d65ed3d722261a4670251d62d",
+    "41e49c99a31c4317ea5392fce71290fccd663544bf0b30f82139174d30eb8c03",
+    "e4ed10502b34f5a2cacaa82b502f0f403460e4c6e31bbc1b0d5acef9bc4fe5e4",
+    "7b21ca77df9b8de72b9c88a2cb6863d0571cfd6c210d2fee92cd9aa846efb11c",
+    "7bb0ddb3f32812948238f25ad81bfd3ebafa4131e3b529bfa872f428e21fd20b",
+    "0b7a5ed94b573c27b631e415c3d6199b8b4c37d900280cf19b36164f8f1129c6",
+    "9e7395d6efea3074887cf701ca165d0e79cba22d001a264b6ec1471b9c01e8a5",
+    "811dcfb5fe1932f8d71ea4b17305d693cf17b56d50fdc3c9b8db892801e7bb92"
+  ],
+  "not_opened": [
+    "d15c00ec8331cbed2423f44a43581956514ef61c6d628c3ed9b51ca32b879c07",
+    "2d1864d833f79c4f7cb235dccbd177855bcc798ac59524acf23d6abc81b0d19a"
+  ],
+  "about": "388d266f8b07ca8a10b06732b7ff8a5d08e6ee0e6849bda892e8910207ba66f6",
+  "statement": "For a shape with `ϱ` hyperbolic pairs and definite summand `X₀` with basis `x_i`, `G₁` the unitary group of its form of size `r`, with Haar measure normalised through its compact dual, an enumeration `e` of the basis by `n ⊕ κ` sending `i ∈ κ` to the index of `x_i`, `ℰ` the tuple of the `2ϱ + 1` other basis vectors, and an s-finite measure `m` on `G₁` whose image under `g ↦ g ℰ` is at most the fibre measure, for Lebesgue measures, of the Gram map over the Gram matrix of `ℰ`: `m ∗ μ_H ≤ volU(r)/(volU(|X₀|) 2^(2ϱ+1))` times Haar measure, with `μ_H` the Haar probability measure of `H = U(X₀)` carried into `G₁` by `embedH` and `volU(j)` the volume of `U(j)`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "be6f20bdfc046d8d823b8553632570abef18e9a281303ef5a710607252c0cba2"
+  }
+}
