@@ -1,0 +1,30 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "0b937372b8ee9c4a0e9a4d52672dc51314786a84159243ed08b0eabb16f5414e",
+  "steps": [
+    "e43b82be2fd5c2739239163e911acc7b56ffe8b9b325d1c98369e3c8f602cc63",
+    "54be702e62268618f653e97c38906374506baa983e63a514d4edd9977deb869c",
+    "9245af024a3c6c1e19fd1777b7f8f1bf4563beb8b33b8483495762744c20319e",
+    "e9e6bcead1d771a31fce7fad85d32b4376923ba8e5d54bbca211dfe6869aaddd"
+  ],
+  "uses": [
+    "3555c1ba45409c81e682ecd0a400126f665a5286d9c740ac67bdf5c8925c33a2",
+    "eed7cf0855848241e3adecdb126ad2a88aeb6e5cafe1100682d9fd45b092e407",
+    "dd1190574822b634b92e18647e072999512e9e29e31089271c3c6f1233082ca8",
+    "8a3b36379633b91e6c46d6633d1a0e47ea1ccd48e64a60dc3b62bee00250b522",
+    "ad9e40ba1badd651652443a451cb61fcd98f2c31c2198072de072c09b516ce38"
+  ],
+  "not_opened": [
+    "56fdcac6f5af9b9a3ea3c62319aa52043878e3a2c660eed3109404e86e2d019e",
+    "0944f4e628b932ce180b3f6c060a6f4e26781220a2968f17bf44cfd43d04be1c"
+  ],
+  "about": "ff8b22d2d71bbee2bab3f9e0fe70e885b6ef3585d8092e16fc2c1ef7324605d5",
+  "statement": "Let `E′/E` be a step with character `μ`, with a CM type on `E′` over the one on `E`; let `σ ≠ 1` be in `Gal(E′/E)`, and `δ` a unitary `n × n` matrix over `E′` whose characteristic polynomial `P` is fixed by `σ`. Let `z` be a polynomial over the finite adeles of `E′` that is a norm root of `P` for `σ`, with `[E′ : E]` factors and the finite ideles whose norm to `E` is killed by `μ`. Then there are a polynomial `z₀` over `E′` and a polynomial `b` over the finite adeles of `E′` such that, with `x = z₀ (σ b) z`, for every unitary `ν` over `E′` with characteristic polynomial `P`, read as a finite adelic point: `x(ν)` is invertible, and every matrix that multiplied by `x(ν)ᴴ` gives `x(ν)`, multiplied by `b(ν)ᴴ` gives `b(ν)`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "f9af2f48fe6910623866f08a260245f081b11dd5784a780918f7d28bba2af675"
+  }
+}
