@@ -1,0 +1,36 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "66378ecef118c9777425890474711b824fbc5665a167229c097f749906a01acd",
+  "steps": [
+    "c13df023d79fceae94f25c32bebfd8d094c6d494aefef986827bf7a87694896c",
+    "cf10e5061559cf106a5a6afc88e0a9e0f77da56017d6ef34b7e798a9ae903cf0",
+    "262d4e655605b77469684d1163aa62a85f9584da0f43622492030b699d11903e"
+  ],
+  "uses": [
+    "1ec93c1e36c3b26133a0056d1980347999e7075423e0e91b4daa1576ec9dbd7b",
+    "1150fa2ecc0170fc6dececf39b4f5cc720ce29b5ebb7f520a3b450c2c2daab2d",
+    "d6fb0dfb6aba87ab025ab51e6e9db00345f687abc528af9a7ba64d131b0e80c7",
+    "a9c8e2239e78d8e4fcb34f8dc7eb7353b643348c9e7ab35d420828d306eebf18",
+    "48990fdfd821f2d4093b8bdb2dc3b7168b89ef5968b3fe767088b0c887b412d3",
+    "52f4d2bbaaa94f2fad0298d70562c08c32571126e577ab9538fe3c9e907a1e6b",
+    "b34558669e7e4f8c9cc7767f0c84fc41657604a19e019a18e945fab71379970d",
+    "c6d408378945e9e10e6e2d2b2faee567e94e1d824206f92389d20dcb3bf55868",
+    "0ce4ecda79ddc57aea5b1239b3ca104514c3131cbb0c818d9ec227766f6124f0",
+    "f5fad19d489c9bf9dd47181ddead438b44ae05700112ffa4328a11c92fea808c",
+    "dda7b91c2a862620288d94ca2939e26f9990791e1468ca433192130850534db9"
+  ],
+  "not_opened": [
+    "019e332c377d0977e956c960f51357e32a56c462869047cf29b3afb7cc42b3b5",
+    "76dd59e9f5406f51a3913b739f31e9082dea2cf5b5a3b7f5b05c98790a14d8b1",
+    "087bd495835b13bece284792470b2fd3ddb34edab04725fb60a1c5a85627daea"
+  ],
+  "about": "79ae9d0e58b94fafd646e5d5b6fb257c74c878552efffe5cebad6801acea03ae",
+  "statement": "For a prime `ℓ` with `ℂ ≅ ℚ̄_ℓ`, a CM field `E` with its CM type and an embedding in `Ω`, `a ≥ 1` and a weight `κ` of `E`: let `P(w)` be monic of degree `a`, with `ℓ` a unit at `w`, at most Frobenius data; let `ε : Ω → ℚ̄_ℓ` be such that the jumps of `κ` at the embedding `ε` induces contain free integers `e_i`, `i < a`; and let every set of the filter `F` of places of `E` contain the place of `ε`. If for each complex embedding `τ₀` some continuous `ρ` is spherical, with the jumps of `κ` at `τ₀` occurring and `P(w)` killing Frobenius, above `w` eventually along most Frobenius data and `F`, then some continuous `r` of rank `a` has characteristic polynomial `P(w)` at most Frobenius data and, eventually along `F`, is spherical for `P(w)` above `w` with exactly the jumps of `κ`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "ef67d119b67dd786a4a5910f60bfe5d0cb14f0e7d8f1bca5794c535cba32ba9b"
+  }
+}
