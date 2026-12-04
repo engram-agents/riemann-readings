@@ -2,15 +2,15 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-04",
-  "order": "a036f33181333192ee857572e929bf1ffed21d0cc56c69b081f7d53d968401d6",
+  "order": "3aac17ae650924ef33c35c8bff77fe3065b0e97a46a7f5e033af2109c0ea463c",
   "steps": [
     "42b4c3aebcbac4fad7f1992daf54a177e009de4f1cc4f313267e687ad229fb13",
     "91d43e6dd44dcd070f39c7499e21af566b051994e8d51038423a20f3c8ba438a",
     "3c6564ee50576c52f479e653d11cc49fe5c41c467a01cd3d83a4d082f4bfbdf0",
     "65401968416afa0fe2abb05f80551d7aa057ec7085eb19aa1350c9809f90d94b",
     "056810f5056a0571cc22145d70ba8c25914f0e36c7da91a61eafedb43e39978e",
-    "b33148d5b568216fcf96e95c6a91817955b05cbac401bb4078df64b48623162d",
-    "f648cd692fede727d92d235e7687a3407dff2c0dfdae9154566baa6b1e1e2f89"
+    "e05ff0ea3a7f9ce04ea063eb7078a62adc8c5cd7ea87056550c292c93a2ea6c2",
+    "ce13261c75b359c37a1483d2bf7c0bed083099a480ccc9b4f57ee89fe241312e"
   ],
   "uses": [
     "22d6a8b08702bce91fb57a323650284bbc137d810dc4e20e4497bb80abf47e13",
@@ -34,10 +34,10 @@
     "70b1ad7735a6ab83651ad1360a420df95ab237ab9c82ca1f7c89d99da23d5801"
   ],
   "about": "8419ad9332ea285ab0bd45e505fc1d05dc7b4d4d567700b3b87ba567ed3a7196",
-  "statement": "Let `ℓ` be prime, `Γ` a group over `G_ℓ` with a Kummer chart (subgroup `Γ′`, Frobenius `φ`), `m ∈ ℕ`, `S`, `S′` sides with vectors over `W(ℂ_ℓ^♭)` in `Y × C`, `Y′ × C′`, `P` pairing `Y`, `Y′`, `c ∈ C`, `c′ ∈ C′`. A pair `(y, y′)` is safe if `ℓ^m P(y_Y, y′_Y)` is in the image of `W(𝔪^♭)`; a move by `y` of the first (second) side at `q` is safe if all `(y, gq − q)` (`(gq − q, gy)`), `g ∈ Γ′`, are. Let `v`, `w` have `C`-part `ℓ^b c`, `v′`, `w′` `C′`-part `ℓ^b′ c′`. Suppose the second-side moves by `hv′ − v′` at `v`, `h ∈ Γ′`, and the moves `(φv, φv′) → (w, φv′) → (w, w′) → (v, w′) → (v, v′)` are safe. Then for `n ≥ b + b′ + m` and any topology with `Γ → G_ℓ` an open embedding, the cup product under `P` of the cocycles of `c` and `ℓ^n c′` is the coboundary of a continuous cochain to `ℚ̄_ℓ^×`.",
+  "statement": "Let `ℓ` be prime, `Γ` a group over `G_ℓ` with Kummer chart subgroup `Γ′` and Frobenius `φ`, `m ∈ ℕ`, `S`, `S′` sides with vectors over `W(ℂ_ℓ^♭)` in `Y × C`, `Y′ × C′`, `P` pairing `Y`, `Y′`, `c ∈ C`, `c′ ∈ C′`. A pair `(y, y′)` is safe if `ℓ^m P(y_Y, y′_Y)` is in `W(𝔪^♭)`'s image; a move of the first side by `y` (second by `y′`) at `q` is safe if all `(y, gq − q)` (`(gq − q, gy′)`), `g ∈ Γ′`, are. Let `v`, `w` have `C`-part `ℓ^b c`, `v′`, `w′` `C′`-part `ℓ^b′ c′`. Suppose second-side moves by `hv′ − v′` at `v`, `h ∈ Γ′`, and the moves `(φv, φv′) → (w, φv′) → (w, w′) → (v, w′) → (v, v′)` are safe. Then for `n ≥ b + b′ + m` and any topology with `Γ → G_ℓ` an open embedding, the cup product under `P` of the cocycles of `c` and `ℓ^n c′` is the coboundary of a continuous cochain to `ℚ̄_ℓ^×`.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-04",
-    "sha256": "a3ac4b5515b0a741f9fa6c504bef8162c083c52f626880cad13d47594fd84cff"
+    "sha256": "901b24fa3c454d83c113139d1efdb71d34194a4c5e6e7c8685a9a47e93b0f259"
   }
 }

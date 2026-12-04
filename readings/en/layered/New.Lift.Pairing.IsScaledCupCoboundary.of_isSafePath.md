@@ -20,8 +20,8 @@
 3. By 7.6.136, `φf(g) − f(g)` is small for each `g` in `Γ′`, so `f(g)` is a constant `1 ⊗ θ(g)` up to a small element. {lean lines 437-442}
 4. By 7.6.137, as the moves of the second side by `hv′ − v′` are safe, on `Γ′` the cup product of the cocycle of `c` with `ℓ^n` times that of `c′` is the coboundary of `rθ`. {lean lines 443-447}
 5. As `g ↦ gζ − ζ` is a crystalline cocycle for each `ζ` in `Y′`, `L_v(g(v′_Y) − v′_Y)` is small for `g` near `1` (7.6.135's second part). What holds near `1` in `Γ` holds in a neighbourhood of `1` in `Γ′`. {lean lines 448-453}
-6. For `h` in `Γ′` near `1`, the cocycles of `c` and `c′` take values in `ℓ^σ` times their lattices, and `ℓ^σ` kills the twisted module, so the cocycle terms of `f` vanish: `f(h) = hξ − ξ − L_v(h(v′_Y) − v′_Y)`. {lean lines 454-464}
-7. Both terms are small near `1`, so `f(h)` is small, hence `1 ⊗ θ(h)` is small and `θ(h) = 0`. So `rθ` vanishes near `1`, and 7.6.133 gives the conclusion. {lean lines 465-472}
+6. For `h` in `Γ′` near `1`, the cocycles of `c` and `c′` take values in `ℓ^σ Y` and `ℓ^σ Y′`, and `ℓ^σ` kills the twisted module, so the cocycle terms of `f` vanish: `f(h) = hξ − ξ − L_v(h(v′_Y) − v′_Y)`. {lean lines 454-464}
+7. Both terms are small near `1` (7.6.135's two parts), so `f(h)` is small, hence `1 ⊗ θ(h)` is small and `θ(h) = 0`. So `rθ` vanishes near `1`, and 7.6.133 gives the conclusion. {lean lines 465-472}
 
 ## About this proof
 The cochain `f` is the natural cochain of the extension, corrected by the coboundary of `ξ`. By 7.6.136, `φf(g) − f(g)` is made of the four moves of the path, so a safe path makes `f` nearly fixed by `φ` on `Γ′`, hence nearly a constant `1 ⊗ θ`. Then 7.6.137 turns the cup product on `Γ′` into the coboundary of `rθ`. Continuity comes from the crystalline cocycles: near `1` their values are divisible by `ℓ^σ`, so `θ` vanishes there. The cost is `ℓ^(b + b′ + m)`, the factor `ℓ^n / r`. Its user is 7.6.294, which checks the path one letter at a time.
