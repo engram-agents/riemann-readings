@@ -26,10 +26,10 @@
     "ac31e395560443541b72223bfa5268ef9a7e1b7cb21da6c19949ef7249ca6843"
   ],
   "about": "00f9903b1f6560ba2c8cb1d16ba884b003f913e300623df71fd76d12ef2501a8",
-  "statement": "Let `d ≡ 7` mod `8` be a prime, `C` a lattice with complex multiplication by the integers of `ℚ(√−d)`, and `p` a prime that does not split in `ℚ(√−d)`, with `ℂ_p` embedded by `ιₚ` and `𝒪` its integers. Let `π_p`, `q_p`, `i₀`, `ρ_p` be `√−d`, `p`, `2`, `1/(2p − 2)` if `p = d`, and `p`, `p²`, `p + 1`, `1/(p² − 1)` if `p` is inert. Let `ϖ ∈ ℂ_p` have norm `p^(−ρ_p)` and let `T(ϖ z) = ϖ Y` with `Y` a series over `𝒪`, `T` the formal parameter of `C`. Let `Ξ₁(z) = −g^♭(ϖ z) / c_ϖ`, with `c_ϖ = ϖ^(p+1) / p` and `g^♭` the part of `−log θ` in degrees `≡ p + 1` mod `q_p − 1`. Then some `λ ∈ 𝒪` has `‖(1 − π_p^n / q_p) [z^n] Ξ₁ − λ [z^n] Y^(i₀)‖ ≤ ‖π_p‖` for every `n`.",
+  "statement": "Let `d ≡ 7` mod `8` be a prime, `C` a lattice with complex multiplication by the integers of `ℚ(√−d)`, and `p` a prime that does not split in `ℚ(√−d)`, with `ℂ` embedded in `ℂ_p` by `ιₚ`, which reads `π_p` in `ℂ_p`, and `𝒪` the integers of `ℂ_p`. Let `π_p`, `q_p`, `i₀`, `ρ_p` be `√−d`, `p`, `2`, `1/(2p − 2)` if `p = d`, and `p`, `p²`, `p + 1`, `1/(p² − 1)` if `p` is inert. Let `ϖ ∈ ℂ_p` have norm `p^(−ρ_p)` and let `T(ϖ z) = ϖ Y` with `Y` a series over `𝒪`, `T` the formal parameter of `C`. Let `Ξ₁(z) = −g^♭(ϖ z) / c_ϖ`, with `c_ϖ = ϖ^(p+1) / p` and `g^♭` the part of `−log θ`, `θ` the theta function of `C`, in degrees `≡ p + 1` mod `q_p − 1`. Then some `λ ∈ 𝒪` has `‖(1 − π_p^n / q_p) [z^n] Ξ₁ − λ [z^n] Y^(i₀)‖ ≤ ‖π_p‖` for every `n`.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-04",
-    "sha256": "74b15210e1641ae4d1ae20d11403891470e3a309b74cc8bd1d7c6c5bcbeb9b52"
+    "sha256": "18dc7803911b5f08b0a00b69b74463b4d0d05731000f79533d2cd796a62e00ee"
   }
 }
