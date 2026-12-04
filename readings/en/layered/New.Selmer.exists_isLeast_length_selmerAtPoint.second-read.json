@@ -1,0 +1,29 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "e672d0509c648f532cc5a3d09780111d9b228f3623f0fa4f93f474ea1b144db3",
+  "steps": [
+    "93e2519732e7020a22cdffae5e3296e86839e627f2cf3e61411fa0172eeca538",
+    "513bc824073184740759e0a87f3d0a64a09290eb8f8710fd7c4c0fbccfa43f93",
+    "b34481f0271c00d222ec3de1a8990ebe4aa3e8f43e24cb2db7fefeacc0db42da"
+  ],
+  "uses": [
+    "64e4c90609b8968e73eb7b270b737badc9f605b97a342e7d63efe31c31ed3d94",
+    "5bae9c00fd95f2a732b74a91888864c22b651d56001834cbed05a614e6165aef",
+    "3b4f4f1383fa75148a5bb2c7652513764c16dc78f5eed3f6d2f90d76d9b35166",
+    "9b709f47b50c785a5e581fc881ca12d945f2cb8c3f1aafe03145055d28ac6214",
+    "167579c512fcd36de96fe53327f7245883f85e71bb9227bb11fb3d9cd4512984"
+  ],
+  "not_opened": [
+    "c91475da6d4b88f9cfe86da61dfb40a4672e789de65c91798e8fb65611ae188e",
+    "71a009bc53ed9e3aee11b29bda0eeee30e50b4dfb5847279ffa936d9ea41774f"
+  ],
+  "about": "e74e012d679822570d25b7fd6f5893e1a9e7150caebb5ce60291c161e204fd00",
+  "statement": "Let `E` be a number field with absolute Galois group `G`, `ℓ ≠ 0`, `q` and `s` naturals, `h_j : G → ℤ/q`, `j ∈ σ`, finitely many locally constant homomorphisms, `ρ` a representation of `G` over a commutative ring `O`, locally constant modulo `ℓ^s`, `S` a finite set of finite places of `E` and `R` any set of relations on cocycles. Then there is a set `𝓜` of polynomials over `O` in variables `X_j`, `j ∈ σ`, such that at every point `ξ` over a discrete valuation ring `O′` of characteristic zero, with any ring map `τ : O → O′`, the length of `Sel(ξ)` is the least of the `v(P(ξ))`, `P ∈ 𝓜`, `P(ξ)` taking coefficients through `τ`. `Sel(ξ)` is the Selmer module modulo `ℓ^s` of `ρ` twisted by `ψ_ξ = ∏_j (1 + ξ_j)^(h_j)`, unramified outside `S` and obeying `R`, and `v` the valuation.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "c9122a396286062362370db3ea54dc683cbc04ff2cfce8a0ee636472256bf718"
+  }
+}
