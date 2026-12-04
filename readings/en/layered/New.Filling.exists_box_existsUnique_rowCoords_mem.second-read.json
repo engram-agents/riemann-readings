@@ -1,0 +1,40 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "b843cd1f4cbc302b09b15c3cd63fd2786f64bc25521fd43e63ce35f99f2210d9",
+  "steps": [
+    "11971c0e4ee33af75f3a05585d829d11e6e26d93c07ea28be74d06cb5cbe2ea0",
+    "94ee0a8a2db49f36f5d820a9f5d0239a842cbde80eba80138585977fc5d1b8dc",
+    "eb5a015f84aed4635afc6f487883b37d5f000a1ca00cad47fa0b6d160f3a6d08",
+    "beb15a5be93461ab5deb08209ff4b0df16a15079a565f7affaea6edf720b0bf8",
+    "5ac4baf9384bd41ba348d9c2797d6d343d83634b87ad83482f326d439ad29984",
+    "ceae958d4304c215c66e9fed178a78dd055f77215ae2d282c300e1b9f70b4004",
+    "1073c9c9d859e1267eefe0e7372d49a0493fbd01f9c1ffd2c3938d2c87a11d8c",
+    "12dadfc97ef4bc9aac9de3d4e297f5c4f42bb66d5d8b3a38f35c48dcce462e5b"
+  ],
+  "uses": [
+    "30c664eaac77bffac2297c37cb49524c02b3c9bac22cd71f11a89aa0e1c4f414",
+    "66efc9f6d836af69c0a246a001a74d6b4215d77e2264c0ea74662bc3504ce8e5",
+    "152be5a490f6e90daabd5bde0cc540630566d77756485dee713a0d0bd8809508",
+    "cffce4608ffd39b9196e08bbd58d8492acc94988ce55a08f2b665977f2b46253",
+    "850c705b190703cb9666a86daff5f1d1355836fdfec5923f5d2a9a1d8a492fb2",
+    "4d68781cc67f7fa7c7cf1ba3f39e258f6ccf0f3cf51b6be80880da580cd72038",
+    "7afe8ca62e49f796da296b34fd30804ee43ed5c0aab88502e5f8afcfdbb11884",
+    "3f67575a3964b4f674c5e837d30032046cc8d80e271771a43ccc97250c395cfe",
+    "c37f706e39d8a5f4c27cfd4025883f3925b93d517ada1fc61ec842c42eaed81d",
+    "4eebeeea12edaee8da1a193547160fe55ef08a56b0a62a5ca02496ba6be8e822",
+    "d0a29b360dddf5f47df14e77eac220b3592ba29c0b8b4e5b1548fb26145717b2"
+  ],
+  "not_opened": [
+    "d6f35cd4e0408387ff46d72b03d4793252f61e6884d023de3c97553753eec552",
+    "fcf8b25d856dfc7ed5762da2a729b1fb3b14acff44ace9088ac5a56298f24b50"
+  ],
+  "about": "198194ca78beced1b04232d95253d4dc1e4f9dd7f16bb751d050e2a79c608ebe",
+  "statement": "Let `E` be a CM field with a primitive `5040`th root of unity, `S` an admissible filling over `E` with level `M` and `ϱ` hyperbolic planes `⟨e_i, e_i^*⟩`, `i < ϱ`, and `c` a class of `S`. Let `𝖴_∞` be the real unipotent group and `Γ` the image in it of the rational unipotent `γ` with `h_c⁻¹ γ h_c` in the principal congruence subgroup of level `M`, `h_c` a finite adelic representative of `c`. For `u ∈ 𝖴_∞`, `rowCoords(u)` takes, for each row `e_i`, the free entries of row `e_i` and the imaginary part of its `(e_i, e_i^*)` entry, at all infinite places. Then there are measurable sets `F_i` of free entries and `F′_i` of imaginary parts, whose volumes multiply to `S.unipotentCovolume`, such that for every `u ∈ 𝖴_∞` exactly one `γ ∈ Γ` has `rowCoords(u γ)` in the box `∏ F_i × ∏ F′_i`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "596f6794afb58d50f13fb2ed562c7c43e86d9dd5b73410dbf19d30bcc980d549"
+  }
+}
