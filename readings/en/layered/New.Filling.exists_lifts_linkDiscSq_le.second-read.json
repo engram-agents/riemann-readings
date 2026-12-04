@@ -1,0 +1,42 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "023c1ca9df92677662b3370b972f96b46de29d7c03c64f849ae64cbeedc2b91a",
+  "steps": [
+    "39873a95a0a004b21fb55ae59740fef849d6b6e1ff0b5a88aa8425695bce666d",
+    "8a5a663433d2bd646f5cdd3c1cdf3722b675d402cd5321c72ca864ea08355e5c",
+    "fe43a310ef5da85b0f31380cba1331e6c7be2a0e1dc430ac46f6feae3afd40bf",
+    "bdd27a33345c76485ab3e13980fca253595b1277ffe78665fe60eb21a512c143",
+    "af2e08549b05d0113398b1717609a258bd90992cb516235bfe95a7df8ec3b215",
+    "c41be4c9882e962a496889c4d1fd4dad8473a600cf5b599fa6fd72eacddc98f9",
+    "d7ef9735e716793427f70196bc6171de02db648f9398f4bbfffa0e3903e1914a"
+  ],
+  "uses": [
+    "1097c0debbc4e95f79c8a0ced882e0d6c74aae74e57366209e72f231bdf0606a",
+    "a598ea8d1cc92919c44191259b65de208a0a76d3be8f4b1dbecf701c0b963cf4",
+    "e9ad505d6b942bbd09341097cd4d2e47d36a536d01921739b87a3927943ed581",
+    "3684c0b984cee3ece4e7ce3482e00273441474a84e655f5784118c988b4e0553",
+    "4bb3339ac06a5871865680e0cd82c5187e299e66b35d88fc6c78cc80d374338a",
+    "83dd9f25d3a88295e1da66c851247679ef61225a345acc67516320e8f7c72359",
+    "029c6ffda0c046dc8ad1ba0a263fcf187571abc47bb14e00dc8d52fe2b849d3f",
+    "1b2ae4b09576fd341a908145fc7d28562e451e44bccc25e615689d6a25d6cdd8",
+    "75bf8e6060a909e62d23bb2c395d6794198c0448c95b860f3321a0baa8e46b93",
+    "044062d4be51a3d69cdebc17a6a1e6c1a25232688a75030d0bcf729a62dd086a",
+    "0171b5195a3995e938947355473b9334583d2e608b54bae97ce7a283ded0da76",
+    "5e2d92554af03d98c5af49109baf04fcdf9499ef432aef9c9ba55579c2105f83",
+    "b8f8c45b2787226df2a4a15d01372eb23db01d7f34ac68874709c09df06f4778",
+    "45acfc4f5c0f87be850a3a30173549e046fd6675b69d7496d58cc2b075b25d8b"
+  ],
+  "not_opened": [
+    "921d18fc144e9b339a3097523ff25b19bc928e362ebd15520b4712e1a6aaa9ad",
+    "8324614035716f0522be4fbc2219af5dbafa1419475e0760f2e93f1f8dff91d6"
+  ],
+  "about": "ca6c6d12080cd12bf0bb43970b8ba9979d8d0a0dfbe7cb0f736ee96fd1607756",
+  "statement": "Let `E` be a CM field with a primitive 5040th root of unity and `S` filling data with `ϱ` hyperbolic planes. Let `γ` be a term over classes `c`, `c′` (with some reduction), of cell rank `j`, and `k = h_c⁻¹ γ h_c′`. With `Λ` the standard lattice and `A = ⟨e₁, …, e_ϱ⟩`, let `θ(k)` be the index of `Λ ∩ A + k(Λ ∩ A)` in `Λ ∩ (A + k A)`, `ρ_j(k)` the index, among the products of `Λ ∩ A` with the frame of `k`, of those from the `e_b` with `b < j`, and `w = ρ_j(k) ρ_j(k⁻¹) θ(k)`. Let `v` have a left inverse, with columns spanning `link γ`. Then `w ≠ 0`, and for some invertible finite-adelic `g` the columns of `v g` have integral lifts and `D(v; g) w² ≤ μ²`, where `D(v; g)` is the squared discriminant of the lattice with basis `v g` and `μ = S.minorNorm j γ`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "d2be62c165f396d2222293d3b951399a9b7da6fb5da79c1df71744fa35233048"
+  }
+}
