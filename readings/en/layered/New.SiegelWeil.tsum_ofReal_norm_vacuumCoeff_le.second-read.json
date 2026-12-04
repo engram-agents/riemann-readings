@@ -1,0 +1,33 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "fac2236c3a92569614777f410c22996f30c1a2f146d650185a611b9c2b617b3c",
+  "steps": [
+    "c7fedbc994b6cd5ea707aadd02be426c95db80cf742a60a6e2bbf9feeec34e6c",
+    "3bae843ee841eceffdf8c3f5a15395f3c9d00a1efd578c6f96d9f0ccd990a1f2",
+    "e22f7c34a833f984641a30cfc280626c27a91e655ca2720df5f8d440958fde51",
+    "d80c43688678a5ca53928a7bae85a36435fa31af7a8b777485a30db09ebc3e53",
+    "50625de889f26b5fe0c044495237e461c97de4f2fa79b7a9128ca181ec769d8d"
+  ],
+  "uses": [
+    "c19aa61b6746901cb4fd7a6d6ee86bb4c91d849d46453100ebb8d52d3c9b45e1",
+    "d5bdac01b53809242a7c56a1cbd04279f6a7b5387ca9b5f758123c66b1fc58f0",
+    "70f200c347bdd7bba6a93fce019f72363acdd16781d9931e598c98bffda26f72",
+    "fecacffc5b08329d98aaa8fdde0af6d507754bc67ae39dc011d9168c4a9ce2ea",
+    "a8613528b14e5341d23f17b98cc7a2448a8bea76174c1ee78f841b775c5fc219",
+    "94dfeb929bd4b0e6734e8b134f1579f945ef6cbbfa724729fc04c8235ca65d1a",
+    "488f132386d57c87487f07f7bccbd2ccca7ed34eacff0f2a38acb7000f4793cb"
+  ],
+  "not_opened": [
+    "4c5de0ad4a5d06e86735edfe330b82eecd206729805a9fa0a1104e820a7367bd",
+    "b7cd864d48a6ad78ff7c780c82c84b202e8f0000e6c8ce8b176272a95d928ed0"
+  ],
+  "about": "325f2b713c33b46232d6257585938f8ca07089db2fb106bf6acd79d7f826e3b0",
+  "statement": "Let `E` be a CM field with a CM type and Weil data, `n` a finite index set, `A` a set of finite places of `E`, `M ∈ ℕ` and `b` an automorphic character of `E`. For a finite place `w`, let `stepWeight(w)` be the number of steps at `w` (a line in the `n`-space over the residue field, with a neighbour class) times `q_w^(−M/2)`, `q_w` the order of the residue field. If these weights, summed in `[0, ∞]` over the places of `A` and their conjugates, add up to at most `1/3`, then the sum in `[0, ∞]`, over the cosets `γ` of the points integral at `A` in the finite adelic unitary group, of `|vacuumCoeff M b g_γ| = |b(det g_γ) Δ_f(g_γ)^M|⁻¹`, with `g_γ` the chosen representative of `γ`, is at most `3/2`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "b13ec51fb33315651a70b4c5c564e9b2c20080e2bf0871463513619aa7b8100a"
+  }
+}
