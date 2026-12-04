@@ -42,9 +42,10 @@ def ok(value, message):
         raise AssertionError(message)
 
 
-def run_cell(stub_tail=None, decoy_in_cwd=False):
+def run_cell(stub_tail=None, decoy_in_cwd=False, raw_stub=None):
     """Run `--selftest` on a fresh copy; `stub_tail` is the definition of RESULT, None for no stub.
-    The working directory is not the script's folder; `decoy_in_cwd` puts an `import_closure.py` there.
+    `raw_stub` is instead the whole source of the stub. The working directory is not the script's folder;
+    `decoy_in_cwd` puts an `import_closure.py` there.
     Returns (exit status, stdout lines, marker lines, all output for messages)."""
     with tempfile.TemporaryDirectory() as d:
         folder = Path(d) / "tools"
@@ -58,8 +59,10 @@ def run_cell(stub_tail=None, decoy_in_cwd=False):
         if stub_tail is not None:
             source = f"MARKER = {str(marker)!r}\n{stub_tail}\n{STUB}"
             (folder / "import_closure.py").write_text(source, encoding="utf-8")
+        if raw_stub is not None:
+            (folder / "import_closure.py").write_text(raw_stub, encoding="utf-8")
         r = subprocess.run([sys.executable, "-I", "-B", str(folder / TOOL.name), "--selftest"],
-                           cwd=cwd, capture_output=True, text=True, timeout=600)
+                           cwd=cwd, capture_output=True, text=True, timeout=120)
         calls = marker.read_text(encoding="utf-8").splitlines() if marker.exists() else []
     return r.returncode, r.stdout.splitlines(), calls, f"exit {r.returncode}\n{r.stdout}{r.stderr}"
 
@@ -82,7 +85,7 @@ def decoy_in_cwd_is_skipped():
 
 
 def present_runs_and_passes():
-    rc, lines, calls, out = run_cell("RESULT = lambda seen: seen")
+    rc, lines, calls, out = run_cell("RESULT = lambda seen: seen", decoy_in_cwd=True)
     ok(rc == 0, out)
     found = agree1(lines)
     ok(len(found) == 1 and found[0][1].startswith("CASE AGREE1 PASS "), out)
@@ -90,10 +93,10 @@ def present_runs_and_passes():
     ok(lines[-1].startswith("SELFTEST PASS"), out)
 
 
-def expect_failure(stub_tail, detail_parts):
-    rc, lines, calls, out = run_cell(stub_tail)
+def expect_failure(detail_parts, expected_calls=("Entry",), **stub):
+    rc, lines, calls, out = run_cell(**stub)
     ok(rc == FAIL_EXIT, out)
-    ok(calls == ["Entry"], (calls, out))
+    ok(calls == list(expected_calls), (calls, out))
     failed = [ln for ln in lines if ln.startswith("CASE ") and ln.split(" ")[2] == "FAIL"]
     found = agree1(lines)
     ok(len(found) == 1 and failed == [found[0][1]], out)
@@ -103,22 +106,27 @@ def expect_failure(stub_tail, detail_parts):
 
 
 def extra_module_fails():
-    expect_failure('RESULT = lambda seen: seen | {"Hidden"}',
-                   ["import_closure ['A', 'B', 'C', 'Entry', 'Hidden']"])
+    expect_failure(["import_closure ['A', 'B', 'C', 'Entry', 'Hidden']"],
+                   stub_tail='RESULT = lambda seen: seen | {"Hidden"}')
 
 
 def missing_module_fails():
-    expect_failure('RESULT = lambda seen: seen - {"C"}', ["import_closure ['A', 'B', 'Entry']"])
+    expect_failure(["import_closure ['A', 'B', 'Entry']"], stub_tail='RESULT = lambda seen: seen - {"C"}')
 
 
 def raising_closure_fails():
-    expect_failure('def RESULT(seen):\n    raise RuntimeError("stub closure raised")',
-                   ["RuntimeError: stub closure raised"])
+    expect_failure(["RuntimeError: stub closure raised"],
+                   stub_tail='def RESULT(seen):\n    raise RuntimeError("stub closure raised")')
+
+
+def failing_import_fails():
+    expect_failure(["ModuleNotFoundError: No module named 'no_such_module_for_this_cell'"], expected_calls=(),
+                   raw_stub="import no_such_module_for_this_cell\n")
 
 
 def main():
     cells = [absent_is_skipped, decoy_in_cwd_is_skipped, present_runs_and_passes, extra_module_fails, missing_module_fails,
-             raising_closure_fails]
+             raising_closure_fails, failing_import_fails]
     failed = 0
     for cell in cells:
         try:
