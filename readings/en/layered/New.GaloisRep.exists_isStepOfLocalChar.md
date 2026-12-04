@@ -1,0 +1,23 @@
+## What this proof uses
+- Standing assumptions: a CM field `E` inside the algebraic closure `Ω`, with a CM type and Weil data, which include a primitive `5040`-th root of unity. A Galois character `ν` is a continuous homomorphism `Gal(Ω/E) → ℚ/ℤ`; `gᶜ` is the conjugate of `g` by complex conjugation, and `ν⁺(g) = ν(g) + ν(gᶜ)`. {lean New.GaloisRep.exists_isStepOfLocalChar} {lean New.QZChar} {lean New.QZChar.symmetrise}
+- Steps: `E′ = stepField ν` is the field fixed by the kernel of `ν⁺`; it is a CM field and carries the CM type and the root of unity of `E`. Being a step for the idele character `exp(2πi ν ∘ Art)` requires, among other conditions, that `E′/E` be Galois of prime degree with an integer of trace `1`. {lean New.QZChar.stepField} {lean New.IsStep} {lean New.QZChar.ideleChar}
+- Grunwald's theorem: for `w` split, `p` prime and `χ` killed by `p` that kills the `(q − 1)`-th powers of units, `q` the norm of `w`, some `ν` has `pν = 0`, is trivial on the local symbols at `w` with `ν⁺` equal to `χ` there, and kills the local symbols of units at every finite place fixed by conjugation or above `p`. {lean New.GaloisRep.exists_isGrunwaldChar} {lean New.GaloisRep.IsGrunwaldChar}
+- Symbols of conjugates: on the Artin symbol of an idele `b`, `ν⁺` is `ν` at `b` plus `ν` at its conjugate. The conjugate of the idele with `y` at `v` and `1` elsewhere has the conjugate `ȳ` of `y` at the conjugate place `star v`, and the Artin symbol of such an idele is the local symbol of `y` at `v`. {lean New.QZChar.abelianLift_symmetrise} {lean New.star_locIdele} {lean New.artinMap_locIdele}
+- Inertia and decomposition: for a place `A` of `Ω` over `v`, a character kills the local symbols of the units at `v` exactly when it kills the inertia group of `A`, and its values on the local symbols at `v` are its values on the decomposition group of `A`. {lean New.IsPlaceOver.artinAt_units_trivial_iff_inertiaGroup_le} {lean New.IsPlaceOver.range_abelianLift_comp_artinAt}
+- Places above `w`: `A` over `w` lies over some place of `E′` above `w`, and for `E′/E` Galois, the number of places of `E′` above `w` times the index of `Gal(Ω/E′) ∩ D` in the decomposition group `D` of `A` is `[E′ : E]`. The place below `star u` is the conjugate of the place below `u`. {lean New.IsPlaceOver.exists_above} {lean New.IsPlaceOver.ncard_above_mul_relIndex_eq_finrank} {lean New.below_star}
+- The step: if `p` is prime, `pν = 0`, `ν⁺ ≠ 0` and `ν⁺` kills the inertia groups of the places of `Ω` above `p`, then `E′/E` is a step of degree `p`. {lean New.isStep_stepField}
+- Weil data upstairs: a place `u` of `E′` does not divide the different of `E′/E` if `ν⁺` kills the inertia groups of the places of `Ω` over the place below `u`; and `E′` has Weil data if no place of `E′` fixed by conjugation divides that different. {lean New.QZChar.not_dvd_differentIdeal_stepField} {lean New.nonempty_weilData_of_not_dvd_differentIdeal}
+
+## Proof
+1. Grunwald's theorem gives `ν`: `pν = 0`, `ν` is trivial at `w` and `ν⁺` is `χ` there, and `ν` kills the units at the places fixed by conjugation or above `p`. {lean lines 865-870}
+2. Hence `ν⁺` kills the inertia groups over such a place `v`: on a unit `y` at `v`, it is `ν` at `y` plus `ν` at `ȳ` at `star v`, and `star v` is again such a place. {lean lines 871-882}
+3. Some `α` has `χ(α) ≠ 1`, so some `g₀` in the decomposition group of `A` has `ν⁺(g₀) = χ(α)` and `ν⁺ ≠ 0`. Take a place `u` of `E′` below `A` and above `w`; by the step lemma and step 2, `E′/E` is a step of degree `p`. {lean lines 883-894}
+4. As `E′/E` is Galois of degree `p`, the number of places above `w` times the index of the kernel of `ν⁺` in the decomposition group is `p`. `g₀` shows the index is not `1`, so `u` is the only place above `w`, and `u` is split since `w` is. {lean lines 895-912}
+5. A place of `E′` fixed by conjugation lies over one of `E` fixed by conjugation, where `ν⁺` kills the inertia groups by step 2, so it does not divide the different and `E′` has Weil data. The local conditions at `w` come from step 1. {lean lines 913-925}
+
+## About this proof
+This is Grunwald's theorem made to fit CM fields: the field cut out is fixed by the kernel of `ν⁺`, not of `ν`, and `ν⁺` is the character that equals `χ` at `w`, while `ν` itself is trivial there. One place above `w` follows from the prime degree: `ν⁺` is not trivial on the decomposition group, so `w` has only one place in `E′`. Its users are `exists_isStepOfLocalChar_inert` and `exists_step_of_local_char`.
+
+## Not opened
+- The proofs of Grunwald's theorem in this form, of the step lemma, of the Weil-data lemma and of the counts of places.
+- The definitions of Weil data, the different, the local Artin map and the inertia and decomposition groups, beyond the words above.

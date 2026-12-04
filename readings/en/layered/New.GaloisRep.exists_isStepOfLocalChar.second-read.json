@@ -1,0 +1,34 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "d1d8e8db2743d9aee122737dee106ccaccc6963e66fa3f7fee4b0e8dcc108fb2",
+  "steps": [
+    "55f203515da78b8df0f3b12d276c391c83e8d2557d1af9d17154f62a1fabca2b",
+    "c8e73a1aa51e01da150a4210924f83a1296151856473e9dc3a4c3ed9426bc74d",
+    "76b104b4cd8a58186c16c944e8083ab81ab5c3943a56209c39f98297f032a349",
+    "3d57d98c109b235fe5bad4d7d55bb7b18bed708a649dbeb671cbe65d0a9081ab",
+    "07bd530e4a2a042b5ea91a8f3908dbbd67d0b91b11b047e04656b868ee4e5856"
+  ],
+  "uses": [
+    "3e294d9d203383ff2d8a0b9aaf6faea27649cc51b6ac6463270a127b17146270",
+    "aa4f59f782d7a56fb9e3a67b0d2300c665b3ae70fce32f548a4bc5b656e6789f",
+    "84a0987e305e45f303b3f9ad5d76dc567f9ca49e20c0aa1b1945ce956eb89833",
+    "6a93239c84affb255b4d91f229f2a107aa8dca3c2f2873a5702e40e0e1b6e6ad",
+    "bffeca8b97103f6242d34bedee24ddefe1775b574fa5d9cb6966ba36303eee59",
+    "382247315aaff023c69d814ec08fadd789c5139f8029fa84dd28b20d0200da81",
+    "e0e12f6380b40c599f9a8d66731a0597ad582040c97f4994e5759629d34ef501",
+    "fce766917ada46248d0275f4bc7cdf150f2fa3a91baaa2bc0daba28076310a3d"
+  ],
+  "not_opened": [
+    "ac79f7fad649668a07eb27ef653d057700f2f425c4463000f355aa451c0f8903",
+    "2cb29e56099b8c92a24dd80b7af23e3e5e7b393817bd185bfec56d9a28948e63"
+  ],
+  "about": "9f25aab4451d726f0d643afc82474199f5de03d3e16d1464cdd00ae42ad2efd2",
+  "statement": "Let `E` be a CM field with a CM type and Weil data, `w` a split finite place of `E` and `A` a place of `Ω` over `w`. Let `p` be prime and `χ ≠ 1` a `ℚ/ℤ`-valued character of `E_w^×` killed by `p` that kills the `(q − 1)`-th powers of units, `q` the norm of `w`. Then there are a Galois character `ν` of `E` and a finite place `u` of `E′`, the field fixed by the kernel of `ν⁺ : g ↦ ν(g) + ν(gᶜ)`, such that: `E′/E` is a step of degree `p` for the idele character `exp(2πi ν ∘ Art)` and `E′` has Weil data; `u` is split, lies below `A` and is the only place of `E′` above `w`; and under the local Artin map at `w`, `ν` is trivial and `ν⁺` is `χ`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "cee95ca191529dc7a9cb96f1e2ca058af668750480ce2b3acf1ae494c636d19e"
+  }
+}
