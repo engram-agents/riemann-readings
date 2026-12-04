@@ -2,14 +2,14 @@
   "by": "Borges",
   "second_read_by": "Halley",
   "date": "2026-12-04",
-  "order": "0be29112a5221ee12d179a3d88c6d8a410e27f2bd1636ae1e3cf4ff3b5edfb02",
+  "order": "b4b3dd6d214c53cd15bc531881bad4d179a9fc9cf410310f04ea8c07b98bdaaa",
   "steps": [
     "78d679130443f97251461c140cea147a7afd5b87df9e4623a3d00998565cf087",
     "fec12ca468bfa898dcad9f937b36f68bc3b8f1d39a5cb181d67f3f80b6b88809",
     "294c2cac0e7ef32ab786b54b324c5910c6d0f437a9c80378b1bd9164e83b80ce",
     "abc5eedcb64622bb7421eea8054b1708fb23a7476b81a05e2ec4ce27dc1a040a",
-    "08cef0f8aec1d5b7c7ff62e0ba1e48cc8fe3e528decb7f5fff8d3e92575e9883",
-    "05dee3215deed43dca965457080470f975cd3b98a7959ed33b387db7d53b0104"
+    "8d3ddf93c7d64cfcfef629241538e37b2114f6eba1690a18fcf4e5ae46a83050",
+    "a8e5b4c0da9c4e1807192e5b031abf4e82d41e6bea67c1c9f214661460bf8d18"
   ],
   "uses": [
     "fe3cb75e3a93805c90402acfca97039823c19b1f8582ee91542266f0f44c6efb",
@@ -21,7 +21,7 @@
     "42ee3b113b7d89d23c8f65d63d42ae68c1369468aac15da54e53a0ff2105a433",
     "99eae2a955ccc867c6f153938c3a0d55d8b626b709c0e1cfccf6d9492ce374b4",
     "1637db471e4c3173e7b344393cb059502b1f1486e3369ff18fbc063b1a8d1109",
-    "bf2dc59c5f92e93d3eda26d54d9ad7c93ebb114b21ad3d39c9b1acca124acfc6",
+    "b631856c7718cc232deaf8e6a852c77b730cdafb6ff5e305a5af0f6ab2f2cf13",
     "86b66882495ccab4e0bc3a4644335255e4e7c72e409e0ad1e99c5937ce5ac6a3",
     "26f07001b2f555198e995121bde954d2fef6e2ea5e90b77318a1d9426bbe1779",
     "6a397d5f5fae30e6e5630dc2fc7f68838cbdc895ef54edac33e3ba6be34daa9f",
@@ -32,10 +32,10 @@
     "65c0052233fda5e6f54a722df9ce95ca04a607d9c2a3926e1498b34ce23fc2c8"
   ],
   "about": "1d74fc0e5bd39fc55262ea10ccfe381d7078a82335586d8a12eb5fa8c4ade044",
-  "statement": "Let `ℓ` be a prime, `O` a commutative `ℤ_ℓ`-algebra, `b, j, m ∈ ℕ`, `ψ` an `O`-valued character mod `c ≥ 1`, `Ω` an algebraic closure of `ℚ`, `cyc` the `ℓ`-adic cyclotomic character and `γ ∈ Gal(Ω/ℚ)`. Let `Q` be a finite set of primes `≡ 1 mod b c ℓ^m`, and `B` a place of `Ω` above a prime `p ≡ 1 mod c ℓ^m ∏ Q`. Then there are cocycles `k_S` into `O/ℓ^m` for `cyc^(j+1) ψ`, `S ⊆ Q`, unramified over `ℚ(μ_c)` off `ℓ`, `p` and `S`, zero at `γ`, such that for `q ∈ Q ∖ S`, `k_S(φ)`, `φ` a Frobenius at a place `A` above `q`, is a value of `k_{S ∪ {q}}` on `A`'s inertia group. If `k_∅` vanishes on `B`'s inertia group, then `(cyc^(j+1) ψ)(γ) − 1` kills `Σ_u floorDiff(b, u/(cℓ^m)) u^j ψ(u)` in `O/ℓ^m`, over the units `u` mod `cℓ^m`; here `floorDiff(b, ξ) = ⌊b⟨ξ⟩⌋ − ⌊b⟨−ξ⟩⌋`, `⟨ξ⟩` in `[0, 1)`.",
+  "statement": "Let `ℓ` be a prime, `O` a commutative `ℤ_ℓ`-algebra, `b, j, m ∈ ℕ`, `ψ` an `O`-valued character mod `c ≥ 1`, `Ω = ℚ̄`, `cyc` the `ℓ`-adic cyclotomic character and `γ ∈ Gal(Ω/ℚ)`. Let `Q` be a finite set of primes `≡ 1 mod b c ℓ^m`, and `B` a place of `Ω` above a prime `p ≡ 1 mod c ℓ^m ∏ Q`. Then there are locally constant cocycles `k_S` into `O/ℓ^m` for `cyc^(j+1) ψ`, `S ⊆ Q`, unramified over `ℚ(μ_c)` off `ℓ`, `p` and `S`, zero at `γ`, such that for `q ∈ Q ∖ S`, `k_S(φ)`, `φ` a Frobenius at a place `A` above `q`, is a value of `k_{S ∪ {q}}` on `A`'s inertia group. If `k_∅` vanishes on `B`'s inertia group, then `(cyc^(j+1) ψ)(γ) − 1` kills `Σ_u floorDiff(b, u/(cℓ^m)) u^j ψ(u)` in `O/ℓ^m`, over `u ∈ (ℤ/cℓ^m)ˣ`; here `floorDiff(b, ξ) = ⌊b⟨ξ⟩⌋ − ⌊b⟨−ξ⟩⌋`, `⟨ξ⟩ ∈ [0, 1)` representing `ξ ∈ ℚ/ℤ`.",
   "statement_compared": {
     "by": "Halley",
     "date": "2026-12-04",
-    "sha256": "daf4562f9c777395f1e2355ed5656553346a6ff68efe0f7a84865c5472d8a3c1"
+    "sha256": "bd2539fb745342c54b482fa49132a7dfb99ef78ee257c9745b931401a6059317"
   }
 }
