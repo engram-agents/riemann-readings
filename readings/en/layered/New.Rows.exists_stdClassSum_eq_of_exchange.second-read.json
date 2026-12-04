@@ -1,0 +1,43 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "010dad8513cdb6802866a199a5a25fceb894e3416df80f9090d00a678587fda0",
+  "steps": [
+    "3a7d9e78a13b6af334dede7ecd50682111c60de2131cedda46951e059bea618b",
+    "bbbe24f62ebe01ed23d16275331a2820231009a609efdcd2adde46879c2797b3",
+    "ce4cd5feb3143154739ed74a92a3e9367f942f41fabae9dd79ede225c9343c32",
+    "66933769ad00f7c2c6609278ea3617c0bc16a8abc2405774af95d00ad4763769",
+    "fb9ab2d02d0ea09b23201e57cc4a8ece8b45cd3c91e4861074ce372dc24d3c32",
+    "ba3de3e2e5cfcd3aa757659b72527cd909eb27bf8e62ae61a752c95098662cc8"
+  ],
+  "uses": [
+    "8b371f5276c32e69628da4efb685a06dffc99d5a083c38d0d918e505546260ac",
+    "bfe1583aa6b3f2351418b4c2aece5787511029220fd0481583ed090e3af23ada",
+    "cd9bf48dedc9e1142a241afec013e6b268ee084e8d1e0aed8c1baff10227714d",
+    "13acf8c35e0dd875cbdad8f5fee62452a776ea497773c48162e536883fc122d8",
+    "b5f5719ff73d7e9fdaa95cf16ecd8e0280dd24b13842bd6337e410a7f43bd4e3",
+    "76f5594b0ee44cba5155d8bdd50a8538f3c7a82043f418fc04b02e23161bbedf",
+    "b0cad1e223dc93c1c7992025a090f5be10a2ee7f5abc68a269ee2e6ab73cf9bd",
+    "d2eb93134d0b195ea48a98c28be97f067a9665ed875f5a197aa9946b1f9eac72",
+    "4860cf9e3b0ae661ffcc398eb9ded90233cbb9f5a6cda18e5dfa9ed172247cd8",
+    "df3f12341684f10bde7aca4b549e7fafe63509070465b799a19d6944e5e0e658",
+    "36832c3cf9e9fab54ee6fb1f70def20afa5098faeb8b5ed3087a65f4a9deb5ac",
+    "5fcf8335a2d18ff7b0b887daf7a1cc89df9ad7d7d948aa1ccf27c6ba64940867",
+    "06d03f85c2e2615102f0b10c90de4a4ba674d0e239f8f5e9d7a101d5e25d6b13",
+    "f96e033fc8e03b8a510e866bfa1c6db0adbae808002db5c7fef01c4ab2af0187",
+    "0d2afe8ca2d322aaeb3be416b08df6b9e883d930ecf8b0d720075fdfaf6e2084",
+    "633f9c6c8d5a5ae4181952d6419d1f6ec769c9c26442832bac80f73e4ffa217f"
+  ],
+  "not_opened": [
+    "139584ad01e6a74f8200b57c718ec75825886171141d474ad9e319659620c607",
+    "05afaa10ecabdf9581a32c2fad020577bd38a9429a1d94d9048b288cbd2852d2"
+  ],
+  "about": "a69e82687e053f0941bf7a8c60b1d2f021931d8f36a0e87c6aaafb26b552bc16",
+  "statement": "For a CM field `E` with Weil data, let `W`, `V′` have ranks `n`, `b`, signs `−1` exactly on `l` via `j : m ⊕ l ≃ n`, `f : p ⊕ l ≃ b`; `σ : b ⊕ a ≃ n` with `a` nonempty, `e : p ⊕ a ≃ m`, finite `ι(τ)` at infinite `τ`. A polynomial `Q₀` gives each real datum `v` for `(W, I_a)` a `c′` so that, for `α` tame for `(𝔪, χ)` of weight `l − #ι(τ)`, `Φ`, `Ψ` matched for `χ⁻¹`, any `c`: if at each `y ∈ U(W)(𝔸)` the `U(I_a)` theta integral of `(v, Φ)` with `α`, `1` is `c` times the `[U(V′)]`-integral of the `(V′, W)` kernel with `α`, `α`, `Ψ`, `Q₀`, then for all `p × m` matrices `η` on `ι(τ)` and `g ∈ U(W)(𝔸)`, `c′` times the `U(I_a)` class sum of the `(W, I_a)` kernel with `α`, `1`, `Φ`, the stacked determinants is `c` times the same integral at `g` with the matched polynomial in place of `Q₀`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "24ec9473dc3337c7a8d1914aac893b43379c7e872aa026c6fe9ad6ea58a5b02f"
+  }
+}
