@@ -2,10 +2,10 @@
   "by": "Borges",
   "second_read_by": "Halley",
   "date": "2026-12-04",
-  "order": "1d8a5957956e681c5bc5f3e4c27c4bdba3def742514d4a08e43f35da6bc1385b",
+  "order": "a6db317f82e4c020318831f0ad78d059be76274bbaf0aae1247f665205824d9f",
   "steps": [
     "db32fdcb62ea64fb92d8a1d5cde5b7925db86ff15548799d823ac0361d7b0e3c",
-    "bf1ce52eb6dd7f73cc8da21736949193b7bfd663dfc9da1a02203f90755cc6c5"
+    "ac9beb2be7f82b25876614c69d751055c9ad3eba19bb499111314b57c2923b88"
   ],
   "uses": [
     "1a378763379c114db4bad7f5de27f1739d1dba2e4e0078780d441506b081e466",
@@ -22,10 +22,10 @@
     "cc37c92f746d907c1007a5bbc5fed5d7e14f8640de18c0441ad5985631af223c"
   ],
   "about": "2df9701095d4cb6019454f84ee0dba775989bd464d2b2270779c2e5c97301da9",
-  "statement": "Let `T` be a finite set of finite places, `S` admissible filling data over a CM field `E` with principal level `M` and `1/M` integral off `T`, and `A` a finite set of units `τ` of `E` with `τ` and `1/τ` integral off `T`. Let `J` be a global sieve system of length `n` with weights `Λ ≥ 0`, decay `Δ` with sums at most `ε ≥ 0` over finite sets of nonzero frequencies integral off `T`, at entry scales. Let `scaledHead(p, 1)` be the scaled head with entries `p`, then `1`; `densitySum_i` the real part of `Σ J_i` over pairs of heads with `i` entries in `A`, the last one common (`J_0` at the empty head for `i = 0`); and `poissonConst_i` the Poisson summation constant of entry `i`. Then for `i ≤ n`, `densitySum_{i+1} ≤ poissonConst_i · (densitySum_i + 2ε (Σ_{p : Fin i → A} Λ_i(scaledHead(p, 1)))²)`.",
+  "statement": "Let `T` be a finite set of finite places, `S` admissible filling data over a CM field `E` with principal level `M` and `1/M` integral off `T`, and `A` a finite set of units `τ` with `τ` and `1/τ` integral off `T`. Let `J` be a global sieve system of length `n` with weights `Λ ≥ 0`, decay `Δ` with sums at most `ε ≥ 0` over finite sets of nonzero frequencies integral off `T`, at `c_v / frameScaleSq(v, j)` for every entry `j` and every `c` with `‖c_v‖⁻¹ ≤ |S.realM v|/M`. Let `scaledHead(p, 1)` be the scaled head `p`, then `1`; `densitySum_i = Re Σ J_i` over pairs of heads with `i` entries in `A`, the last common; and `poissonConst_i` the Poisson constant of entry `i`. Then for `i ≤ n`, `densitySum_{i+1} ≤ poissonConst_i · (densitySum_i + 2ε (Σ_{p : Fin i → A} Λ_i(scaledHead(p, 1)))²)`.",
   "statement_compared": {
     "by": "Halley",
     "date": "2026-12-04",
-    "sha256": "4742ef96b7c9301155350d315fff0f351e182c41945407dd74a1130387597049"
+    "sha256": "d940b7a56d52fa2154c34b021e54a922ac7acec141d7aa4cf0e57c939bac42c4"
   }
 }

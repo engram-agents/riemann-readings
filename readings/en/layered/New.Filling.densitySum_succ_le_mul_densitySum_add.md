@@ -10,7 +10,7 @@
 
 ## Proof
 1. `poissonConst_i ≥ 0` (4.6.81). {lean lines 738-738}
-2. Poisson summation (4.6.88) bounds `densitySum_{i+1}` by `poissonConst_i` times `ε σ_i²` plus the real part of the sum of `J_i` over all pairs of heads. By 4.6.90 that real part is at most `densitySum_i + ε σ_i²`, and as `poissonConst_i ≥ 0` the two errors add up to `2ε σ_i²`. {lean lines 739-741}
+2. Poisson summation (4.6.88) bounds `densitySum_{i+1}` by `poissonConst_i` times `ε σ_i²` plus the real part of `Σ J_i` over all pairs of heads. As `poissonConst_i ≥ 0`, its bound `densitySum_i + ε σ_i²` by 4.6.90 goes inside the product, and the errors add to `2ε σ_i²`. {lean lines 739-741}
 
 ## About this proof
 This is the one step of the global sieve. Poisson summation in the entry `i` turns the density sum of length `i + 1` into, up to the constant `poissonConst_i`, the term at the frequency `0` plus an error from the nonzero frequencies. The term at `0` is the sum of `J_i` over all pairs of heads of length `i`: the pairs with a common last entry make up `densitySum_i`, and the other pairs give a second error. By the decay bound, each error is at most `ε` times the squared sum of the weights. Its user is 4.6.92 (`densitySum_le`), which adds these steps up along the entries.
