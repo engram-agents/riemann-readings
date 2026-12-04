@@ -12,7 +12,7 @@
 ## Proof
 1. Suppose the coefficient of `z^(q_p)` in `g` is not a unit. Note `q_p > 1` and `T ∈ 𝒪[[y]]`. {lean lines 152-156}
 2. `T` has constant term `0` and coefficient `1` at `z`, so by order one it has reduced order `1`. {lean lines 157-158}
-3. By substitution, `T(π_p z) = g(T)` has reduced order the order of `g` modulo the maximal ideal; by the inseparable degree, as `π_p` is an integer of `K`, it is `o(π_p)`. {lean lines 159-162}
+3. By substitution, `T(π_p z) = g(T)` has reduced order the order of `g` modulo the maximal ideal times the reduced order `1` of `T`; by the inseparable degree, as `π_p` is an integer of `K`, it is `o(π_p)` times that `1`. {lean lines 159-162}
 4. A nonzero coefficient of `g` in degree at most `q_p` sits in degree `1 + i(q_p − 1)`: for `i = 0` it is `π_p`, for `i = 1` the assumed non-unit, and `i ≥ 2` is beyond `q_p` as `q_p > 1`. So the order of `g` modulo the maximal ideal is at least `q_p + 1`. {lean lines 163-174}
 5. With step 3 and `o(π_p) ≤ q_p`, this gives `q_p + 1 ≤ q_p`, a contradiction. {lean lines 175-177}
 
