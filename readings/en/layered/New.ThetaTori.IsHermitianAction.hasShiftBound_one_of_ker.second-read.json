@@ -1,0 +1,41 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "5163e816e3e59a84cc33867a3404a7e2c2416edd814a2d0dc71b682a473809c7",
+  "steps": [
+    "5340c9a4be6234922ad0135244b08914a420877d5aae9ad9c28f96888a59ed02",
+    "8244e74d205ee31c3c70bb09a68b99148e5c44563aced137952a85c8efa9c022",
+    "75f26b83245346832fc9d6191ecd647900dceb47239e066048c73ba9961b39a2",
+    "de9a245b9827b732548637cc167132405eb3c7367c2ec1264150416fc9e0079a",
+    "48e59fe8a6c5c195cf905b4be88d14b3fce860c20bc72812cd1355ba84109201",
+    "649ec91f3fcb297e6003e0d80c45506b476287d72f57b99dde449e2d0c5b3528",
+    "cb1674be3d636187ca5ac05d451e8a10c8291c6e2c3d54efd1c0b29959530c25"
+  ],
+  "uses": [
+    "37c219344cfa0d8db4d8f63e22a5fa4f4acedf1cff9bb472f3a441ef0320afbd",
+    "2b07cbae089e033e9948f7127b36fa2959e26b82d13276a1556efbf6688f009c",
+    "3ab2531205e1427cdb27ac0481a8c649d0d624df8edf19f23d3600bd7a0d69a9",
+    "65443dc7761c7607ef5a361e1fa6f4e0eecc5e592494a38342c61318dfaa745f",
+    "b302857a454a445a31eefdb0ff8ed4a3232ccedf06b98dc92fb40f71a2a7ac0a",
+    "730de2755174f3948def3331b2fd5cc0e9fdc22bcd01f859b56327bc77d7d8ef",
+    "3022960b095f4da638eec5f5e7d0af7d13d409961173319da5f4fc6cfbbddd41",
+    "bbb1e198e1deff66b85b09d8e73e815cb24475b5a94f24971117aa28ae285b8b",
+    "3d166586ade937eee174c9851ff4054974010ec2a29f39123c0f80c4534055e4",
+    "592d69713e4c44dbbafe65782936735b1f09addc7602fec68d7091289b0a986c",
+    "f6453892733b367040cae645167fb672e3a963eb9497611cadd8de3ecec3a039",
+    "4404ba6a2cac58937b45d5427c77c15ce13dfd3377affc35e08663114440c175",
+    "e3e1708b178d75869d8f4fd864e1d62780254c1fa8ccc8348cc14416d44f9683"
+  ],
+  "not_opened": [
+    "75e74bf804e508379e00ba12da387eefb49f5a3c3be672beb45af41229610d8a",
+    "a75ff16dca038e8ba786c44d4fd05d4fdcdfda39ddfeb78b9dd3dd056ca6e9a6"
+  ],
+  "about": "2c0e25d78b84fd8c5e2d50d08c2ff5a03e01ea08f4e2135af02b7070a2b412a5",
+  "statement": "Let `R` be a commutative domain with an involution `c ↦ c̄`, finite over `ℤ`, acting through `F` on a finite-dimensional complex space `V` with a full-rank lattice `L`, forming hermitian data with a form `B`, and let `A` be a form on `L` and `v` a valuation on `ℂ`. Let `c ≠ 0` and `c̄` be distinct and coprime and act as the identity on the dual lattice of `B` modulo `L`, `p` a prime with `v(p) < 1`, `v(det F(c̄)) = 1`, and `B − A` of positive Riemann form. Then each torsion point `y` with `c y ∈ L` and `p^j y ∈ L` for some whole number `j` has the constant `1` in degree `A`: `(sup φ)² ≤ sup_z φ(z) φ(z + y)`, over torsion points `z`, for the size `φ` taken with `v` of every twisted theta function of degree `A`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "dba1d9a5278ed85a8222141eefce0e928f8281442aa51c8efd7e50ad99a0421c"
+  }
+}
