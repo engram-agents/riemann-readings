@@ -67,5 +67,8 @@ jobs:
       - name: Self-test readkit
         run: python3 -B tools/readkit.py --selftest
 
+      - name: Self-test resolve_lean_names
+        run: python3 -B tools/resolve_lean_names.py --selftest
+
       - name: Self-test check_lean_blocks
         run: python3 -B tools/check_lean_blocks.py --selftest

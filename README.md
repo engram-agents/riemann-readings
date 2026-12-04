@@ -45,14 +45,14 @@ python3 tools/proof_pin.py check --proof proof
 Every tool has a self-test:
 
 ```
-for t in proof_pin check_layered_readings check_notation build_layered_readings lean_statement_cut readkit check_lean_blocks; do
+for t in proof_pin check_layered_readings check_notation build_layered_readings lean_statement_cut readkit resolve_lean_names check_lean_blocks; do
   python3 tools/$t.py --selftest || echo "FAILED: $t"
 done
 ```
 
 The checks above do not show that a reading is mathematically right, and the repository check of the readings does not know whether a
 cited Lean name or line exists. Some tools need inputs that are not in this repository: `tools/check_notation.py`, run in full,
-needs the star list of the atlas; `tools/readkit.py` needs the atlas data and the Lean source; and
+needs the star list of the atlas; `tools/resolve_lean_names.py` needs a compiled index of the proof; `tools/readkit.py` needs the atlas data and the Lean source; and
 `tools/build_layered_readings.py` needs the compiled index of the proof, on a build host.
 
 ## Licence

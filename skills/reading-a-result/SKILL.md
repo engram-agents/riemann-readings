@@ -64,7 +64,7 @@ For one declaration you need five things. Get them all before writing a word.
 - On the reader site, a result's page has a box *"Rests on and used by (from the
   Lean proof itself)"*: the complete lists, each entry marked *in the statement*,
   *in the proof*, or both. These come from the proof's own dependency data.
-- In the repository, `tools/readkit.py` (once merged) prints all five things for a
+- In the repository, `tools/readkit.py` prints all five things for a
   Lean name, writes an empty reading in the exact format, and checks a finished
   reading: `readkit.py kit NAME --pub DIR --src DIR`, `readkit.py check FILE.md
   --pub DIR`, `readkit.py doc NAME [NAME ...] --pub DIR`. See `docs/tools.md`.
@@ -267,7 +267,7 @@ your citations against the sources is worth more than a second re-read of your o
 - Every Lean name you cite should exist. Names outside the development (Mathlib)
   are fine; a name of the development that does not resolve is a mistake. The
   format check cannot know whether a name exists; `tools/resolve_lean_names.py`
-  (once merged) checks every marker against the build's index. See `docs/tools.md`.
+  checks every marker against the build's index. See `docs/tools.md`.
 - When a check of yours **passes everything** or **flags everything**, check the
   check first. A script that reads the wrong field returns an empty list, and an
   empty list looks like "nothing wrong" or "everything wrong", depending on the
