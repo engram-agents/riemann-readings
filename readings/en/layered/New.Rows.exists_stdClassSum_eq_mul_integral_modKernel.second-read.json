@@ -1,0 +1,40 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "939eeb598c09fe41d6b9b89108e942f8cad7dc303b36afaac4b066dacd06b751",
+  "steps": [
+    "d73d20e740d08ce1e13fa91cd591b7adbd8350f278b13e5827ae6caf6b3d556d",
+    "5c1edd83396f53d24980211fcfaa057919421cacb2298da6b90652898c094c74",
+    "4ab59bed5e49c9bb4e1d59c13bcc21096d8144915f9629778d473468bb7f58f1",
+    "758e78de81b59e8994c342668321e66a9655ae65319a79eb0da6a2fb7213160d",
+    "b8e75101ccd20966b6650549ffb7abcf1d491b0c98d727a1201cfe90450ce9a8"
+  ],
+  "uses": [
+    "45f3299f68247d09986765a4ffc8302ac501d65d225ea12357e0bfe3aedd5c1d",
+    "2d4ad2d285eb39309f8fb103f1ef9fe0491a4a7c7476fbf1398a9d4c07e58224",
+    "5543bb0451ddf0944194333ebfa3936e75b433620c6efedb84d2929e5f358674",
+    "d61c10bf319bb834caaa00329cdde02ced4d72e4a630cdfdc34d0fa2bc4ff9d7",
+    "15b7781e631f85a70e92288ffcbe29f776f5319e850ce1eb4f2ffbbf6a6dfe16",
+    "125f6092c19bc73227e8641e129cf2b69542cddb7691e876c557f44ca2ec9ae5",
+    "cd9bf48dedc9e1142a241afec013e6b268ee084e8d1e0aed8c1baff10227714d",
+    "045b8fcf903ae53d490c1be5c6e47d95f2ed4b612efabeac1e92cce03ec40982",
+    "2b845cae5a0d13bbb3c7b365f4c3fe112fc2207393662637d82f096705c20116",
+    "101d4365b73b48245d152c5f228aa849be522aae08a3f7a342aa3a8168b448b1",
+    "175664cdafcf6a98e6dc33102e8988659b06b1d7e8fe8f09eee348d752ab44b0",
+    "996cb919326a24e24ee4517f4f2d96a4087dddba6099a39c8732ec94317df1d4",
+    "db4367781c0d08a0ebb97f07a8e68e59f1373233bd109eadd9d69f97433fc7ad",
+    "176fbb1f5e7290e1a861d4030983ce234475aed01876f2b228e0c9b0d57334ce"
+  ],
+  "not_opened": [
+    "cd1ee9e0458845777ab258d70460b4fa3bdce0dbafdf590284918eeed732b2a1",
+    "ec092b1d658b08910a45b7be2aaeff99f79782a239d977e86e631af0a855c495"
+  ],
+  "about": "9facd8b5edbdaf55145c3c10c59aaaf4c6d65b696369001f857af91cbc4262dc",
+  "statement": "For a CM field `E` with Weil data and its `υ` on `U(1)`, let `W`, `V′` have ranks `n`, `b`, signs `−1` exactly on `l` via `j : m ⊕ l ≃ n`, `f : p ⊕ l ≃ b`; `σ : b ⊕ a ≃ n`, `e : p ⊕ a ≃ m`, `a = b + 2d`, `n = 2l + 2s₀`, `s₀ ≥ 1`, finite `ι(τ)` at infinite `τ`: some `C > 0`, `c′` have: each `α` on `U(1)` of weight `−#ι(τ)`, tame for `𝔪` and `χ` on `O_E/𝔪`, has `c` with `|c|² = C L_*(d) ≠ 0`, the `L`-value product at `𝔪` of `(α/υ^{s₀})⁻¹`, with, for all `p × m` matrices `η` on `ι(τ)`, `g ∈ U(W)(𝔸)` and `Φ`, `Ψ` matched for `χ⁻¹`: `c′` times the `U(I_a)` class sum of `α(det h)` times the `(W, I_a)` kernel with `υ^l`, `1`, `Φ`, the stacked determinants is `c α(det g)` times the `[U(V′)]`-integral of `α(det x)⁻¹` times the `(V′, W)` kernel with `υ^l`, `υ^l`, `Ψ`, the matched polynomial.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "ac9d26217a3101cf9335ba71ecb119e4515b2e9b29e09c5ee14ea97981fe5d78"
+  }
+}
