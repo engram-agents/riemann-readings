@@ -12,7 +12,8 @@
   "uses": [
     "471e21997de61308b6525070c879275e4136e2fefb4b18f4dff7520bf77e6b24",
     "991a4b451c5e87e60d776c3760a842e16c1baa78b84335b50ff2fd80587142b4",
-    "d4c097bd11878e272f5256f73a4a440bb239be6ca298d0f7d2c20cd68f749cb2",
+    "46a937d3e3096d207e388e72c47aa7fb723688d7520357ff8584cdcaccbb72f0",
+    "71decc3a6cc6b8bcae23543b9818f6807a3d1b29cefdfeccc025a58489d54d0f",
     "c890dbb1f2a8b3d9b6cf267f028180e68ba536ada06b15be626318bbe68acdb6",
     "c1699e72075c958577562362cb416a3727aa7eedb501c41e8a24266eb3c6491b",
     "087c21dd91bc3ecdd3d95fd976263fb743bd16345900d279ec327438db7e773a",
@@ -24,7 +25,7 @@
     "ebae5e0b1a7fd29bbaf2687be000cb4c3ada6493e233e95e188fc93ccd520191",
     "0342d6988437d7e2c0139897dcfabfeaaa4258c6f911508d49feca601ac8d25c"
   ],
-  "about": "51aeb9aba35625c61c61b229eba60a6ca1427cf1f01772822d07251cae89468b",
+  "about": "52a845eb42695cde24c68368a5e1af8d1d95788f523b76e00dac65e8d0a86ad2",
   "statement": "Let `n` be a finite index set, `ε` signs on `n`, and `l = 2λ` a doubled Harish-Chandra parameter for `ε` with gap `h`: its entries are distinct, congruent to `|n| − 1` modulo `2`, and at least `2h` apart where the signs differ. Let `g`, `p`, `r`, `x` be complex `n × n` matrices with `r g⁻¹ p` accretive, that is `r g⁻¹ p + (r g⁻¹ p)ᴴ` positive definite, and `x` invertible and block diagonal for `ε`, that is commuting with `diag(ε)`. Then `I(p x, xᴴ r) = I(p, r)`, where `I(p, r)` is the integral over `K = U(diag ε) ∩ U(n)`, for its Haar measure of mass one, of `F(k) = m_Λ(p k) m_Λ(kᴴ r) / m_{λ+ρ}(kᴴ r g⁻¹ p k)`, with `Λ` the highest weight of the lowest `K`-type, `ρ` the half sum of the roots positive for `l`, and `m_w` the product of principal minors of weight `w`.",
   "statement_compared": {
     "by": "Halley",
