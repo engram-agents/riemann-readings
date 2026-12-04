@@ -12,7 +12,7 @@
   ],
   "uses": [
     "cf9bdb659925c63ddcb90ddc5b37f6aeb66db6ba2d42067e875455e35b667a8b",
-    "5ae69ba835e933f5a8ca78033fa9567b1110b59a4da97b46bc4be8333984a481",
+    "9b05c735b56d75a825d37eea6e38690b97d5b468e07814e7ce55a26f26446ae0",
     "3cdd45efd58ed260a5a817a61f672087915762ce0ff06040b515f7669b1cf46f",
     "3deda47c0369d997cc0d5ec70f00968890bab48be8ffbe85b9e088fa580a43cd",
     "7205928dac13600374cae4d58d9329427e4cf990b31d99f5bc533183a67c5452",
@@ -25,10 +25,10 @@
     "a8cae96ded234f3d0f024038642abca440176a2a7493568d318c826cd7f699b0"
   ],
   "about": "0dd18c9c889ea0ac90676fbab5a828deb3e9e2c2818d38d18077d807b6f70d8b",
-  "statement": "Let `C` be a CM lattice for a prime `d ≡ 7 mod 8`, `p` a prime with a `p`-adic place `ιₚ : ℂ → ℂ_p`, and `γ_p` the rate: `0`, `p/(p² − 1)` or `1/(2p − 2)` when `p` is split, inert or ramified in `ℚ(√−d)`. Let `y` be the coordinate of `C`, expanded as a Taylor series whose coefficients `ιₚ` carries to `ℂ_p`, and `𝒪[[y]]` the ring of the series `G(y)`, `G` a power series over the integers of `ℂ_p`; for `g` in `𝒪[[y]]`, `g_n` is its `n`-th coefficient. Then for every natural number `n` there is `g` in `𝒪[[y]]` with `‖n! g_n‖ ≥ p^(−n γ_p)` for the norm of `ℂ_p`, that is, `v(n! g_n) ≤ n γ_p` for its valuation `v`, `‖·‖ = p^(−v(·))`.",
+  "statement": "Let `C` be a CM lattice for a prime `d ≡ 7 mod 8`, `p` a prime with a `p`-adic place `ιₚ : ℂ → ℂ_p`, and `γ_p` the rate: `0`, `p/(p² − 1)` or `1/(2p − 2)` when `p` is split, inert or ramified in `ℚ(√−d)`. Let `y` be the coordinate of `C`, expanded as a Taylor series whose coefficients `ιₚ` carries to `ℂ_p`, and `𝒪[[y]]` the ring of the series `G(y)`, `G` a power series over the integers of `ℂ_p`; for `g` in `𝒪[[y]]`, `g_n` is its `n`-th Taylor coefficient. Then for every natural number `n` there is `g` in `𝒪[[y]]` with `‖n! g_n‖ ≥ p^(−n γ_p)` for the norm of `ℂ_p`, that is, `v(n! g_n) ≤ n γ_p` for its valuation `v`, `‖·‖ = p^(−v(·))`.",
   "statement_compared": {
     "by": "Halley",
     "date": "2026-12-04",
-    "sha256": "ac3e8a4ae5ebc0022ab241386872f6680a2c24daa5804d4782ed2a345a9167a6"
+    "sha256": "d21518b0ea1ed650424cf7626dd5dff5f4322dc35a080dc469145f660b7fce4a"
   }
 }
