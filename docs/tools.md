@@ -166,8 +166,11 @@ in one pass. A run on notes first runs the self-test silently.
 
 **`tools/reserved_scan.py READING.md --lean-repo GRH_LEAN`** looks for reserved letters in a reading. Before opening a pull
 request with a reading, run it against a checkout of the proof at the pinned commit (the `proof/` checkout of the README).
-It scans the reading's code spans against `readings/en/notation.json` (another file with `--notation`), the fields and
-definitions of `New.Data`, and the Lean files the reading cites; each hit is one `CLASH` line on stdout. A `New.*` citation
+It scans the reading's code spans against `readings/en/notation.json` (another file with `--notation`), `New.Data`, and the
+Lean files the reading cites; each hit is one `CLASH` line on stdout. Every symbol and synonym of the notation table of at most 12 characters is reserved. Of
+`New.Data`, every field is reserved, and a `def` or `abbrev` only if its short name is a single letter (with subscripts or
+primes). In a cited file the same single-letter rule covers declarations, fields and binders, and the letters in a cited
+declaration's docstring are reserved; a field written `Parent.field` is reserved whatever its length. A `New.*` citation
 that does not resolve, or is ambiguous, refuses the run; a citation outside `New` is skipped, with a `NOTICE` line and a last
 `PARTIAL` line on stderr, and does not change the exit status. The commit is the one given with `--pin` (40 lower-case hex
 digits), by default a constant in the tool that is today the commit of `PROOF-PIN`; the tool does not read `PROOF-PIN`, so a
@@ -180,6 +183,16 @@ listed in its docstring. A normal run needs `git`; the tool also needs `lean_dec
 trees, needs `git`). The pull request checks run that test; they do not run the scan over the readings, so that run is by
 hand. The check of a new letter that the FREE LETTER line of `readkit.py kit` asks for still applies.
 `python3 tools/reserved_scan.py READING.md --lean-repo proof` and `python3 tools/test/test_reserved_scan.py`
+
+Judging the output: a `CLASH` line gives the reading's line, the letter and what reserves it. If the reading uses the letter
+for something else, rename it in the reading; if it means the same thing, name it after `--allow`. Expect exit status 1 and many
+lines: on 2026-12-04, of the 341 layered readings here, 339 exited 1 (a median of 100 lines), 2 were refused and none exited 0.
+
+The test has an optional history control that replays four earlier versions of two readings. Those commits are in
+[engram-agents/riemann-explained](https://github.com/engram-agents/riemann-explained), not here. In a clone of that repository run
+`git fetch origin refs/pull/542/head refs/pull/544/head 9baa4ef5ab1e9a0725550c5127b9314ca49e9435 dca875efd9eef3bbc04e83eade6e0e6992a319af 152f1c99b791603f23b4887c252d1fcefdc8ad59 ab79b07fedf128ea89aec13503a460575e875d20`,
+then here run `python3 tools/test/test_reserved_scan.py --public-history-repo CLONE --lean-repo proof`. It writes those
+readings only to a temporary folder. (`--real-drafts-root` is a second control, over private drafts.)
 
 **`tools/scan_graph.py SRC_ROOT OUT_DIR`** answers: which Lean files exist, how big, what do they import? It writes
 `files.tsv` (one row per file, with word counts) and `edges.tsv` (one row per internal import), from the source text only;
