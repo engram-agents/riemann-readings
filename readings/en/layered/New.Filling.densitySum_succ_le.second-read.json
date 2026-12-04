@@ -1,0 +1,36 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "aea01080285f6ec35372ed1792bb1a53c84ed34d6f7bd5af48c0e949c108110c",
+  "steps": [
+    "950911b8b0f19fdcc310cffa955e317d2e06b96d4e0effa65f7a916f39f85748",
+    "44654fb10f67ed94b7ec69ee7864f013d3ffbe38f2c835857aee60c26d01c17b",
+    "c5c8eff187026530d5271fc5e8f39b2ecfdda3743338f15db109e00c96cb545f",
+    "a4c85bed11cf0527a036bf0d786e677f41929a7e9696ac652c1fcdef5d420570",
+    "6a2da2a7f3dfc258d1e8612d4c11671383e01e612fd8ff224e8091749f96b1b3"
+  ],
+  "uses": [
+    "2d80cb11017d493d04c6a2019090b0f4895b16f1103e0f53344098fecb917bdd",
+    "a46075f4eca044178733c41c713981cc9868b30499c6ef46d5f6a865f8e4082b",
+    "f2a4f6e304a1d91a3049d1c6bf5f94467f3c5bc90127b497fc2d31fd8022966f",
+    "7882d64e7fcabb43fd1da4d87cf5385834fa66fa69fa79271f26885cbaab959a",
+    "fe6166a172af95b3e369ed63ae0da569d4460a5fa4f37f0c4d164c649eae55db",
+    "645daab28dab6e1f5bc7e3fb40b9170c6608a790a5df3bc9f62ea08822da6331",
+    "29acde63b113345f2bf889a42a5a1d3413ab9a7a3c90c6ae23f51a1b178c88c8",
+    "83e9dea46f4a7272a949b73efa54938bbead8b2c1582dcc26688010835e576fe",
+    "c500d1a39c380d60ccbe39c68a3f2ccd78b3116012635ea14188d7d4e30af4e3",
+    "64df38b6a82c94451fdd7d72bb1c1a931d3ec0bb6d29689a82f09ae33e3f6287"
+  ],
+  "not_opened": [
+    "ada93487f39f4ea3eefe2c8a6c8067c7173d2190aee31144ec828f65bce730d0",
+    "a67cde7cc71e0ee6731b2b32de2dca132ffcdee6e075c168124d6323f8e2fe4f"
+  ],
+  "about": "a9b9265633f8bbb4cebf1a024eb253b251ee2440afc94f6f1fd9f9beca088d83",
+  "statement": "For admissible filling data `S` over a CM field `E`, a finite set `T` of finite places, a finite set `A` of units of `E` integral off `T` (integral at every finite place outside `T`), a global sieve system `J` of length `n` with weights `Λ`, decay `Δ` and mass bound `B₀` satisfying `BoundsDecay Δ ε`, and `i ≤ n`: `densitySum_{i+1} ≤ poissonConst_i (ε σ_i² + Re Σ_{p, q} J_i(scaledHead(p, 1), scaledHead(q, 1)))`, with `p`, `q` over `Fin i → A` and `σ_i = Σ_p Λ_i(scaledHead(p, 1))`. Here `densitySum_{i+1} = Σ_{τ ∈ A} Re Σ_{p, q} J_{i+1}(scaledHead(p, τ), scaledHead(q, τ))`, with `scaledHead(p, τ)` the scaled head with entries `p`, then `τ`, then `1`, and `poissonConst_i = vol(Ô)/∏_v frameScaleSq(v, i)²`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "5dd54c5334da46c4401938f06b8d26656b98792f8b0aa83afe8ac8581b290f32"
+  }
+}
