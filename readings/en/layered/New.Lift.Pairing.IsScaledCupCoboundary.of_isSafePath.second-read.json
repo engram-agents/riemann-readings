@@ -1,0 +1,43 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "d8d4c629442a0b1a0591ba9eed94b853578cdcbb46fa0908e90390d3e78f8af2",
+  "steps": [
+    "42b4c3aebcbac4fad7f1992daf54a177e009de4f1cc4f313267e687ad229fb13",
+    "91d43e6dd44dcd070f39c7499e21af566b051994e8d51038423a20f3c8ba438a",
+    "3c6564ee50576c52f479e653d11cc49fe5c41c467a01cd3d83a4d082f4bfbdf0",
+    "a76ebf0acf40a6092131f13aabe266a2785e6d3cb539aa0d929ca29fa39fa54c",
+    "37edf9f15deb70e0daf50612c02595d84fe79f90a57a778836e51e925d25047e",
+    "b33148d5b568216fcf96e95c6a91817955b05cbac401bb4078df64b48623162d",
+    "f648cd692fede727d92d235e7687a3407dff2c0dfdae9154566baa6b1e1e2f89"
+  ],
+  "uses": [
+    "22d6a8b08702bce91fb57a323650284bbc137d810dc4e20e4497bb80abf47e13",
+    "2b6b16086fe8057f62ad6cf2dcc0dc3d4d3694fda3485f0d008ea7074dd60327",
+    "e9073928bf4df8f8343b0159b736682fb20f4c33b0bc7c7c129e02ae2522598d",
+    "865d1112cab31f9f105587aeabf0d8a5f90615fa26477e95e015df53c50b691a",
+    "0a160a20f6f8d4953ce5468e389a965afb5c0afb1b077174a4ef8fd89e395e1e",
+    "d6aff9b81c42dee6c1efb91a7a0b098ddbc6e7b5d9b9e538bcf80df7eb84a8e9",
+    "646ff064745d760df27d6c8bcb7e5e2e71e14480dd2ed141cdb86962348255cd",
+    "c639ae07144a37076f66c26478844cf1d5eb4219a2fdc574d008db57fa32c701",
+    "a8f81e3e263dbdc58d99d6a8941c7a3b4096556588d22456b67bc5dce89c50ea",
+    "4fe4484f7992a3196b410fb948f3c7a32775e4c96d65f9d9520902c5d7667473",
+    "3549ee266e0fd6501b33a690809c002dd09be41de86e51b48d89796742fbe76e",
+    "1d2d606226163b0c3b1232a32fa218ee2ef44de7888552ea5d4a0e771678319d",
+    "94d51e215e9e8c6c168c1bde07746c4c25d862325e4cd557247430243102d823",
+    "bb92c5e3c499e83869286fbec8e939c8c6c4c7128c406980f0ee6b97b290b597"
+  ],
+  "not_opened": [
+    "09f058d493e2f9a388343d4408cc9da861055e6261c26eec044b7b0e4757bd4f",
+    "7692d55b26c10ca4e2b4591ed43b79617b8a4aaa7bb88c4d1eb9ae50f0c3d5ac",
+    "70b1ad7735a6ab83651ad1360a420df95ab237ab9c82ca1f7c89d99da23d5801"
+  ],
+  "about": "8419ad9332ea285ab0bd45e505fc1d05dc7b4d4d567700b3b87ba567ed3a7196",
+  "statement": "Let `Γ` be a group over `G_ℓ`, `ℓ` prime, with a Kummer chart, subgroup `Γ′` and Frobenius `φ`, and `S`, `S′` sides paired by `P`, parameters `c`, `c′`. A pair is safe if `ℓ^m` times the pairing of its `Y`-parts lies in the image of `W(𝔪^♭)`; moving the first side by `y` at `q′` is safe if all `(y, gq′ − q′)` with `g ∈ Γ′` are, the second by `y′` at `q` if all `(gq − q, gy′)` are. Let `v`, `w` project to `ℓ^b (1 ⊗ c)` and `v′`, `w′` to `ℓ^b′ (1 ⊗ c′)`. Suppose `(gv − v, g(hv′ − v′))` is safe for `g`, `h ∈ Γ′`, and safe moves lead `(φv, φv′) → (w, φv′) → (w, w′) → (v, w′) → (v, v′)`. Then for `n ≥ b + b′ + m` and any topology with `Γ → G_ℓ` an open embedding, the cup product under `P` of the cocycle of `c` with `ℓ^n` times that of `c′` is the coboundary of a continuous cochain to `ℚ̄_ℓ^×`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "3c63ea7e0d02f91d9c4aade9b75ef2581155af170de057cb27d1101d9b4911aa"
+  }
+}
