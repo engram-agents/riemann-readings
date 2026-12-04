@@ -404,13 +404,15 @@ end New.Data
 """)
         write(lean/"grh/src/New/Bind.lean","""namespace New.Bind
 def bound (y : Nat) (u : Nat) : Nat := y
+structure Box where
+  q : Nat
 end New.Bind
 """)
         pin=commit(lean)
         note=Path(td)/"suffix-notation.json"
-        note.write_text(json.dumps({"rows":[{"id":"row-m","symbol":"m"},{"id":"row-k","symbol":"k"},{"id":"row-h","symbol":"h"},{"id":"row-mu","symbol":"μ"},{"id":"row-y","symbol":"y"},{"id":"row-syn","symbol":"longSymbol","synonyms":[["u"],"zed"]},{"id":"row-w","symbol":"w"}]}),encoding="utf-8")
+        note.write_text(json.dumps({"rows":[{"id":"row-m","symbol":"m"},{"id":"row-k","symbol":"k"},{"id":"row-h","symbol":"h"},{"id":"row-mu","symbol":"μ"},{"id":"row-y","symbol":"y"},{"id":"row-syn","symbol":"longSymbol","synonyms":[["u"],"zed","Box.q"]},{"id":"row-w","symbol":"w"},{"id":"row-long","symbol":"dataLong"}]}),encoding="utf-8")
         page=Path(td)/"suffix.md"
-        page.write_text("## What this proof uses\n- {lean New.Side.pointsOver} {lean New.Bind.bound}\n\n## Proof\n"+"".join("`%s`\n" % t for t in ("m","k","h","μ","y","u","zed","w","r","g","x")),encoding="utf-8")
+        page.write_text("## What this proof uses\n- {lean New.Side.pointsOver} {lean New.Bind.bound}\n\n## Proof\n"+"".join("`%s`\n" % t for t in ("m","k","h","μ","y","u","zed","w","r","g","x","dataLong","Box.q")),encoding="utf-8")
         data="New/Reduction/Data/AdmissibleData.lean"
         want=["CLASH %s:%d %r reserved by %s" % (page,no,token,rest) for no,token,rest in (
             (5,"m",data+":3 (New.Data field); notation row row-m"),
@@ -423,19 +425,23 @@ end New.Bind
             (12,"w","notation row row-w"),
             (13,"r",data+":4 (New.Data field)"),
             (14,"g","New/DataMore.lean:3 (New.Data abbrev)"),
-            (15,"x","New/Side.lean:2 (cited declaration docstring)"))]
+            (15,"x","New/Side.lean:2 (cited declaration docstring)"),
+            # Table entries longer than one character: a symbol and a synonym, each won by a Lean place.
+            (16,"dataLong",data+":5 (New.Data field); notation row row-long"),
+            (17,"Box.q","New/Bind.lean:4 (cited-file structure field projection); notation row row-syn"),
+            (17,"q","New/Bind.lean:4 (cited-file structure field)"))]
         args=("--notation",note,"--lean-repo",lean,"--pin",pin)
         r=run(page,*args); got=r.stdout.splitlines()
         ok(r.returncode==0 and r.stderr=="",(r.returncode,r.stdout,r.stderr))
         ok(len(got)==len(want),(len(got),r.stdout))
         for have,line in zip(got,want): ok(have==line,(have,line))
-        for line in got[-3:]: ok(line.endswith(")"),line)
+        for line in got[8:11]+got[-1:]: ok(line.endswith(")"),line)
         # --allow leaves out whole lines, with or without the suffix.
         r=run(page,*args,"--allow","m","zed","r")
         ok(r.returncode==0 and r.stderr=="" and r.stdout.splitlines()==[line for line in want if not any(" %r " % t in line for t in ("m","zed","r"))],(r.returncode,r.stdout,r.stderr))
         # --notation-only has no Lean place, so each line names its row once.
         r=run(page,"--notation",note,"--notation-only")
-        rows=((5,"m","row-m"),(6,"k","row-k"),(7,"h","row-h"),(8,"μ","row-mu"),(9,"y","row-y"),(10,"u","row-syn"),(11,"zed","row-syn"),(12,"w","row-w"))
+        rows=((5,"m","row-m"),(6,"k","row-k"),(7,"h","row-h"),(8,"μ","row-mu"),(9,"y","row-y"),(10,"u","row-syn"),(11,"zed","row-syn"),(12,"w","row-w"),(16,"dataLong","row-long"),(17,"Box.q","row-syn"))
         ok(r.returncode==0 and r.stdout.splitlines()==["CLASH %s:%d %r reserved by notation row %s" % (page,no,token,row) for no,token,row in rows],(r.returncode,r.stdout,r.stderr))
 
 def main(real_root=None, public_repo=None, lean_repo=None):
