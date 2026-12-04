@@ -1,0 +1,37 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "10715d4d0b003d274bce39b63de6008caf46c4c232fc54d898685740f7214114",
+  "steps": [
+    "2f993a1d7973c54fd1887f50d838ee2c552666e2c4cf0ac0d199ac1eec0426bc",
+    "b536ce04b0afabcfa43e1ebb20eeeca05d533712dbb9b00c5e5841159abb531e",
+    "9c8624f7865918591af993c10fe613744f7e243efb74477bdce424c49d962cc6",
+    "4595496c7910e1ba2db9e25fe946ffd7f9fd27bc8e79c1587700a8451a1b46f1",
+    "9a14678c306693767da1a3d313f46eeb9a1ed1b7d8a2401765949d17662bc85b",
+    "d1cb759b6fef0c3aa9e09b12ebff6b36f569043318748b7c499923f8cd07b938",
+    "83209ed172beb0b9d903a092999787430d1d52adf9e77d6a06caa26f73c142d3",
+    "0f9bdd8281e9c04b446eb5cf7984bf1b9d24c57c9b2e8e7516860a076ae52208"
+  ],
+  "uses": [
+    "39ee79c646dbe91ee48623be54fe934c96667de69751c770a2b697ba92c72147",
+    "5d70762778c9c7e6f377b435d0cf2e13653277b832132f2b25e219a6590d7f14",
+    "347eae64774bac4471f4935f9f54a5f3b5334457496fe7ba81a21ae8770a138f",
+    "47dc24cca5a33bd37b6a40109f1b46fbc212ceec417b5a6bebdf6e53296eff67",
+    "3f79abef0b64d6362623bc9d827935e47edd644a40e6d12a836cfc5e75a95bb0",
+    "369e95679f8efacf8017e8e91f15b6b20616f648fa9e9b81addb9d4e828464bb",
+    "5131ba24648535843365753871244372ea38a42d69846284f2195c95b5ce25bf",
+    "c64d00956bee5b2e3c7034ca99b35e3d585bc2fb9eb40174592d20a561d36cef"
+  ],
+  "not_opened": [
+    "41de359ba91fc52131516dab65b15aab041496a153f416b4110b5c7f317f86fb",
+    "05ef87e1fe9b01180e678624608e6269fc5b5f0b8dd927e11b990e1845aff82d"
+  ],
+  "about": "9a7111e8c64c85bae8dc0472def28c6dd361ebe27f5820121344706aa75ae8e9",
+  "statement": "Let `d ≡ 7 mod 8` be prime, `C` a CM lattice for `ℚ(√−d)`, `p` a prime with a fixed `p`-adic place `ι_p : ℂ → ℂ_p`, and `𝒪` the valuation ring of `ℂ_p`. Let `q_p` be `p²` if `(p/d) = −1` and `p` otherwise, `π_p` be `√−d` if `p = d` and `p` otherwise, read in `𝒪` through `ι_p`, and `T` the part in degrees `≡ 1` mod `q_p − 1` of `y`, the `p`-adic Taylor series in `z` of the translated second coordinate of `C`. Then `T(π_p z) = g(T)` for a power series `g` over `𝒪` whose nonzero coefficients sit in degrees `1 + i(q_p − 1)`, `i ∈ ℕ`, with linear coefficient `π_p` and a unit coefficient of `z^(q_p)`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "a95cd114ef6cb6d3cb6f8b82bdcc45f882866dae46a7564180c5b1d97c7f1560"
+  }
+}
