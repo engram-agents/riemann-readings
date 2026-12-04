@@ -1,0 +1,30 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "d071ae8614275dcdfa1f4e9c58ab6b1d9d10844b7e042a68ddbbf6be063b5301",
+  "steps": [
+    "23c67100877ae8ca4e51734a90435e04d38a1d06258f8a8c6a4e1446291e2077",
+    "f7e5ceb90069402db79850d6310cc87a90f57379b599cbc445aa277d68a1f37b",
+    "b7e9df677b7884da74d0a4438c0630776cfd1d4a7f0fd4f16cce53ccfd9701ea",
+    "00612022ee2d0c6ee4ed37cef095be55a0f1f70d5bdf9c0ad6d38a1bd5a59ad7"
+  ],
+  "uses": [
+    "625ff5528e97c47d6875239d0ce0b20e76324a71b02f9aef4ff07638caf81c25",
+    "adf432aa46b9176221207c291b2598be668c0249f69417d91d7bea65254ee7bd",
+    "a74af42e4bc2078fdc2d28346ad9bb0b56886d9a4885dd809ae89fe49d4733e8",
+    "9acb2fcf233f3b93824327b631b1945d18758d24d40a8d4b9bc80a3c5a655cc0",
+    "8481d8623fd8d9fe921b3b475acd7244308f08dade2bc4338bc8e83c00804926"
+  ],
+  "not_opened": [
+    "c1e1105c5c864bf77f344e1bbed2f0ba9b376e82288f8e05615f134230d97236",
+    "acdf03ec2012ba39b9c7d067bd02ed1ab277423faf78b6781199118cdee5e42c"
+  ],
+  "about": "a5ac11173508d191645c54a7b1eb6aa931af22d56b5a55618065847037962caf",
+  "statement": "Let `E` be a CM field with Weil data, `μ` weights at its infinite places, `k` a natural number with `k ≤ μ` at every infinite place, and `𝔠` a split tame character of weight `μ`, with character `ν` and ramified places `S`. Then the partial `L`-function `L^S(z, ν)` of real `z ≥ 1` extends to a function `Λ`, analytic on real `z > −k`, that has no zero at the integers `j > −k`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "814d5b3d7b5211b7e921d2861ba8154432fa5fef745e8f903b03d0b5874a48d4"
+  }
+}
