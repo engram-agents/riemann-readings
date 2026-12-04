@@ -25,7 +25,7 @@
     "9a578571c4c636026164e413f3228b82a4082a3f95309b34d5dff17e1e542ecb",
     "d44ab0ab05ac1dc9f776ae882672827828d944cd4986dc2a7386bc1c89f95acb"
   ],
-  "about": "8b173e13c09cb211864649c8fec639f84da7fed8acc20008ec5953861899f2c7",
+  "about": "ad7354f917ccf4261d17d748fcb8047cfd4fc3314f9a09fb46d5e1219ee0218b",
   "statement": "For a prime `d ≡ 7 mod 8`, a CM lattice `C` for `d` with lattice `Λ`, point `t` of order two and `a₁` its square root of `12℘(t)`, a prime `p` with a ring map `ιₚ : ℂ → ℂ_p`, `f : ℂ → ℂ`, `m` and polynomials `P₀`, `P₁` over `ℂ`: if `f(z) = θ(z)^m (P₀(ξ(z)) + η(z) P₁(ξ(z)))` whenever `z + t ∉ Λ`, with `θ` the normalised twisted translate of `σ` by `t`, `ξ(z) = ℘(z + t) − ℘(t)` and `η(z) = (℘′(z + t) − a₁ ξ(z))/2`, and `f` has integral torsion values in degree `m`, that is `‖ιₚ f[u]‖ ≤ 1` at every torsion point `u`, then every coefficient of `P₀` and of `P₁` has `ιₚ`-image of norm at most `1`.",
   "statement_compared": {
     "by": "Borges",
