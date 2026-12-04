@@ -292,6 +292,77 @@ end New.Variety
         r=run(mixed,*args); ok(r.returncode==0 and r.stderr.splitlines()==["NOTICE: skipped outside-New citation Mathlib.Foo.bar at reading line 2","NOTICE: skipped generated-instance citation New.Variety.instNonemptyReducedClosure at reading line 2","PARTIAL: 1 outside-New citation(s) skipped, 1 generated-instance citation(s) skipped"],(r.returncode,r.stdout,r.stderr))
         # --notation-only reads no citation.
         r=run(reading("limited.md","New.Variety.instNonemtpy","free `w`"),"--notation",note,"--notation-only"); ok(r.returncode==0 and "NOTICE" not in r.stderr and "PARTIAL" not in r.stderr,(r.returncode,r.stdout,r.stderr))
+        # The class name must start the rest, and the namespace must be the same one, not a parent.
+        for c in ("New.Variety.instBogusNonempty","New.Variety.Deeper.instNonemptyReducedClosure"):
+            refused(c,"missing declaration "+c)
+        # Only characters Lean accepts inside an identifier: the others are parsed, then refused, never skipped.
+        for ch in ("λ","Π","Σ","′","µ","ª","²","ƀ","д","中","٠"):
+            c="New.Variety.instNonemptyReducedClosure"+ch; refused(c,"missing declaration "+c)
+        for ch in ("'","0","_","α","é","℘","₀","ᵢ","ⱼ"):
+            skipped("New.Variety.instNonemptyReducedClosure"+ch)
+
+NEAR_SOURCE = """namespace New.Near
+instance : NeZero n := inferInstance
+instance : Marker Foo where
+instance : @IsScalarTower R S A _ _ _ := inferInstance
+instance instNeZeroTriangleExponentLong : NeZero 3 := inferInstance
+instance instNeZeroNatB : NeZero 4 := inferInstance
+def instNeZeroDefinedThing : Nat := 0
+local instance instNeZeroLocalOne : NeZero 5 := inferInstance
+scoped instance instNeZeroScopedTwo : NeZero 6 := inferInstance
+scoped instance (priority := 50) instNeZeroPrioThree : NeZero 7 := inferInstance
+@[reducible] noncomputable local instance
+    instNeZeroNextLineFour : NeZero 8 := inferInstance
+local instance instNeZeroUniverseFive.{u} : NeZero 9 := inferInstance
+public meta instance instNeZeroPublicNine : NeZero 9 := inferInstance
+end New.Near
+namespace New
+local instance Near.instNeZeroDottedSeven : NeZero 1 := inferInstance
+end New
+namespace New.Elsewhere
+scoped instance _root_.New.Near.instNeZeroRootedSix : NeZero 1 := inferInstance
+instance instNeZeroOnlyIndexedElsewhere : NeZero 1 := inferInstance
+local instance instNeZeroOnlyScopedElsewhere : NeZero 1 := inferInstance
+end New.Elsewhere
+"""
+
+def near_miss_checks():
+    with tempfile.TemporaryDirectory() as td:
+        lean,_,note,reading=fixture(td)
+        write(lean/"grh/src/New/Near.lean",NEAR_SOURCE)
+        write(lean/"grh/src/New/NearTwo.lean","""namespace New.Near
+local instance instNeZeroOtherFileEight : NeZero 2 := inferInstance
+end New.Near
+""")
+        args=("--notation",note,"--lean-repo",lean,"--pin",commit(lean))
+        def cite(c): return run(reading("near.md",c,"free `w`"),*args)
+        def skipped(c):
+            r=cite(c); name=c.split(" in ")[0]
+            ok(r.returncode==0 and "REFUSED" not in r.stderr and "NOTICE: skipped generated-instance citation %s at reading line 2" % name in r.stderr and r.stderr.splitlines()[-1].startswith("PARTIAL: "),(c,r.returncode,r.stdout,r.stderr))
+        def refused(c,want=None):
+            r=cite(c); ok(r.returncode==2 and (want or "missing declaration "+c) in r.stderr and "NOTICE" not in r.stderr,(c,r.returncode,r.stdout,r.stderr))
+        # Real generated names, including a `where` instance with no `:=` and an `@Class` head.
+        for c in ("New.Near.instNeZeroOfNat","New.Near.instMarkerFoo","New.Near.instIsScalarTowerRSA"):
+            skipped(c)
+        # A prefix of a named declaration, far beyond the distance rule.
+        refused("New.Near.instNeZeroTriangle")
+        # Within distance 2 of a named declaration without being its prefix: change, adjacent swap, two extra.
+        for c in ("New.Near.instNeZeroNatC","New.Near.instNeZeroNtaB","New.Near.instNeZeroNatBxy"):
+            refused(c)
+        # Distance 3 is outside the rule.
+        skipped("New.Near.instNeZeroNatBxyz")
+        # A declaration of any kind counts.
+        refused("New.Near.instNeZeroDefinedThin")
+        # Named instances the index does not hold: exact, shortened and mistyped.
+        for c in ("LocalOne","ScopedTwo","PrioThree","NextLineFour","UniverseFive","PublicNine","DottedSeven","RootedSix","OtherFileEight"):
+            refused("New.Near.instNeZero"+c)
+        refused("New.Near.instNeZeroScoped")
+        refused("New.Near.instNeZeroLocalOen")
+        # All files count, not only the cited one.
+        refused("New.Near.instNeZeroOtherFileEight in New/Near.lean","cited file New/Near.lean at reading line 2 does not contain New.Near.instNeZeroOtherFileEight")
+        # A near miss in another namespace does not block a generated name.
+        for c in ("New.Near.instNeZeroOnlyIndexedElsewher","New.Near.instNeZeroOnlyScopedElsewher"):
+            skipped(c)
 
 def main(real_root=None, public_repo=None, lean_repo=None):
   help=help_text()
@@ -357,6 +428,7 @@ def main(real_root=None, public_repo=None, lean_repo=None):
     r=run(mu,"--notation",note,"--lean-repo",lean,"--pin",pin2); ok(r.returncode==2 and "ambiguous" in r.stderr,(r.returncode,r.stdout,r.stderr))
   citation_name_checks()
   generated_instance_checks()
+  near_miss_checks()
   print("reserved_scan contract tests: PASS")
   if real_root is not None: real_draft_checks(real_root, lean_repo)
   if public_repo is not None: public_history_checks(public_repo, lean_repo)

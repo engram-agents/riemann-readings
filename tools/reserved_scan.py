@@ -22,17 +22,26 @@ A cited name may start with the letters Lean accepts at the start of an identifi
 binder and field collection use a narrower pattern.
 
 A generated anonymous instance name is not resolved by the text index. A `New.*` citation that does not resolve
-may be skipped as partial coverage when its last component is `inst` plus a capitalised suffix, the namespace
-(and the cited file, if given) has an unnamed `instance`, and the suffix starts with the class name at the head
-of that instance's result type. This is a text heuristic: a mistyped generated name whose suffix still starts
-with the class name is skipped with PARTIAL, not caught. A header whose head or `:=`/`where` the scan cannot
-find does not count, so the citation is refused.
+may be skipped as partial coverage when its last component is `inst` plus a capitalised suffix and holds only
+characters Lean accepts inside an identifier, the namespace (and the cited file, if given) has an unnamed
+`instance`, and the suffix starts with the class name at the head of that instance's result type. It is refused
+all the same on a near miss: the same namespace, in any file, has a named declaration whose last component is
+`inst` plus a capitalised rest, and that component begins with the cited one or is within edit distance 2 of it
+(an exact match included). Named declarations are those of the index and the named `instance`s of the source
+text that open their line, after attributes with no `]` inside and after modifiers, so `scoped` and `local` ones
+count. This is a text heuristic: a mistyped generated name, or a mistyped named instance that the near-miss rule
+does not reach, whose suffix still starts with the class name and passes the other tests above, is skipped with
+PARTIAL, not caught. The near-miss rule can also refuse a real generated name that is close to a named one. An
+unnamed instance is not found if the scan cannot read the head of its result type, or finds no `:=` or `where`
+for it (as for one defined by `|` arms with neither); the citation is then refused unless another instance
+matches.
 """
 import sys
 if sys.version_info[:2] < (3, 12):
     raise SystemExit("reserved_scan.py: needs Python 3.12 or newer (tested with 3.12); this is %d.%d.%d at %s" % (sys.version_info[0], sys.version_info[1], sys.version_info[2], sys.executable))
 
 import argparse
+import functools
 import json
 import os
 import re
@@ -56,7 +65,9 @@ LETTER_LIKE = (r"\u03b1-\u03ba\u03bc-\u03c9"                  # lower Greek but 
 SUBSCRIPT = r"\u2080-\u2089\u2090-\u209c\u1d62-\u1d6a\u2c7c"
 CITE_NAME = r"(?:[A-Za-z_" + LETTER_LIKE + r"][\w'′" + LETTER_LIKE + SUBSCRIPT + r"]*)"
 CITE_DOTTED = CITE_NAME + r"(?:\." + CITE_NAME + r")*"
-INSTANCE = re.compile(r"([ \t]*)(?:@\[[^\]]*\][ \t]*)*(?:(?:private|protected|noncomputable|nonrec|unsafe|partial|scoped|local)[ \t]+)*"
+# The characters of isIdRest in the same file; its isAlphanum is ASCII only.
+ID_REST = re.compile(r"[A-Za-z0-9_'!?" + LETTER_LIKE + SUBSCRIPT + r"]*")
+INSTANCE = re.compile(r"([ \t]*)(?:@\[[^\]]*\][ \t]*)*(?:(?:private|protected|public|meta|noncomputable|nonrec|unsafe|partial|scoped|local)[ \t]+)*"
                       r"instance(?![\w'′.])")
 PLACEHOLDER = "reserved_scan_instance"
 OPENERS = {"(":")", "{":"}", "[":"]", "⦃":"⦄", "⟨":"⟩"}
@@ -372,9 +383,10 @@ def result_head(header):
     m=re.match(CITE_DOTTED, kind)
     return m.group(0).rsplit(".",1)[-1] if m else None
 
-def unnamed_instances(raw):
-    """[(namespace, result-type head)] for the unnamed `instance`s of one Lean source text."""
-    if "instance" not in raw: return []
+@functools.lru_cache(maxsize=None)
+def instance_texts(raw):
+    """((namespace components, text after `instance` and any priority), ...) for the `instance`s of one Lean source text."""
+    if "instance" not in raw: return ()
     lines=mask_structure_fields(raw).split("\n")
     marked, after = list(lines), {}
     for k,line in enumerate(lines):
@@ -383,7 +395,7 @@ def unnamed_instances(raw):
             after[k]=line[m.end():]
             # A placeholder name lets parse_decls supply the namespace and extent.
             marked[k]=m.group(1) + "instance " + PLACEHOLDER
-    if not after: return []
+    if not after: return ()
     got=[]
     for line,kind,name,end,namespaces in parse_decls(raw, "\n".join(marked)):
         k=line-1
@@ -393,21 +405,61 @@ def unnamed_instances(raw):
             ends=[i for i,char in at_depth_zero(text) if i]
             if not ends: continue
             text=text[ends[0]:].lstrip()
-        if not text.startswith(("(", "{", "[", "⦃", ":")): continue  # named
+        got.append((namespaces, text))
+    return tuple(got)
+
+def is_unnamed(text):
+    """Whether the text after `instance` and any priority goes straight to a binder or the type."""
+    return text.startswith(("(", "{", "[", "⦃", ":"))
+
+def unnamed_instances(raw):
+    """[(namespace, result-type head)] for the unnamed `instance`s of one Lean source text."""
+    got=[]
+    for namespaces,text in instance_texts(raw):
+        if not is_unnamed(text): continue
         header=instance_header(text)
         head=None if header is None else result_head(header)
         if head: got.append((".".join(namespaces), head))
     return got
 
-def generated_instance(name, hint, raws):
+def named_instances(raw):
+    """Full names of the named `instance`s of one Lean source text."""
+    for namespaces,text in instance_texts(raw):
+        m=None if is_unnamed(text) else re.match(r"[^\s:({\[⦃]+", text)
+        if not m: continue
+        name=m.group(0).rstrip(".")
+        if name.startswith("_root_."): yield name.removeprefix("_root_.")
+        else: yield ".".join([*namespaces, name])
+
+def within_two_edits(a, b):
+    """Whether the edit distance (insert, delete, change) of A and B is at most 2; an adjacent swap costs 2."""
+    if abs(len(a) - len(b)) > 2: return False
+    row=list(range(len(b)+1))
+    for i,x in enumerate(a,1):
+        previous, row = row, [i]
+        for j,y in enumerate(b,1):
+            row.append(min(previous[j]+1, row[j-1]+1, previous[j-1]+(x!=y)))
+    return row[-1] <= 2
+
+def near_named_instance(space, last, index, raws):
+    """Whether SPACE has a named `inst...` declaration that LAST begins, or is within two edits of."""
+    names=set(index)
+    for raw in raws.values(): names.update(named_instances(raw))
+    for full in names:
+        namespace,_,other=full.rpartition(".")
+        if namespace != space or not (other.startswith("inst") and other[4:5].isupper()): continue
+        if other.startswith(last) or within_two_edits(last, other): return True
+    return False
+
+def generated_instance(name, hint, index, raws):
     """Whether NAME looks like the generated name of an unnamed instance in the pinned source (text heuristic)."""
     space, _, last = name.rpartition(".")
     suffix=last.removeprefix("inst")
-    if suffix == last or len(suffix) < 2 or not suffix[0].isupper(): return False
-    for rel in ([hint] if hint else sorted(raws)):
-        for namespace,head in unnamed_instances(raws[rel]):
-            if namespace == space and head[0].isupper() and suffix.startswith(head): return True
-    return False
+    if suffix == last or len(suffix) < 2 or not suffix[0].isupper() or not ID_REST.fullmatch(last): return False
+    matched=any(namespace == space and suffix.startswith(head)
+                for rel in ([hint] if hint else sorted(raws))
+                for namespace,head in unnamed_instances(raws[rel]))
+    return matched and not near_named_instance(space, last, index, raws)
 
 def cited_origins(cited, index, raws, origin):
     files, skipped=set(), []
@@ -416,7 +468,7 @@ def cited_origins(cited, index, raws, origin):
             skipped.append(("outside-New", name, reading_line))
             continue
         if hint and hint not in raws: die("missing cited file %s at reading line %d" % (hint,reading_line))
-        if name not in index and generated_instance(name, hint, raws):
+        if name not in index and generated_instance(name, hint, index, raws):
             skipped.append(("generated-instance", name, reading_line))
             continue
         if hint:

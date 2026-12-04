@@ -177,11 +177,21 @@ the letters Lean accepts at the start of an identifier, such as `𝒮`.
 
 The exception is the name Lean generates for an unnamed `instance`, such as `instNonemptyReducedClosure`. The tool does not
 resolve it. It skips the citation in the same way (`NOTICE`, `PARTIAL`, nothing read for it) only if the name is not found,
-its last part is `inst` and a capitalised rest, the pinned source has an unnamed `instance` in that namespace (and in that
-file, if the citation names one), and the rest starts with the class name at the head of that instance's result type.
-Otherwise the run is refused. The limit: this is a text heuristic. A mistyped generated name whose rest still starts with
-the class name is skipped with `PARTIAL`, not caught. An instance whose head or `:=`/`where` the scan cannot find does not
-count.
+its last part is `inst` and a capitalised rest made of characters Lean accepts inside an identifier, the pinned source has
+an unnamed `instance` in that namespace (and in that file, if the citation names one), and the rest starts with the class
+name at the head of that instance's result type. Otherwise the run is refused.
+
+It is also refused on a near miss of a name somebody wrote: the same namespace, in any file, has a named declaration whose
+last part is `inst` and a capitalised rest, and that part begins with the cited one or is within edit distance 2 of it
+(inserted, deleted or changed characters, so an adjacent swap counts 2; an exact match is included). Named declarations are
+those of the tool's declaration index and also every named `instance` that opens its line, after attributes with no `]`
+inside and after modifiers, so `scoped` and `local` ones count, which the index does not hold.
+
+The limit: this is a text heuristic. A mistyped generated name, or a mistyped named instance that the near-miss rule does
+not reach, whose rest still starts with the class name and passes the other tests above, is skipped with `PARTIAL`, not
+caught. The near-miss rule can also refuse a real generated name that is close to a named one. An unnamed `instance` is not
+found if the scan cannot read the head of its result type, or finds no `:=` or `where` for it (as for one defined by `|`
+arms with neither); the citation is then refused unless another instance matches.
 
 The commit is the one given with `--pin` (40 lower-case hex
 digits), by default a constant in the tool that is today the commit of `PROOF-PIN`; the tool does not read `PROOF-PIN`, so a
