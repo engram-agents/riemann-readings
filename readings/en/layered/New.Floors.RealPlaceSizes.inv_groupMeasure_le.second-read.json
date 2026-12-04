@@ -13,14 +13,14 @@
     "ef8ff3ae2f2cd3bd873c6948d610610075b14bceb8385fc4518c4a624f00f4f6"
   ],
   "uses": [
-    "3ae7ed516772e0e9825d65712edc12f23c6579af0a476bda23727ab4d3eafeba",
+    "7b90d25e5b831bf25f6c96f0c045b89e357c9945a463fa6a4f329b7542b334ae",
     "b749c8be30b4d869a4b01719ddbbb3fa95e59cbc105c7101bb7f9a43c5cb23fb",
     "1fc7a56dda41c70b149164672b4c01b48b752b7adc5b5887ad959505a56f4252",
-    "0bdbe363a44d816ff556af9ce6be6f7ba5e4d98e68756a973d4b37deb5166dd7",
+    "2c5b14c1352ac866f6fa1a430e8cb323374fe41b206d032a2b893b55f9cf3d04",
     "adf059459d370e72f04e052cec4d506290114fec9313d5bd32b61887862a0096",
     "f83bec7d69d59faf9f67948cf6d231e2f6cc33c8d0bbc77504b25dd110984445",
     "97e0fce7bb27cf14ec987d54b110125678afbde65f80ea47d05d8e1626fafbcb",
-    "0a7e35f73bb0a65ca1760e9a7c17dbdb13bb81fc127002faa8c43ab69c5da80e",
+    "d2051fa78c2c5555cc68191fb64d04d55b89dd8924bad3b7e5ec6ed3f301dd38",
     "0f2cf40c08dfe6775b29018ee555a0075d9e8e0ba8df21d6bf8bfab2230bf335",
     "3b4cdeee70b10f74ac498b80a664e82f55aaa832546e93544e87e64cb27aff1f"
   ],
@@ -29,10 +29,10 @@
     "bbd9a76442cdcd36cc4a2572c8da96da7371eb1f4784f84ef52a517176f46356"
   ],
   "about": "e67b0f5b21859330ef12e696b8f3afb652c674ef4cc6f93255bf2af26567f7b6",
-  "statement": "Let `𝔰` be a shape with `ϱ` hyperbolic planes and definite summand `X₀`, let `G₁` be the unitary group of the whole space, of rank `r`, and suppose the sizes `RealPlaceSizes` hold for a box radius `ρ`, an exponent `s` and a base `b`. Let `𝖬` be the product of the Heisenberg and floor measures of all floors of the place datum at `ℂ`. Then the image of `𝖬` under `g ↦ g⁻¹` is at most `volU(r)/volU(|X₀|)` times the Haar measure of `G₁`, where `|X₀|` is the rank of `X₀` and `volU(j)` is the volume of the unitary group `U(j)`.",
+  "statement": "Let `𝔰` be a shape with `ϱ` hyperbolic planes and definite summand `X₀`, let `G₁` be the unitary group of the whole space, of rank `r`, and suppose the sizes `RealPlaceSizes` hold for a box radius `ρ`, an exponent `s` and a base `b`. Let `𝖬` be the product of the Heisenberg and floor measures of all floors of the place datum at `ℂ`. Then the image of `𝖬` under `g ↦ g⁻¹` is at most `volU(r)/volU(|X₀|)` times the Haar measure of `G₁` normalised through the compact dual, where `|X₀|` is the rank of `X₀` and `volU(j)` is the volume of the unitary group `U(j)`.",
   "statement_compared": {
     "by": "Halley",
     "date": "2026-12-04",
-    "sha256": "1b06536c823c67299ced719198f94a4b3dfdf2990f3fefd58f1ee182b2f84d32"
+    "sha256": "989ba84a780525ac455d3d6f8f31b0f9bdb4985231f4bc4740fa8b331470fe7f"
   }
 }
