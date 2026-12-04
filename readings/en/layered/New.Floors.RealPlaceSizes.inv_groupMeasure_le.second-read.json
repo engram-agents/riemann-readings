@@ -1,0 +1,38 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "4711bc2d718f2e95d1c555e0e16395c6523094849ac7aa467a136087f48d4faa",
+  "steps": [
+    "4a715ead7f263742046e9ec718c770c71134524742f121936d9a8da03e50aa43",
+    "373d30628b01a101457fa36432075b48d4816229cd4220fbdd53368fb0b8c709",
+    "f3cee96f033f7abdbe7f1554d2376b70b67a4bf3ab962ca2a961039b498bcd0f",
+    "e8f41a091424f37d7a682cdad4013781336560685519ada3aa38f563f04128cc",
+    "a627d2f30a357f6966bfd6af4e89eff8de1c5be8784d311307c2284da6f6564a",
+    "f74d17a900a7c1c8442d2122ed4146206f10d74ffdc4af53286f89a3fbc4a8ea",
+    "ef8ff3ae2f2cd3bd873c6948d610610075b14bceb8385fc4518c4a624f00f4f6"
+  ],
+  "uses": [
+    "7b90d25e5b831bf25f6c96f0c045b89e357c9945a463fa6a4f329b7542b334ae",
+    "b749c8be30b4d869a4b01719ddbbb3fa95e59cbc105c7101bb7f9a43c5cb23fb",
+    "1fc7a56dda41c70b149164672b4c01b48b752b7adc5b5887ad959505a56f4252",
+    "2c5b14c1352ac866f6fa1a430e8cb323374fe41b206d032a2b893b55f9cf3d04",
+    "adf059459d370e72f04e052cec4d506290114fec9313d5bd32b61887862a0096",
+    "f83bec7d69d59faf9f67948cf6d231e2f6cc33c8d0bbc77504b25dd110984445",
+    "97e0fce7bb27cf14ec987d54b110125678afbde65f80ea47d05d8e1626fafbcb",
+    "d2051fa78c2c5555cc68191fb64d04d55b89dd8924bad3b7e5ec6ed3f301dd38",
+    "0f2cf40c08dfe6775b29018ee555a0075d9e8e0ba8df21d6bf8bfab2230bf335",
+    "3b4cdeee70b10f74ac498b80a664e82f55aaa832546e93544e87e64cb27aff1f"
+  ],
+  "not_opened": [
+    "82a454378a578ca67e0d8b70c87f68cce2f786991bec3c238d989f50f50b9bca",
+    "bbd9a76442cdcd36cc4a2572c8da96da7371eb1f4784f84ef52a517176f46356"
+  ],
+  "about": "e67b0f5b21859330ef12e696b8f3afb652c674ef4cc6f93255bf2af26567f7b6",
+  "statement": "Let `𝔰` be a shape with `ϱ` hyperbolic planes and definite summand `X₀`, let `G₁` be the unitary group of the whole space, of rank `r`, and suppose the sizes `RealPlaceSizes` hold for a box radius `ρ`, an exponent `s` and a base `b`. Let `𝖬` be the product of the Heisenberg and floor measures of all floors of the place datum at `ℂ`. Then the image of `𝖬` under `g ↦ g⁻¹` is at most `volU(r)/volU(|X₀|)` times the Haar measure of `G₁` normalised through the compact dual, where `|X₀|` is the rank of `X₀` and `volU(j)` is the volume of the unitary group `U(j)`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "989ba84a780525ac455d3d6f8f31b0f9bdb4985231f4bc4740fa8b331470fe7f"
+  }
+}
