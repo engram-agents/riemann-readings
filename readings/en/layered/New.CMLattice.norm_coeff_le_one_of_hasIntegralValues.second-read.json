@@ -1,0 +1,35 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "f48f09f8a4bf6b0acfaac85894f55df6d1e0004dd426c0ce70b43e0fe310ab33",
+  "steps": [
+    "a9e531d72cfc345007813fd63335212fe349bafd0d1c13ad6a7c43c4d9c46e5c",
+    "00a6e88cd823f2cb4cdc9fdc38489d9774c6a93eefc9251ceb565b02bf103b40",
+    "920a80b70f69b389f8cd1097588334e0fdcbcd4c0b900a94a32d6011d5b94f79",
+    "d3a56e4e144b2159aa783a220f48062ae6854b5690186bd391543182427a27ae",
+    "13eff2ef2f0aec49a8f53afc463d2678f51a6813cdab2d985268eb33f0276815",
+    "055617dd86effdb76a9e89a169b9a9d3b2f3c256a4807230af22688f13afb02f"
+  ],
+  "uses": [
+    "bdd1298350e629c94d7dd8334ba394d5ff2731666aad9c17ee33a9aa760a78e1",
+    "b12bb2f82f0eed6e94b8bb3fae0f4de1b9ad692b5a078ed310806c395948298e",
+    "db97b32224acd67b273837f10665bba54235ffb3ae8f87a4b3dbb880e2cfc047",
+    "9660ef2dbd89df32e4d412e9615589aa748c2dc195c42ac6fb1f12f738275fd5",
+    "6b5f065027560738c0adfd30d6fbc7758a26cf6ea89e43f6defcd24154b86a58",
+    "3c91383c2b89dab28df43f3af26f4f022abcd0cb9e00d34aeafc38e00e0f18db",
+    "e0e336c59ca190da8da4470fa8707f3a664f4c14605d84caf67a7a8174c99176",
+    "1f7bb90231495157d24ba1afe0a9e0539a959cdfeaa81435de189e67f78981e6"
+  ],
+  "not_opened": [
+    "9a578571c4c636026164e413f3228b82a4082a3f95309b34d5dff17e1e542ecb",
+    "d44ab0ab05ac1dc9f776ae882672827828d944cd4986dc2a7386bc1c89f95acb"
+  ],
+  "about": "8339fd650aa8bb5764e26d35d9a6da99338ad1cfdb28555db18c2c8abbc663e3",
+  "statement": "For a prime `d ≡ 7 mod 8`, a CM lattice `C` for `d` with lattice `Λ`, point `t` of order two and `a₁` its square root of `12℘(t)`, a prime `p` with a ring map `ιₚ : ℂ → ℂ_p`, `f : ℂ → ℂ`, `m` and polynomials `P₀`, `P₁` over `ℂ`: if `f(z) = θ(z)^m (P₀(ξ(z)) + η(z) P₁(ξ(z)))` whenever `z + t ∉ Λ`, with `θ` the normalised twisted translate of `σ` by `t`, `ξ(z) = ℘(z + t) − ℘(t)` and `η(z) = (℘′(z + t) − a₁ ξ(z))/2`, and `f` has integral torsion values in degree `m`, that is `‖ιₚ f[u]‖ ≤ 1` at every torsion point `u`, then every coefficient of `P₀` and of `P₁` has `ιₚ`-image of norm at most `1`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "bc66097ca7e20fdf4fe52b96e933e5bfa98ad07d56931dafd49778e4e68a95f1"
+  }
+}
