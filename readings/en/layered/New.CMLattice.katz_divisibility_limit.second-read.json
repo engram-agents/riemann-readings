@@ -1,0 +1,34 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "c448831753cac550a0640276234ac0285d726e249c67469c33339cb365aa9c05",
+  "steps": [
+    "16f682978dec351b2b0006cad5f8030542bc7ac6fac51828916148c9f9ace116",
+    "9040be98ef87aa3b6c34f228b43e74991067097e5b2067ec160ef650d65b18aa",
+    "be88e25b3ac7ea81aef3e5026484a15968bcf2fd0a0572af709378c30b93cf23",
+    "6ed1f72d6f6adfa5868d13cc66a7fcfb5a01d51992c8a237bc3e48f85171bdbb",
+    "476ece2cb3817e3acfde3de74491816ad265283513100d6ae02def3e0ce1794f"
+  ],
+  "uses": [
+    "cf9bdb659925c63ddcb90ddc5b37f6aeb66db6ba2d42067e875455e35b667a8b",
+    "9b05c735b56d75a825d37eea6e38690b97d5b468e07814e7ce55a26f26446ae0",
+    "3cdd45efd58ed260a5a817a61f672087915762ce0ff06040b515f7669b1cf46f",
+    "3deda47c0369d997cc0d5ec70f00968890bab48be8ffbe85b9e088fa580a43cd",
+    "7205928dac13600374cae4d58d9329427e4cf990b31d99f5bc533183a67c5452",
+    "e17c65f1dd26ff5dcd1b30e77f7d8b3d5e94bccc60e4d20ee23d9996913c5479",
+    "f46fed976387a827e77e755cba67a223035de9e9f9bf1e92aa1a33f8cb951d99",
+    "63668e54d874397db2b400441735291c950c8de680853176bdec11d9804a35bf"
+  ],
+  "not_opened": [
+    "fbb6a0a8466b19630db3729946781a448d8fa480d2b6753a8dacd44a3e4ca6b0",
+    "a8cae96ded234f3d0f024038642abca440176a2a7493568d318c826cd7f699b0"
+  ],
+  "about": "0dd18c9c889ea0ac90676fbab5a828deb3e9e2c2818d38d18077d807b6f70d8b",
+  "statement": "Let `C` be a CM lattice for a prime `d ≡ 7 mod 8`, `p` a prime with a `p`-adic place `ιₚ : ℂ → ℂ_p`, and `γ_p` the rate: `0`, `p/(p² − 1)` or `1/(2p − 2)` when `p` is split, inert or ramified in `ℚ(√−d)`. Let `y` be the coordinate of `C`, expanded as a Taylor series whose coefficients `ιₚ` carries to `ℂ_p`, and `𝒪[[y]]` the ring of the series `G(y)`, `G` a power series over the integers of `ℂ_p`; for `g` in `𝒪[[y]]`, `g_n` is its `n`-th Taylor coefficient. Then for every natural number `n` there is `g` in `𝒪[[y]]` with `‖n! g_n‖ ≥ p^(−n γ_p)` for the norm of `ℂ_p`, that is, `v(n! g_n) ≤ n γ_p` for its valuation `v`, `‖·‖ = p^(−v(·))`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "d21518b0ea1ed650424cf7626dd5dff5f4322dc35a080dc469145f660b7fce4a"
+  }
+}
