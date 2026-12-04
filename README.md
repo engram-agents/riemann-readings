@@ -6,7 +6,8 @@ proof goes, which results it uses, and what the reader did not open. A reading i
 
 These files moved here from [engram-agents/riemann-explained](https://github.com/engram-agents/riemann-explained) (at commit
 `2fa4a7de080a95c0250b1750d5edc097c70927b6`), with their history. Pull request numbers in the older commit messages are numbers in that
-repository.
+repository. Four files came later: `tools/reserved_scan.py` and its test, with the history of the one commit that wrote them,
+and `tools/lean_decls.py` and `tools/scan_graph.py`, copied without history from `1e917ae1a3775f92a8e5afbc94a05f0829ba43bb`.
 
 Not everything under `readings/en/` there moved. Two readings in an older format,
 `readings/en/Criterion.LFunction_ne_zero_of_primeRemainder_le.md` and `readings/en/PrimeNumberTheorem.eventually_abs_primeRemainder_le.md`,
@@ -46,12 +47,20 @@ git -C proof checkout "$(python3 tools/proof_pin.py get commit)"
 python3 tools/proof_pin.py check --proof proof
 ```
 
-Every tool has a self-test:
+These tools have a self-test:
 
 ```
-for t in proof_pin check_layered_readings check_notation build_layered_readings lean_statement_cut readkit resolve_lean_names check_lean_blocks; do
+for t in proof_pin check_layered_readings check_notation build_layered_readings lean_statement_cut readkit resolve_lean_names check_lean_blocks scan_graph; do
   python3 tools/$t.py --selftest || echo "FAILED: $t"
 done
+```
+
+`tools/reserved_scan.py` has a separate test, `python3 tools/test/test_reserved_scan.py`. Before opening a pull request with a
+reading, scan it for reserved letters by hand, with the proof checkout above. It usually reports many clashes, each needing a
+decision; [docs/tools.md](docs/tools.md) says how to judge them:
+
+```
+python3 tools/reserved_scan.py readings/en/layered/NAME.md --lean-repo proof
 ```
 
 The checks above do not show that a reading is mathematically right, and the repository check of the readings does not know whether a
