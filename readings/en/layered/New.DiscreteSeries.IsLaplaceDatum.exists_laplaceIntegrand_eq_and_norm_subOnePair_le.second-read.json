@@ -1,0 +1,40 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "412b9e9d5a1038676cf3c483e41fd1d6d34f5c5604bdf5871979701d3decdf99",
+  "steps": [
+    "3f8c1113840e8bd48ccf212fe249040b6944fd59f4c69f42b0c6cb41bd8403ca",
+    "e68f321aff83ab8bfe88c69ebe76cc2daa1c4335606aa3c8bdecb17d7eeab99b",
+    "615d611740aa1f3c7d1c8af7f52fa6dcda9aaa744545b6b3b16177db440a11b0"
+  ],
+  "uses": [
+    "3a95abeb13f2c9edf80d5727b94268a7a6cd34927bc02b42f1aee9f1c5a7f346",
+    "a07d0f863e353f442565332b380d8cfc6ec9e7df4f6413ce1bbe4a733ae5cc3d",
+    "d1180ee9d7ffdfe3eccb3864acad72c18aa9bf539d7e33215f88059f970ba7bc",
+    "9039d8e1a3cf54fa153e9db305fd72023fe61f0b4c611f9f96bffd3cf0a3189f",
+    "055305d5678f72527a2e19003239731c493a79ca417ca7299cb7afec5557d95c",
+    "0faf1ce975dda70757dd36c9f13db827bea392d4ecd05cad1da85c9b887ffde5",
+    "bc53dedd53caea9a8be8a418f512f5ac5d25a4cc0bd076a016dfad1eb7cfd7a2",
+    "005315f1c3b0d1ceb1d4db5ecea68d1fa61033544bb9c3720f19aa2df84d17b2",
+    "832cd97c4adac394169df6272c83cbbdd98066d8e2aa3e9625b95ef94ba166dd",
+    "b08eb5c116971db1d0f67b1bbdaa581faff1f76405eb57932b8ae7671585abaa",
+    "293afb232eb063636676ac0e4638fced68e1da00a657fdee7da9a8261b1981b7",
+    "5be53dc5be4a9d3fcb89eb2c6dbb351664267f0f1baca3b1f26bf719712d7a18",
+    "b9fa1cca70bb756f92b115eb9b01bc4239a9da37aeba52684986c1e9068b6b1e",
+    "e64fe9b861dddb300e891011b1b7c25f098c7c4603f84178eb23662479215d05",
+    "e6bdfaecd624108786d608d044f296f3d55b4c56e7906960a25498709b2a206a"
+  ],
+  "not_opened": [
+    "4e0701057b607c8eee49d797f46d6a6f6956990969259bfcada91cf41006f98e",
+    "fc5a72fea071f5f39ed7e0ab2e3069fb6a118832612b71a5f393268b317920d6",
+    "6affd2016a41b6635e7f8b6f6988c21f6f0108da7cee71bda944ffee5bb3d60d"
+  ],
+  "about": "6e51fb81fb8de382584a2d098ab8fa9a93bb522e7b35ad896476575061e2af70",
+  "statement": "Let l and k be doubled Harish-Chandra parameters for unitary groups U(ε) and U(η) of sign vectors ε, η on finite index sets n and m. Let a homomorphism π: S → U(ε) × U(η) on a group S and φ: S → ℂ form a Laplace datum for B ≥ 1 and placements of a finite set X in n and m. Let r be real with 0 < r ≤ 1/6, and let s in S be such that the noncompact parts y, y′ of the components g, g′ of π(s) have ‖y‖² + ‖y′‖² ≤ r² in the Frobenius norm. Then Laplace's integrand, θ(s) = c_l(g) conj(c_k(g′)) exp(−φ(s)) with c_l and c_k the discrete series coefficients of l and k, takes the same value at s as at some s′ at which both components of π(s′) − 1 have Frobenius norm at most 4 r.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "0db7aa58d613cbf13ac0044d30d119d8bdb38f7362202fbfad7085fde6d9170b"
+  }
+}
