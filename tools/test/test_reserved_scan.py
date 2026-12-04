@@ -248,6 +248,10 @@ instance instNonemptyDup : Nonempty Dup := inferInstance
 instance : Finite Foo := inferInstance
 end New.Variety
 """)
+        write(lean/"grh/src/New/GenThree.lean","""namespace New.Variety
+instance : Nonempty Foo := inferInstance
+end New.Variety
+""")
         args=("--notation",note,"--lean-repo",lean,"--pin",commit(lean))
         def cite(c,body="free `w`"): return run(reading("gen.md",c,body),*args)
         def skipped(c):
@@ -279,7 +283,7 @@ end New.Variety
         refused("New.Variety.instNamed in New/Target.lean","does not contain New.Variety.instNamed")
         refused("New.Variety.instNonemptyDup","ambiguous declaration New.Variety.instNonemptyDup")
         # A name that resolves elsewhere stays refused under a wrong hint, even if that file has a matching unnamed instance.
-        refused("New.Variety.instNonemptyDup in New/Target.lean","does not contain New.Variety.instNonemptyDup")
+        refused("New.Variety.instNonemptyDup in New/GenThree.lean","does not contain New.Variety.instNonemptyDup")
         skipped("New.Variety.instFiniteFoo in New/GenTwo.lean")
         refused("New.Variety.instFiniteFoo in New/Gen.lean","does not contain New.Variety.instFiniteFoo")
         # A reading whose only citation is skipped scans like one with only outside-New citations.
