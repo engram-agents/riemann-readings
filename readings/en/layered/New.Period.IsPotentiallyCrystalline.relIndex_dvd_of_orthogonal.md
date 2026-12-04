@@ -1,0 +1,22 @@
+## What this proof uses
+- Standing assumptions: a prime `ℓ`, a ring `R` of `ℓ`-adic integers, and a topological group `Γ` with a homomorphism `𝒥` to the Galois group of `ℚ_ℓ`, through which `Γ` acts on `Q̄_ℓ`; `χ` is the cyclotomic character through `𝒥`; the lattices `L`, `L′` are finite free `R`-modules with `R`-linear actions of `Γ`. {lean New.Period.IsPotentiallyCrystalline.relIndex_dvd_of_orthogonal} {lean New.Lift.GalLattice} {lean New.Period.OverGp} {lean New.Period.χ}
+- Crystalline (lattices and cocycles): `L` is potentially crystalline if the elements of `Bmax ⊗ L` fixed by `𝒥(g) ⊗ g` for all `g` with `𝒥(g)` near `1` span it over `Bmax`; its crystalline cocycles `Z_f(L)` are the maps `c : Γ → L` with `1 ⊗ c(g) = g y − y` for one `y` in `Bmax ⊗ L`. {lean New.Period.IsPotentiallyCrystalline} {lean New.Period.crysCocycles}
+- Cup-orthogonal: `s : Γ → V` is cup-orthogonal to a group `H` of maps `Γ → L′` if it is a continuous cocycle and has a lift `ŝ : Γ → L`, `q ∘ ŝ = s`, whose cup product `(g, h) ↦ ζ^b(g c(h), ŝ(g))` with each `c ∈ H` is a 2-coboundary for `Γ` acting on `Q̄_ℓ^×`; `ζ` is a primitive `ℓ^m`-th root of unity. {lean New.Period.IsCupOrthogonal} {lean New.Period.cupModPow} {lean New.Period.zmodPowToUnits}
+- Local Galois: if `𝒥` is an open embedding, `Γ`, acting on `Q̄_ℓ` through `𝒥`, is the absolute Galois group of the fixed field of `𝒥(Γ)`. {lean New.Period.isLocalGalois_of_isOpenEmbedding}
+- Dual reduction: if `q : L → V`, `V` finite, is onto with kernel `ℓ^m L`, then some `r : L′ → V^∨ = Hom(V, Q̄_ℓ^×)` is onto with kernel `ℓ^m L′` and `r(u′)(q u) = ζ^b(u′, u)`; if `Γ` is such a Galois group and `b` and `q` are equivariant, so is `r`. {lean New.Period.exists_dual_reduction} {lean New.Period.dual_reduction_equivariant}
+- Local duality: if `𝒥` is an open embedding, `L`, `L′`, `b`, `q` are as in the statement and `r` is as above, then for a group `Y` of continuous cocycles with values in `V^∨`, `#Y^⊥ · #Y` divides `((ℓ^m)^δ)^(2 + ι)`, `δ` the `ℤ_ℓ`-rank of `L` and `ι` the index of `𝒥(Γ)`; `Y^⊥` holds the cocycles with values in `V` whose cup product with each element of `Y` is `0`. {lean New.Period.IsPotentiallyCrystalline.card_pairingAnnihilator_mul_card_dvd} {lean New.pairingAnnihilator} {lean New.DiscreteModule.evalCup}
+- The count: if `𝒥` is an open embedding, `L`, `L′` and `b` are as in the statement, and `q`, `r` are equivariant with kernels `ℓ^m L`, `ℓ^m L′`, then the numbers of maps `q ∘ z`, `z ∈ Z_f(L)`, and `r ∘ c`, `c ∈ Z_f(L′)`, multiply to `((ℓ^m)^δ)^(2 + ι)`. {lean New.Period.IsPotentiallyCrystalline.card_range_reducedCocycle_mul}
+- Index and sign: an additive map's image has size dividing the size of the image of a subgroup times its index; and for an equivariant pairing, the cup product of two cocycles in one order under the flipped pairing is minus that in the other order. {lean New.Period.card_range_dvd_card_map_mul_index} {lean New.cupProduct_flip}
+
+## Proof
+1. Reducing `b` modulo `ℓ^m` gives `r : L′ → V^∨`, onto with kernel `ℓ^m L′` and equivariant, as `Γ` is a local Galois group. Let `H′ = H ∩ Z_f(L′)` and `Y` the maps `r ∘ c`, `c ∈ H′`. {lean lines 802-814}
+2. If `s = q ∘ ŝ` is cup-orthogonal to `H`, the cup product of `r ∘ c` and `s` is, by the equivariance of `r` and `r(u′)(q u) = ζ^b(u′, u)`, minus the class of the cup product of `ŝ` and `c`, a coboundary. So `s ∈ Y^⊥`, and `A + S ⊆ Y^⊥`. {lean lines 815-830}
+3. As `#(A + S) = #A · [S : S ∩ A]`, local duality then makes `#A · #Y · [S : S ∩ A]` divide `((ℓ^m)^δ)^(2 + ι)`. {lean lines 831-842}
+4. By the count, that number is `#A` times the number of maps `r ∘ c`, `c ∈ Z_f(L′)`, which divides `#Y · [Z_f(L′) : H′]` by the index lemma. Cancelling the nonzero `#A · #Y` gives the claim. {lean lines 843-850}
+
+## About this proof
+This is one divisibility in Bloch–Kato duality for crystalline classes. Local duality bounds `#Y^⊥ · #Y` by `((ℓ^m)^δ)^(2 + ι)`, and the crystalline cocycles of `L` and `L′` reduce to exactly that many maps in all. The reductions `A` and the maps of `S` sit in `Y^⊥`, and `Y` reduces `H ∩ Z_f(L′)`, so what `S` adds to `A` divides what `H` removes from `Z_f(L′)`. Its user is 7.5.73, which turns it into a bound on lengths.
+
+## Not opened
+- The proofs of local duality, of the count, of the dual reduction, of the local Galois property, of the index lemma and of the sign of the flipped cup product.
+- The definitions of `Bmax`, of the cup product into `H²`, and of the annihilator, beyond the words above.
