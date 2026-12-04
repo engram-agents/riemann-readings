@@ -2,7 +2,7 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-04",
-  "order": "9803127f1b0ba1ce4df4c4792ac7afb20c7429cc398a05c8bfb4455ba27041b9",
+  "order": "49c2daf5f284259776789966de0ea53c7cd5ce1c76f6c3defc1711322cdb47d9",
   "steps": [
     "4a9692e2fcc87c0cc36d2d66b7d59daafce91ebb48315400f16501c2b0479774",
     "4b7aac331758e3069cab58c554d777c63388238ed659ec192f4e2df9c2e9c983",
@@ -11,25 +11,26 @@
     "dbc1932c919ca52fbb75ea6349695223d01ef8203d4b9416f01f7c3830cdc716",
     "5131f54ec1a654454591682292afaf7316986e936ec1e689d5697d44ae20d681",
     "aca8d83121f953f06ea09b26d12ae4dd947eb69cc2509489ce33b80b51171c83",
-    "e46bf5af343a10da3d5a2a92a37d10c6f93fad63988486c3c694dd06973bebb9"
+    "f14cc716b504f9e1a2a6abcbcb3bd3844249c0f1ca0b23680949937ebb50c335"
   ],
   "uses": [
     "54071495efe18a7758e64866dfc96dd71c16bbc5a5bb9554536c2350929a2350",
     "f546601da6fc3a4a01670947d3b4aab4cfdb1180fb3382ff5a063ecf8500f4a4",
+    "1d68378a6e7beb2bb0d81ded39546e803957b106744bc60bf56c8ecf32d0200d",
+    "4a45a94dd3091e54741d108212f88b1b6c88d1a87fb4c7a2f116d13a68e78ee7",
+    "39a4d41a879c97ddc296ee1649c66c14be4494e87b7c973841e528b660d8c587",
     "94ba19db48d91f3dfd821c001106877dcf259b0e5b43bf0bf271e3510dad287d",
-    "4ceea40b866d54fce6127971e025fe51f1f9fbd7ff169e075a5fbee5d8761f85",
-    "8bceb5e630d202697e40a3540c342f34a68237e0cc520e08097501c7ea507b59",
-    "e6e6404e87c1d8f97a2352a9a6bc738b50d4d717154eb8017f3156291c28d5c3",
-    "a50b57ac9564c1556d433b43160c875d3ef820bd675b42c9512c884cb8f68c97",
+    "de8b83a108724b4ebd8e9aeb227b8dab1a32670d045399b75e5e2082343c3ccc",
+    "c38268036f0f06800118f9347f5f09fe72c55f9e9ef0be8ca11539ff1e031145",
     "397e81e38e8315a8b0fd16d6bc2fb530cf9883b76db5def90cf99dc091e8ce01",
     "e1245b275e7fdbfb67d5c89f98307bc7f79c0fc226ce50468b3a5bba68443b3f",
-    "3f4e17148d18205cd0afd26b800063c22440f27498a0bbc8fc15193945aaabb3"
+    "b1b0ff277214419369eceb2152c5b6cf964804c959049fe83b5e2531e08a3909"
   ],
   "not_opened": [
     "f1388a3f7a304c3eb96cd7ee4148a04a9a15a1eb4a36d20b2bb4add17237e27c",
     "53c06856df2b4be2b070c523b7642834f5036634c401250fea1cf7650506b3f5"
   ],
-  "about": "8570f0012fee9b8c84a3fa57a70507d4aa52199398a98b3a98c154a5f9c32c3b",
+  "about": "9de972600864a83a330307df9f81c65d4dc9e7847013a76d4af9fa54f3dbfa0d",
   "statement": "Let `D` be admissible data with `f` infinite places, `m` lifts, weight `b` and `log b`, and `1 ≤ j ≤ m` a lift index. There is `c ≠ 0` such that for every choice index `i`, tame character `ϑ` with places `Q` and norm `N(ϑ)`, and finite adelic point `h` of `U(V″)`, `V″` the space on the first-factor indices, the vector `y = conj(c Υ)`, `Υ` the left-side series of `ϑ`, `j`, `i`, `h`, is integral and small: for each prime `p ∤ N(ϑ)` with an embedding `ιₚ : ℂ → ℂ_p`, the coordinates of `h⁻¹ ιₚ(y)` have norm at most `1`, and if `Q = ∅`, every conjugate `φ ∘ y`, `φ ∈ Aut(ℂ)`, has squared norm at most `exp(f m b log² b)`.",
   "statement_compared": {
     "by": "Borges",
