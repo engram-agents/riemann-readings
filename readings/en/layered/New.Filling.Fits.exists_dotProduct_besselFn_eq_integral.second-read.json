@@ -2,20 +2,20 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-04",
-  "order": "b01a15440227b432593479a240fe621194e2a019d3a7db2d72767258abf854b2",
+  "order": "97d04fd8d9390f80272f95b93aaf0b1807d534c720e7e5fda9d00891be0679f0",
   "steps": [
     "a5ddf6b553127765dd1f3616886baeb94527b5fbbdd141d1e09a6d6fb76bd47b",
-    "139de796401291adcade597ef88370fdda6a198148fae14897dd39c5fc2323a1",
-    "f88c55d69940c06692a5803bbf6099842a49a7fd87f20a6e64ae1f1961ee6d79",
-    "998af694b239f7a3e8c3e0a40e53790dc101fb394ffde2705d769c70a8cb820d"
+    "e307901418e61daa4667b6a14e95f4de5346f77268584bf802876fa7f73af13d",
+    "2605c4a9cc70b979761c0e0f4dfbd9d8dab89370a6c0e36dd3b643abd5e9b6ae",
+    "3056bebfeae509240c81440ab67b5f698dddbbc429e0732fef37d788ee10d7cf"
   ],
   "uses": [
     "5661b9b5cbb378dfd2eb21e4a5f9ca36ef23501e9ed3fe73a00146be0257049d",
-    "53b28234d95f79f79cfe2e23e3b050c0fd9d79848ebc1db7abf9472567b89cb9",
-    "31772694097327de1f62802c9f585595e7325b7626cb0b13de638b0ad260cdd1",
-    "71febe774e99c386f79dd6c696d6da2417e23e12876a486537c8d25618a15518",
-    "7489484660ff84a34070a8d5e92848c02a4665e8f524ab36ec98658ecb6f89a0",
-    "8f1852d5d1c64a60ffbc0eb6b479d3e820c665b89bbc6090205d68512272e6b2",
+    "01a031202fd46b851f5940369de9cf077fac8d6955f9448f0977957a1d837ad6",
+    "039e4e32c5fb59019c0d35e1ab83895cb87ab4f3899ddaef667988bc4db4c6e4",
+    "1f76ef6e91f565743c96d9563bc09112b4656de60635bdd973c073ada3e209e5",
+    "c57e002747102ee2da1428d059db7191600d2ca479ab91795bffbfcb5adc0301",
+    "cc56a06b7941a90b85b147dbb521be5840b5b81d92dbf7fa45333384a73ba38d",
     "64d7a75276b4ce3ee2c12d1a9108cd549d42312c3e1ef8fa50dc8841e65ba8b3"
   ],
   "not_opened": [
@@ -23,10 +23,10 @@
     "7ea0c137f22ad8b7b10159808e70026802f5210e920ade65e0c1963e535afe42"
   ],
   "about": "50815b90900070f68bf1207e2bb0d55f5116653eb2435123f9afeb8bef384efb",
-  "statement": "Let `V` be a hermitian space over the CM field `E` with Weil data, with signs `ε`, grading `Y` and central element `η`, fitting filling data `S` with type `l` and weight `kw`, and suppose `ȷ · Y.genericConst = −(M ϖ)⁻¹` with `ȷ = WeilData.j`, `M = S.M`, `ϖ = S.deltaE`. Let `G(F_∞)` be the product of the unitary groups of `ε` at the infinite places, and `R(F_∞)` the real Bessel group of `Y`. Then there are `g₀ ∈ G(F_∞)` and a linear form `λ` such that for every algebraic form `ψ` of weight `kw`, class `c` and `y ∈ G(F_∞)`, the value `ψ(c.out)`, in the coordinates of the Bessel function, paired with the full Bessel function at the image of `y` equals `∫_{R(F_∞)} conj 𝒦(g₀⁻¹ s⁻¹ y) 𝒲(s, h_c) ds`, where `𝒦 = typeKernel l ε`, `(s, h_c)` is `c`'s class section at `s`, `𝒲 = sourceFn λ (η ψ)`.",
+  "statement": "Let `V` be a hermitian space over a CM field `E` with Weil data, with signs `ε`, grading `Y` and central element `η`, fitting filling data `S` with type `l` and weight `kw`, and suppose `ȷ · Y.genericConst = −(M ϖ)⁻¹` with `ȷ = WeilData.j`, `M = S.M`, `ϖ = S.deltaE`. Let `G(F_∞)` be the product of the unitary groups of `ε` at the infinite places, and `R(F_∞)` `Y`'s real Bessel group. Then there are `g₀ ∈ G(F_∞)` and a linear form `λ` on the weight-`kw` Weyl module such that for each algebraic form `ψ` of weight `kw`, class `c` and `y ∈ G(F_∞)`, `ψ(c.out)` in Bessel coordinates, paired with the full Bessel function at the image of `y`, equals `∫_{R(F_∞)} conj 𝒦(g₀⁻¹ s⁻¹ y) 𝒲(s, h_c) ds` (Haar), where `𝒦 = typeKernel l ε`, `(s, h_c)` is the class section of `c` and `𝒲 = sourceFn λ (η ψ)`.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-04",
-    "sha256": "9001160bc2cf531556d18d7b58b3ef08a657ef0843aea2ab18c9eaacd9df12e9"
+    "sha256": "600f560d16d0830e7807c75f1179b284817dcbfead90969fc49ba190a4abd1ba"
   }
 }
