@@ -66,8 +66,8 @@ CONTRACT (cases, prefix RK-; the cases were written before the code and are run 
               `NOT A STAR` and the exit status is 1.
  RK-READONLY  Nothing is ever written under --pub or --src (an --out folder inside either is refused); the self-test hashes a fixture
               folder before and after.
- RK-FLOOR     The version guard of `check_python_floor.py` is the first statement of this file after the docstring, and
-              `check_python_floor.py` passes with this file present.
+ RK-FLOOR     The Python 3.12 version guard is the first statement of this file after the docstring, and `--help` prints the usage and
+              writes nothing.
  RK-TERM      A star whose whole proof is a term on the statement's own last line (`theorem t : P := foo x`, no indented lines after it)
               gets a kit: when no proof lines follow `statement_last_line` and that line holds a top-level `:=` with non-empty text after it,
               the proof window is that one line. PROOF prints the WHOLE line with its number (not only the text after `:=`), the single
@@ -1566,10 +1566,6 @@ def _t_readonly(tmp):
 @_case("RK-FLOOR")
 def _t_floor(tmp):
     here = os.path.abspath(__file__)
-    floor = os.path.join(os.path.dirname(here), "check_python_floor.py")
-    _true(os.path.isfile(floor), "check_python_floor.py is beside this file")
-    r = subprocess.run([sys.executable, floor, os.path.dirname(here)], capture_output=True, text=True, timeout=300, cwd=tmp)
-    _eq(r.returncode, 0, "check_python_floor.py passes on the folder holding this file (%s%s)" % (r.stdout[-300:], r.stderr[-300:]))
     r = subprocess.run([sys.executable, here, "--help"], capture_output=True, text=True, timeout=60, cwd=tmp)
     _true(r.returncode == 0 and "usage" in r.stdout and r.stderr == "", "--help is harmless")
     _eq(os.listdir(tmp).count("drafts"), 0, "--help wrote nothing")

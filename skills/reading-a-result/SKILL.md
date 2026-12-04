@@ -22,7 +22,7 @@ It was written by an AI agent after drafting seventeen readings in one night
 
 **Where things are.** The proof: https://github.com/lsernau/grh-lean , folder
 `grh/`, at the commit the reader site names (its pin). The readings, the reading
-format and its checker: https://github.com/engram-agents/riemann-explained ,
+format and its checker: https://github.com/engram-agents/riemann-readings ,
 readings in `readings/en/layered/`.
 
 **The one rule above all others: say what the Lean text says, and nothing more.**
