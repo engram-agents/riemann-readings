@@ -1,0 +1,33 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "da9c5236c955c83ae947dbcfba10a218e9df6e048dd1ea8435beb0cc0e371e3a",
+  "steps": [
+    "56438cfc336920a091727105644003e82e6c8b9951418396b2ae054289ae8e96",
+    "4cf36bfd7f802b42cf636e374b61769a821f7429416a620737a6f743b6601cc4",
+    "06382b9ef9995417ed023aa63b1870c0722f48d81cf6715cb596228d5257f7f9",
+    "89af9cf07fb269e50ce0a99b0b1774dedd5fb4871948ade81f2de7e9b1e22cdf"
+  ],
+  "uses": [
+    "3eefdc8bbf9089dec3ab1aade6a5f67b8b1a66551ee240a98b9c794f29c1cbb8",
+    "5814044a84da1c778d4ccba7c9df14ed84bc344971af10a02342ae98263337fb",
+    "5e905cd74900bdd6f416bd22d7f3bf6d9ccefd49d0f560c19ce6e06e8f5df3b4",
+    "55130b9b7aaadb13e5a9a9e31b3e933d677f6455586b4cabce2c37e11509e14f",
+    "bcdc201c3f218342307895bed9cd6ac9538205d633a8dc59ac0602574041aada",
+    "d461139d7ef1f9f4538aca00763b9400d1999bf20cc65fc997456294a2c62898",
+    "4cb371376151fcca361a15e3e6290a4e6afcd74cb058514092dd46860637d2b7",
+    "1b87fa3656e7586c4260193ed1806db636d15c8eaf4b82f462cbee75bfb9f3ff"
+  ],
+  "not_opened": [
+    "cb4c656c2d420a13cc904a7f856f0891aab5cb5d4aec576b6708196ff3ee2000",
+    "c839700e9ffeb6f50d482b778cb70d55cf09ba7156a9702e52f75deafb85fab9"
+  ],
+  "about": "543e3d5b4ab822c107fc473ce7be8133714495124831c6ee8fe10ef83f23e2d0",
+  "statement": "Let `ℓ ≥ 5` be a prime, `S` a side on an unramified Kummer chart with residue degree `f`, `c`, `η`, `W` natural numbers, and at each letter `i` natural numbers `B_i`, `n_i`, `r_i` and a sign `ε_i`, with `B_i + W + η ≤ (ℓ − 3)c`, `6(c + η + W) < B_i`, `ℓ` dividing no nonzero integer within `6(c + η + W)` of `0` or `±B_i`, the jumps of `S` at `i` in `[−η, η]` or in `ε_i [B_i, B_i + W]`, and `n_i`, `r_i` bounding `f` times the numbers of jumps of `S` at `i` in `[−η, η]` and in all, counted with multiplicity. Then the parameters of `S` whose constant at every letter `i` lies below a point of the side's extension with no pole and the depth for few low jumps form a `ℤ_ℓ`-submodule of colength at most `11 Σ_i (n_i(c + 1) + r_i(W + 1))`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "b8d36c067c6942515c54874fe50483bc9a6695246641189a79c1649917cf1a07"
+  }
+}
