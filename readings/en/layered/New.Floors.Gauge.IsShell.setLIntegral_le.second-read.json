@@ -1,0 +1,33 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "dfc09429a9b11d1a61ebed2e98bbcfb2ebdcf9b270eb4b45bda270ffc03c85da",
+  "steps": [
+    "b816a55d2dc5e0e0ee0f18807f12f66fe389cfdc6fb84d83b4071ed4629bf3bf",
+    "20a5a0f69f2816145d39e79a7ce40a30e812bd6e592eb2b078fd27e9ce770e3b",
+    "d88a8c01b2e9da30c5b827f809389800bf0025c25455d8418bf76d575860908c",
+    "5d5b38b1c42aef9622d74b085acc22fb3ab7937d021840ec1f296b1f71e5b800",
+    "f9b84488129ef9df905697b8e28f40fc3bb6568630e391f447fe11920c3f94a9",
+    "0c98a3d1e30f66a72d2a7b719ce76e2c5b6e52c7bdee9a1b916c482bde4e8b5b"
+  ],
+  "uses": [
+    "37d493a3dc752c8a8338c5dc697fee401bb3c2fc6ece59f29ac3a2650c2ac4f2",
+    "de7f082896931d6f1aa7a14d5177383317f829149eeff8a37201d7e30ba5f0df",
+    "783a8c8fa498024f6fb3630cbd2573548262442ba99a55c798e1a8722ac6dc8b",
+    "3c69091f3e12fb150ffe4243138c4f4e5e930dd9177fc11fdcec765f55d537c5",
+    "715afc3c76755f46e3ff0b2ab30262f50e54930deb4ac6170857ee80e2e2726a",
+    "fee40c79e1cf7a21c6e5f14027fa7d34d600651d1524ee3af312b560f14e25a2"
+  ],
+  "not_opened": [
+    "ae9db5cc64347a80d5d33b20dd5c61fe70e71e41398e933af42a5a09edd36e91",
+    "2bb5d94d5121a9e665c79f502956bee9f48960aca2a044b933dbb2146810d43f"
+  ],
+  "about": "bb4341b6fbe48697e25ffc9a1547a6b293951f558d329f0dbfb526aba6531732",
+  "statement": "Let `F` be a level with group `G` and Haar measure, `Γ` a gauge with constant `Λ`, `n = ϱ + 1` for a shape with `ϱ` hyperbolic planes, `j ≤ ϱ`, `p` a sequence of units, `q` a head of length `j` for `Γ` (the inverses of `q₀ ⋯ q_(l−1)`, `l ≤ j`, have size `1` for `Γ`), and `W` a cut Bessel function. Let `S` be a shell of height `h` for `Γ`, `j`, `p`, `q`, `W`: `1 ≤ h < ∞`, a large height forces deep vectors, and `S` is covered by the position balls of at most `2h^(9n)` gauges with constants at most `Λh²`. Let `f : G → [0, ∞]` and `c ∈ [0, ∞]` satisfy `f(g)² ≤ c² P(g)` for `g ∈ S`, with `P(g)` the weighted square product of `p`, `q`, `W` at `g`. Then `H ∫_S f ≤ c Λ^(2·10⁶ n³) h^(10⁵ n²) Ω`, where `H` is the head density of `p`, `q` and `Ω` the shell normalization of `W`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "bf16c23d165388ff16066dec04ab7966825b095f009d1b8faaf96cc13bdbdd00"
+  }
+}
