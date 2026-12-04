@@ -1,0 +1,43 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "fa84c0f4820524ed60cb34fbf73bc84411438ae0e746432bf9eae030a765833c",
+  "steps": [
+    "0b4c78a50aa235134781a51e09a9d9f922977ae172e85f3b77c4dcd0d3591a9f",
+    "ed16baadb2660a1be797a83fc895615cd908c4ea86ae95cf9ce43af5f9462345",
+    "c4c1a5217e3a61db56678a50928b8a45535330a0b66fd8f23038090338db4ef1",
+    "1d3e86ca7fccf4ea002dadf5b74ea2d574b9cda8255621a838d2b03c65722cae",
+    "02da04740a265f9155277f65fba80b16dcc7db319a4ca16fd10df201bc6bb0ad",
+    "49d43155dff447c667d3132a3aeeef28fe3aa2097106e5ed076c9286e021866f",
+    "13aaa2d8dc9079d7fb89526361b7afdb6f4b4aec43b425f727788955b1da3b05",
+    "36f1b41ad9c021bee8bf3048e8a5b6188cc20fcbe325886a540250badbcee131"
+  ],
+  "uses": [
+    "287dac4b2748d734110ababde6b969ec4b6c69af085198c20f1728aed58b8005",
+    "06f4cccedc975f5e122e44fba909b12d47ff81da65ab8752dbec5b510ec30862",
+    "ee46f8b7a9ef8196d685a2af0397b9abc5d0a17e3f03f7a990f11cee316a95cb",
+    "5a6f7beaffeab51e733ad97387f5d7b6c269edc7c1ef637e4626f194312ae58b",
+    "3c715d8254c23ee530b7c5f7958af5b84effcd6b036a2d34768796c623c089e7",
+    "210b7e9bac2f5aa5d2527b4443962b02f441017bbef66fbb813dfd27a30242bd",
+    "a222277deac5d8ef03af9ecdb66267d523a50172e3039db29295b8502de4675e",
+    "eb5b0c26a288186d5e869a02fa9ac2242c21ec9376235751760e1475ac035b65",
+    "0bd579a32e79ce0204de0cfaf091b8c6a3d13910f72b2056d787ccc594f2826e",
+    "93279ce9a52a9b9cced34032a1c610b2be675911bd1ff2fc9a593f7f33359046",
+    "ec305ccff67608b7f313e4bbe6822f2644a5054d68270d42032ee77dd2cd181c",
+    "ddb994b12ddae40848c91181aa13569c87d866864b53856a507eb3a31208ddcc",
+    "36ad161b7c9bd3cf2ca89e31f6a4c295fef5125ff466be36affa5a5ae5497b57",
+    "531e961da176c9fed879e809e0aa3b8b7263063094b33bce531b9449145a1470"
+  ],
+  "not_opened": [
+    "80072b0a34bcd1e5a514a91ea205edc8f1542ed71a12b0607cbe309e5702a87f",
+    "753d42f02c4a2565c56fd0be4e311e03955ed720bed7fa2dc0160c0d9a5e21e5"
+  ],
+  "about": "45eb27505a1a3d847225b150b2cd2d08296b3871aa7c0dc983b8eca01c4853ab",
+  "statement": "Let `p` be a prime and `k` a field of characteristic `0` with an embedding in `ℚ̄_p`. There is a class `η` of degree `2` of the functor `S ↦ ℤ[ℙ¹(R[1/p])]` on `p`-adic tests `S`, `R` the ring of `S`, with coefficients `R[1/p]`, such that: (a) the Hodge–Tate map `λ_1` sends the class of the point `[1 : 0]` of the projective line `ℙ¹` over `k` to the restriction of `η` to pairs; and (b) for every functor `N` from `p`-adic tests to abelian groups with flat values and every class `x` of degree `n` of `N` with coefficients `R[1/p]`, the product of `x` and `η`, through multiplication in `R[1/p]`, vanishes only if `x = 0`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "b04146df522d83efe8491cad96ff41cc497271d6add591e0273c90f55a11136f"
+  }
+}
