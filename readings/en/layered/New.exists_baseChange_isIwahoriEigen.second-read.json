@@ -1,0 +1,44 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "8256a897481ad5790d3ac15a28cb32209bfa86279ff22b71de81bfebf6a85861",
+  "steps": [
+    "fbb116dbcb72bbabec4f9e19557f25907c2c5477d28905a6802370c73e8200ec",
+    "a75d60285222ef260c6acde1d1ae638e14e1317834fa1de27475a774d0a49212",
+    "4da32b2b60725e8ab52bef747426ea45183e84241dfa9574fa9fc723c7d43c01",
+    "68eef072e0f1c53d955dfbec89abaef5b450836c326d1de5bfd6fb459fec087d",
+    "b9fed736f85ec01d6c16e930c00bad82ba850071ed97f766b13d81c40f70d512",
+    "5204528bd66f1d39abd6fe34dfe139ae9c708c41ee17d5b5fc62f317b3a3c6a9",
+    "d0da46121252268727a22067a2c4301b0909fc6e3916242c61c6ade7644bb6a5",
+    "727d25af112ca9527b1302ffec3604c96f26ac33a77a07327310aaa908bb7bb3"
+  ],
+  "uses": [
+    "6e7fbc23265d8671cc4bc627961f8005472e44060747b01b6da3bac78f31c5fe",
+    "9a55e5ce071bae4b60ed7975d55730ff2d5ace27239372edad132dda8eda6fd8",
+    "8a1d1ac8ba80a7a8b27ca9949156e815879376c57251422ba97a415f6c273092",
+    "f401c3028c2617045e1e37508a8266f05d93443cdfd12904d7c60d5190b0f63a",
+    "a786a1442939a344d9dad16c7a9cf738566a902a9e3b014b0753cfdb8972ebe3",
+    "536343e21a5f430c0561dee724c255a6ede9061c1d655d7f572a3d9f9b143dc2",
+    "45b64bc8e8657a5accb16770a06e8edf18e95fa005a182b092de5576fcbe9f92",
+    "d877acf07ff5b861450be3097c96fa2a910b184d7ac956b3184d1eaf586dbdcd",
+    "ae3ef51213e4a1e5beefbdef3492e2e0c8439ce4824cb8a7872a4d3ad339ad14",
+    "4dd7e2a1fc27ff75c91306fa879b2bd1c3c4b4ffa3430fb563fa15d365cfe166",
+    "fd27b05b97ff52e08158be2a415db2091d8de881c9b6d137260aec0b12a6ee70",
+    "b55e31c4e7d08cc1976fce560296763a9715be5e6d3be97eeee8f48c76825fb1",
+    "8a1a965f670b9f023a9da193884834225867fb47dfb1d7cf8339ac6b6c7d5817",
+    "c6b4e02fa032c969f3f675918df45ef4a234c0e2e1e09c9893c5cbda7bbcf5f5",
+    "d96e163ea8acd670a6aadb01660001554a4f28dcd86ea5a94ed909833022542f"
+  ],
+  "not_opened": [
+    "3eed582d3118b77771ecbe2b131ad1b2688ad29866e456aa4de15cbe10799377",
+    "aa0a77cfa3edb3c4f12a224613f87fd3115373519b0e72e57547ba29c7f7f052"
+  ],
+  "about": "e6c3fedff00b9cd2c1f6145fd138cae2d8a8bb50aebc87b0c055b97e68518443",
+  "statement": "Let `E ⊂ E′` be CM fields and `μ` a character of the finite ideles of `E` such that `E′/E` is a step for `μ`, with `E′` containing a primitive root of unity of order 5040. Let `u` be a split place of `E′` that is the only place above `w = u.below E`, with `w` split and `μ` trivial at `w`. Let `m` be a finite set and `f`, a form of weight `κ` over `E` on the standard definite space of rank `|m|`, be a pro-`p` Iwahori eigenvector at `w` with character `torusChar θ` for characters `θ_i` of `E_wˣ`. Then some form `f′` over `E′`, of the base change of the weight `κ`, is an eigenform, is a weak base change of `f` off `w` and its conjugate, and is a pro-`p` Iwahori eigenvector at `u` with character `torusChar(θ_i ∘ N)`, `N` the local norm from `E′_u` to `E_w`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "74b93dde3cf5e16eb87efc926133d4b75f40dad6408cc102dcb34ca653e8d4e3"
+  }
+}
