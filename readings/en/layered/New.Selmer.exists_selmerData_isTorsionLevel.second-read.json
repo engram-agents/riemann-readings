@@ -1,0 +1,35 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "1d753571ab97a312039f575833153d3c19bbc5a0009aca588269b83a3ad086b7",
+  "steps": [
+    "7ee378eda1173a2f8b535ac0873e0497094aba408e5cad6809ddcb14eaf39c2d",
+    "e6b2c9529f492ceba28ead5911347e3987a202efd18b12d430cef747ad4ad930",
+    "df1dd81feb90557853ba10cf170d35e6b55b67f3ea024a7928109d4c9fb7712a",
+    "34a5be7f62b0bc86353884d21ff5433a5e5902cb2e14aa0dd7572eda8818665c",
+    "9085227aadc85ebd2813cc14733ee4712e1c0f173c51a8e7e0f1b80979277718",
+    "3a625efccf5d2be0df5f7fce26c6f8cd273bdb058664432117952a9e4d2de458"
+  ],
+  "uses": [
+    "652269066415f3556b95b084ffb0ad8732b758b1d9ab87e9a56610100b05d689",
+    "414c78181afd9e0c01bb7f895eb80360c7c9bb9081a64775cef7021a77872192",
+    "86551682189819f660aad89105c056da29ef92a328634c5128be3cf265be0359",
+    "9a7d26a7a425530645bae7373b8dddc8475441275fce85bcd48661d4c991b7ec",
+    "f9ab08fdbe77afd9d189652a4038a87bf92fee78560a87bf18988e17cc9e0905",
+    "28fce08bac8e860f4e00fcf8cb4062c8fb4c5c1144a17a209613cd67e9286843",
+    "37fcccf2164754e69b359dc5e6ac56b10b8d8827e421db9be9b5a9b42f98bc7d",
+    "fa6cd38e47b1ce74c4b347d17d3d88ef6675cc45f5ad7a9f2438cdcdc6ec6cc9"
+  ],
+  "not_opened": [
+    "b85bb867d657c4127c86d4d4084bbdc81153f1ad855e6e1e5c52eecfb6b56986",
+    "be31bc7846299a4974f0e940479b19d593c88116f8fc8206e66ee9422fe9b92c"
+  ],
+  "about": "dd0b6af475e168a18d66f02ef625a0a53264e89c554e10e162d2637903e89d8c",
+  "statement": "Let `D` be admissible data with CM field `E`, `f` infinite places, primes `p₀, p₁` and target rank `D.r`, `ℓ` a prime with `ℂ ≅ ℚ̄_ℓ`, `R_i`, `i ∈ I` finite, `ℓ`-adic main summands for `Gal(ℚ̄/E)`, and `w` a chosen place above `p₀ p₁`, prime to `ℓ`, with chosen generator `g₀` of tame inertia. Let `c₀ = (4f + 3) D.r v_ℓ(o)`, `o` the chosen group order. Then over some coefficient ring `O` each `R_i` has a lattice carrying a Selmer datum `T_i` for the bad places, those dividing `ℓ p₀ p₁` or the level of `D`, and `g₀`, with places those above `ℓ p₀ p₁` and crystalline relations, such that `β_{T_i}`, with `O/ℓ` of length `1`, is at most `c₀`, and `c₀ + 2` is a torsion level: `β_{T_i} + 1 < c₀ + 2`, and the residue field of `O` has more than `2 rank(T_i) len(O/ℓ^(c₀ + 2)) + 1` elements.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "3767cd70a963c0d3f1d58373f6adac4c4ee4b0ca05d6afa44c1a805a8a5dc88f"
+  }
+}
