@@ -1,0 +1,35 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "bfb8e0a53d19cf58f2b0d4e6341bbc55ad932490741f42299f5fa5b89f132be8",
+  "steps": [
+    "a7ddf00fc1331329ae98db6ee7e195ef9595f4283a0717ee9ff3d7ebf9f524d8",
+    "411b1eb5ff5b4ad230ac88fc64f2eb60c0a671668509cb756fc553089567e90c"
+  ],
+  "uses": [
+    "e76e980c9ee62c9f95b3a9fd1107289f14978a44157f42bb501128bfc7652703",
+    "e7067ffc0f9812584bcdce8be4dc9f13c67ea39462aabdd3079111dca80a723c",
+    "04c52b76d0edf34ccd0a401df754a0e2617c7525b09110d5bba9547b5ee94971",
+    "f9f1024b61986b429fbc1ec9201a710f78e6f666a7226bf741ccd2ee748938c0",
+    "8e1b30f45c226fb27c02bf1eee9c2586653122d4baea74872d930e1911da90eb",
+    "3f335e24f98e0ac26f50d5d035fb2bac00d01a501ae999fef3d435d120db6f09",
+    "eb47f7790076e6bea4d919746b33bbecd61b97bcb3c51b6c97b0079fa62227ea",
+    "2b2588a5a75df5162b9790dea211374e5b7cfbc5123d36531b76940f01cd9007",
+    "7ab5eb90b9c43886fc7b3886119f64b98c2373bfbc08bc807330adb95a9f895d",
+    "b22fe7d8aef31038e792b76b978a4fdaa643043fc6e4fd47f9d629087e7ea679",
+    "cbf241beeff7d4ddcfefe1fcdf8819ed324a35f1605835c5616de2d8499ed0ee",
+    "edc20bfa0a719a458627b4b7771f0404f3923aa45cac5abb7f5d1503b33d1572"
+  ],
+  "not_opened": [
+    "d6f35cd4e0408387ff46d72b03d4793252f61e6884d023de3c97553753eec552",
+    "b943ba7ffc652d5d3dede8a50744c59d1415f162745120c35ec2b6072b7ba7e7"
+  ],
+  "about": "d1e1095c365022144212cbd61e6b5cbc94caa22afb347ffb0da64f760f6de3c2",
+  "statement": "Let `D` be admissible data with CM field `E`, scales `x`, `b` and `a = x b`, `m` lifts from `X_0` to `X_m` restricted to `Y_m`, and `f` infinite places. Let `Ψ` be a weak chain datum for the trivial twist, `σ` an automorphism of `ℂ`, `φ` a source form and `B` real with `weylNormSq(σ φ(g)) ≤ exp B` at every finite adelic point `g` for `X_0`. Then at every finite adelic point `y` for `Y_m`, the chain `restrictedChain 1 Ψ φ` has `weylNormSq(σ ψ(y)) ≤ exp(B + h_main − m rem + 2 ∑_p gain_p log p + errorUnit)`, where `ψ` is that chain, `h_main = mainAmount`, `rem = totalRemainder`, `p` runs over the primes `p < x₁` not split in `ℚ(√−d)`, `d` the prime of the parameters, `gain_p` is the divisibility asked at `p`, `x₁` is the data's second cut-off, and `errorUnit = f a log³ b`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "3d75464561aee6a23bcf2d3f95d4686f3113083e048ae94fbabc19d8cb1da6df"
+  }
+}
