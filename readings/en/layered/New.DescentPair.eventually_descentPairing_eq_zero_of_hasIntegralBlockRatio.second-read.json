@@ -1,0 +1,39 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "e4dd2a88857391090fec021313c4895da3c8dcb0f6718ba8e0bc6902b3e46660",
+  "steps": [
+    "3ce1ed13c0f93019c55e06cfbc32f958fbb30a4f51c9c6ea138e1ec265f13385",
+    "9d7d55e3889ddd8e37ccd30edd0bacbd26593117fdfb7d451e4eb8a510264d44",
+    "121808d75a1463e8091c82d17720b502863fd0dc43df1fe07f5bba1be7ada534",
+    "dae1dcab3e7eea2d4b3d291b13a3a77255c5bf61b427f0bed70efc345c7b3f44",
+    "ec21e416d34f5eddaf4ca77a99d62ca600edae5e2d5f7da779a688199bd6eccc"
+  ],
+  "uses": [
+    "d77fb93c5e98ee0f2508c5843e34c5cbde5e7688fa991ca3362677dd55e0588d",
+    "afe806022eae07251a496ee32a91d5eab9825440e3c4db0ab6833cdb9a38691b",
+    "09e445c2e6938e47dae7d9a68676f35432c2c88ccc11c4b09272987e59d52b2d",
+    "17aed66ffe7f00829e5690c2221ae84862ee68eaa3341a020faf394259ef6641",
+    "94d0f462511e3b340935c6cccfc39c0f6242aaaec9fd6ad962d57310762d4bbd",
+    "77a2eee2ae34cf2e709ec23afd65e6b834fedef394754efc4b66bfa6ce65a72c",
+    "52f548fdb7798c43ee021fee73f0ef26389a4b6ea989ee57828b19480737047b",
+    "80e7e0d0db6ed1c1c69adc2b3b1dbc1e72e4f3d9c14edd8b1b2017c666dac99f",
+    "a37d5ec809d5dc1cb48ee93b27e3236578d92dc7a4b2cedaed1d1b4673a22c6b",
+    "0aff9557d11d82eb3f2432b98a8ae60e9495c596802baf9dc8dafa584eaa96c6",
+    "2ff5c60e513eb89a69b8cdc3457879ece29ba922c6e22d5b97d79d67ed183675",
+    "7c631ada6b5dfed59ffe3bfcb0af98afa781fbb606326e483b8d226bf4713d02",
+    "edf10418198989929f8f38681d3132e93642359df43f48bf810d0fb63764070e"
+  ],
+  "not_opened": [
+    "3d2cbf1009fc3e3bd27d4bd3f7b26bedb29b50874cace9d1cf5200090df90dec",
+    "08b538d7727a4bf180dfdf28d893fadc3704f55e8a42d6f7b67dbda470b13440"
+  ],
+  "about": "4349e7711ed7f22caa9280ffd8cd880177ab10c6db3b0e01031927a4190bfdb6",
+  "statement": "Let `E` be a CM field with Weil data and `O` a descent pair with spaces `W`, `V` of ranks `r`, `n`, an embedding `ι : r → n`, chosen places and a set `Q` of places. Let `y` be a form on `V` of the weight and level of `O`, `u` a linear functional on its values, `P` a polynomial with Fock vector `v_P` and `g` a point of `U(W)`, and `B(Ψ, y)` the value at `g` of the descent of the conjugate of the matrix coefficient of `y` for `u` by `v_P ⊗ Ψ ⊗ vac`. Suppose the block descent of `y` for `P` vanishes. Let the `n × r` matrix `z` of finite adeles have at every place `w` of `O` its rows `z′` at `ι` invertible and `z″ z′⁻¹` integral, `≡ 0` modulo `w` at chosen `w`, `z″` the other rows. Then `B(1_C, y) = 0` for large `i`, `1_C` the indicator of the class `C` of `z` modulo `i!` at the places of `O`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "4ffc69c2587cc3cadb03ca8ab4bd5f8491d4b616e9be118916f74c7db5def247"
+  }
+}
