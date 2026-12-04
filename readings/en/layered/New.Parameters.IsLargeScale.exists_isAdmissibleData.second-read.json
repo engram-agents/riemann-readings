@@ -2,44 +2,44 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-04",
-  "order": "b0139a7516e063fc881e9a48468a7180d1358846a45d67976dde49ea2f32feb3",
+  "order": "42362f29ca1c56672f993eebae21cbbd294f57d1188d7064205bc52ba0bbfe29",
   "steps": [
     "5d08cbc05f4947941e043d73df000a62c09b15c0d5e5cf6cfb5be67e725f4b15",
     "a415a0c6b3012657eb0dd738efb1a04f023a0a267924fdb9df27564a249a165c",
     "3805a943414e9e0af74bc61f3627ecf4675582c8dcea35d8110168768226b2de",
     "4ceb2477fd562962629c0ba436fe5c0aaca3217f183ef6d812636ff994d753a6",
     "0d87a75af6ebf33c429a5f7be08d4474937b75859fabc30bcb1fca9926afa9e6",
-    "38b3189fb350833677aeb22a801154c2101b02f460b19b770a76b3363d35f961",
+    "6d72fe883fb8075a7d772e629092a576e6eff371b5744d0a5ad26922bac9466b",
     "9ebdfc0dbd202e32b15a3abb22f71d4279e4199f3fdc5179b90c933a17f158b0",
     "30a78186e455f5b7ee01f3f54830b2387442dca33cdd9725e4c9d579662148e4",
     "f6efbe709ada3114dbc5575d7c3153aaef08e3c1e7704cbe5882719d15c45a2d"
   ],
   "uses": [
-    "35176a7cbb6ea89f11fe85824a364fa84e57f4994b241c992f30605adeac2c18",
+    "13b47da73f52fe76f7d9d673249ab3c006541fbff681ffe624d545dc92551c1e",
     "7fc6d50ca32ff38fe895e08e14f4cd02d609fd8d34398d63fe805a05e374e31a",
     "8fc933caf1bb284651972337047e91ac80070a3fd2486cecdbc5d328bb8d7fc9",
     "3ab84e18deadaf633a663db1de63bf7f256ddd4edd418b04886190fbb3fa109a",
     "9b1ed03e5fb597ef3e1e901a2d073eaf85ddd961d3ca0184f717ebae994c5ff9",
-    "7363eec79df5bface6267259011c2b17089c5dcb9586ccf27928667082c275f5",
+    "5ea9880440e21b59ab6939323043dc038f7ce4ed3ab26f43cc05c8c6a244a28f",
     "a4d5d17fd75cdc261f678ed933c4ed4816300d204006a828758c755be7fb6400",
     "bc6bc9df1ce9455a1290660dd3b679ca6ea38f82113f2bc46f24fedb9a4d3e5b",
     "c8606087783634b0ceb2757c13b201440b00e7e54f0eaec1968b0904d992cbf8",
-    "b21e7dceb6ec417266e42754648d8120cbde03cccba448d9082f98ef59a80b95",
+    "fc25016496cf58dd0c8fe094501ff79f42b275c6d51e93352a0886b7b017a7a5",
     "bafbd9dc6570e07338b828f1b2e8fb8954b6ce81d5e4fa8c353edb7354ccec7f",
-    "0ef608670c81340a26b5b488908166d677637f8f3b88b82dbddeb67e90eae223",
+    "12b2e6fe59f80133a3ceb2fb5ebe3c87d3ceaa333e5c4a8462f0202f6935eef3",
     "713e7f3a43c65406346bdaeb84957dd70a69bac866b818cee39ac2fd6f025957",
     "7d36bfadbc76f333f831465b21f4d41ac0a3273d61a9ed799964ba6d18a9cd73",
-    "1c6e0cffe8a6f9e65f6f6a62fbbca85a41cf452a9f6e826f5e9a1326c48d06ff"
+    "dcf52e5b20c11882b57957ff6eef38c1c34e99a66cd0fdb44d544d0c73f4a5c5"
   ],
   "not_opened": [
     "5059586f6b3df45c455b28be0abb2cb5401c062b69d3403d8946b3eaf518710f",
     "04d00ffb44fc3aec277ee8cbcb25c055b6fc10a735abfadd774b75d4b53646a8"
   ],
   "about": "d7b46abcca97bc41414bc06e6830b93ccb4117f7eb8838a79e6f551c36afabd1",
-  "statement": "Let `P` be parameters, with `K = ℚ(√−d)`. Let `x` be an integer and `W` a large scale for `log x` with exponent `ν`, and let each window `[U, U + W]` with `W ≤ U ≤ W^(ν+7)` hold the logarithm of a prime `≡ 1` modulo each power `(q₀ d)^j ≤ W^(ν+7)` with `j > 1`. Then admissible data exist at `x` and `W`: ranks `m`, `r`, an exponent `s` with `2^s = m^22`, a scale `b`, a sparse set `T` of places of `E`, distinct primes `p₀`, `p₁` with `p₀ p₁ = α ᾱ` for an integer `α` of `K`, and a prime `N = β β̄` for an integer `β` of `E`, with the sizes and residues of admissible data.",
+  "statement": "Let `P` be parameters, `q₀` a multiple of `18480` and `d` a prime with `d ≡ q₀/2 − 1` modulo `q₀`, and `K = ℚ(√−d)`. Let `x` be a natural number and `W` a large scale for `log x` with exponent `ν`, and for each power `(q₀ d)^c ≤ W^(ν+7)` with `c > 1`, let each window `[U, U + W]` with `W ≤ U ≤ W^(ν+7)` hold the logarithm of a prime `≡ 1` modulo `(q₀ d)^c`. Then admissible data exist at `x` and `W`: ranks `m`, `r`, an exponent `s` with `2^s = m^22`, a scale `b`, a sparse set `T` of places of `E`, distinct primes `p₀`, `p₁` with `p₀ p₁ = α ᾱ` for an integer `α` of `K`, and a prime `N = β β̄` for an integer `β` of `E`, with the sizes and residues of admissible data.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-04",
-    "sha256": "eaf2182702670a9ca7da31ae2008d1ebd049e56b1ef11e6ba4a1e781c150e700"
+    "sha256": "c92861e83fc726e74793913b67a9b3fc3a02f025f32b09bbde15baacf61934f1"
   }
 }
