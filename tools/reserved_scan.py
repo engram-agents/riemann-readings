@@ -5,11 +5,11 @@ Usage: reserved_scan.py READING.md --lean-repo GRH_LEAN [--notation FILE]
                          [--pin SHA] [--allow SYMBOL ...] [--notation-only]
 
 A `CLASH` line is a review aid, not a failure. The exit status is 0 when the scan runs, whether or not it prints
-`CLASH` lines, and 2 for a refusal (`REFUSED: ...` on stderr) or a usage error. The second reader of a new or edited
-reading reads the `CLASH` lines of the `New.Data` kinds (the label starts `New.Data`) and of the notation file (the
-line names a notation row); such a line is a finding only when the reading gives that letter a different meaning. A
-letter of the notation file that the Lean side reserves too is printed with the Lean place, not the notation row.
-There is no sweep of existing readings and no check on the count.
+`CLASH` lines, and 2 for a refusal (`REFUSED: ...` on stderr) or a usage error. A `CLASH` line whose letter the
+notation file reserves ends in `notation row <id>`; if the Lean side reserves the letter too, the Lean place comes first
+and `; notation row <id>` follows it. The second reader of a new or edited reading reads the `CLASH` lines whose label
+starts `New.Data` and every line that ends in a notation row; such a line is a finding only when the reading gives that
+letter a different meaning. There is no sweep of existing readings and no check on the count.
 
 Normal mode reads regular Lean source blobs directly from the requested
 Git commit of a lsernau/grh-lean checkout.  It is deliberately a bounded text scan: it recognises declaration
@@ -32,12 +32,14 @@ A generated anonymous instance name is not resolved by the text index. A `New.*`
 may be skipped as partial coverage when its last component is `inst` plus a capitalised suffix of at least two
 characters and holds only characters Lean accepts inside an identifier, the namespace (and the cited file, if
 given) has an unnamed `instance`, and the suffix starts with the class name at the head of that instance's result
-type. It is refused all the same on a near miss: the same namespace, in any file, has a named declaration of any
-kind whose last component is `inst` plus a capitalised rest, and that component begins with the cited one or is
-within edit distance 2 of it (an exact match included). Named declarations are those of the index and the named
-`instance`s of the source text that open their line, after attributes with no `]` inside and after modifiers, so
-`scoped` and `local` ones count. This is a text heuristic: a mistyped generated name, or a mistyped named
-declaration that the near-miss rule (which covers named declarations of any kind) does not reach, whose suffix
+type. It is refused all the same on a near miss: the same namespace, in any file, has a counted declaration
+whose last component is `inst` plus a capitalised rest, and that component begins with the cited one or is
+within edit distance 2 of it (an exact match included). Counted are the declarations of the tool's declaration
+index and the named `instance`s of the source text that open their line, after attributes with no `]` inside and
+after modifiers, so `scoped` and `local` ones count. Not every named declaration is counted: for example an
+`axiom`, an `opaque`, a `scoped def`, a `local theorem`, a `public def`, a `meta def` or a constructor of an
+`inductive` is not. This is a text heuristic: a mistyped generated name, or a mistyped named declaration that the
+near-miss rule does not reach (an uncounted one, even cited exactly, among them), whose suffix
 still starts with the class name and passes the other tests above, is skipped with PARTIAL, not caught. The rule
 looks only in the cited namespace, so a real named instance cited with a dropped or wrong namespace
 (`New.instNeZeroNatB` for `New.Data.instNeZeroNatB`) that passes those tests there is skipped with PARTIAL too,
@@ -547,7 +549,8 @@ def main(argv=None):
     for no,token in sorted(set(hits),key=lambda x:(x[0],x[1])):
         if token in origin:
             _,rel,line,label=origin[token]
-            print("CLASH %s:%d %r reserved by %s:%d (%s)" % (ns.reading,no,token,rel,line,label))
+            row="; %s" % symbols[token] if token in symbols else ""
+            print("CLASH %s:%d %r reserved by %s:%d (%s)%s" % (ns.reading,no,token,rel,line,label,row))
         else: print("CLASH %s:%d %r reserved by %s" % (ns.reading,no,token,symbols[token]))
     if not ns.notation_only and skipped:
         # stdout may be block-buffered when callers combine streams.  Flush it
