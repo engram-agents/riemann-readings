@@ -1,0 +1,34 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "0fe00f6f2266c3067ba2ce3fa161cf1c7a8c115ab787e6d245438729b7f4f15d",
+  "steps": [
+    "1a010faf7e45e3bd3f9672219fb7e002a43906f5306c6cb800ff71c5b1a5c643",
+    "0cd42fe389689490bd4acbba61e4a76fd76b8b2f5b202ac3b2ca74e002990e12",
+    "46193b24d20972dc428cf63c601f6f13ca2ab11bdb460694cac3b85a24b91096",
+    "0f189bb46c26b623e4d0bd1dda75693a5b8ee5b90ea5044f3dcee686560dc1e4"
+  ],
+  "uses": [
+    "e39585e0a7a4e39cc2fed96f061a4ea7185ed732152a7d37f12a0fd664ea2248",
+    "69d8b7368fd826d6345aca9a5ab4ce08927976952244f5c09b5c14955dc5222e",
+    "fff9f4ad004cb72055a342c961842ce635cfc82a434c3e824819d95b1084aa55",
+    "6f3ac8ce33fe4e277df6de3a8755cef0ad79568bcc1e454270d12f31d7192dc6",
+    "5b73c32896af5902597f6e4181d0df31a39e0a2f11566912bee987140fa810cb",
+    "4fbe4a649611eebf5627b118439c39678c4ee802ec4b52c9ba39b2c0a4c9ebbe",
+    "11705dc16818ac36462eb148c5f0a9aaef3377afd60f95e6dc2dfa8fadd1bc3e",
+    "de237bd1a46773348bba9d8c849dab60b9c006ca5ca99bc975dc84212cb30795",
+    "4db270249294554ea082e67ba486f786c57195469471ccd7fca98a6a0df30b54"
+  ],
+  "not_opened": [
+    "0cd7562009b06295897967b0506c061253cf94c34fbc58ee068e6504238fe0d4",
+    "57c62e578709ddff4c5be53fbc00466b6a64b1bdef807ceb645679e9157add20"
+  ],
+  "about": "3d0db65b17cd782e32c5b72faf453fdd729070a5f87e67c2cbda9f08cd44ae8a",
+  "statement": "Let `E` be a CM field with Weil data, `S` filling data with shape `𝔰`, `ϱ` hyperbolic planes, definite summand of rank `k`, level `M` and split prime `N`, and `T` a finite set of finite places of `E` closed under conjugation. Then the product `LocProd T` of the completions of `E` at `T` carries a finite-place structure `P` and a place datum `F` on the middle Gram matrix `S.latticeMiddle = latticeMiddleGram 𝔰 N`, with `3ϱ + 6` further hyperbolic pairs and an orthonormal part of size `k − (6ϱ + 13)`, that is a filling datum for `P`: `F` is a large lattice datum for `P`, the character of `P` is `S.charOnPlaces T`, and the modulus of `F` is the component of `M` at `T`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "9af67c407fde1891834575cb791bfaedcbb169b2d1bd0d441a41bbba377c87f2"
+  }
+}
