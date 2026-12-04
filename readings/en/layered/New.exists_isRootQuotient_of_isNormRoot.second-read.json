@@ -1,0 +1,33 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "816148babbbe861ca53f6361aeea0262c289fb31108ac09a41c5b50ef994b7ca",
+  "steps": [
+    "f9441cdc6972a3f9b2cacaa519dff11175d03451d4d734224c5f53634af66e34",
+    "d7ca29f624b083334581cbf08d981c0768449716aea427aeed3adead9bf5af5e",
+    "ec5f5a3f31ad57fab8f63e8ec3ff37d057b5860b0da483e64892af4be0236a5d",
+    "02b353577659317ae332fa8f000ed52be78b7529fca484dd13aa01e346a0c9fb",
+    "52dadd436105e0a5ecb8cd7c91a1ee52e329602901800ff5982ddbf11e38230c"
+  ],
+  "uses": [
+    "1b2390c238399b3f1355c714b4d8963d7842a363f4491416de18ef5b716827e9",
+    "bb7ba09170eeb6f5e80cf7b41f7d92f44ac90efe4da96ad655a883b4f73a1d73",
+    "9e657d48d2e6d6761f507cd9362d2c63c39c1971d49c56f5f7e2bae91f193f1a",
+    "a53a209d6143d0e4ddad7de3aaf38f7d421ce85ca41cb154de7176ba13416e13",
+    "5fdc7266c14444e920b8ce4c2072b3c27eb7ecee5fad8d3ff66a9b3aa2c9dc13",
+    "7066d45c2b35b92951da1ca7e855ef548f535d2c7f580992cf36bc378947fb74",
+    "193bcf8680dbc52b0f91895d0eaeba9c193f73e23584b3c8bbde3fb5a3d6ba59"
+  ],
+  "not_opened": [
+    "a12ab3a626931708574e27840cce748b5c09dd13fa206e1da41f8ecbba596688",
+    "3345c28ab027ae1cb598ec1d2eb8e54eb45e55c6cb47f3b095c12fca8d0eb8f9"
+  ],
+  "about": "6cee153353acd897c700fe21883882a35330735f08eb5fba3ca58e494489cfa4",
+  "statement": "Let `E′/E` be a step for a character `μ` of the finite ideles of `E`, with compatible CM types, `σ ≠ 1` in `Gal(E′/E)`, `n` a finite index set, `U` the unitary `n × n` matrices over `E′`, `G_f` those over its finite adeles, and `e : U → G_f` the inclusion. Let `C` be a set of `σ`-fixed polynomials over `E′`, each `P ∈ C` with a norm root `z(P)`. Then there are maps `A : U → U` and `B : U → G_f` such that, for each `ν ∈ U` whose characteristic polynomial `P_ν` is in `C`: each `ν′ = g ν g⁻¹`, `g ∈ U`, has `P_ν′ ∈ C`, `A(ν′) = g A(ν) g⁻¹` and `B(ν′) = e(g) B(ν) e(g)⁻¹`; and for each `δ ∈ U` with `δ σ(ν) = ν δ`, `z(P_ν)` is invertible at `e(ν)` and some `r ∈ G_f` with `r z(P_ν)(e(ν))ᴴ = z(P_ν)(e(ν))` has `r⁻¹ e(δ) = B(ν)⁻¹ e(A(ν) δ) σ(B(ν))`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "08923aca61445ee423ddc7287591ddd95617b51296ea8b6143abac17ae0c36e6"
+  }
+}
