@@ -2,11 +2,11 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-04",
-  "order": "8c30ad7b7da783998399a4ba19ad36a9b8ef7db11d2f28e1f5aed9b4bede1f4b",
+  "order": "875fceb55ed77838c80954e153dc63f180f24bb56810ff33576d7a352c493001",
   "steps": [
-    "483c6d7d849e2c0f1167f119b272d6db05c3ff9254e2303377daa96bc04051b8",
-    "0aa3a7bfdc4e541093fd026af021f9ede441c85c1d097959169f8a83dac53d18",
-    "d361dbe93a9095941ca3b10db129c2671753799d7e9387e75b94a52060d4db0b",
+    "dc8c4fe0cfbc2a406bde28cda519c31d9ac88ec649935419ce1300b13c679469",
+    "a1da667fc1926eacb18966e8235cbf4167919931937f7e72a2e896a583008e81",
+    "7e6f4fe76c5bfbb992fb595441da9507f73a219d4ea68746dccc6f30db89519e",
     "68f1df9b1a378e2e4efeedab2dd1f76e614ce97e3e47e5f0b849c42f4b1c2d8d",
     "d05fb03257673d512b8f2b565631647b3618eaed9b2279d8051b82eeb2a569b2"
   ],
@@ -17,7 +17,7 @@
     "dbce74c54da17be84395bc7ea1d15ba2ba726fed9df9a299065e82599f44dc69",
     "eca0082f08792a0505afe4a7eba88998876598adc91954268e3c7b9cc32654a0",
     "140caf3e1a4c0bc6165e6624402e2491dae78df6f48e62e02be87e06c1e9cc65",
-    "ced71357ebf41e8da67bd95c1bc05dba00369a5a4c68b0a4f6fcd56cb92f83ac",
+    "87b6c8fd57f5447c83d77d4c9dc44eb0b307c82ee525c176520ec9c81bfc4974",
     "14892aea6e8d45a3dd30edc2e384c160e6b3112b441a2c805226df8b25d77946",
     "cc4dbaee6d09799b1629bc3d5f88d6305c7f6f0884a5a5518022267b85c989ba",
     "77f1e473b384143f77d3d5ae5d5730ea40e2dd0f55bdcba26a32b882ef4b6c03",
@@ -27,7 +27,7 @@
     "abb0e82b8f926a1419ee3e3a10ac7cd3e985db543afc195802d9951630f47d12",
     "9368a329d130738bdfed69de186ca107ccbd9b4086b7c3af3aac698dfb7331f0"
   ],
-  "about": "ffe6fc7705bed216b97532e590b88c97fcbd5d379655dc9ecb1d19816fb680e4",
+  "about": "90cff89c156f69dd58f95a6f3783e4606902518d11f344c0b5a4729a8825638f",
   "statement": "Let `T` be a Frobenius cycle with `N ≥ 1` letters from a local ring `W` to a field `K` of characteristic `p`, with `P` a power of `p` and `q = P^N` elements in the residue field of `W`, acting on forms in `k` variables in each letter. Let `a`, `a′ = a + 1` be indices below `k`, `n` a degree and `t ≥ 2(k + 1)` a natural. Then some degrees `D(s) ∈ [1, n + 4t P^(2a′)]`, one per letter `s`, make the dimension of the defect conditions `S` of degree `n` with ideal `0` above `3t` along `(a, a′)` at most the index of `L ∩ I⁻` in `L` times the volume of `C₀ ∩ Σ(D)`. Here `L` is the block diagonal subgroup of `GL_k(W)` with blocks `a′`, `k − a′`, `I⁻` the lower Iwahori subgroup, `C₀` the Pieri cone and `Σ(D)` the slab of vectors `β ≥ 0` of degree in `[D(s) − 1, D(s)]` in each letter `s`.",
   "statement_compared": {
     "by": "Borges",
