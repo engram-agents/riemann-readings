@@ -1,0 +1,37 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "e48f5633e6a00dbaf2dc121304271b201866cf486b8e9d832f3bbd7b38517a49",
+  "steps": [
+    "d042be0a150537c7c1b039929081f72fde4922713c2779e172314f5992561feb",
+    "1a325388b14f1286362c99e188a1f309c22bd8398432a308cb197db092bc8fbc",
+    "60bc162bf01cf0ed2476b853224413d66695e38e113f998c173685355f2dc8ba",
+    "63792c1b0e2c7a6ee7385459d4e2df293259966e2ce85afdea0e2fbd40f314d4",
+    "37a19afc8c350db596a02d4688314d91beafc81cd9ea5a4b0bffe87a6a33171d"
+  ],
+  "uses": [
+    "b875de4b465ee59bbbcd2e4eabbc99b80d6dc1fc38d0ed5449aa2ff912e7099b",
+    "ce42a0d9d9a3ddd68eac3340382e98716234ae4e7ff84f35fe5cb609fd81b048",
+    "3f1b1f5d0dcc62b007d59eae8b1ff308c7ede0c7db5ff2cb0601a3ce1dab1f0d",
+    "b86cd35a32b108cad46b8d2cfec378b854aa427b4c45829b3bb2d7449ffc9b26",
+    "53237157d9ee31a91ff509b6ae45f550cccd2183c0604461633424b064846082",
+    "fe340eab9204ed59bd92747ce1e0790a279b9ba079ccd2a4e225dd49e8d4ea96",
+    "0d7b9f494aa6557efaf6ff8fa19fe94d294172ef99a2338691dd15bdb15078d8",
+    "845e8cf499a48980094d2e68ff8de36ef849b103b09a10e868fbc2311bee0fab",
+    "df3b32bb9f6cca4e1a997e10f0f49696d08508879f4c26e59680d025dd4c1a4a",
+    "7238e17bc569c7ce6cf138e7c8d7c23d5499017c4e08d5c5638c41d54851f7a9",
+    "509eb81e3cdf16fb13e1e23baaff771a3c8ce46b1783d89e43f22f63cba44cd9"
+  ],
+  "not_opened": [
+    "fc1341be8ad6ca3e6a6478c4ff5aca0f8c65a9b9eda8b1748f383773865b9369",
+    "1b328ef2eb068083434f1e4a8bc37e683a541f4b5947105b864d558e55f888c5"
+  ],
+  "about": "ed5118b605bc5813adf66ebb54049324de76203b9b5c2f701269979c2dc67b18",
+  "statement": "Let `Y` be a Stickelberger system for places `S₀` and `g₀ ∈ Gal(Ω/E)`, with character `ϑ`, `c` exponents and number `β_Y`, `v` the valuation with `v(ℓ) = 1`, and `J` tied primes for `S₀` and `ℓ^N`, whose data give each `j ∈ J` a character `h_j` to `ℤ/ℓ^N`, with first prime `P₀` of Frobenius element `φ`. If a natural number `M` has `v(ϑ(φ) − ϑ(g₀)) ≥ M` and `β_Y + 1 < M ≤ N ρ` for a rational `ρ ≥ 0`, and a natural number `s₀ ≥ 1` has `2 c #J ≤ s₀` and `s₀ ρ < 1`, then the polynomial `P = ψ_X(Θ_J)` of the universal character `ψ_X = ∏_{j ∈ J} (1 + X_j)^{h_j}` has `v(P(y)) ≤ β_Y + s₀ ρ` at some point `y` over `ℤ̄_ℓ` whose coordinates all have valuation at least `ρ`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "43d1b384d0cc224abdbe7670c5ef03b6e451f3220f3f3d0a499048beed4e85fa"
+  }
+}
