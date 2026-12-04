@@ -1,0 +1,42 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "b73b68691be8dd8dd1cc2bb49205e30ba504122c741dbd31e12b49324973f473",
+  "steps": [
+    "88fefe25193e924b1178412f4cf34e60e2a948ee353efcc18c0dd5b04b68add0",
+    "fe2e80202506013a6379584388293dfbff065bd6b576d0ed748d71f0f562bf19",
+    "c9228f056918da651a1975b30c955d090eb971b14fff8304942944bc99eb032f",
+    "0b177cbc698216daa01d3a6abbdd61d5f63cb937ea543c52d31dd0ef58e86e7d",
+    "609f0e4cdd08cf79a83c1923d86cc765c88436fbea5247e57b6048a713abdeef"
+  ],
+  "uses": [
+    "ef1ad90c22e3204a6b5cbff0d941d2054c0be07d543a2d36fe26e02057587943",
+    "c6509d444966befe7517d589f6ef2363425ab4b9ea2b26474107827e4dae5917",
+    "e4732a0457feac2e53d7613574301a58f96eb143153edd382bf45c95504a7c81",
+    "fa9a05e4b687875bc0234ab162d84e5e8d3a824852c346f6265962a490d4c142",
+    "20a38a087b28c804312699c0c67f1368aec3acc97185b7adbe15ba9d8c253b60",
+    "5ba0ef562df2948c0c3da35e9baa4a918e65fc3d61cf3e721c041afc935570cc",
+    "7718e7887176bb117e5e4527d44f9124930e67035931e6742d74904415bf63c1",
+    "e92359854e80e48482a0f5569de2735499e9b8101ffc0271efabfd29c9e5d6c5",
+    "c6d1db5c2d7d5f85dd2591e8e3b5eb2820593401b7e7b0407885f867dcd25d45",
+    "d307b02905e4b768a8a94ca035cfc65e5894315bcb979ca1bdb545c4bc5d0eff",
+    "a0e5e074d937c4d1a6b353d4ade55867dd8593bdfe5f4a47c514f45f3c990c75",
+    "d9bd11cdff6901d8eb2fe34c67b9d44004ff398198ffbc87b7774fddf6c73a79",
+    "c38b43b7cfd316e33f2448ea6aceee01b688682e6484eed8e44007159a9f4eed",
+    "2383cde243273870848d1db8da799945d035ea16720a4f4b7429dacf6b90932e",
+    "146f45af65ed82893b498ac2b6c83ca82348431d57593b51ce0c917d364eddd9",
+    "8b70dc43648ed3535b2d5c59dd6ec0fcd1ab5c141d7a81b99773402e6b02a9b7"
+  ],
+  "not_opened": [
+    "439ac9c358f2adde12141a414fcc59182307b3b191a73e291389faf06d9afe2f",
+    "dfa63eb6b2a33794d02a1406ee96ef1c9912da6d11ea1b70c39577c8d77af581"
+  ],
+  "about": "3c79b134d635c1ab559af3dcf4f55fa0d92e71ce444b211eada508a7d591b128",
+  "statement": "Let `ℓ` be a prime, `Γ` a group over `Gal(ℚ̄_ℓ/ℚ_ℓ)` with a Kummer chart and Frobenius `φ`, and `S`, `S′` sides paired by `P`, whose jumps at each letter `j` lie in `[−η, η]` or in `∓ε(j)[λ(j), λ(j) + V]` (`−` for `S`). Suppose `η ≥ 1`, `V + 4η ≤ W`, `CutSizes`, `s(i) + W ≤ ℓn` and `l ≤ 2J + 1`; that the letter `l` steps before `i` is a killing cut, where `ℓ^κ` kills the Tate dual cokernel, then a long gap to `i`. Let `x`, `x′` at `i` and `x₀`, `x₀′` at that cut be points of `S`, `S′` over `ℓ^(25κ) c`, `ℓ^(25κ) c′`, with the cut orders for `s(i)`, `η`, `l` and for `0`, `η`, any `l₀`, each pair of any one depth. Then one side has a stop at `i` over `ℓ^(25κ)` times its constant such that, with it at rest, the other side's move by `φ^l` of its point at the cut minus its point at `i` is safe.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "2410250d6ba99b747697a8a81fcc21c0620c8a9d0aeef13c5ffe262005568c02"
+  }
+}
