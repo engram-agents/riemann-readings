@@ -1,0 +1,33 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "d0b91bf97fdfcab0effee4f39ed07c4aecfcd6f5495a480d540e16d31e7f683d",
+  "steps": [
+    "0710571435601030e5801d0ac7fd74acceadbe3197d47cd95039c3dfee95ddb5",
+    "c424a74879823a5bafc5ddfbece08ff4778a4b715a8f7d3d94c5fd408ad603d0",
+    "23284502ac6cb471097c90ba254aa5339f5abb3cb8d086614bdb900a5b4e689a",
+    "d9ec51080bece32f26aa440e930c4803c2cff073367dcae3e069805bf90c1130"
+  ],
+  "uses": [
+    "2aa97b30130a900a7e347c481881e422b705e49df8fbbff7d3b72772f534fd16",
+    "3b56515ab8829ddc689e13868030f66c11bd5114da21386bbedf8c21188a63cc",
+    "f2a4f6e304a1d91a3049d1c6bf5f94467f3c5bc90127b497fc2d31fd8022966f",
+    "9e78f737ae1d93a0998f8bc2676c385f50a0d4368dce34171413c2c05eb3a90a",
+    "2e397ea1f8c3641900d4ba3e8da6e95e66380772b5771758c3e96ce303aa3fe8",
+    "57af927fadbe8ce61cc0fcbb3001c7a8c1d293611c920c68f063a018396f0845",
+    "b8bc6fe39b61e69f9b2960bb33d6929ed981ef62933fcc31a43f9188eed0f4f6",
+    "44746f05488756563aa389f72dc458b053802b8f7d052df9f8b3c35168522153"
+  ],
+  "not_opened": [
+    "1a3432a8a8e5564c9769464c1e8b7641159c9fbee3d3d34bc6aeff881d8a40b8",
+    "cc37c92f746d907c1007a5bbc5fed5d7e14f8640de18c0441ad5985631af223c"
+  ],
+  "about": "96613cce1752d4faee3bf8d1f92a351cbd4d958cdf5ae2b633f85c609d406777",
+  "statement": "Let `S` be admissible filling data over a CM field `E` with principal level `M`, `T` a finite set of finite places, and `A` a finite set of units `τ` of `E` with `τ` and `1/τ` integral off `T`; let `1/M` be integral off `T`. Let `J` be a global sieve system of length `n` with mass bound `B₀`, nonnegative weights `Λ` and decay `Δ` with `BoundsDecay Δ ε`, `ε ≥ 0`, and let `(Σ_{p : Fin i → A} Λ_i(scaledHead(p, 1)))² ≤ Γ ∏_{j<i} poissonConst_j` for every `i ≤ n`. Then for every `i ≤ n + 1`, `densitySum_i ≤ (∏_{j<i} poissonConst_j) · (B₀ + 2iΓε)`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "9c623ed8b7e59dc30778268f76b474943847d5e4a084fd95ee76ed484ca0825b"
+  }
+}
