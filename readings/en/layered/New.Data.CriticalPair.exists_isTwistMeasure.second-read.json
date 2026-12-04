@@ -1,0 +1,31 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "f944dd285ac260436bd142dfcccab791ac4159271bd35f5dae341cba1d699a65",
+  "steps": [
+    "3cb63b23c116a93c9a53a8da9dc82fedcb6e992cc1a110b48ab464dd44bd7129",
+    "3254e53cf57be7665b7b02c58e03f4fe0a4b2fcb13b0e45e7ecb295b40010fbd",
+    "67bc97ff963fb7aea471661fa77fe32e1726c2f8911a16d65f23d41d1600af2a"
+  ],
+  "uses": [
+    "4d96f3ae1485099a67c2da1d6a436dc0a81093da38910636677c0fbee6ef2a30",
+    "48c0ee11c4934653841058ce100110c99feb3231a140bb68a58bfc98e78d9609",
+    "6121c633072990393a108ef53b32fe18757eb1075670235a5eec2448ec6204ca",
+    "e50490f6a4ba236baf998e3e963c82886d1fbe0e821b14210834cf95aa054a2f",
+    "a3a6e75dfd25596caec7169548fb3e623b5ed80ca3ee1491b5f22cb4abe24ecc",
+    "df7db737c502cda12e165e98c6b4bd986be1248c5aa7e8098fa891920cad047d",
+    "7c167dbe908e3e86f1e2d47b4106df326c0baadc6cca7663d57c610863c5130d"
+  ],
+  "not_opened": [
+    "ddc91d32dff1fe8ece5d5e3fb5bd5566396a225d4940f67c95351aa9e9b771ee",
+    "8646a053fc4716e1c980d58dfca1b3107affdebdda6fc9b85bd42bb5f2690fef"
+  ],
+  "about": "8fe5af0583a5ff2b4d04e21b024149547f2c4ff6ff3b6fa867b23d03b1ff8404",
+  "statement": "Let `p = (ν, z)` be a critical pair whose tame part is nontrivial exactly at the chosen places. Put `I = {z}`, `μ = 0` if `z ≥ 2`, and `I = {0, 1}`, `μ = 1` if `z = 1`. Then some function `F` of tame characters, equal to the integral algebraic part of `p` for `2z` indices if `z ≥ 2`, has: `F(1) ≠ 0`; at each modulus `Q`, `F` is evaluation on finitely many points of `U(1)(𝔸)` with coefficients integral away from the norm of `Q`; if `ϑ′` adds a place `v ∉ Q` to the modulus `Q` of `ϑ`, with the same character and tame part, then `F(ϑ′) = F(ϑ) ∏_{i ∈ I} ∏_{ε = ±1} (1 − λ_v^ε / |k_v|^i)`, `λ_v` the base change of `ν ϑ` at a uniformiser of `v`, `k_v` its residue field; and at each twist `ϑ`, `F(ϑ) = F(1) N(ϑ)^μ ρ(ϑ)^(μ + 1)`, `N(ϑ)` the norm of its modulus, `ρ(ϑ)` its ratio of `L`-values at `z`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "aa87334622dc570b2dc6e3f2b06474de9a7e6ce299b200a8f13634c753ea38f4"
+  }
+}
