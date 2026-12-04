@@ -1,0 +1,39 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "c0edc385903666000fa16eae4006e1a277d3b4ca8fe28a42614fd7cb33bcde09",
+  "steps": [
+    "277ebd9d0635664cf98eb2a68aab7f00b1157659b910d313e96277bf3ebb7413",
+    "10913ddc03f954603634afb36f796a2919a9ec3b6e1b5f20956f430b940fbb7a",
+    "86d5df8aa99f5b2d278d16ddf1d7d3a1f15835453664f40763ee0cf97c90d5fa",
+    "2b774bf060cd8bae2c8f25c7ed5f152e0a1980daad808d2c610196339c162df4",
+    "f87f033a4bac506b02c7884fe055e6711e8dc38929606abdf969f3bafffb5020",
+    "4d9edb048470d5271fec00f6e3a03db17b5ef3fff894ea35c22ba7de5519ef44"
+  ],
+  "uses": [
+    "b5828e21604518e2e64a1cc0074e4e8ee91054e7cd00c2b31e7a8f2aab3304b4",
+    "9b3c5ed6a865f41094ea40b572ad0184a17db6c0dba6503f4c3ce8beee6daff7",
+    "5cf94488847cea1491bcae2e50d12b9920134bf5822a9e8d4dc9504ce075a2ef",
+    "c14f869f4287e75efde68264c251132e7b578d5f210ae2c5a943748c74bdb289",
+    "113b77b02f076a563f51e015d91a826c88281598e071141deb2a5206e8a621f9",
+    "75bd825a72a76a2b2fd2e4fb76ccbf88d55c5473c0d0db25cac43fb6f90bc9cc",
+    "2e62a5d221a5ffa128ac8b90565063413d513737de9d6e64b303c5ef4d8e497e",
+    "79896049cd47c8cd81aecdfbd495d4d4a9456ebe6129ad9f8a125801f9fdd812",
+    "338d9d6c41e7e5d54bc5b3ae852310ecbc1a83bd1619ef93c34374d343b5d58c",
+    "6bed401821ad963457f6371b553da9b1c7d9bd54274d99cc1cc3e04e028a368b",
+    "baaf89ac78a3fb0cae39a5dc79e37b6c50b7a22f3b00194a2d40cb714b4398df"
+  ],
+  "not_opened": [
+    "b91dee5ff5b1827d5adb094029ce11d64afb8c27a877fb76ed1065a3f5f9331e",
+    "c22a01c2b7fc32a14cb29fa6547230e3de5a044d1dd00fbbfa664c3aa6728a68",
+    "2be297c53a8c592026a7e318efd75dafb4262175616f513783a3d221636c67e9"
+  ],
+  "about": "e5ecc6bed89ce10229f62379f49240a18cb739d23f6e7aac2457624da05a4c68",
+  "statement": "For a CM field `E`, signs `ε` with a fixed unitary taking `G₁`'s form to `diag ε`, and the hermitian space `V` with grading `Y` and central element `η` fitting filling data `S`, of type `l` and weight `kw`: there are `g₀ ∈ G(F_∞) = ∏_v U(diag ε)` and a linear form `λ` on the Weyl module of weight `kw` such that, for all `y ∈ G(F_∞)` and `ζ` in the Weyl module, `ζ`, through `weylBesselEquiv`, paired with the full Bessel function (not its cut) at the image of `y` in `∏_v G₁`, equals `∫_{R(F_∞)} conj 𝒦(g₀⁻¹ s y) ψ_R(s)⁻¹ λ(m_s ζ) ds`. Here `𝒦 = typeKernel l ε`, `R = U ⋊ H` is the Bessel group of `Y` with Haar measure `ds` on its real points, `ψ_R` is the character of `R` from its simple-root entries, and `m_s` is the Levi part of `s`, acting by the conjugate Weyl representation.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "34af3778d90607c7e0d3a4a9e44f0da6bf5d1aa21192af350ec70017649e2e95"
+  }
+}
