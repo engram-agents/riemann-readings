@@ -1,0 +1,36 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "6c4a4b8df76237ac66f077e6911ca051e3dc6371361bd8717d70f4459154275b",
+  "steps": [
+    "a4a12e4d8f081efaeb793fb4c466f8a495b963fa6812f2eac1f0aff0e6fe3cf4",
+    "edb9103507856517962dc74fc54a1a653ec35eeecb861cf7c20c56287593f501",
+    "6b57a71ea9bfffaa71f3fe8c11b13789986f62c893ac984bf189fc6107fbce83",
+    "74769cfa5b8d2c371dcdc37248d4e71dc5bd5a02aa433bf528074a213fbe2161",
+    "fc337ba6e63bbd360929b3f8f9c3df2cbcd96891e2d2927ae609c730f40cc0d0"
+  ],
+  "uses": [
+    "6cc11c7ab3ad0cee82929fddc39066ff70bc30a6c28ecc2d095befe1fd71ecb7",
+    "f1fcaa4cd553f49495d9f414428ade5d896a70c4bcdb4dfb905a55757fb91ae5",
+    "ad19122afa92707f84b52c0222e86ecc78f07162a985ec2b7335bae4cfa63005",
+    "5d01061cbbecd010edf418b27437b10cbd8733ff6d9a95fcfc3142bb73479ae5",
+    "e4fe20ac242e4a851987e19916296a4f68e3374841896915091c7ac1260499a2",
+    "99f95a28525a9aa0f796a38605d6047d6a8c44e0e3789bcfda3037ee9d29ab56",
+    "68e4cda34559e56ea64b5613cb644532dbfebe9eb3218120ac395633a7671dbe",
+    "58074ebf73adf3dc1de7f4d6fa09f9cd48be71eff626b130b4808c923a44d426",
+    "af29730429920c6d81edab235960fc3262cff3895959dac447550823ef2a42ef",
+    "0945840cbcf1020433cb5ed7e8eac95cc6382382b052919d319e140cc6645edf"
+  ],
+  "not_opened": [
+    "96ddbda6c2ed9cb0ac4eae0601d52b8292e7bd9a15cb1b5866cfae87c6c46c89",
+    "8e7a243a47c37690d8c31e6c1889f44cc9d8c977fafe0b324ce475f4a131d34c"
+  ],
+  "about": "58284176427532c85b07154d508827ed861ada083d30f88ed3d9f4707c016897",
+  "statement": "Let `E` be a CM field with Weil data, `S` and `T` hermitian spaces over `E` of ranks `n` and `m` with `2n < m`, and `a`, `b` continuous circle-valued characters of the norm-one ideles of `E` trivial on `E`, with `b` of weight `γ′` and a tame part. Let `F` be a finite datum sharp for a level `J` off a set `S₀` of finite places, of mass `c`, let `v` be in the Fock space, and `γ` any weights. Let `y`, `y′` be automorphic functions of rapid decay on the adelic points of `U(S)`, with `y` of level `J`, and let `z` be the series of `mc(q) R(q) y` over the cosets `q` of the finite points integral off `S₀`. Then `x ↦ ⟨v, Ω(x) v⟩ ⟨y′, R(x) z⟩` is integrable over the real points of `U(S)`, and the Petersson product of the theta lifts of `y′` and `y` by `v ⊗ F` is `vol([U(T)]) c` times its integral.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "badaacaf297a1a7a9ea09b0c608f7b8b0ffeb908b291d6b97e623437e7c18cef"
+  }
+}

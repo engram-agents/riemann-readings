@@ -1,0 +1,25 @@
+## What this proof uses
+- Standing assumptions: a CM field `E` with a CM type and Weil data; hermitian spaces `S`, `T` over `E` of ranks `n`, `m` and signs `s`, `t`; `a`, `b` continuous circle-valued characters of the norm-one ideles trivial on `E`, with `b` of weight `γ′` and tame part `ψ`; `G` the adelic points of `U(S)`, the product of its real points `G_∞` and finite points `G_f`. {lean New.SiegelWeil.IsSharp.petersson_lift_eq_integral} {lean New.AutChar}
+- Weights: `b` has weight `γ′` and tame part `ψ` if the residue characters `ψ_w` at the finite places `w` are trivial for almost all `w`, and, for each norm-one idele `u` with integral finite part, `b(u)` is the product of the powers `u_τ^{γ′(τ)}` at the infinite places `τ` and of the `ψ_w(u mod w)`. {lean New.AutChar.HasWeight}
+- Sharp data: `F` is sharp for `J ≤ G_f` off `S₀`, of mass `c`, if `⟨F, F⟩ ≠ 0`; `F` is in the finite part; each `v ⊗ F` is clean and a vacuum above sets of places disjoint from `S₀`; at finite points `g` integral off `S₀`, `⟨F, ω(g) F⟩` is `⟨F, F⟩` on `J ∩ K₀` and `0` elsewhere; and `⟨F, F⟩/[K₀ : J ∩ K₀] = c`, with `K₀` the stabiliser of `Ô^n`. {lean New.SiegelWeil.IsSharp}
+- Functions: `y` is automorphic of rapid decay, and has level `J` if `y(g (1, h)) = y(g)` for all `h ∈ J`; `R` is right translation; `⟨y′, z⟩` is the Petersson product, the integral of `conj(y′) z` against the measure for the quotient by the rational points of `S`. {lean New.Space.rapidFunctions} {lean New.HasLevel} {lean New.Space.petersson} {lean New.Space.quotMeasure}
+- The series: `z = Σ_q mc(q) R(q) y` over the cosets `q` of the finite points integral off `S₀`, taken at representatives supported on `S₀ᶜ` and its conjugate, with `mc(g) = (b(det g) μ(g)^m)⁻¹` the vacuum coefficient, `μ` the multiplier. {lean New.SiegelWeil.rallisSeries} {lean New.SiegelWeil.vacuumCoeff} {lean New.SiegelWeil.cosetRep}
+- Lifts and pairings: `v ⊗ F` is the integral over real vectors `u` of `v(u)` times the Heisenberg action of `u` on `F`; the lift is by the theta kernel of the Weil action of the pair for `a`, `b`; `⟨v, v′⟩` is the Fock product; and `Ω(x)` is the real Weil representation with weights `γ`, `γ′` at `(x, 1)`. {lean New.Space.integrated} {lean New.pairThetaKer} {lean New.Fock.fockInner} {lean New.realPairWeil}
+- Doubling formula: if `2n < m`, a datum `φ` is clean and `y`, `y′` are automorphic of rapid decay, then `g ↦ ⟨φ, ω(g) φ⟩ ⟨y′, R(g) y⟩` is integrable on `G`, and the Petersson product of the lifts of `y′` and `y` by `φ` is `vol([U(T)])` times its integral. {lean New.SiegelWeil.inner_product_formula}
+- The finite integral: for `F` sharp, `φ = v ⊗ F`, a real point `x`, and `P` on `G_f` right-invariant under `J` with `g ↦ ⟨φ, ω(x, g) φ⟩ P(g)` integrable, its integral is the sum over the cosets `q` of `c ⟨v, Ω(x) v⟩ mc(q) P(q)`. {lean New.SiegelWeil.IsSharp.hasSum_integral_weilMatrixCoeff_mul}
+- Term by term: if `2n < m`, `y` is bounded and strongly measurable and `y′` integrable, for an adelic point `x` the numbers `mc(q) ⟨y′, R(x q) y⟩` have sum `⟨y′, R(x) z⟩`. {lean New.SiegelWeil.hasSum_petersson_rallisSeries}
+- Facts: continuous functions of rapid decay are bounded and integrable; continuous bounded functions are bounded and strongly measurable; and the mass `c` of sharp data is nonzero. {lean New.Space.IsRapid.integrable} {lean New.Space.IsRapid.bounded} {lean New.IsBoundedMeasurable.of_continuous} {lean New.SiegelWeil.IsSharp.mass_ne_zero}
+
+## Proof
+1. Let `φ = v ⊗ F` and `P(g) = ⟨y′, R(g) y⟩`. As `φ` is clean, the doubling formula makes `g ↦ ⟨φ, ω(g) φ⟩ P(g)` integrable on `G`, and the Petersson product of the lifts is `vol([U(T)])` times its integral. {lean lines 271-278}
+2. The function `y` is bounded and strongly measurable and `y′` is integrable; as `y` has level `J`, `P(x, g h) = P(x, g)` for `h ∈ J`. {lean lines 279-285}
+3. For almost every real `x`, the integral over `g ∈ G_f` of `⟨φ, ω(x, g) φ⟩ P(x, g)` is `c ⟨v, Ω(x) v⟩ ⟨y′, R(x) z⟩`, since both are the sum over the cosets `q` of the same terms. {lean lines 286-295}
+4. So the function of the statement agrees almost everywhere with `c⁻¹` times an integral over `G_f` of an integrable function on `G = G_∞ × G_f`, hence is integrable. {lean lines 296-297}
+5. Integrating first over `G_f`, then over `G_∞`, turns the integral over `G` into `c` times the integral of the statement. {lean lines 298-299}
+
+## About this proof
+This is Rallis' inner product formula for sharp data. The doubling formula writes the Petersson product of two lifts as an integral over all adelic points of `U(S)`. Sharpness evaluates the integral over the finite points as a sum over cosets weighted by vacuum coefficients, which is the series `z`, so only an integral over the real points is left. Its users include the non-vanishing of lifts (`realConv_eq_zero_of_lift_eq_zero`) and 6.4.60.
+
+## Not opened
+- The proofs of the doubling formula, of the finite integral and of the term-by-term sum.
+- The definitions of hermitian spaces, the Weil representation, the Fock space, clean data, vacua, the finite part and the theta kernel, beyond the words above.
