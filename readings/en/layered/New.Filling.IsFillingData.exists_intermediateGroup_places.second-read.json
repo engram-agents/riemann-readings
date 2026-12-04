@@ -1,0 +1,41 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "71a8a4d9c1b972257e1b33c4a0ea0733c23170366a75b0d9e9236a0520ace170",
+  "steps": [
+    "4dc17cfe00831aa1619abdde204764517d166327c8e30569bbcff651d4be1f07",
+    "7877538508981a4ca216bdc5abec585ec3eddd537282f0370de71781133528ec",
+    "f43c481cd07cc2d2e43a40946bf7703c2b332e83bfaec5d0ce451c54face5263",
+    "e571de770c04cb799dfa8a127a804c1b9ce1f93244e4488b67584faa9a5f2757",
+    "f78f2703870af81e532043965a0b998caac99837f99ccb87527aa9c4c7b19902"
+  ],
+  "uses": [
+    "ea0b80a588ac95c83707656b8b31da07042aa8a931d7f0b1f482a366ee27c363",
+    "2177dca023a4f920e7a79ad6667a70da2d7adbab390c46e164274ef40d5e24df",
+    "ea16ee2cb45dd4a1e79dad0967a9f3b1b0dad388c5ca38c3d4852b5f95498960",
+    "b47dae855daedf929b1cdfb47bff71e106f40d457d1c23cc47b368b3861de3cc",
+    "489c00c525d8d068d30e3143193b432f9e86ce094f05fef90f805f44c7e4d25a",
+    "c4961135b5a329b380ec56918f29fbfadf054df5bd52621583d4f6ba5f22cc95",
+    "fda40c95ee67fc15f1ab87eaca53861f2cdb953d551d473e038b52ff67170e83",
+    "8f6e9e8d03bba7d1d3a1c3de8c4f6b06b3de49fa3a5c21aaa03c81c4cc9fdcbb",
+    "0bdad27765051470f4464fd5f9e18eced23d9c6d85166ecec9020c7e6509caa1",
+    "bc11e5dc82c3f000cabe33053391e85ded473f641cf1870d11297e9312c798bf",
+    "2db3e73cc05eeb1020e2326c1c475e5f6b87d54dedd4bd32a42f1cd3868159b4",
+    "91b7875ffac27ee4db1545381b063d770e8304e462a99f8f4eac5b8e6768aee4",
+    "663290adea197264a3110155d2fa844af47d4f17294a67e7cb881e65cb7f3eed",
+    "0d3bd0f7f8790f2eac33f48521d1aba156d26fce2c75b011c709bc4cf2fd7554",
+    "12f40986d2af2d771cc0ecf805fbebe43eaf8b2ce697f2f506ca1e8d2ac313b8"
+  ],
+  "not_opened": [
+    "9be62d60d5d30066c05bfee45963b4fc92cdf0d17653569c8b4686e69e12e9da",
+    "86fb0d3e1f90b150864fd7830ebab6b99684e61b8df2741863a316294757e13c"
+  ],
+  "about": "f7a340cd93f3c8324ef80fea2b85a52f0a701e7abaaeed7c49e32b01428ed186",
+  "statement": "Let `S` be admissible filling data, `T` a finite set of finite places closed under conjugation with `M⁻¹` integral off `T`, `P` a finite-place structure on the product of its completions, and `F` a filling datum for `P` with modulus `g`. Let `Sg` be a finite set of chosen places above the first level prime and `v_w` a frame vector modulo `w` or its conjugate for each such `w`. Then, for `K` the integral unitary group at `T` and `K(g)` its principal congruence subgroup, some group `Z` with `K(g) ≤ Z ≤ K` contains the component at `T` of every integral element whose reduction fixes `v_w` for all `w ∈ Sg`, and has `ϰ(Z) vol(K) (b^(6k))^#Sg ≤ ϰ(K) vol(Z)`, for the mass integral `ϰ`, the Haar measure `vol` of `F`, `b = S.b` and `k` the rank of the definite summand of the filling.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "4f8c8f0c41249da8660cbc2623e664b04ca57060d8ce75ecd442e04ff54d5013"
+  }
+}
