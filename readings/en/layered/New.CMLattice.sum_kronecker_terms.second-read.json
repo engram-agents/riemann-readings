@@ -2,27 +2,27 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-04",
-  "order": "ee8cd868453bb46dd4516fac928720c8040a3b71a6eeb616883ae19565d30e4f",
+  "order": "02183e1a47cd41ef5e6a41841c8e6f68e46fd6e7594314c42ac61fcbd9139fa7",
   "steps": [
     "a2b340466734e8d9a2e8bf69e10749e1727350b8c91d2501eb74f098e9d9eff0",
-    "b4b877df5eb136328c279dfdbcfafbd8d8c03282c6f9421f5c62f00cb7c48233",
-    "a60f74fbeea54cb3584ae6ca89ed78cbadc9c6cd89fd70369a0a0d973bfb43d4",
+    "cc467d45c67bb9b2d13ba5998d0c57d8cf73317452fe7a6a8b48dd19e9275c4e",
+    "5e2a23a1d7283d6963f29cbdafdd59e4c5b987a83454f8df38596337874a04b6",
     "93a00847c3e6013855c17dccadd8a836400f9a813f8918f7d7a2420b30c5dfd5",
     "68571e28e55173cb3012f555ae08d3bd580fb03fa053183350cf868f1ce5b6b0"
   ],
   "uses": [
     "1fc95ac897a0dc1fed1f1fc92cff0521e6373409265874168f4c0002fb60feb8",
-    "ace11787c581e4651200f85133c48976a7ac2660d1cc750ec45afabe4fa5b003",
+    "d82010ef30b178bf24535a6a7b4f41b01572e9053bd4922bae1b69f59842dd3b",
     "afe7c1bff6404964bed0f0c2dc467e9d5293a88ab02eb453a23b509804f1f898",
     "0362d54ef70cbaf863065be8ccd6cfb38080e6e5e5af2a8655cd9a2d554cd303",
-    "ef55808584a7897b88f22501b5a3246dbcd6b6ab344140da99a1bd9998659c0b",
-    "23d176c665ff5ae32bca670859ff9aa59f69f69fe7305f0cd0bfcae3be7de7e0"
+    "d2464d7288049b9334e1ea757e143d79d75d56529e4d643167b0d7b9d03aa525",
+    "1217e946b9cd1fa4726f53ea13d96454bc357035bda7aa770f6ee32e47e009ae"
   ],
   "not_opened": [
     "e5f60103c1b02a58f28b5398b96247cb8b2f418a383a173ae26239df0624179f",
     "d32ce9a47f1e95249384e01b27795745e0bdd2cb6737c98f48ca819b21732489"
   ],
-  "about": "60a492c37515e30023cf51308bd15782f199f88d151aa69f2fa6a34e6169c0ce",
+  "about": "380bfe6dfc38acf566aa2f5d346c31071dfb035321dd56a4c39d6c6a8d1f6e99",
   "statement": "Let `d` be a prime `≡ 7 mod 8`, `K = ℚ(√−d)`, `h` its class number and `χ` the Legendre symbol modulo `d`. Let `C_i`, one for each ideal class `i` of `K`, be CM lattices, the lattice of `C_i` being `v_i 𝔞_i`, with `v_i` a nonzero complex number and `𝔞_i` a nonzero fractional ideal of `K`, such that every class is the class of exactly one `𝔞_i`. Then `Σ_i (2γ − log(area(C_i) / ((2/√d) π²)) − log |a₁(C_i)⁴ − 64| / 6) = h (2γ − c)`, where `γ` is Euler's constant, `c = γ − Re L′/L(1, χ)`, and `a₁(C_i)` is the square root of `12 ℘` at the point of order two that `C_i` carries.",
   "statement_compared": {
     "by": "Borges",
