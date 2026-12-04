@@ -4,7 +4,7 @@
 - Parts: the part of a series `f` in degrees `≡ r` mod `m` keeps its coefficients in those degrees and puts `0` elsewhere. Taking it twice changes nothing, and it commutes with `f ↦ f(sz)` for a scalar `s`. {lean New.congruencePart} {lean New.coeff_congruencePart} {lean New.congruencePart_congruencePart} {lean New.congruencePart_rescale}
 - Series rules: `f(sz)` has the constant term of `f`; for a series `S` with `S(0) = 0`, `f(S)` has the constant term of `f`, and its linear coefficient is that of `f` times that of `S`. {lean New.constantCoeff_rescale} {lean New.constantCoeff_subst_eq} {lean New.coeff_one_subst}
 - Generators: a series `S = z + ⋯` generates a ring `B` of series over `ℂ_p` if `B` consists exactly of the `g(S)` with `g` integral. Then `S ∈ B`, `f ↦ f(S)` is injective, and if `S(sz) ∈ B`, `B` is stable under `f ↦ f(sz)`. {lean New.IsSeriesGenerator} {lean New.IsSeriesGenerator.generator_mem} {lean New.IsSeriesGenerator.subst_injective} {lean New.IsSeriesGenerator.rescale_mem}
-- The ring `𝒪[[y]]`: the series `g(y)` with `g` integral, where `y` is the `p`-adic Taylor series of the translated coordinate of `C`; `y` generates it, and `y(αz) ∈ 𝒪[[y]]` for `α` an integer of `K`. {lean New.CMLattice.integralSeriesRing} {lean New.CMLattice.isSeriesGenerator_translatedY} {lean New.CMLattice.rescale_translatedY_mem_of_mem_quadInt}
+- The ring `𝒪[[y]]`: the series `g(y)` with `g` integral, where `y` is the `p`-adic Taylor series of the translated second coordinate of `C`; `y` generates it, and `y(αz) ∈ 𝒪[[y]]` for `α` an integer of `K`. {lean New.CMLattice.integralSeriesRing} {lean New.CMLattice.isSeriesGenerator_translatedY} {lean New.CMLattice.rescale_translatedY_mem_of_mem_quadInt}
 - The formal parameter: `T` is the part of `y` in degrees `≡ 1` mod `q_p − 1`. It has `T(0) = 0` and linear coefficient `1`, and it generates `𝒪[[y]]`; parts in degrees `≡ r` mod `q_p − 1` commute with `f ↦ f(T)`. {lean New.CMLattice.formalParam} {lean New.CMLattice.isSeriesGenerator_formalParam} {lean New.CMLattice.constantCoeff_formalParam} {lean New.CMLattice.coeff_one_formalParam} {lean New.CMLattice.mem_integralSeriesRing_iff_exists_subst_formalParam} {lean New.CMLattice.congruencePart_subst_formalParam}
 - The unit: if `T(π_p z) = g(T)` with `g` integral, its nonzero coefficients in degrees `1 + i(q_p − 1)` and its linear coefficient `π_p`, then its coefficient of `z^(q_p)` is a unit. {lean New.CMLattice.isUnit_coeff_primeNorm_of_rescale_formalParam_eq}
 
@@ -23,4 +23,4 @@ As the source puts it, after Lubin and Tate, `g` is multiplication by `π_p` on 
 
 ## Not opened
 - The proofs of the unit lemma, of `y(αz) ∈ 𝒪[[y]]` and of the generator properties.
-- The definitions of the CM lattice, its translated coordinate, the `p`-adic place and the Taylor series, beyond the words above.
+- The definitions of the CM lattice, its translated second coordinate, the `p`-adic place and the Taylor series, beyond the words above.

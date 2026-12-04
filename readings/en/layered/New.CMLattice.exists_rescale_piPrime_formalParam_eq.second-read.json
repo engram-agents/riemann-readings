@@ -19,19 +19,19 @@
     "347eae64774bac4471f4935f9f54a5f3b5334457496fe7ba81a21ae8770a138f",
     "47dc24cca5a33bd37b6a40109f1b46fbc212ceec417b5a6bebdf6e53296eff67",
     "3f79abef0b64d6362623bc9d827935e47edd644a40e6d12a836cfc5e75a95bb0",
-    "470600020bdede2dced6312a4d78317152a5c8dde98662ea420effc2a714ac7a",
+    "369e95679f8efacf8017e8e91f15b6b20616f648fa9e9b81addb9d4e828464bb",
     "5131ba24648535843365753871244372ea38a42d69846284f2195c95b5ce25bf",
     "c64d00956bee5b2e3c7034ca99b35e3d585bc2fb9eb40174592d20a561d36cef"
   ],
   "not_opened": [
     "41de359ba91fc52131516dab65b15aab041496a153f416b4110b5c7f317f86fb",
-    "4af00accafc621ef4f7fccf441b8718a0d3afddd567c4fe221476ba23e64eb97"
+    "05ef87e1fe9b01180e678624608e6269fc5b5f0b8dd927e11b990e1845aff82d"
   ],
   "about": "fc835d9d1dda6754bda5a73bd682cbc4832ac00bc726732df33712f96133222a",
-  "statement": "Let `d ≡ 7 mod 8` be prime, `C` a CM lattice for `ℚ(√−d)`, `p` a prime with a fixed `p`-adic place `ι_p : ℂ → ℂ_p`, and `𝒪` the valuation ring of `ℂ_p`. Let `q_p` be `p²` if `(p/d) = −1` and `p` otherwise, `π_p` be `√−d` if `p = d` and `p` otherwise, read in `𝒪` through `ι_p`, and `T` the part in degrees `≡ 1` mod `q_p − 1` of `y`, the `p`-adic Taylor series in `z` of the translated coordinate of `C`. Then `T(π_p z) = g(T)` for a power series `g` over `𝒪` whose nonzero coefficients sit in degrees `1 + i(q_p − 1)`, `i ∈ ℕ`, with linear coefficient `π_p` and a unit coefficient of `z^(q_p)`.",
+  "statement": "Let `d ≡ 7 mod 8` be prime, `C` a CM lattice for `ℚ(√−d)`, `p` a prime with a fixed `p`-adic place `ι_p : ℂ → ℂ_p`, and `𝒪` the valuation ring of `ℂ_p`. Let `q_p` be `p²` if `(p/d) = −1` and `p` otherwise, `π_p` be `√−d` if `p = d` and `p` otherwise, read in `𝒪` through `ι_p`, and `T` the part in degrees `≡ 1` mod `q_p − 1` of `y`, the `p`-adic Taylor series in `z` of the translated second coordinate of `C`. Then `T(π_p z) = g(T)` for a power series `g` over `𝒪` whose nonzero coefficients sit in degrees `1 + i(q_p − 1)`, `i ∈ ℕ`, with linear coefficient `π_p` and a unit coefficient of `z^(q_p)`.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-04",
-    "sha256": "ba07e39e0952610b56517a0c3e21b0b776f911150dd4bb6e171816ed298c33e8"
+    "sha256": "a95cd114ef6cb6d3cb6f8b82bdcc45f882866dae46a7564180c5b1d97c7f1560"
   }
 }
