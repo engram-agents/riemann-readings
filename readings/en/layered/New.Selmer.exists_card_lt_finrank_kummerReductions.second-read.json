@@ -1,0 +1,41 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "9da0259cecb9ebda0dddad4525bbaa3a6917e2bfd23e7ab4e35f583886c91bcd",
+  "steps": [
+    "c98f030120be4514814c93a204bbf8c81ca9d74e9713bf043c73439d8f888b5c",
+    "f21cac75970657b62d943581683f29d6893d48e6c0e9170f81ce94b267438b53",
+    "ddd6f7e4b4bd596a26ad10fe9b52a6c47bfaab532b41dbb60ce0ed0cfbf7bd16",
+    "5c1d172aa825637243a63c3169a649dabfe203d7c97968b3cc1c4e1743009901",
+    "53c3b2e525ecb1cbd939dd60e7d189941371d44667c09ed9f3aed6805a2da3ba",
+    "f0f196725e3c6715f2f9545308a866ee6537af0ace0ebf8717e7630a6f82c52e",
+    "70ba3fb7e4d367db010cee5a5ef08cd2f53ac63bee527297307763d48e1bc7d0"
+  ],
+  "uses": [
+    "aebfe8a158890fa281bed8ef5cc9e27e42f1f6caddc6c415308be865f0827556",
+    "243b1b98097a0f45b24efe36abad704020c63b46e6f62eb2c6b6112710d158e6",
+    "ffefffd20706a408c3d6dba0e2cb930d72bb8ef58d739dc3a2ed742aa5ce5322",
+    "2c08a3981e2b25349476f5d62bbe3d743779bcd9a16e4d8afcc815333770e5dd",
+    "c53f0e1422c0336bf02054e3b4e1a3ef704f4ffbb901fb8bc816c9e496811c17",
+    "b1b6b0dc95d35fdedcaab3135f37ec6651aaf9fc4210f87bd2f9b3da4c9b5f3e",
+    "e5e873ca3303309e1f4beef9182ba6af2f03e061e2832e79d40a9c146de12a63",
+    "7f811ec6c349b5ceb255bc36a573ef4261b04cc2a4609bd55a0f2cf83e3492aa",
+    "a7a54b9b6cea0e1b90c0d9d3ff159318a1728abfa9518ac5a8356476a5698aa9",
+    "0c1589ddf117250a22f677f95b284384c7da218d06cb6f0b9692469eea9e758b",
+    "e9e0b6b2866d7fd005c26d209cb17a641570ec4c78a21ef1ea85ff19b19d1a8b",
+    "8c948b86810be0fd39fa6007799cfe660c102824982f463819616a0429cab619",
+    "fbdcd096d8679c9292a0dd9a275f1e1e2261037c0f6ff5bd6aa9c2fbb4bc931d"
+  ],
+  "not_opened": [
+    "a35cb52f78ad36c0c54c9b563f968810d3c14a604f2cd5dbc349c303780c3e55",
+    "5818f440eb3f6ffa7748187e1cd6733b937d0c1366911543978a10060a5ce9f0"
+  ],
+  "about": "dd7b576e38d2319f63b9392e7a0372fc4cb5c76d9d974b761b98a486c450b3c1",
+  "statement": "Let `ℓ` be a prime, `E` a CM field in the algebraic closure `Ω` of `ℚ` with a primitive `5040`-th root of unity and at least four infinite places, `F` its maximal real subfield, `ν > 0` and `e` natural numbers, and `G_ν` the subgroup of `G = Gal(Ω/E)` fixing the `ℓ^ν`-th roots of unity. Let `x = (x_i)`, for `i` in a finite set `I`, be `ν`-split places above distinct primes of `F`. Then some finite set `T` of primes of `F`, containing those above `ℓ` or below an `x_i`, has Kummer reductions of dimension greater than `#I`: the reductions `ψ mod ℓ : G_ν → ℤ/ℓ` of the Kummer maps `ψ : G → ℤ/ℓ^ν` of exponent `e` for `x` off `T`, the restrictions to `G` of relations off `T` for `x` and `ℤ/ℓ^ν` with `Gal(Ω/F)` acting by `(cyc⁺)^(−e)`, span over `ℤ/ℓ` a space of dimension greater than `#I`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "bc2792cbd5de8a54d0934698068f743b50269159f6d341e00931d020122fb5e7"
+  }
+}
