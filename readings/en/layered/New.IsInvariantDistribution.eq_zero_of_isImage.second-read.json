@@ -1,0 +1,36 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "919bcb3ab8961f7e6defaaef133612872a4fab4b61cf6f7252d1b93af673e61e",
+  "steps": [
+    "d6137d71f3fef9bf39410b98e75b49474170c1112a074f6b938990b93482c0e3",
+    "d1b6aa4636c27cb16f70d47807af4aaee183b049e624f98b67d9cb6350c809d8",
+    "6b63c965f1fdc9b1409c1b910930aacccbc2c4fe4962c55342770ce4e3a1ea43",
+    "c6c4ecd369fd5a258b1962e04d74403b3f85c67e7dc502dc448a8322479895c3"
+  ],
+  "uses": [
+    "9756cb073a6578be4e5e86881114849dbbdfa20841fbd2ca2c48277e760a9687",
+    "e10a5c377d34920fa2c62fa4b0c7e671998316c26d84931cdf1cbde50e8b682f",
+    "64ceca651a113d25d7d8adf29b0fb25c60c2ccebbc11e3b9fff571dd69696425",
+    "7076500fbf1e3f575f0ae62c41d691f3884b12755c5d6c7df615819a3e65cc82",
+    "fd17f048d79d43fdabb911a958c12a97af98dd5931890e7db2324f1c48678201",
+    "aa3263405db119eab390894a7b28cddffaf3f7b8026314cd29f98c7b30e9f290",
+    "8e0fa3e6949bba05662a7ffb5663dfb775f114fabac44147e0705cfdd09275f6",
+    "748da8a6eb5bc667bf9a8f214126ef7bc15cc475c5c47c18487921adcafe770a",
+    "f6e39f032cb65c67bf209c95bd1a19f720adb082f5d63a9e072898ce2cb75a4e",
+    "98cffb86d38c6835e54fd559519f5e67c5e69c6343f7cb60327662768b0d3a3c",
+    "923b7e595ddd0d9cbf99c1530acecd1ca54be9efb80de77ae63f1aada5bafc88"
+  ],
+  "not_opened": [
+    "fb72b1ed6cff0bb16a76d68b507e25961594c51b41f9af1b99cb3d7ea12631db",
+    "ceb61429fb30ad3db011452bab83b0f2ba4dce3d21918803a8064700a55ad3a0"
+  ],
+  "about": "e9ab01e24ba15483d60492f956680a9fad6acf86300874d51845cac798a90a67",
+  "statement": "Let `Γ` and `G` be topological groups, `Γ` Hausdorff with its Borel sets and `G` Hausdorff, non-archimedean and weakly locally compact; `j : Γ → G` a continuous homomorphism; `H` a subgroup of `Γ` and `C`, `X` sets in `G`; `K` a compact open subgroup of `Γ`; `μ`, `ν` Haar measures on `Γ`, `H`. Let `I` be a linear form on the test functions on `G` (locally constant, of compact support) invariant under conjugation by `j(Γ)` that kills those vanishing on `C`, and let `X` be a slice of `C` for `H` (so `C` is the conjugates of `X`, and `j(g)⁻¹ y j(g) ∈ X` for `y ∈ X` iff `g ∈ H`). Let `Ψ` be a test function on `Γ × G` whose `μ`-integral over `Γ` at each `y ∈ X` is `0`, and `f` a test function on `G` with `f(j(g) y j(g)⁻¹) = ∫_H Ψ(g h, j(h)⁻¹ y j(h)) dν(h)` for `g ∈ Γ`, `y ∈ X`. Then `I(f) = 0`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "d658fbf06d743a90c0d3bab8caa1bbd8f2f34fb528ef5a2a2539ac625ec981d0"
+  }
+}
