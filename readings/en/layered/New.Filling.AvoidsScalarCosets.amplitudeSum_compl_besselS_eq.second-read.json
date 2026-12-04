@@ -1,0 +1,37 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "22c6f54bca062f7298470da8696bd17be005d8066198eee2247512318a4c4333",
+  "steps": [
+    "aa58db4d65d5cbdf0978e6bcc4ea7919d5a9d96b2a9c5ccc9b4594eb03bc7d00",
+    "314fb8e1c76593ad4e84b2a551a8e3ee8fd47438a952032dd5db9ce6d8e7023d",
+    "c5d7c5583f59e0df7e045a2216a2abf8622132bade5ea922828c3504a24b126e",
+    "7b2c3742f837db98b85a9ecd26d4c8bb9d0d02af24fa5c5f7fcf75dfb04b55ca",
+    "ba2b79e72f8a37a43a3bcf763662cc6ed9f797e7436c63a38ca29e0c95a3811f"
+  ],
+  "uses": [
+    "ae6658753887ec3c430504179acd6209fd2dbc9b0307be7c39527f110eea062b",
+    "82ff64abcafe052930a30f09118c948bcd59dc3af3ec9e00f6ae1dfaaae62dbd",
+    "c016f6d2ad7a6a35d16395ff334994a9c2b8b5e6481cf30774f8ba6ba3d46a74",
+    "6488f363ba9d51cf723b1aaee162396e9d9a717d92ce7a750907031ef542a083",
+    "8ae0b340d76d3db6d83124af9f870a00cfb42306adc7c36ee94a6130fa6d0409",
+    "7a75a46822c4b5a70f400581f4ec50dbcd9c15dc7a79b78b28c1e129e16982ec",
+    "2ffe932d61e6e14a568e41e5a13194c46aea9c287167fd9561f483cc936985a4",
+    "0c9c7e5b43eabb9ecadbc3615b23027eec171349c048fb082fe8fbd206cd0dfe",
+    "c4c0bd49faca16e8bb24f0bd8d2dc6da312fe658b4a84b6e64e2b00ed69bf2c8",
+    "dfae2ef386d5a14fd6b1fb03c3a5fe93eaaa8a19ba5d7eab08de8f99c185094b",
+    "1b9487c2a8253ca5378d47a3c5bc21017a075fd84f7b72e2690a8ae32afd7853"
+  ],
+  "not_opened": [
+    "84fc05dd336314954deca412c2ac3b6abde7ef45e4408a1b17a61b386671dcda",
+    "92764511c1a5300f84d457ee14ebcb15f00c60f66ee2fc8b329ebc1987930cc0"
+  ],
+  "about": "00070e087f4f3c45de348ee388d9870cf85f7364025e97d07ba53fcda0841815",
+  "statement": "Let `E` be a CM field with a primitive root of unity of order 5040, and `S` admissible filling data over `E`. Let `Ω` be a set of reductions meeting no coset `ζ R̄₀` (`ζ ≠ 1` integral in `E`, `ζ ζ̄ = 1`; `R̄₀` the reduction of the Bessel subgroup `R₀`), and let `s ∈ Ω`. Then for classes `c`, `c′` and either side (full or cut), the sum of the amplitudes of the rational `γ ∉ R₀` over `(c, s, c′)`, those with `h_c⁻¹ γ h_c′` integral with reduction `s`, `h_c` representing `c`, equals that over the `γ ∈ Γ*` over `(c, s, c′)`. `Γ*` is the set of `γ` with `termDisc γ ≠ 0`, or that agree (the unipotent character takes the same value at `u` and `u′` whenever `u γ = γ u′`, `u`, `u′` rational in the Bessel unipotent group), have `termDisc γ = 0` and move the span of the isotropic frame vectors.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "9d2d9ca58cb8074b351f35546fefa37b5d4686659cb5bb0533890474ad92ffc5"
+  }
+}
