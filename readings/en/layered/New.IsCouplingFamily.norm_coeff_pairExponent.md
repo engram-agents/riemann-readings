@@ -6,10 +6,10 @@
 - The substitutions (2.5.25, 2.5.74): `copySubst ω` puts `Σ_i ω_i z_i` for `z`, in copies `z_i`; `couplingSubst δ` puts `z_0 = δ_0 z′ + z″` and `z_c = δ_c z′` for `c ≠ 0`, in two copies `z′`, `z″`. {lean New.copySubst} {lean New.couplingSubst}
 - The pair exponent (2.5.68, 2.5.70): `(ν′, ν″)` is the exponent of the monomial `z′^ν′ z″^ν″`, and the product of the factorials of its entries is `ν′! ν″!`. {lean New.pairExponent} {lean New.prod_factorial_pairExponent}
 - The partner variables (2.5.78): `z′^ν′` times the product, over `τ ∈ Φ₀`, of `j_τ` factors `z″_(τ⁺)` is `z′^ν′ z″^ν″`. {lean New.monomial_mul_prod_X_partner}
-- Jets: the pairing of a polynomial `P` with a series `G` is `P(∂)G(0)`; for a monomial `c z^α` it is `c α!` times the coefficient of `z^α` in `G`. {lean New.jet} {lean New.jet_monomial}
-- Derivatives in `z″` (2.5.79): if `|η| > 1`, `F = W exp(η Ξ)` with `W`, `Ξ` integral, `W` a unit and `Ξ(0) = 0`, `δ_0 = 1` and `G = ∏_c F` under `couplingSubst δ`, then the pairing of `P` times a product of `q` variables `z″_u` with `G` is `η^q` times the pairing of `P` with `g G`, for some integral `g` with `g(z′, 0) ≡ ∏ ∂_u Ξ` modulo the maximal ideal. {lean New.exists_jet_prod_copySubst_couplingSubst}
+- Jets: the pairing of a polynomial `P` with a series `G` is `P(∂)G(0)`; for a monomial `β z^α` it is `β α!` times the coefficient of `z^α` in `G`. {lean New.jet} {lean New.jet_monomial}
+- Derivatives in `z″` (2.5.79): if `|η| > 1`, `F = W exp(η Ξ)` with `W`, `Ξ` integral, `W` a unit and `Ξ(0) = 0`, `δ_0 = 1` and `G = ∏_c F` under `couplingSubst δ`, then the pairing of `P` times a product of `q` variables `z″_u` with `G` is `η^q` times the pairing of `P` with `g G`, for some integral `g`, independent of `P`, with `g(z′, 0) ≡ ∏ ∂_u Ξ` modulo the maximal ideal. {lean New.exists_jet_prod_copySubst_couplingSubst}
 - Setting `z″ = 0` (2.5.30): setting every copy but the `i`-th to zero turns `F(Σ_i ω_i z_i)` into `F(ω_i z)`. {lean New.killCompl_copySubst}
-- A unit coefficient (2.5.73): for a coupling family with `l_(s,0)` units for odd `s`, if `g ≡ ∏_(τ∈Φ₀) Ξ_τ^(j_τ)` modulo the maximal ideal, `Ξ_τ = ∂Ξ/∂z_(τ⁺)`, and `U` has constant term `1`, then the coefficient of `z^ν′` in `g U` is a unit. {lean New.IsCouplingFamily.norm_coeff_powerDegree}
+- A unit coefficient (2.5.73): for a coupling family with `l_(s,0)` units for odd `s`, if integral `g ≡ ∏_(τ∈Φ₀) Ξ_τ^(j_τ)` modulo the maximal ideal, `Ξ_τ = ∂Ξ/∂z_(τ⁺)`, and integral `U` has constant term `1`, then the coefficient of `z^ν′` in `g U` is a unit. {lean New.IsCouplingFamily.norm_coeff_powerDegree}
 - The conclusion: for a coupling family, `l_(s,0)` units for odd `s`, `|η| > 1`, `F = W exp(η Ξ)` with `W` an integral unit, `δ_0 = 1` and `∏_c F(δ_c z) = U` integral with constant term `1`, the coefficient of `z′^ν′ z″^ν″` in `G = ∏_c F` under `couplingSubst δ` has valuation `|j| v(η) − v(ν″!)`. {lean New.IsCouplingFamily.norm_coeff_pairExponent}
 
 ## Proof
@@ -20,7 +20,7 @@
 5. Taking norms, the coefficient has norm `|η|^|j| / |ν″!|`, that is valuation `|j| v(η) − v(ν″!)`. {lean lines 408-408}
 
 ## About this proof
-This reads off one coefficient of the product of copies exactly. Differentiating `G` once in each partner variable `z″_(τ⁺)` brings out a factor `η` from `exp(η Ξ)` each time, together with `∂Ξ/∂z_(τ⁺)`; at `z″ = 0` the product is the integral series `U`, and the coupling family makes the coefficient of `z′^ν′` in `∏ Ξ_τ^(j_τ) U` a unit. What remains is the factorial `ν″!` from passing between derivatives and coefficients. Its user is the bound on the least valuation at an inert prime (2.5.86), which applies it to `F = Θ(ϖ z)`.
+This reads off one coefficient of the product of copies exactly. Differentiating `G` `j_τ` times in each partner variable `z″_(τ⁺)` brings out a factor `η` from `exp(η Ξ)` each time, together with `∂Ξ/∂z_(τ⁺)`; at `z″ = 0` the product is the integral series `U`, and the coupling family makes the coefficient of `z′^ν′` in `∏ Ξ_τ^(j_τ) U` a unit. What remains is the factorial `ν″!` from passing between derivatives and coefficients. Its user is the bound on the least valuation at an inert prime (2.5.86), which applies it to `F = Θ(ϖ z)`.
 
 ## Not opened
 - The proofs of 2.5.73, 2.5.78 and 2.5.79.
