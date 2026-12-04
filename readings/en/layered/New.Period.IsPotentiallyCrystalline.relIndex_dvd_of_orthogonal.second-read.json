@@ -1,0 +1,33 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "364be23bb876bcd87aa56081ccc708e9bb15c4bf3ac9d8e7e2850ac8fa381a1d",
+  "steps": [
+    "2846ce1043ddd6407b44c82b9aa5ec706f68d36079d01157d3f8281411c8ba41",
+    "603bcf2c87ea9db089e066e135a5e316ad172a2554f4ce94be3d73383a94ae55",
+    "d4d4e6a0bd34ef30147a5464d6f17e490a54785580b816850f6874850e99175c",
+    "87490884b45967f9d10674eb45a282ecea2a5b09947370d24a2faa409f726b70"
+  ],
+  "uses": [
+    "41ce51d4268a397a4863552dfcf7aeef304710c2af059754f957c75bd0dfb9a2",
+    "b51f2d8d8306ee7e7639d00f070f230edc99a0104046f75732988e152d820ef1",
+    "b84e718e8d45902181f5acc327c6615468f54b65d652b8265cab65ce045f0ff4",
+    "1a34b17b88f664dbdf41476fca7d81bc80e1d86706e19885fd7c37e366e362f7",
+    "40e694ccddda85745d69c939bc4071465d4e0aa20298c3b07a2e05256a8ef9f7",
+    "3f0806738a6e59e477bfe5db9c4aad0d73c5b51056f2b572fe1f1923c72c5840",
+    "f5c76bc118e4feab295b876cddfd2ec2184ca4341d943017a5d160e87c62ff85",
+    "5bd7ced13e4d260ea3182662c4299e9e39494e344704acf59dd9908164bfb777"
+  ],
+  "not_opened": [
+    "1a56a0acc847754a2c1e25d8ff156b49d5a5e0c614376d9037cea2a1c60c0e50",
+    "fbc10f62ad9ce1ab96e12014368a561e06673cd1d008cdf437fe3303715bf55b"
+  ],
+  "about": "58b6ffed946b58dc737bbe5fcd40151778174fff55640ac32f3b5bae67d9e68b",
+  "statement": "Let `𝒥` embed `Γ` openly in the Galois group of `ℚ_ℓ`, and let `L`, `L′` be potentially crystalline lattices with `b : L′ ≅ Hom(L, ℤ_ℓ)` satisfying `b(g u′, g u) = χ(g) b(u′, u)`, `χ` the cyclotomic character. Let `q : L → V` be a `ℤ_ℓ`-linear equivariant map onto a finite discrete `Γ`-module, with kernel `ℓ^m L`. Let `H` and `S` be groups of maps `Γ → L′` and `Γ → V`, and `A` the maps `q ∘ z`, `z` a crystalline cocycle of `L`. If each element of `A` and `S` is cup-orthogonal to `H`, a continuous cocycle with a lift `ŝ : Γ → L` whose cup product `(g, h) ↦ ζ^b(g c(h), ŝ(g))` with each `c ∈ H` is the coboundary of a locally constant map `Γ → Q̄_ℓ^×`, `ζ` a primitive `ℓ^m`-th root of unity, then `[S : S ∩ A]` divides `[Z_f(L′) : H ∩ Z_f(L′)]`, `Z_f(L′)` the crystalline cocycles of `L′`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "01a1f5ea00a24a4efeeb0a7b8a6af00941bf9d769c24a1ac158cacacbce944e8"
+  }
+}
