@@ -1,0 +1,71 @@
+name: pr-checks
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pr-checks-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  pr-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          check-latest: true
+
+      # The values reach a later step only if proof_pin.py has validated PROOF-PIN: `get` prints nothing and fails otherwise.
+      - name: Read the proof pin
+        id: pin
+        run: |
+          repo=$(python3 -B tools/proof_pin.py get repo)
+          commit=$(python3 -B tools/proof_pin.py get commit)
+          echo "repo=$repo" >> "$GITHUB_OUTPUT"
+          echo "commit=$commit" >> "$GITHUB_OUTPUT"
+
+      - name: Check out the proof at the pin
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ steps.pin.outputs.repo }}
+          ref: ${{ steps.pin.outputs.commit }}
+          path: proof
+          persist-credentials: false
+
+      - name: Check the pin against the notation table and the proof
+        run: python3 -B tools/proof_pin.py check --proof proof
+
+      - name: Check the layered readings
+        run: python3 -B tools/check_layered_readings.py readings/en/layered
+
+      - name: Self-test proof_pin
+        run: python3 -B tools/proof_pin.py --selftest
+
+      - name: Self-test check_layered_readings
+        run: python3 -B tools/check_layered_readings.py --selftest
+
+      - name: Self-test check_notation
+        run: python3 -B tools/check_notation.py --selftest
+
+      - name: Self-test build_layered_readings
+        run: python3 -B tools/build_layered_readings.py --selftest
+
+      - name: Self-test lean_statement_cut
+        run: python3 -B tools/lean_statement_cut.py --selftest
+
+      - name: Self-test readkit
+        run: python3 -B tools/readkit.py --selftest
+
+      - name: Self-test check_lean_blocks
+        run: python3 -B tools/check_lean_blocks.py --selftest
