@@ -3,7 +3,8 @@
 
 AGREE1 is skipped when `import_closure.py` is not beside scan_graph.py, which is the normal state of this
 repository. Each cell copies scan_graph.py into a fresh temporary folder, with or without a stub
-`import_closure.py`, and runs `--selftest` there, so the case is shown to run and to be able to fail.
+`import_closure.py`, and runs `--selftest` on the copy from a different, separate working directory, so the
+case is shown to run and to be able to fail, and to look beside the script rather than where it is run from.
 """
 import sys
 if sys.version_info[:2] < (3, 12):
@@ -41,19 +42,24 @@ def ok(value, message):
         raise AssertionError(message)
 
 
-def run_cell(stub_tail=None):
+def run_cell(stub_tail=None, decoy_in_cwd=False):
     """Run `--selftest` on a fresh copy; `stub_tail` is the definition of RESULT, None for no stub.
+    The working directory is not the script's folder; `decoy_in_cwd` puts an `import_closure.py` there.
     Returns (exit status, stdout lines, marker lines, all output for messages)."""
     with tempfile.TemporaryDirectory() as d:
         folder = Path(d) / "tools"
         folder.mkdir()
         shutil.copyfile(TOOL, folder / TOOL.name)
+        cwd = Path(d) / "elsewhere"
+        cwd.mkdir()
+        if decoy_in_cwd:
+            (cwd / "import_closure.py").write_text('raise RuntimeError("decoy imported")\n', encoding="utf-8")
         marker = Path(d) / "called"
         if stub_tail is not None:
             source = f"MARKER = {str(marker)!r}\n{stub_tail}\n{STUB}"
             (folder / "import_closure.py").write_text(source, encoding="utf-8")
         r = subprocess.run([sys.executable, "-I", "-B", str(folder / TOOL.name), "--selftest"],
-                           cwd=folder, capture_output=True, text=True, timeout=600)
+                           cwd=cwd, capture_output=True, text=True, timeout=600)
         calls = marker.read_text(encoding="utf-8").splitlines() if marker.exists() else []
     return r.returncode, r.stdout.splitlines(), calls, f"exit {r.returncode}\n{r.stdout}{r.stderr}"
 
@@ -65,6 +71,12 @@ def agree1(lines):
 
 def absent_is_skipped():
     rc, lines, _calls, out = run_cell()
+    ok(rc == 0, out)
+    ok([ln for _i, ln in agree1(lines)] == [SKIP_LINE], out)
+
+
+def decoy_in_cwd_is_skipped():
+    rc, lines, _calls, out = run_cell(decoy_in_cwd=True)
     ok(rc == 0, out)
     ok([ln for _i, ln in agree1(lines)] == [SKIP_LINE], out)
 
@@ -105,7 +117,7 @@ def raising_closure_fails():
 
 
 def main():
-    cells = [absent_is_skipped, present_runs_and_passes, extra_module_fails, missing_module_fails,
+    cells = [absent_is_skipped, decoy_in_cwd_is_skipped, present_runs_and_passes, extra_module_fails, missing_module_fails,
              raising_closure_fails]
     failed = 0
     for cell in cells:
