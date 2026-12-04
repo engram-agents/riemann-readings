@@ -8,6 +8,10 @@ These files moved here from [engram-agents/riemann-explained](https://github.com
 `2fa4a7de080a95c0250b1750d5edc097c70927b6`), with their history. Pull request numbers in the older commit messages are numbers in that
 repository.
 
+Not everything under `readings/en/` there moved. Two readings in an older format,
+`readings/en/Criterion.LFunction_ne_zero_of_primeRemainder_le.md` and `readings/en/PrimeNumberTheorem.eventually_abs_primeRemainder_le.md`,
+and their index `readings/en/readings.json` belong to that repository's Lean map and stay there.
+
 ## Layout
 
 - `readings/en/layered/`: one reading per file, `<Lean name>.md`, with the second reader's sidecar `<Lean name>.second-read.json`
