@@ -1,0 +1,32 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "c35a79cdc44d78b5f6b6f0a23a0f2a0d7aaa338d5838c27d4ac17e64a415e273",
+  "steps": [
+    "b83f6c4bccc396295e1456b946b8af7216e81f301d10f5e45abf79fecd40084a",
+    "c22c5ae394b47d96f46eccddd75c0af1b33b5d2efe1d2511ba2cc79dc822c624",
+    "a7a285c3e50943c34113ffc57faf46d78fa5622ecb3d9ab45985abc1f75dcf00",
+    "697bd9fe0f9381942fc36c77135fec45d7fa4a6bf5f3f68e90e8c418c34e3455",
+    "9bf32bc4bd0d3728c31a99d0bf008df325fd03e2b02c69299792c42440e26f81"
+  ],
+  "uses": [
+    "f4c92603d24efc403cb6de15cff30ec7ab6331762530618fed005490c9a7f2a3",
+    "8300449c2c095e8dd2375a76d47c0ed6b57ab1c2e350048df81ba827cab7421c",
+    "206023da9993774190763a85b120595aea001367031c8149dbf3f1ca07061cd0",
+    "4e608dd7e73dfe3b90614bde386e14b22160f872d58977045c4b9e11d1f39021",
+    "6723719dd4ae649e1d44acc8844ce876ba4d74701b3ea8fffc267397217ce9b5",
+    "9db835cc76da7fca81eff8a47c3b81cc9878e4358966de536aac588290c6a709"
+  ],
+  "not_opened": [
+    "d88abdd6f4289e58a66f676331a65ee32b6a5bdbfbfdcdec2b75b0c86c797ec9",
+    "31e736e60e94da77f67a2d861525a6d6127ae8ad7da07f3b20da8ffb59c7e213"
+  ],
+  "about": "984e3d9b32af9cb4e5ff53600e155499c25c45262b19ddd667a19ee65cde89ba",
+  "statement": "Let `E` be a CM field with Weil data, `μ` weights at the infinite places of `E`, and `k` a natural number with `k ≤ μ(w)` at every infinite place `w`. Then there is `C : ℝ → ℝ`, positive on `[1, k + 1)`, such that every split tame character `𝔠` of weight `μ`, with character `ν` and set `S` of ramified places, has a function `Λ`, analytic on real `z > −k`, with `Λ(z) = L^S(z, ν)` for `z ≥ 1` and `|Λ(1 − z)| ∏_{w ∈ S} q_w^(1/2 − z) = C(z) L♯(z)` for `1 ≤ z < k + 1`. Here `L^S(z, ν)` is the Euler product of the base change of `ν` outside `S` and its conjugate, `q_w` is the order of the residue field at `w`, and `L♯(z) = |L^S(z, ν)| ∏_{w ∈ S} q_w^(z − 1/2)`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "3c50040a4eba94ad2c80717669de5b0b8e406ba58e0abd67c59983ac637881cb"
+  }
+}
