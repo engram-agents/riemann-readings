@@ -1,0 +1,35 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "4b3d8e2fea104fce4809f92f9ee950239947737c4937650f56450a0c23ea0b5d",
+  "steps": [
+    "c954f5f770d1976825d736002c3194c9cbf419608b03b20e15a44a15553cd163",
+    "1cb49b7e2154ae471969d66e56b1c276e0f6eb72402c899763b96da82f53d590",
+    "4a152517aa1b12ed0dc84f31f5174564ae0fe6843ae75627c9d23919c6ad0ba4",
+    "b8894d0706bbb7ee2b5326b5ae1e4d0a7a5ca169475468d8b6a9e80baa7e4cfc",
+    "ba6880e273595151db1c121d1093a0c4e7768d703b6fb8db0317719e90b1434c"
+  ],
+  "uses": [
+    "29b28d60e88233814399cbe38e3cad084e1636cffccd5d10dbba5dac00f12b89",
+    "73e133c6d486cffeebeb6be27004c63d30d40fe5a08455be50f7445bf39cfbcb",
+    "fa0eda99d9ccb031e0535b7aab550350d0c265b5b167df95469ce9061a090212",
+    "200a7f6b46675e5fbb280778e6e1900d6a7c5a24dad00a8c28e7f5eb770cabd4",
+    "b115934a773ffeede4706ad3a8cc8e9f6261e2f46ecf6dfe8e26c88ec4e97152",
+    "184211bdbbb4682a1327f9c2c006ef93455b0d02c61045b6eded1865528c2f73",
+    "d99d3610b0f0700a8f179645f070b0c38e73796468d74faf6d587194b4c88ac6",
+    "0bac7ca166e7cd1d8fce86c7f2e5fb3e8b44a8af2ac5fa27591a3fe008c095fc",
+    "4037ff8a4297b31a0cfca8b7e4c3dd78809b48cbab151944bd71b694a24ff892"
+  ],
+  "not_opened": [
+    "14254df9b23698154047f054fe90d2570aaf2669eb3fda1ec384361366083ad7",
+    "e4630f4350cde42ad61244763781f94677281ec714b9a42b4cf70789366e173f"
+  ],
+  "about": "e882904219d007f6e3dbf6b1d143ccc803815dd66813cca16448e7f09437cfdd",
+  "statement": "Let `O` be a descent pair over a CM field `E` of admissible data `D`, of ranks `#r < #n`, with character `μ` of weight `O.weight`, `t′ = #n − #r`, let labels `c` make `O` a lift setting for the trivial twist, and let `ι : ℂ ≅ ℚ̄_ℓ`, `b(v, i) ∈ ℂ`. Let `R` be a Galois representation of `E` over `ℚ̄_ℓ` of rank `#r` and type `(O, c)`, with jumps `J` and empty level, whose trace at each `g` is the limit of `ι(b(v, 1))` along most Frobenius elements tending to `g`, `v` their place. Suppose the jumps `J σ` lowered by `(#r − t′)/2 − ε O.weight(v_σ)` (`ε = cmSign σ`, `v_σ` its place) satisfy the main-summand weight conditions. Then some `T` of rank `#r` is a main summand for `O` and `b`: like a main summand, giving the traces of representations attached to lifts of `b` for every tame twist of `O`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "9d566b842207e74a11a61b23fe13d9560c82726cfd871eb3d3612e5e3690037e"
+  }
+}
