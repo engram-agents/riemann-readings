@@ -1,0 +1,30 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "60e18cfdb0b0a66bb679513bca320a5a14420ef764cac19fc78dad7e90342319",
+  "steps": [
+    "3cce8c82d3190390bcd1a15c3fba9cf5c268f1a17b03f00099c7e9355dfd31d1",
+    "567e5cc578b6388aee4a460a7aa64ac4fb14f0a95d21aa0cc88321b4bd7fafae",
+    "e784d30e32c9ab45106aff5ce7708da25d92713d81eb3bf79fb5dc4168aa89b2"
+  ],
+  "uses": [
+    "96c644c85ca3c60864df8f4a9cdc26b80eb735e2845289b3b62604c73022a0ec",
+    "243b1b98097a0f45b24efe36abad704020c63b46e6f62eb2c6b6112710d158e6",
+    "0610b507b8e626ba1664567186c8e7ad82757c84d2f34f01cd5892c298dc7dfb",
+    "2bb4cd4c902365572023520565fc2d4b30dbe17ab7573c3d2b78b164da3b4a64",
+    "dca75697d07c4de7a78de6025e5502b2e5868f8b5a8321961a03a993c8f846ef",
+    "01241a751a5ec187f0dd26f853c20e64d5594f856553770f572252087ed2cc24"
+  ],
+  "not_opened": [
+    "0a2cc647b57da19493890bebc6a128da84084f44ff31f1602674e477d4c71cea",
+    "5a456668e9f2d769426f267b680a11fab34b712311e3a52b9c1d2456fd5c3e31"
+  ],
+  "about": "6dc079d0ab592e05e278b33159b78b8f73b2b8ba28db37da8bc413a1f9a77642",
+  "statement": "Let `ℓ` be a prime and `E` a CM field in the algebraic closure `Ω` of `ℚ`, with a primitive `5040`-th root of unity and at least four infinite places, and `F` its maximal real subfield. Let `ν > 0` and `e ∈ ℕ`, let `G_ν ≤ Gal(Ω/E)` fix the `ℓ^ν`-th roots of unity, let `x_i`, `i` in a finite set `I`, be `ν`-split Frobenius data of `E` above distinct primes of `F`, and let `v_i : G_ν → ℤ/ℓ` be any maps. Then for some finite set `T` of primes of `F` containing those above `ℓ` or below an `x_i`, some Kummer map `ψ : Gal(Ω/E) → ℤ/ℓ^ν` of exponent `e` for the `x_i` off `T` has reduction `ψ mod ℓ` on `G_ν` outside the span of the `v_i`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "6ea12da86a27bcfe1006b7551035b6dd3bd6466f66f7a17f2ab7e8ca68189ab6"
+  }
+}
