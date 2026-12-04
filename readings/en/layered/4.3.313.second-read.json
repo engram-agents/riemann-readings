@@ -1,0 +1,36 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "d1ba1c6a5c9a5978811ad56a056c31363ebd11ab00c1d250168225f6cc3b2ce4",
+  "steps": [
+    "38c261b87285b397eca5a7e5c59b6735040d56805c360f3405965c41a97bfddd",
+    "b86ec0c390ca5cb44204abbaf509b0bce1c41f10aed796f990fd1a18f707d5e0",
+    "14e39a826c26de6a2ec27245a39ee414487530983e852b7f3a8d035d34173e83",
+    "fc0467eb908c407befcfd7f5b226d4b361f574fd0f3963aa83f06dabf1dac54f",
+    "84eb92732cf6aec2830c0f1a4cd2182bb32f5efe0978e78b4334028b92b08564"
+  ],
+  "uses": [
+    "863a538fb5ed1c47cc3facfc5678a056097881515d3e6bdc2410d508fcd7054a",
+    "c1a4a0dd28996a4f4ff080d288efce1d3be5c9b4bc512356007f3fac9376fc01",
+    "9090734480dbf3ac2c794d6eaf50274525d0d3df3e59a22f007bc07259ac1d48",
+    "989197cd8d8f1260b7ac3232b98f21e8c29cffe9f7a80d3d4ce42db585c0d583",
+    "c4bc1cbb74a6e94aa3d70c21a36c9703166e76894e8ca5488b04629d6c386d98",
+    "5f70efda056379cf36f9f28eecbdb92a2dca6e796c22d3e1bb79a88cbe6acffd",
+    "51d4c558ed3b43fcef3888146fd58083dc74946b37192496742fe92adad4b79a",
+    "8685fc6d0d8d72b6989055fbd637480cf8d80229898f57da0c8cc218d64c2bcb",
+    "330c7aa5920359dfa1b8f3cda35cf2c958fa079b7782d22b3cd3e680225de096",
+    "3f0ab0828fe8e56ce3def6b4af87b26cbfa0f4731c24f8eb18ebd1042c8b6e56"
+  ],
+  "not_opened": [
+    "ce10bb624aae8a40ec2cae888999c710bca4cb9aff53e448604a05e4edd09008",
+    "b3a99c935265b51ee59413e9d7647aba7660795a8b9def15524869dbe74fae1a"
+  ],
+  "about": "17e829cc45bc74b48461c5e610682ffc2cfd1f6c0989094158f08da0f1d1edc3",
+  "statement": "Let 𝔰 be a shape with n = ϱ + 1 frame vectors, r the matrix size of G₁ and X₀ its positive part, I finite, and rep a representation of U(X₀) on ℂ^I by unitary matrices. Let l = 2λ be a doubled Harish-Chandra parameter with gap 500 r³ + A and entries of absolute value at most L, c_λ the coefficient on G₁ of its discrete series and deg its formal degree. Let F : G₁ → ℂ^I be a Bessel function for rep, integrable over 𝖴 ∖ G₁, with F * (deg · c_λ) = F, and let (r + 1)⁴ (L + r + 1 + 2 n²) ≤ B. Then F has the Schur bound for rep with constants B and ‖F‖₂² / deg, the norm over 𝖴 ∖ G₁: its right derivatives V_w along words w in the matrix units are Bessel functions for rep, and for |w| ≤ 2 n² and integrable φ, ∫_{𝖴∖G₁} |∫ φ(y) V_w(g y) dy|² dg ≤ B^(2|w|) ‖F‖₂² ‖φ‖₂² / deg.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "14413c90a181a7d5dd253437ec14e92da3f52dca7ae87cf2fcfe5fab14aa5106"
+  }
+}
