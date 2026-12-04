@@ -1,0 +1,46 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "e2d9eb84aa0a09751cbb0a522808140de5caf5483b475ebd850e54dfd647e284",
+  "steps": [
+    "158f0c9749482d257e983fad043b2368205e8740f2af1f1a8205bfd43545a2a1",
+    "cb1e6f6cc9435334730f7a175927b74848200dd6acda4e884511d43737c10b8c",
+    "b8cd6310a0b072fc9c7486c52f71bc70f8a8e8b161dd6e93ec14d17485b7b293",
+    "cd6df67a4aecd8491abc0ccab6eae3d2caad4e38df760545c686b980bf39191b",
+    "a9840a1560b4bca84339d60003095c61b35954ab3b52791e672e4ab547b07518",
+    "8bc1c45d3f27a06fa3326eabb1d8a6141c44e4d2ca98464b5b6fde9ed7a098b0",
+    "387f94df44d24abe5922dff193e8bcab333f69e656f9adc8e3a387fe40dbebe8",
+    "24dead61b28ccdbbd3a0917beeaadbbcb87a340ab6a4fec73982d86f315cc3da",
+    "c1d68ed3dac284b6cb9a4d7453f11751b0a733b30b4c671f1b4ebb975be9ec3d"
+  ],
+  "uses": [
+    "a8c35eddd2e07c81181d6674c03337b0095840bdb2c1a5b5ed855502f0d3edde",
+    "1fa7a7faffeb555e032b223e8d327558aefeed626bb64375ecffc77de5092287",
+    "1753ed91946c0606fc1afbeb215bf1470e97473fd01c6245a8e7dd3fef54438f",
+    "b0802e79659c7d8b27766c830095e7e3b88967492bc9d7db5f6fc072734b7057",
+    "fe85253fff49d87eac0bc39a8bc21cf2d347cf554d01843c900e4a8fde253267",
+    "c579bc051c1aec66d467fd8afe2bc62e5abf6c433b0a2df70c30fb83e3b49547",
+    "4ff630bc9ca22cda3761188ed59b72d718a72d57e460a7a2c1aa9db8a0eb7fb7",
+    "4d5f0ecf8ff467ec850bdbe8af3369d96164226933cdc52bfbee827476f83cc4",
+    "5dc8736fb760c3811155480216beddcab897f79e38ccc0a2c93e78ce137298c4",
+    "c1cc28eb7bf83d574c0062d127137b684b2a0e0fdca8d05b96449ef0004cb8e5",
+    "2bda4b8e35b1ebaf18c9d7c529fea342687e0cdba60428587b3325122fcc25a1",
+    "ae5620943ca9bb844f7267d90b531a3f08df47050a80cd0208fb6b13c02642c3",
+    "e9da8f9b0d818859ee3871aa6ad12540715eb13848d313e7a4a932edb8ed05ab",
+    "89f89a643c4a50d49b1c6798dfe724b6b2edecb0279ff008259cbc2a8162908c",
+    "1f817dd9fb9e07d018d0eabef6dffdd83a061a4b4ec73d2199b1be7e5e6db6e2",
+    "1efe7af604017eae42f1d37526a79ec7b0e97c42f03bcf8b038a49d4204735c4"
+  ],
+  "not_opened": [
+    "8a52087df1733705a861695c7f8d90d4590d02aca113c3268a5fc31139888af0",
+    "b25512b395410aa7f912144d5e15198258525c407248b14f70f73ca9ca95bcf0"
+  ],
+  "about": "11618894227a33fff43d8411fa736d6a26335902afbbc67736eae2e560690acb",
+  "statement": "Let `k` be a field of characteristic `0` and `X` a functor on `k`-algebras with an atlas of dimension `d`. Then some Hodge class `δ` in `Hdg^d(X × X)` has this property. Let `E` be a field of characteristic `0` over `k`, `W` a separated functor on `E`-algebras whose points in fields lie in charts of dimension `d`, `u, c : W → X` on `E`-algebras, `s` a finite set of `E`-points of `W`, `t ∈ E` and `w ↦ n_w` a function to `E`. If `s` is the set of reduced coincidences of `u` and `c`, and `n_w` is the Jacobian ratio `det((t du − dc)(du − dc)⁻¹)` at each `w ∈ s`, then (a) some class relative to the complement of `s` has multiplicity `n_w` at each `w ∈ s`, and (b) `δ`, read on `E`-algebras, pulls back along `w ↦ (u(σ_t w), c w)`, `σ_t` scaling square-zero parts by `t`, to `Σ_{w ∈ s} n_w [w]`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "108c70563bc4acbe7389c5d05c00be0d5a437be6c087c7f34e5dbc984439755e"
+  }
+}
