@@ -1,0 +1,36 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "34be7ccee0f283fef97bafb2f531150594bc559e9964d2161f6b95957f433b1b",
+  "steps": [
+    "54c0b3cd8e9a1d647edf7a7005c6c94ca09c27e74b92ef45161587a0b034eedc",
+    "ce2a1c0cf22b5cdda9de261e2e69cd396e949ed101015055d745fea44b1399b0",
+    "19e01e877cae177d8bba32cb092cc93341f12f76ee20fb7e67a123abab32fc1b",
+    "557df8916da0792cdb44a0cc76a1ca285c6b9e9a6a431bd829492a22333ef801",
+    "b5c546efdeb35c264750e5468812598403cd39133cb6fe99e1dd719dd3fd0080"
+  ],
+  "uses": [
+    "8119e9799e570f73d42502c7e5075f95cf9e171084b63432739364d2d3b4c182",
+    "db7aeb505a551b2f3fee949916d3ed395650a405dfe2017c66c928f98aecf31f",
+    "a28f221865fa4016e7ef0bac19d5b453606699ad2964c925464ecd5793657cea",
+    "ec2071687d26b25fe68402ea27c83698592a38709be2d9fe33bb7df68679425e",
+    "c5570985dea7d3b58566432be6646b0aa5018d79c1a779ff06afc6a38d73c5df",
+    "dee7b2a2feb1a2df782e892ef1a6a8d292a5f1103eaa3b8ec563070481b31300",
+    "4b961ad532ac36837d28772df26042373e6d974ac3ac05c0fcd211ab569787bf",
+    "0740d36c6ea03dba000b6286d55371ceef1590c3282a32782ec54c15637a2f5a",
+    "2254d04b37ec567922cb988edf03b447d7ef3d05d6f4001efea6a3884c705afd",
+    "5eb8fe85ea3915cf77e588102666a355e03fd1fd07c7fa88ebee58db3161055e"
+  ],
+  "not_opened": [
+    "2b7e352dcf7027b2c5fb501ecdf115e11b62fd05e75f3b775c82def38b7ed992",
+    "c546d4a7f5070538448b700f75be52a70518c4010ea3659b75698eb7e42dc981"
+  ],
+  "about": "b7a8cab048cd7c4760af041383f18e2cedb1bc090721fbb06b013f6476b51792",
+  "statement": "Let `S` be admissible filling data for a unitary group over a CM field `E` with a CM type and Weil data, size parameter `b`, and `ρ` a unitary representation of its finite group `Ḡ` on a finite-dimensional complex inner product space `V`. Let `P` be a linear map to `V` from the source, of dimension `D_X`, whose blocks `P* ρ(s) P` are the conjugates of sums of amplitudes, over rational elements of reduction `s`, divided by the unipotent covolume. Let `e₀ = g₀ ⊗ g₁`, each `g_i` a central idempotent of the group algebra of factor `i` of `Ḡ`, the coefficient of `1 − g_i` at `1` having real part at most `b⁻⁸/2`. Then for each subspace `U` of the source, with orthogonal projection `pr_U`, the squared Hilbert–Schmidt norm of `ρ(e₀) P pr_U` is at least the dimension of `U` minus `5 b⁻⁴ D_X`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "6368d2475c0073303c2a6b17f98d1a810705521a351a790fa9dab6cfce45b01d"
+  }
+}
