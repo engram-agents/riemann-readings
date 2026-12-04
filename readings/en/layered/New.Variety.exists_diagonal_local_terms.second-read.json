@@ -19,10 +19,10 @@
     "1fa7a7faffeb555e032b223e8d327558aefeed626bb64375ecffc77de5092287",
     "1753ed91946c0606fc1afbeb215bf1470e97473fd01c6245a8e7dd3fef54438f",
     "b0802e79659c7d8b27766c830095e7e3b88967492bc9d7db5f6fc072734b7057",
-    "fe85253fff49d87eac0bc39a8bc21cf2d347cf554d01843c900e4a8fde253267",
-    "c579bc051c1aec66d467fd8afe2bc62e5abf6c433b0a2df70c30fb83e3b49547",
+    "0e9c32c727564bb082d099e945a821813f72c733c9c3281304c596a4f48455c0",
+    "c48bfef7b26398d14e72dda1bc9efcce5172f97ac8cf8573a57d9b0840cab3a1",
     "4ff630bc9ca22cda3761188ed59b72d718a72d57e460a7a2c1aa9db8a0eb7fb7",
-    "4d5f0ecf8ff467ec850bdbe8af3369d96164226933cdc52bfbee827476f83cc4",
+    "6b78d9716fb6f89691fc0d251b6fbc05a3fa22f9e244a41e317fcbef87c3eeda",
     "5dc8736fb760c3811155480216beddcab897f79e38ccc0a2c93e78ce137298c4",
     "c1cc28eb7bf83d574c0062d127137b684b2a0e0fdca8d05b96449ef0004cb8e5",
     "2bda4b8e35b1ebaf18c9d7c529fea342687e0cdba60428587b3325122fcc25a1",
@@ -30,17 +30,17 @@
     "e9da8f9b0d818859ee3871aa6ad12540715eb13848d313e7a4a932edb8ed05ab",
     "89f89a643c4a50d49b1c6798dfe724b6b2edecb0279ff008259cbc2a8162908c",
     "1f817dd9fb9e07d018d0eabef6dffdd83a061a4b4ec73d2199b1be7e5e6db6e2",
-    "1efe7af604017eae42f1d37526a79ec7b0e97c42f03bcf8b038a49d4204735c4"
+    "a04cf4cc0ea30816552aa14b0f70e09d679b6ae4978c6fe8e21476ce96dd5d93"
   ],
   "not_opened": [
     "8a52087df1733705a861695c7f8d90d4590d02aca113c3268a5fc31139888af0",
     "b25512b395410aa7f912144d5e15198258525c407248b14f70f73ca9ca95bcf0"
   ],
   "about": "11618894227a33fff43d8411fa736d6a26335902afbbc67736eae2e560690acb",
-  "statement": "Let `k` be a field of characteristic `0` and `X` a functor on `k`-algebras with an atlas of dimension `d`. Then some Hodge class `δ` in `Hdg^d(X × X)` has this property. Let `E` be a field of characteristic `0` over `k`, `W` a separated functor on `E`-algebras whose points in fields lie in charts of dimension `d`, `u, c : W → X` on `E`-algebras, `s` a finite set of `E`-points of `W`, `t ∈ E` and `w ↦ n_w` a function to `E`. If `s` is the set of reduced coincidences of `u` and `c`, and `n_w` is the Jacobian ratio `det((t du − dc)(du − dc)⁻¹)` at each `w ∈ s`, then (a) some class relative to the complement of `s` has multiplicity `n_w` at each `w ∈ s`, and (b) `δ`, read on `E`-algebras, pulls back along `w ↦ (u(σ_t w), c w)`, `σ_t` scaling square-zero parts by `t`, to `Σ_{w ∈ s} n_w [w]`.",
+  "statement": "Let `k` be a field of characteristic `0` and `X` a functor on `k`-algebras with an atlas of dimension `d`. Then some Hodge class `δ` in `Hdg^d(X × X)` has this property. Let `E` be a field of characteristic `0` over `k`, `W` a separated functor on `E`-algebras whose points in fields lie in charts of dimension `d`, `u, c : W → X` on `E`-algebras, `s` a finite set of `E`-points of `W`, `t ∈ E` and `w ↦ n_w` a function to `E`. If `s` is the set of reduced coincidences of `u` and `c`, and `n_w` is the Jacobian ratio `det((t du − dc)(du − dc)⁻¹)` at each `w ∈ s`, then (a) some class relative to the complement of `s` has multiplicity `n_w` at each `w ∈ s`, and (b) `δ`, read on `E`-algebras, pulls back along `(u ∘ σ_t, c)`, `σ_t` scaling square-zero parts by `t`, to `Σ_{w ∈ s} n_w [w]`.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-04",
-    "sha256": "108c70563bc4acbe7389c5d05c00be0d5a437be6c087c7f34e5dbc984439755e"
+    "sha256": "4cd79acf77c2d222d2f0a6f4d988105356ab401a412812e88279a50d3b07ba69"
   }
 }
