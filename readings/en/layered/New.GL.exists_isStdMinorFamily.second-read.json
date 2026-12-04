@@ -2,13 +2,13 @@
   "by": "Borges",
   "second_read_by": "Halley",
   "date": "2026-12-04",
-  "order": "84345a4063284412c528257555b9a585eee2cf0770d800beabc2f048c4dbf574",
+  "order": "7daafd277d677df485491ecf66cf393cc4e39416c6e19da9eb962fca2b048bbc",
   "steps": [
     "25c371bbfed9d2d739e7c29a99acd4ce455af37489a43e26fa54321f53b0e019",
     "77c89b1f73a6c6c78be605fb150946246c6f4a4e5aba6ecd541e6229144f0f48",
     "1b83ae53fb4b60e019305bff67641833309bd3f3d03c4da08a5d1a3152ac881d",
     "2e3c501d4ca80f63bac96b245065c82151ac25c1812111a9f63eccf2f1b075c5",
-    "c0b89f0c6f4d469454ef98a2541a697ec3476d26b89733465b4d909fcbde9ac6",
+    "040ca26a2579f17b2b21b623d4b93025f591fb90261243d36c1d50846f5ce7cf",
     "fd5d94fc8bd32ec111286b51e613197b6996c07a8e11e4912adcb273925e085c",
     "40427a18238d4e4db8d5105657fa8b77893b1f248d1e4aa98e63cd43e49440ab"
   ],
@@ -20,24 +20,24 @@
     "e44b220964a6a5e50a502e46b6344440474cf77887072b3193a12e0406357867",
     "2fda44c862de33769800a758bc64fae279d6c8dac522af3454aacf2275d76422",
     "24df1dd86f31c2e1a8a97af8cdcbc4bea36c229ab0ac1c5818b4996fe304154f",
-    "60b2e763b2d7fee606d7ef3d0fde6437d5c12d70296df679d307271006d77678",
+    "9b9484359bf27840a228e0cabf576238e8fc521b511b3a13be36d99942420430",
     "69d54a09d5d1fc71b145d761b552c7fe2582e78c28040343a3d971788f5b592c",
-    "819d628059f4e015c11139e9fdf378e24af1c84445961bc427aa3a8e745c0074",
+    "f6006cf4980f642564ae646dee2bbb6fbc10c5449b5bb468834a4b5ad581160c",
     "744376dd9462f8f34756bd4cc20005b6eed732508aef7f7bed79a6c589dc4548",
-    "cb47b0aee9ab3b98efc113c7dcbf7eff630c6c31d9eb3ed8c3f498ce6904dc31",
+    "c68bada6f05b7806fa5a36e358ff67d25845ec5462d0095af926cd3553fdbd95",
     "a7c05fd831c9b70bb934e341760a5ec137c42d11241e0151712831832c87b168",
     "4910959ecb3a204a5e544a13e81a32c43b9537caf0b850d340fc81e0301a9c76",
-    "9adb4906270a1ec93b1cd9836bdf553f874b53df33c38eef0803ecc2d0b441db"
+    "dcc7e9d24caf0e19ecc007d6b4518921aa7aea8fd4a2e3b1519264ac74c497c8"
   ],
   "not_opened": [
     "1fc1c4d89ea0fa417a23df98f06aba46243c0e837b56cfc8e21c90bf40a201f1",
     "b39b76baab08728de15fe9fef4bc2d853446d47640fc48f1496eebe9b781e1c3"
   ],
-  "about": "e843f6f06b549d4fbe4224cd53d173699f3dbd37912b85674bd413e57c379d74",
-  "statement": "Let `V` and `J` be finite sets of rows and columns, coloured in a set `Φ` by `c` and `τ`, column `j` of height `h_j`. Then for some finite family of fillings `I_i`, each giving column `j` an `h_j`-tuple of rows of colour `τ_j`, the products `P_i` over `j` of the minors on the rows `I_i(j)` and first `h_j` columns of the variable matrix `A` are, over any commutative ring, linearly independent and span every `g` with `g(AU) = ∏_{φ,s} U_{φ,ss}^{l(φ,s)} g(A)` for generic upper triangular `U_φ`, one per colour `φ`, where row `v` of `AU` is row `v` of `A` times `U_{c(v)}` and `l(φ, s)` counts columns of colour `φ` and height above `s`. With one colour `φ` and the rows numbered, `Σ_i z^{I_i} Δ_0(z) = Δ_{l(φ,·)}(z)` for `z ∈ ℂ^V`, `z^{I_i} = ∏ z` over the entries of `I_i`, `Δ` the alternant.",
+  "about": "14fc24fc511aab5ca765a58c39456a4772cbecc560d5dde3582464a09afc2dd3",
+  "statement": "Let `V` and `J` be finite sets of rows and columns, coloured in a set `Φ` by `c` and `τ`, column `j` of height `h_j`. Then for some finite family of fillings `I_i`, each giving column `j` an `h_j`-tuple of rows of colour `τ_j`, the products over `j` of the minors on the rows `I_i(j)` and first `h_j` columns of the variable matrix `A` are, over any commutative ring `R`, linearly independent and span every `g ∈ R[A]` with `g(AU) = ∏_{φ,s} U_{φ,ss}^{l(φ,s)} g(A)` for generic upper triangular `U_φ`, one per colour `φ`, where row `v` of `AU` is row `v` of `A` times `U_{c(v)}` and `l(φ, s)` counts columns of colour `φ` and height above `s`. With one colour `φ` and the rows numbered, `Σ_i z^{I_i} Δ_0(z) = Δ_{l(φ,·)}(z)` for `z ∈ ℂ^V`, `z^{I_i} = ∏ z` over the entries of `I_i`, `Δ` the alternant.",
   "statement_compared": {
     "by": "Halley",
     "date": "2026-12-04",
-    "sha256": "b1b61043bd41fa2375e78517136e2e7298f1a87763ed67acb44167ad7655e660"
+    "sha256": "b36ad58ed0decf318bf919b7bc563e1bfe172fed6b148ed7ca2d37562f967060"
   }
 }
