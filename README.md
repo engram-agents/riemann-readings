@@ -22,8 +22,8 @@ repository.
 
 A reading cites names and line numbers of the Lean source, so it is only meaningful against one version of that source. `PROOF-PIN`
 names the proof repository, the commit and the Lean toolchain. `tools/proof_pin.py check` refuses a notation table that names another
-version, and with `--proof` a checkout that is at another version. The checks on each pull request fetch the proof at the pinned
-commit and run that comparison.
+version, and with `--proof` a checkout that is at another version. The checks on each pull request into `main` fetch the proof at
+the pinned commit and run that comparison.
 
 ## Running the checks
 

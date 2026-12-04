@@ -1568,7 +1568,7 @@ def _t_floor(tmp):
     here = os.path.abspath(__file__)
     r = subprocess.run([sys.executable, here, "--help"], capture_output=True, text=True, timeout=60, cwd=tmp)
     _true(r.returncode == 0 and "usage" in r.stdout and r.stderr == "", "--help is harmless")
-    _eq(os.listdir(tmp).count("drafts"), 0, "--help wrote nothing")
+    _eq(os.listdir(tmp), [], "--help wrote nothing")
     src = _read(here)
     body = src.split('"""', 2)[2].lstrip("\n")
     _true(body.startswith('import sys\nif sys.version_info[:2] < (3, 12):\n    raise SystemExit("readkit.py: needs Python 3.12'),

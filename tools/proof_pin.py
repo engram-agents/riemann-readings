@@ -26,15 +26,16 @@ CONTRACT (cases, prefix PP-; the cases were written before the code and are run 
               same refusals and nothing on stdout.
  PP-NOTATION  `check` requires `readings/en/notation.json` under the root: its `source.commit` equals the pin commit and its
               `source.repo` equals the name part of the pin `repo`. Else `PIN-NOTATION`, one line per fault; a file that is absent, not a
-              regular file (no symlink on the path is followed), over 8 MiB, not UTF-8 or not JSON, or whose `source` is not an object, is
-              the same code.
+              regular file (no symlink on the path is followed), over 8 MiB, not UTF-8 or not JSON, that writes a key twice in one object at
+              any level (`check_notation.py` cannot read such a table either), or whose `source` is not an object, is the same code.
  PP-PROOF     With `--proof DIR`: DIR is the top of a git work tree (a folder inside another repository does not pass), else
               `PIN-PROOF-TOP` (also when git cannot be run); its HEAD equals the pin commit, else `PIN-PROOF-HEAD`. The git variables
               that point at another repository (`GIT_DIR`, `GIT_WORK_TREE` and the like) are removed before git is asked.
  PP-TOOLCHAIN With `--proof DIR`: the regular file `DIR/grh/lean-toolchain` (no symlink on the path under DIR is followed, at most 4096
               bytes), stripped of surrounding whitespace, equals the pin toolchain. Else `PIN-TOOLCHAIN`.
- PP-REFUSE    Every refusal is exactly one stderr line starting `PIN-<CODE> `; text taken from a file is escaped with repr. A refusal of
-              PROOF-PIN itself stops the run; otherwise every fault found is listed. Never a traceback.
+ PP-REFUSE    Every refusal is exactly one stderr line starting `PIN-<CODE> `; text taken from a file is escaped with repr, and a repr
+              over 200 characters is cut there and marked `...(cut)`. A refusal of PROOF-PIN itself stops the run; otherwise every
+              fault found is listed. Never a traceback.
  PP-USAGE     Anything else on the command line, an empty `--root` or `--proof` included, is a usage error: exit 2.
 
 Exit codes: 0 all pass; 1 one or more refusals; 2 usage error; `--selftest`: 0 all pass, 4 any fails. A normal run does not run the
@@ -62,6 +63,7 @@ KEYS = ("repo", "commit", "toolchain")
 PIN_LIMIT = 4096
 TOOLCHAIN_LIMIT = 4096
 NOTATION_LIMIT = 8 * 1024 * 1024
+ECHO_LIMIT = 200           # characters of the repr of a text taken from a file that a refusal line shows
 _VALUES = {"repo": re.compile(r"[A-Za-z0-9._-]+/[A-Za-z0-9._-]+"),
            "commit": re.compile(r"[0-9a-f]{40}"),
            "toolchain": re.compile(r"leanprover/lean4:v[0-9]+\.[0-9]+\.[0-9]+(?:-rc[0-9]+)?")}
@@ -87,6 +89,29 @@ class _Unreadable(Exception):
     def __init__(self, kind, why):
         super().__init__(why)
         self.kind, self.why = kind, why
+
+
+class _Repeated(Exception):
+    """A key written twice in one JSON object."""
+
+    def __init__(self, key):
+        super().__init__(key)
+        self.key = key
+
+
+def _shown(value):
+    """The repr of a value taken from a file, cut after ECHO_LIMIT characters and marked."""
+    text = repr(value)
+    return text if len(text) <= ECHO_LIMIT else text[:ECHO_LIMIT] + "...(cut)"
+
+
+def _unique_keys(pairs):
+    out = {}
+    for key, value in pairs:
+        if key in out:
+            raise _Repeated(key)
+        out[key] = value
+    return out
 
 
 def _read_regular(base, parts, limit):
@@ -146,9 +171,9 @@ def read_pin(root):
         head = key + ": "
         value = line[len(head):]
         if not line.startswith(head) or not value or value[0].isspace():
-            return form("line %d is not `%s: value` with one space: %r" % (n, key, line))
+            return form("line %d is not `%s: value` with one space: %s" % (n, key, _shown(line)))
         pin[key] = value
-    bad = [Refusal("VALUE", "PROOF-PIN %s: bad value %r" % (k, pin[k])) for k in KEYS if not valid_value(k, pin[k])]
+    bad = [Refusal("VALUE", "PROOF-PIN %s: bad value %s" % (k, _shown(pin[k]))) for k in KEYS if not valid_value(k, pin[k])]
     return (None, bad) if bad else (pin, [])
 
 
@@ -157,9 +182,11 @@ def check_notation_source(root, pin):
     name = "readings/en/notation.json"
     try:
         data = _read_regular(root, ("readings", "en", "notation.json"), NOTATION_LIMIT)
-        table = json.loads(data.decode("utf-8"))
+        table = json.loads(data.decode("utf-8"), object_pairs_hook=_unique_keys)
     except _Unreadable as e:
         return [Refusal("NOTATION", e.why)]
+    except _Repeated as e:
+        return [Refusal("NOTATION", "%s cannot be read: repeated key %s" % (name, _shown(e.key)))]
     except (ValueError, RecursionError) as e:        # not UTF-8, not JSON, a number too long, nested too deeply
         return [Refusal("NOTATION", "%s cannot be parsed: %s" % (name, type(e).__name__))]
     source = table.get("source") if isinstance(table, dict) else None
@@ -169,7 +196,7 @@ def check_notation_source(root, pin):
     for key, want in (("commit", pin["commit"]), ("repo", pin["repo"].split("/")[1])):
         got = source.get(key)
         if got != want:
-            out.append(Refusal("NOTATION", "%s source.%s is %r, the pin says %r" % (name, key, got, want)))
+            out.append(Refusal("NOTATION", "%s source.%s is %s, the pin says %r" % (name, key, _shown(got), want)))
     return out
 
 
@@ -214,7 +241,7 @@ def check_toolchain(proof, pin):
     except UnicodeDecodeError:
         return [Refusal("TOOLCHAIN", "grh/lean-toolchain is not UTF-8")]
     if text != pin["toolchain"]:
-        return [Refusal("TOOLCHAIN", "grh/lean-toolchain says %r, the pin says %r" % (text, pin["toolchain"]))]
+        return [Refusal("TOOLCHAIN", "grh/lean-toolchain says %s, the pin says %r" % (_shown(text), pin["toolchain"]))]
     return []
 
 
@@ -516,6 +543,52 @@ def _t_notation_bad(tmp):
     _refused(["check", "--root", r], ["PIN-NOTATION"], "a symlinked folder on the path")
 
 
+@_case("PP-NOTATION-REPEATED")
+def _t_notation_repeated(tmp):
+    # every table here would pass if the last of the repeated keys silently won
+    good = '"source": {"repo": "the-proof", "commit": "%s"}' % _SHA
+    bad = {"source twice": '{"source": {}, %s}' % good,
+           "commit twice": '{"source": {"repo": "the-proof", "commit": "%s", "commit": "%s"}}' % (_OTHER, _SHA),
+           "deep": '{%s, "concepts": [{"a": {"id": 1, "id": 1}}]}' % good,
+           "another key": '{"rules": [], "rules": [], %s}' % good}
+    for i, (name, text) in enumerate(sorted(bad.items())):
+        err = _refused(["check", "--root", _root(tmp, "d%d" % i, notation=text)], ["PIN-NOTATION"], name)
+        _true("repeated key" in err, "%s: the line says why (%r)" % (name, err))
+    forged = "k\nPIN-FORGED y"
+    text = '{%s, %s: 1, %s: 2}' % (good, json.dumps(forged), json.dumps(forged))
+    err = _refused(["check", "--root", _root(tmp, "forge", notation=text)], ["PIN-NOTATION"], "a forged line in a key")
+    _true(repr(forged) in err, "escaped (%r)" % err)
+
+
+@_case("PP-ECHO-BOUND")
+def _t_echo(tmp):
+    def cut(argv, code, value, what):
+        err = _refused(argv, [code], what)
+        shown = repr(value)
+        _true(shown[:200] + "...(cut)" in err, "%s: the first 200 characters of the repr, marked cut (%r)" % (what, err[:600]))
+        _true(shown[:201] not in err and len(err) < 400, "%s: no more than that (%d characters)" % (what, len(err)))
+
+    long = "x" * 3000
+    cut(["get", "repo", "--root", _root(tmp, "v", pin=_pin_text(repo=long))], "PIN-VALUE", long, "a bad value")
+    line = "repo:  " + long
+    cut(["check", "--root", _root(tmp, "f", pin=_pin_text().replace("repo: someone/the-proof", line))], "PIN-FORMAT", line,
+        "a badly formed line")
+    table = json.dumps({"source": {"repo": long, "commit": _SHA}})
+    cut(["check", "--root", _root(tmp, "n", notation=table)], "PIN-NOTATION", long, "a notation value")
+    nest = [[long]]
+    table = json.dumps({"source": {"repo": "the-proof", "commit": nest}})
+    cut(["check", "--root", _root(tmp, "l", notation=table)], "PIN-NOTATION", nest, "a notation value that is not a string")
+    table = '{"%s": 1, "%s": 2}' % (long, long)
+    cut(["check", "--root", _root(tmp, "k", notation=table)], "PIN-NOTATION", long, "a repeated key")
+    d, head = _proof(tmp, toolchain=long)
+    cut(["check", "--root", _root(tmp, "t", commit=head), "--proof", d], "PIN-TOOLCHAIN", long, "a toolchain file")
+    # the boundary: a repr of exactly 200 characters is whole, one more is cut
+    whole = "y" * 198
+    err = _refused(["get", "repo", "--root", _root(tmp, "w", pin=_pin_text(repo=whole))], ["PIN-VALUE"], "200 characters")
+    _true(repr(whole) in err and "(cut)" not in err, "a repr of 200 characters is not cut (%r)" % err)
+    cut(["get", "repo", "--root", _root(tmp, "o", pin=_pin_text(repo=whole + "y"))], "PIN-VALUE", whole + "y", "201 characters")
+
+
 @_case("PP-PROOF-OK")
 def _t_proof_ok(tmp):
     d, head = _proof(tmp, toolchain="  \n" + _TOOLCHAIN + " \n\n")
@@ -529,6 +602,9 @@ def _t_proof_head(tmp):
     d, head = _proof(tmp)
     err = _refused(["check", "--root", _root(tmp), "--proof", d], ["PIN-PROOF-HEAD"], "another commit")
     _true(head in err and _SHA in err, "both commits are named (%r)" % err)
+    near = head[:-1] + ("1" if head[-1] == "0" else "0")
+    _refused(["check", "--root", _root(tmp, "near", commit=near), "--proof", d], ["PIN-PROOF-HEAD"],
+             "a pin that differs from HEAD in its last digit only")
     empty = os.path.join(tmp, "unborn")
     _put(os.path.join(empty, "grh", "lean-toolchain"), _TOOLCHAIN)
     _git(empty, "init", "-q")

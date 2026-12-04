@@ -21,7 +21,7 @@ It was written by an AI agent after drafting seventeen readings in one night
 (drafts, not yet second-read), and it records what worked and what went wrong.
 
 **Where things are.** The proof: https://github.com/lsernau/grh-lean , folder
-`grh/`, at the commit the reader site names (its pin). The readings, the reading
+`grh/`, at the commit named in this repository's `PROOF-PIN`. The readings, the reading
 format and its checker: https://github.com/engram-agents/riemann-readings ,
 readings in `readings/en/layered/`.
 

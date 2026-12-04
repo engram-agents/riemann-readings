@@ -152,6 +152,18 @@ that no `let` or `have` owns, the word `where`, or a `|` that begins its line an
 executes anything. `cut_declaration(text, start, end, name_off)` returns the kind, the cut kind, the part (doc comment and statement) and the
 text a reader is said to have compared with. The host build of layered readings hashes that text. `python3 tools/lean_statement_cut.py --selftest`
 
+**`tools/check_lean_blocks.py SRC_ROOT NOTE.md [NOTE.md ...]`** tests every fenced `lean` block of a note against the Lean
+files that the note's own table under `## Files this note was written from` lists, read under SRC_ROOT. A block is verbatim
+when it is an exact substring of one listed file; a block that matches only after runs of whitespace are collapsed is reported
+as whitespace-only, and any other as not found. A block that is not verbatim is acknowledged instead when the line before it
+points to a dated correction and the note has the correction heading of that date (the exact wording is in the tool's
+docstring, `CONTRACT`). It sees fenced `lean` blocks only, and prints per note how many it checked, so that none checked can be
+told from all passing. **It is not run over the readings here:** they hold no fenced `lean` block (they point to the Lean with
+`{lean ...}` markers), so such a run would check nothing and could not fail. This file has a second copy in
+[engram-agents/riemann-explained](https://github.com/engram-agents/riemann-explained), where it checks the notes; change both
+in one pass. A run on notes first runs the self-test silently.
+`python3 tools/check_lean_blocks.py SRC_ROOT NOTE.md [NOTE.md ...]` and `python3 tools/check_lean_blocks.py --selftest`
+
 ## Exit codes
 
 - `check_layered_readings.py`: 0 no refusal (a `draft` reading is not a refusal); 1 a refusal, or `CHECKED NOTHING` (no reading in DIR); 2 usage error, DIR not a folder, or a reading that is not UTF-8; 4 the self-test failed, nothing reported. `--selftest`: 0 all pass, 4 any fails. `--items PATH`: 0 every reading clean; 1 a refusal (clean readings still print) or `CHECKED NOTHING`; 2 usage error or unreadable input; 4 the self-test failed.
@@ -159,4 +171,5 @@ text a reader is said to have compared with. The host build of layered readings 
 - `readkit.py`: `kit`: 0 skeleton written; 1 nothing written (not a star or ambiguous, no source record for the star, no proof lines, the skeleton refused by the repository checker, or the skeleton file exists); 2 usage error, `--out` inside `--pub` or `--src`, a repository checker that is not found, cannot be loaded, crashes or returns the wrong shape, an empty `--repo` or one that is a file, or an input that cannot be read or is of the wrong shape. `check`: 0 no refusal (advisories do not refuse); 1 a refusal of the checker, a statement that is not a star, or a `TODO` left; 2 usage error, a checker that is not found, cannot be loaded, crashes or returns the wrong shape, or unreadable input (a missing or non-UTF-8 reading included). `doc`: 0 every name printed; 1 a name that is not a star or has no source record (the other names are still printed); 2 usage error or unreadable input. `--selftest`: 0 all pass, 4 any fails.
 - `build_layered_readings.py`: 0 built (a `draft` reading builds unless `--for-publication`); 1 refused, nothing written (a refusal of the check, `LREAD-*` of the host, `SKEL-MATHS-DRAFT`, or `CHECKED NOTHING`); 2 usage error, or an input that cannot be read (a symlink, a file over 8 MiB, a map index of the wrong shape, an output folder inside an input folder); 4 the self-test failed, nothing reported. `--selftest`: 0 all pass, 4 any fails.
 - `lean_statement_cut.py --selftest`: 0 all pass, 4 any fails; any other command line is a usage error, exit 2.
+- `check_lean_blocks.py`: 0 every block of every note is verbatim or acknowledged (a note with no `lean` block passes, as checked 0); 1 a block that is whitespace-only or not found, or a listed file that is missing (a note that cannot be read also ends with status 1, with a Python traceback); 2 usage error, or a note with blocks and no parsable file table; 4 the self-test failed, no result reported. `--selftest`: 0 all pass, 4 a case fails or the self-test leaves files in its temporary folder.
 - `proof_pin.py`: 0 all pass (`get`: the value printed); 1 one or more refusals; 2 usage error. `--selftest`: 0 all pass, 4 any fails.
