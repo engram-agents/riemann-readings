@@ -1,0 +1,34 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "abbfdf56fc19e421d0182741e02b2c1a9ea00761de1a58c04b583e5e9476a1a3",
+  "steps": [
+    "16f682978dec351b2b0006cad5f8030542bc7ac6fac51828916148c9f9ace116",
+    "9040be98ef87aa3b6c34f228b43e74991067097e5b2067ec160ef650d65b18aa",
+    "be88e25b3ac7ea81aef3e5026484a15968bcf2fd0a0572af709378c30b93cf23",
+    "6ed1f72d6f6adfa5868d13cc66a7fcfb5a01d51992c8a237bc3e48f85171bdbb",
+    "f7a897e38553af8bd39a30a741fa5200acafa590d321cba94505c5fd6eb12825"
+  ],
+  "uses": [
+    "79aed67cf15e5b3722e5c0928fba6cb95c3b75139a5511fe0a28069f2bfa4751",
+    "21e29a62fb98f8b943c3622da48a3f4007118f0b1bd4db0d4bd62ddd5c254d4a",
+    "3cdd45efd58ed260a5a817a61f672087915762ce0ff06040b515f7669b1cf46f",
+    "3deda47c0369d997cc0d5ec70f00968890bab48be8ffbe85b9e088fa580a43cd",
+    "7205928dac13600374cae4d58d9329427e4cf990b31d99f5bc533183a67c5452",
+    "e17c65f1dd26ff5dcd1b30e77f7d8b3d5e94bccc60e4d20ee23d9996913c5479",
+    "f46fed976387a827e77e755cba67a223035de9e9f9bf1e92aa1a33f8cb951d99",
+    "63668e54d874397db2b400441735291c950c8de680853176bdec11d9804a35bf"
+  ],
+  "not_opened": [
+    "2f856bb08bb5a12057f1d064b0ba22ade2ecfd9eaa9b425abd989654320597cf",
+    "a8cae96ded234f3d0f024038642abca440176a2a7493568d318c826cd7f699b0"
+  ],
+  "about": "0dd18c9c889ea0ac90676fbab5a828deb3e9e2c2818d38d18077d807b6f70d8b",
+  "statement": "Let `C` be a CM lattice for a prime `d ≡ 7 mod 8`, `p` a prime with a `p`-adic place `ιₚ : ℂ → ℂ_p`, and `γ_p` the rate: `0`, `p/(p² − 1)` or `1/(2p − 2)` when `p` is split, inert or ramified in `ℚ(√−d)`. Let `𝒪[[y]]` be the ring of the series `g(y)`, `g` a power series over the integers of `ℂ_p` and `y` the coordinate of `C`, expanded as a Taylor series whose coefficients `ιₚ` carries to `ℂ_p`, and let `g_n` be the `n`-th coefficient. Then for every natural number `n` there is `g` in `𝒪[[y]]` with `‖n! g_n‖ ≥ p^(−n γ_p)` for the norm of `ℂ_p`, that is, `v(n! g_n) ≤ n γ_p` for its valuation `v`, `v(p) = 1`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "4e7b8cda81328009ce022ee9bda6aec0d7a0b6b305b9eef9f4acee82f1f47bf9"
+  }
+}
