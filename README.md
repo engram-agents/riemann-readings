@@ -64,4 +64,4 @@ Two licences, by kind of file.
   Creative Commons Attribution 4.0 International; the full terms are in [LICENSE](LICENSE).
 
 Neither licence covers what is not ours: text quoted from [lsernau/grh-lean](https://github.com/lsernau/grh-lean) keeps that
-repository's licence, the Apache License 2.0.
+repository's licence, the Apache License 2.0. Its licence and notices are in [third-party/grh-lean](third-party/grh-lean/README.md).
