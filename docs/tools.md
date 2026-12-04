@@ -177,21 +177,24 @@ the letters Lean accepts at the start of an identifier, such as `𝒮`.
 
 The exception is the name Lean generates for an unnamed `instance`, such as `instNonemptyReducedClosure`. The tool does not
 resolve it. It skips the citation in the same way (`NOTICE`, `PARTIAL`, nothing read for it) only if the name is not found,
-its last part is `inst` and a capitalised rest made of characters Lean accepts inside an identifier, the pinned source has
-an unnamed `instance` in that namespace (and in that file, if the citation names one), and the rest starts with the class
-name at the head of that instance's result type. Otherwise the run is refused.
+its last part is `inst` and a capitalised rest of at least two characters, made of characters Lean accepts inside an
+identifier, the pinned source has an unnamed `instance` in that namespace (and in that file, if the citation names one), and
+the rest starts with the class name at the head of that instance's result type. Otherwise the run is refused.
 
-It is also refused on a near miss of a name somebody wrote: the same namespace, in any file, has a named declaration whose
-last part is `inst` and a capitalised rest, and that part begins with the cited one or is within edit distance 2 of it
+It is also refused on a near miss of a name somebody wrote: the same namespace, in any file, has a named declaration of any
+kind whose last part is `inst` and a capitalised rest, and that part begins with the cited one or is within edit distance 2 of it
 (inserted, deleted or changed characters, so an adjacent swap counts 2; an exact match is included). Named declarations are
 those of the tool's declaration index and also every named `instance` that opens its line, after attributes with no `]`
 inside and after modifiers, so `scoped` and `local` ones count, which the index does not hold.
 
-The limit: this is a text heuristic. A mistyped generated name, or a mistyped named instance that the near-miss rule does
-not reach, whose rest still starts with the class name and passes the other tests above, is skipped with `PARTIAL`, not
-caught. The near-miss rule can also refuse a real generated name that is close to a named one. An unnamed `instance` is not
-found if the scan cannot read the head of its result type, or finds no `:=` or `where` for it (as for one defined by `|`
-arms with neither); the citation is then refused unless another instance matches.
+The limit: this is a text heuristic. A mistyped generated name, or a mistyped named declaration that the near-miss rule
+(which covers named declarations of any kind) does not reach, whose rest still starts with the class name and passes the
+other tests above, is skipped with `PARTIAL`, not caught. The rule looks only in the cited namespace, so a real named
+instance cited with a dropped or wrong namespace (`New.instNeZeroNatB` for `New.Data.instNeZeroNatB`) that passes those
+tests there is skipped with `PARTIAL` too, not caught. The near-miss rule can also refuse a real generated name that is
+close to a named one. An unnamed `instance` is not found if it does not open its line in that same sense, if the scan cannot
+read the head of its result type, or if it finds no `:=` or `where` for it (as for one defined by `|` arms with neither);
+the citation is then refused unless another instance matches.
 
 The commit is the one given with `--pin` (40 lower-case hex
 digits), by default a constant in the tool that is today the commit of `PROOF-PIN`; the tool does not read `PROOF-PIN`, so a
@@ -205,9 +208,14 @@ trees, needs `git`). The pull request checks run that test; they do not run the 
 hand. The check of a new letter that the FREE LETTER line of `readkit.py kit` asks for still applies.
 `python3 tools/reserved_scan.py READING.md --lean-repo proof` and `python3 tools/test/test_reserved_scan.py`
 
-Judging the output: a `CLASH` line gives the reading's line, the letter and what reserves it. If the reading uses the letter
-for something else, rename it in the reading; if it means the same thing, name it after `--allow`. Expect exit status 1 and many
-lines: on 2026-12-04, all 341 layered readings here exited 1 (a median of 100 lines), so none was refused or exited 0.
+Judging the output: a `CLASH` line gives the reading's line, the letter and what reserves it. It is a review aid, not a
+failure, and the exit status is 0 with such lines as without them. The second reader of a new or edited reading reads the
+`CLASH` lines of the `New.Data` kinds (the label in brackets starts `New.Data`) and of the notation file (the line ends in a
+notation row); such a line is a finding only when the reading gives that letter a different meaning, and then the letter is
+renamed in the reading. If it means the same thing, it is no finding; `--allow` with that symbol leaves its lines out. A
+letter of the notation file that the Lean side reserves too is printed with the Lean place, not the notation row. There is no
+sweep of existing readings and no check on the count. Expect many lines: on 2026-12-04, over all 341 layered readings here,
+the median was 100 `CLASH` lines.
 
 The test has an optional history control that replays four earlier versions of two readings. Those commits are in
 [engram-agents/riemann-explained](https://github.com/engram-agents/riemann-explained), not here. In a clone of that repository run
@@ -237,5 +245,5 @@ The contract and the limits are in the tool's docstring.
 - `lean_statement_cut.py --selftest`: 0 all pass, 4 any fails; any other command line is a usage error, exit 2.
 - `check_lean_blocks.py`: 0 every block of every note is verbatim or acknowledged (a note with no `lean` block passes, as checked 0); 1 a block that is whitespace-only or not found, or a listed file that is missing (a note that cannot be read also ends with status 1, with a Python traceback); 2 usage error, or a note with blocks and no parsable file table; 4 the self-test failed, no result reported. `--selftest`: 0 all pass, 4 a case fails or the self-test leaves files in its temporary folder.
 - `proof_pin.py`: 0 all pass (`get`: the value printed); 1 one or more refusals; 2 usage error. `--selftest`: 0 all pass, 4 any fails.
-- `reserved_scan.py`: 0 no clash (also when citations outside `New`, or of generated instance names, were skipped, `PARTIAL`); 1 one or more `CLASH` lines; 2 a refusal (`REFUSED: ...` on stderr, for example a missing reading or notation file, a reading with no code span, no `--lean-repo`, a HEAD that is not the pin, no citation under `## What this proof uses`, or a `New.*` citation that does not resolve and is not skipped as a generated instance name) or a usage error.
+- `reserved_scan.py`: 0 the scan ran, with or without `CLASH` lines (also when citations outside `New`, or of generated instance names, were skipped, `PARTIAL`); 2 a refusal (`REFUSED: ...` on stderr, for example a missing reading or notation file, a reading with no code span, no `--lean-repo`, a HEAD that is not the pin, no citation under `## What this proof uses`, or a `New.*` citation that does not resolve and is not skipped as a generated instance name) or a usage error.
 - `scan_graph.py`: 0 clean; 1 an unresolved import under a folder or file of the root, an undecodable or unreadable file, or no `.lean` file; 2 usage error or SRC_ROOT not a directory; 4 the self-test failed, no result reported. `--selftest`: 0 all pass (a skipped case does not fail), 4 any fails.

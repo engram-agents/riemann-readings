@@ -4,6 +4,13 @@
 Usage: reserved_scan.py READING.md --lean-repo GRH_LEAN [--notation FILE]
                          [--pin SHA] [--allow SYMBOL ...] [--notation-only]
 
+A `CLASH` line is a review aid, not a failure. The exit status is 0 when the scan runs, whether or not it prints
+`CLASH` lines, and 2 for a refusal (`REFUSED: ...` on stderr) or a usage error. The second reader of a new or edited
+reading reads the `CLASH` lines of the `New.Data` kinds (the label starts `New.Data`) and of the notation file (the
+line names a notation row); such a line is a finding only when the reading gives that letter a different meaning. A
+letter of the notation file that the Lean side reserves too is printed with the Lean place, not the notation row.
+There is no sweep of existing readings and no check on the count.
+
 Normal mode reads regular Lean source blobs directly from the requested
 Git commit of a lsernau/grh-lean checkout.  It is deliberately a bounded text scan: it recognises declaration
 names, simple declaration binders and structure fields, plus code spans and
@@ -19,22 +26,25 @@ It does not collect binders introduced by tactic `obtain`, `rcases`, or `rintro`
 (for example `∃ C₀ ≠ …`).
 
 A cited name may start with the letters Lean accepts at the start of an identifier. This holds for citations only;
-binder and field collection use a narrower pattern.
+binder and field collection use a different pattern.
 
 A generated anonymous instance name is not resolved by the text index. A `New.*` citation that does not resolve
-may be skipped as partial coverage when its last component is `inst` plus a capitalised suffix and holds only
-characters Lean accepts inside an identifier, the namespace (and the cited file, if given) has an unnamed
-`instance`, and the suffix starts with the class name at the head of that instance's result type. It is refused
-all the same on a near miss: the same namespace, in any file, has a named declaration whose last component is
-`inst` plus a capitalised rest, and that component begins with the cited one or is within edit distance 2 of it
-(an exact match included). Named declarations are those of the index and the named `instance`s of the source
-text that open their line, after attributes with no `]` inside and after modifiers, so `scoped` and `local` ones
-count. This is a text heuristic: a mistyped generated name, or a mistyped named instance that the near-miss rule
-does not reach, whose suffix still starts with the class name and passes the other tests above, is skipped with
-PARTIAL, not caught. The near-miss rule can also refuse a real generated name that is close to a named one. An
-unnamed instance is not found if the scan cannot read the head of its result type, or finds no `:=` or `where`
-for it (as for one defined by `|` arms with neither); the citation is then refused unless another instance
-matches.
+may be skipped as partial coverage when its last component is `inst` plus a capitalised suffix of at least two
+characters and holds only characters Lean accepts inside an identifier, the namespace (and the cited file, if
+given) has an unnamed `instance`, and the suffix starts with the class name at the head of that instance's result
+type. It is refused all the same on a near miss: the same namespace, in any file, has a named declaration of any
+kind whose last component is `inst` plus a capitalised rest, and that component begins with the cited one or is
+within edit distance 2 of it (an exact match included). Named declarations are those of the index and the named
+`instance`s of the source text that open their line, after attributes with no `]` inside and after modifiers, so
+`scoped` and `local` ones count. This is a text heuristic: a mistyped generated name, or a mistyped named
+declaration that the near-miss rule (which covers named declarations of any kind) does not reach, whose suffix
+still starts with the class name and passes the other tests above, is skipped with PARTIAL, not caught. The rule
+looks only in the cited namespace, so a real named instance cited with a dropped or wrong namespace
+(`New.instNeZeroNatB` for `New.Data.instNeZeroNatB`) that passes those tests there is skipped with PARTIAL too,
+not caught. The near-miss rule can also refuse a real generated name that is close to a named one. An unnamed
+instance is not found if it does not open its line in that same sense, if the scan cannot read the head of its
+result type, or if it finds no `:=` or `where` for it (as for one defined by `|` arms with neither); the citation
+is then refused unless another instance matches.
 """
 import sys
 if sys.version_info[:2] < (3, 12):
@@ -549,7 +559,7 @@ def main(argv=None):
         summary="PARTIAL: %d outside-New citation(s) skipped" % (len(skipped) - generated)
         if generated: summary+=", %d generated-instance citation(s) skipped" % generated
         print(summary, file=sys.stderr)
-    return 1 if hits else 0
+    return 0
 
 if __name__ == "__main__":
     try: raise SystemExit(main())

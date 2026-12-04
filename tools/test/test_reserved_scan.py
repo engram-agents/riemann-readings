@@ -36,6 +36,10 @@ def help_text():
 def write(p,s): p.parent.mkdir(parents=True,exist_ok=True); p.write_text(s,encoding="utf-8")
 def ok(v,m):
     if not v: raise AssertionError(m)
+# A CLASH line does not change the exit status, so a hit and its absence are both read from stdout.
+def clashes(r,*parts): return [line for line in r.stdout.splitlines() if line.startswith("CLASH ") and all(p in line for p in parts)]
+def hit(r,*parts): return r.returncode == 0 and bool(clashes(r,*parts))
+def quiet(r): return r.returncode == 0 and "CLASH" not in r.stdout
 def fixture(td):
     td=Path(td); lean=td/"lean"; src=lean/"grh/src"
     write(lean / ".gitignore", "ignored/\n")
@@ -122,11 +126,11 @@ def public_history_checks(repo, lean):
             reading = Path(td) / ("reading-%d.md" % number)
             reading.write_text(shown.stdout, encoding="utf-8")
             r = run(reading, "--lean-repo", lean)
-            found = [line for line in r.stdout.splitlines() if repr(token) in line]
-            ok(r.returncode == 1 if want else r.returncode in (0, 1), (rev, r.returncode, r.stdout, r.stderr))
+            found = clashes(r, repr(token))
+            ok(r.returncode == 0, (rev, r.returncode, r.stdout, r.stderr))
             ok(bool(found) == want and (not origin or origin in "\n".join(found)), (rev, r.stdout, r.stderr))
             limited = run(reading, "--notation-only")
-            ok(limited.returncode in (0, 1) and not [line for line in limited.stdout.splitlines() if repr(token) in line], (rev, limited.returncode, limited.stdout, limited.stderr))
+            ok(limited.returncode == 0 and not clashes(limited, repr(token)), (rev, limited.returncode, limited.stdout, limited.stderr))
     print("reserved_scan public-history target checks: PASS")
 
 def real_draft_checks(root, lean):
@@ -137,12 +141,11 @@ def real_draft_checks(root, lean):
              ("cupwindows/reading-d3.md", "μ", "", False))
     for rel, token, origin, want in cases:
         r = run(root / rel, "--lean-repo", lean)
-        found = [line for line in r.stdout.splitlines() if repr(token) in line]
-        ok(r.returncode == 1 if want else r.returncode in (0, 1), (rel, r.returncode, r.stdout, r.stderr))
+        found = clashes(r, repr(token))
+        ok(r.returncode == 0, (rel, r.returncode, r.stdout, r.stderr))
         ok(bool(found) == want and (not origin or origin in "\n".join(found)), (rel, r.returncode, r.stdout, r.stderr))
         limited = run(root / rel, "--notation-only")
-        limited_found = [line for line in limited.stdout.splitlines() if repr(token) in line]
-        ok(not limited_found, (rel, limited.returncode, limited.stdout, limited.stderr))
+        ok(limited.returncode == 0 and not clashes(limited, repr(token)), (rel, limited.returncode, limited.stdout, limited.stderr))
     print("reserved_scan real-draft target checks: PASS")
 
 def commit(lean):
@@ -169,8 +172,8 @@ end New.Binders
         def cite(c): return run(reading("cite.md",c,"free `w`"),*args)
         # A script-letter declaration resolves and the scan proceeds.
         for c in ("New.𝒮","New.𝒮 in New/Script.lean"):
-            r=cite(c); ok(r.returncode==0 and "REFUSED" not in r.stderr,(c,r.returncode,r.stdout,r.stderr))
-        r=run(reading("script-hit.md","New.𝒮","free `𝒮`"),*args); ok(r.returncode==1 and "New/Script.lean:3" in r.stdout,(r.returncode,r.stdout,r.stderr))
+            r=cite(c); ok(quiet(r) and "REFUSED" not in r.stderr,(c,r.returncode,r.stdout,r.stderr))
+        r=run(reading("script-hit.md","New.𝒮","free `𝒮`"),*args); ok(hit(r,"'𝒮'","New/Script.lean:3"),(r.returncode,r.stdout,r.stderr))
         # Initials Lean's isIdFirst accepts, at the ends of each range: parsed, then not resolved.
         accepted=["a","z","A","Z","_"]+[chr(n) for n in (0x3b1,0x3ba,0x3bc,0x3c9,0x391,0x39f,0x3a1,0x3a4,0x3a9,0x3ca,0x3fb,0x1f00,0x1ffe,0x2100,0x2118,0x214f,0x1d49c,0x1d4ae,0x1d59f,0xc0,0xd6,0xd8,0xf6,0xf8,0xff,0x100,0x17f)]
         for ch in accepted:
@@ -193,8 +196,8 @@ end New.Binders
         for part in ("λ","Πx","Σ","×","÷","∑"):
             r=cite("New.Zz.x in New/"+part+".lean"); ok(r.returncode==2 and "malformed cited file" in r.stderr,(part,r.returncode,r.stderr))
         # Binder and field collection are not widened.
-        r=run(reading("not-widened.md","New.Binders.real","`ℝ` `𝒯` `𝒰` `𝒱` `ℳ`"),*args); ok(r.returncode==0 and "CLASH" not in r.stdout,(r.returncode,r.stdout,r.stderr))
-        r=run(reading("binder-control.md","New.Binders.real","`x`"),*args); ok(r.returncode==1 and "cited-file binder" in r.stdout,(r.returncode,r.stdout,r.stderr))
+        r=run(reading("not-widened.md","New.Binders.real","`ℝ` `𝒯` `𝒰` `𝒱` `ℳ`"),*args); ok(quiet(r),(r.returncode,r.stdout,r.stderr))
+        r=run(reading("binder-control.md","New.Binders.real","`x`"),*args); ok(hit(r,"'x'","cited-file binder"),(r.returncode,r.stdout,r.stderr))
 
 GEN_SOURCE = """namespace New.Variety
 structure ReducedClosure where
@@ -256,7 +259,7 @@ end New.Variety
         def cite(c,body="free `w`"): return run(reading("gen.md",c,body),*args)
         def skipped(c):
             r=cite(c); name=c.split(" in ")[0]
-            ok(r.returncode==0 and "REFUSED" not in r.stderr and "NOTICE: skipped generated-instance citation %s at reading line 2" % name in r.stderr and r.stderr.splitlines()[-1].startswith("PARTIAL: "),(c,r.returncode,r.stdout,r.stderr))
+            ok(quiet(r) and "REFUSED" not in r.stderr and "NOTICE: skipped generated-instance citation %s at reading line 2" % name in r.stderr and r.stderr.splitlines()[-1].startswith("PARTIAL: "),(c,r.returncode,r.stdout,r.stderr))
         def refused(c,want):
             r=cite(c); ok(r.returncode==2 and want in r.stderr and "NOTICE" not in r.stderr,(c,r.returncode,r.stdout,r.stderr))
         for c in ("New.Variety.instNonemptyReducedClosure","New.Variety.instNonemptyReducedClosure in New/Gen.lean","New.Variety.instIsReducedLeftScheme","New.Variety.instSmall","New.Variety.instAddCommMonoid","New.Variety.instFullForget","New.Variety.instZeroFoo","New.Variety.instFintypeFoo","New.Variety.instInvFoo","New.Other.instUniqueFoo"):
@@ -278,8 +281,8 @@ end New.Variety
         refused("New.Variety.instNonemptyReducedClosure in New/Target.lean","cited file New/Target.lean at reading line 2 does not contain")
         refused("New.Variety.instNonemptyReducedClosure in New/Absent.lean","missing cited file New/Absent.lean")
         # A resolving name is used normally, and is never turned into a skip.
-        r=cite("New.Variety.instNamed"); ok(r.returncode==0 and "NOTICE" not in r.stderr and "PARTIAL" not in r.stderr,(r.returncode,r.stdout,r.stderr))
-        r=cite("New.Variety.instNamed","`q`"); ok(r.returncode==1 and "New/Gen.lean:3" in r.stdout,(r.returncode,r.stdout,r.stderr))
+        r=cite("New.Variety.instNamed"); ok(quiet(r) and "NOTICE" not in r.stderr and "PARTIAL" not in r.stderr,(r.returncode,r.stdout,r.stderr))
+        r=cite("New.Variety.instNamed","`q`"); ok(hit(r,"'q'","New/Gen.lean:3"),(r.returncode,r.stdout,r.stderr))
         refused("New.Variety.instNamed in New/Target.lean","does not contain New.Variety.instNamed")
         refused("New.Variety.instNonemptyDup","ambiguous declaration New.Variety.instNonemptyDup")
         # A name that resolves elsewhere stays refused under a wrong hint, even if that file has a matching unnamed instance.
@@ -287,11 +290,11 @@ end New.Variety
         skipped("New.Variety.instFiniteFoo in New/GenTwo.lean")
         refused("New.Variety.instFiniteFoo in New/Gen.lean","does not contain New.Variety.instFiniteFoo")
         # A reading whose only citation is skipped scans like one with only outside-New citations.
-        r=run_combined(reading("only.md","New.Variety.instNonemptyReducedClosure","`k`"),*args); ok(r.returncode==1 and "'k'" in r.stdout and r.stdout.splitlines()[-1]=="PARTIAL: 0 outside-New citation(s) skipped, 1 generated-instance citation(s) skipped",(r.returncode,r.stdout))
+        r=run_combined(reading("only.md","New.Variety.instNonemptyReducedClosure","`k`"),*args); ok(hit(r,"'k'") and r.stdout.splitlines()[-1]=="PARTIAL: 0 outside-New citation(s) skipped, 1 generated-instance citation(s) skipped",(r.returncode,r.stdout))
         mixed=Path(td)/"mixed.md"; mixed.write_text("## What this proof uses\n- {lean Mathlib.Foo.bar} {lean New.Variety.instNonemptyReducedClosure} {lean New.Target.foo}\n\n## Proof\n`w`\n",encoding="utf-8")
-        r=run(mixed,*args); ok(r.returncode==0 and r.stderr.splitlines()==["NOTICE: skipped outside-New citation Mathlib.Foo.bar at reading line 2","NOTICE: skipped generated-instance citation New.Variety.instNonemptyReducedClosure at reading line 2","PARTIAL: 1 outside-New citation(s) skipped, 1 generated-instance citation(s) skipped"],(r.returncode,r.stdout,r.stderr))
+        r=run(mixed,*args); ok(quiet(r) and r.stderr.splitlines()==["NOTICE: skipped outside-New citation Mathlib.Foo.bar at reading line 2","NOTICE: skipped generated-instance citation New.Variety.instNonemptyReducedClosure at reading line 2","PARTIAL: 1 outside-New citation(s) skipped, 1 generated-instance citation(s) skipped"],(r.returncode,r.stdout,r.stderr))
         # --notation-only reads no citation.
-        r=run(reading("limited.md","New.Variety.instNonemtpy","free `w`"),"--notation",note,"--notation-only"); ok(r.returncode==0 and "NOTICE" not in r.stderr and "PARTIAL" not in r.stderr,(r.returncode,r.stdout,r.stderr))
+        r=run(reading("limited.md","New.Variety.instNonemtpy","free `w`"),"--notation",note,"--notation-only"); ok(quiet(r) and "NOTICE" not in r.stderr and "PARTIAL" not in r.stderr,(r.returncode,r.stdout,r.stderr))
         # The class name must start the rest, and the namespace must be the same one, not a parent.
         for c in ("New.Variety.instBogusNonempty","New.Variety.Deeper.instNonemptyReducedClosure"):
             refused(c,"missing declaration "+c)
@@ -305,6 +308,14 @@ NEAR_SOURCE = """namespace New.Near
 instance : NeZero n := inferInstance
 instance : Marker Foo where
 instance : @IsScalarTower R S A _ _ _ := inferInstance
+instance : Q Foo := inferInstance
+private instance : Zeta Foo := inferInstance
+instance : ∀ a, ∀ b, Paired a b := fun _ _ => inferInstance
+instance : Nowhere Foo := inferInstance
+instance : Kept whereabouts
+  | x => x
+set_option maxHeartbeats 1 in instance : Hidden Foo := inferInstance
+private instance (priority := 10) instNeZeroPrivateTen : NeZero 10 := inferInstance
 instance instNeZeroTriangleExponentLong : NeZero 3 := inferInstance
 instance instNeZeroNatB : NeZero 4 := inferInstance
 def instNeZeroDefinedThing : Nat := 0
@@ -315,6 +326,8 @@ scoped instance (priority := 50) instNeZeroPrioThree : NeZero 7 := inferInstance
     instNeZeroNextLineFour : NeZero 8 := inferInstance
 local instance instNeZeroUniverseFive.{u} : NeZero 9 := inferInstance
 public meta instance instNeZeroPublicNine : NeZero 9 := inferInstance
+def instneZeroLower : Nat := 0
+local instance instneZeroSmall : NeZero 2 := inferInstance
 end New.Near
 namespace New
 local instance Near.instNeZeroDottedSeven : NeZero 1 := inferInstance
@@ -338,7 +351,7 @@ end New.Near
         def cite(c): return run(reading("near.md",c,"free `w`"),*args)
         def skipped(c):
             r=cite(c); name=c.split(" in ")[0]
-            ok(r.returncode==0 and "REFUSED" not in r.stderr and "NOTICE: skipped generated-instance citation %s at reading line 2" % name in r.stderr and r.stderr.splitlines()[-1].startswith("PARTIAL: "),(c,r.returncode,r.stdout,r.stderr))
+            ok(quiet(r) and "REFUSED" not in r.stderr and "NOTICE: skipped generated-instance citation %s at reading line 2" % name in r.stderr and r.stderr.splitlines()[-1].startswith("PARTIAL: "),(c,r.returncode,r.stdout,r.stderr))
         def refused(c,want=None):
             r=cite(c); ok(r.returncode==2 and (want or "missing declaration "+c) in r.stderr and "NOTICE" not in r.stderr,(c,r.returncode,r.stdout,r.stderr))
         # Real generated names, including a `where` instance with no `:=` and an `@Class` head.
@@ -354,7 +367,7 @@ end New.Near
         # A declaration of any kind counts.
         refused("New.Near.instNeZeroDefinedThin")
         # Named instances the index does not hold: exact, shortened and mistyped.
-        for c in ("LocalOne","ScopedTwo","PrioThree","NextLineFour","UniverseFive","PublicNine","DottedSeven","RootedSix","OtherFileEight"):
+        for c in ("LocalOne","ScopedTwo","PrioThree","NextLineFour","UniverseFive","PublicNine","DottedSeven","RootedSix","OtherFileEight","PrivateTen"):
             refused("New.Near.instNeZero"+c)
         refused("New.Near.instNeZeroScoped")
         refused("New.Near.instNeZeroLocalOen")
@@ -363,10 +376,26 @@ end New.Near
         # A near miss in another namespace does not block a generated name.
         for c in ("New.Near.instNeZeroOnlyIndexedElsewher","New.Near.instNeZeroOnlyScopedElsewher"):
             skipped(c)
+        # `inst` with no capital after it is not an instance name of this shape, in the index or in the source.
+        for c in ("New.Near.instNeZeroLower","New.Near.instNeZeroSmall"):
+            skipped(c)
+        # Two changed characters are distance 2; an adjacent swap plus a change is distance 3.
+        refused("New.Near.instNeZeroNztC")
+        skipped("New.Near.instNeZeroNtaC")
+        # A `private` unnamed instance counts, every leading `∀` is passed, and `where` inside a name is not the keyword.
+        for c in ("New.Near.instZetaFoo","New.Near.instPaired","New.Near.instNowhereFoo"):
+            skipped(c)
+        # A one-letter rest; a head cut at `where` inside a name; a header ended only by such a substring; an
+        # unnamed instance that does not open its line.
+        for c in ("New.Near.instQ","New.Near.instNoFoo","New.Near.instKeptFoo","New.Near.instHiddenFoo"):
+            refused(c)
+        # The documented limit: a named instance cited under another namespace that has a matching unnamed instance.
+        for c in ("New.Near.instNeZeroOnlyIndexedElsewhere","New.Near.instNeZeroOnlyScopedElsewhere"):
+            skipped(c)
 
 def main(real_root=None, public_repo=None, lean_repo=None):
   help=help_text()
-  for term in ("`obtain`", "`rcases`", "`rintro` angle-bracket patterns", "`set`", "`let`", "`have`", "big ∑/∏ binders without `∈`", "`∏ τ,`", "relation existentials other than `∈`", "`∃ C₀ ≠ …`", "A generated anonymous instance name is not resolved by the text index", "may be skipped as partial coverage"):
+  for term in ("`obtain`", "`rcases`", "`rintro` angle-bracket patterns", "`set`", "`let`", "`have`", "big ∑/∏ binders without `∈`", "`∏ τ,`", "relation existentials other than `∈`", "`∃ C₀ ≠ …`", "A generated anonymous instance name is not resolved by the text index", "may be skipped as partial coverage", "A `CLASH` line is a review aid, not a failure"):
     ok(term in help,(term,help))
   root_rows=parse_decls(ROOT_CLASS_SOURCE,mask_comments(ROOT_CLASS_SOURCE))
   ok(root_rows == [(2,"class","New.Variety.P",3,("New","Variety")),(4,"inductive","New.Variety.HasProjEmbedding",5,("New","Variety"))],root_rows)
@@ -376,39 +405,44 @@ def main(real_root=None, public_repo=None, lean_repo=None):
     lean,pin,note,reading=fixture(td)
     args=("--notation",note,"--lean-repo",lean,"--pin",pin)
     k=reading("k.md","New.Target.foo","free `2^(−k)`")
-    r=run(k,*args); ok(r.returncode==1 and "'k'" in r.stdout and "AdmissibleData.lean" in r.stdout,(r.returncode,r.stdout,r.stderr))
-    r=run(k,*args,"--allow","k", "μ"); ok(r.returncode==0,(r.returncode,r.stdout,r.stderr))
-    r=run(k,"--notation",note,"--notation-only"); ok(r.returncode==0 and "limited" in r.stderr and "\'k\'" not in r.stdout,(r.returncode,r.stdout,r.stderr))
-    legacy=reading("legacy.md","New.Target.foo","notation `zed`"); r=run(legacy,"--notation",note,"--notation-only"); ok(r.returncode==1 and "notation row row-z" in r.stdout,(r.returncode,r.stdout,r.stderr))
+    r=run(k,*args); ok(hit(r,"'k'","AdmissibleData.lean"),(r.returncode,r.stdout,r.stderr))
+    r=run(k,*args,"--allow","k", "μ"); ok(quiet(r),(r.returncode,r.stdout,r.stderr))
+    r=run(k,"--notation",note,"--notation-only"); ok(quiet(r) and "limited" in r.stderr and "\'k\'" not in r.stdout,(r.returncode,r.stdout,r.stderr))
+    two=reading("two.md","New.Target.foo","`k` and `zed`"); r=run(two,*args)
+    want=["CLASH %s:5 'k' reserved by New/Reduction/Data/AdmissibleData.lean:7 (New.Data def)" % two, "CLASH %s:5 'zed' reserved by notation row row-z" % two]
+    ok(r.returncode==0 and r.stdout.splitlines()==want and r.stderr=="",(r.returncode,r.stdout,r.stderr))
+    r=run(two,*args,"--no-such-option"); ok(r.returncode==2 and "usage:" in r.stderr and r.stdout=="",(r.returncode,r.stdout,r.stderr))
+    refusal=reading("refusal.md","New.Nope.missing","`zed`"); r=run(refusal,*args); ok(r.returncode==2 and r.stderr.startswith("REFUSED: ") and r.stdout=="",(r.returncode,r.stdout,r.stderr))
+    legacy=reading("legacy.md","New.Target.foo","notation `zed`"); r=run(legacy,"--notation",note,"--notation-only"); ok(hit(r,"'zed'","notation row row-z"),(r.returncode,r.stdout,r.stderr))
     mu=reading("mu.md","New.Side.pointsOver","free `μ`")
-    r=run(mu,*args); ok(r.returncode==1 and "'μ'" in r.stdout and "Side.lean" in r.stdout,(r.returncode,r.stdout,r.stderr))
-    r=run(mu,"--notation",note,"--notation-only"); ok(r.returncode==0 and "'μ'" not in r.stdout,(r.returncode,r.stdout,r.stderr))
+    r=run(mu,*args); ok(hit(r,"'μ'","Side.lean"),(r.returncode,r.stdout,r.stderr))
+    r=run(mu,"--notation",note,"--notation-only"); ok(quiet(r) and "'μ'" not in r.stdout,(r.returncode,r.stdout,r.stderr))
     fixed=reading("fixed.md","New.Side.pointsOver","replacement `q`")
-    r=run(fixed,*args); ok(r.returncode==0 and "'k'" not in r.stdout and "'μ'" not in r.stdout,(r.returncode,r.stdout,r.stderr))
+    r=run(fixed,*args); ok(quiet(r) and "'k'" not in r.stdout and "'μ'" not in r.stdout,(r.returncode,r.stdout,r.stderr))
     boundary=reading("boundary.md","New.Target.foo","not free `sk` or `value`")
-    r=run(boundary,*args); ok(r.returncode==0 and "'k'" not in r.stdout,(r.returncode,r.stdout,r.stderr))
-    euler=reading("euler.md","New.Target.foo","Euler `e^x`"); r=run(euler,*args); ok(r.returncode==0 and "'e'" not in r.stdout,(r.returncode,r.stdout,r.stderr))
-    fake_doc=reading("fake-doc.md","New.Side.pointsOver","not a free `v`"); r=run(fake_doc,*args); ok(r.returncode==0,(r.returncode,r.stdout,r.stderr))
-    data_field=reading("data-field.md","New.Target.foo","field `dataLong`"); r=run(data_field,*args); ok(r.returncode==1 and "dataLong" in r.stdout and "New.Data field" in r.stdout,(r.returncode,r.stdout,r.stderr))
-    fields=reading("fields.md","New.Target.foo","fields `longField` and `q`"); r=run(fields,*args); ok(r.returncode==1 and "'q'" in r.stdout and "structure field" in r.stdout and "'longField'" not in r.stdout,(r.returncode,r.stdout,r.stderr))
-    fake=reading("fake.md","New.Target.foo","literal ``{lean New.Nope.missing}`` and `q`"); r=run(fake,*args); ok(r.returncode==1 and "missing declaration" not in r.stderr,(r.returncode,r.stdout,r.stderr))
-    hinted_ok=reading("hinted-ok.md","New.Target.foo in New/Target.lean","`q`"); r=run(hinted_ok,*args); ok(r.returncode==1 and "New/Target.lean" in r.stdout,(r.returncode,r.stdout,r.stderr))
-    greek=reading("greek.md","New.Ωmega.σ in New/Ωmega.lean","`σ`"); r=run(greek,*args); ok(r.returncode==1 and "New/Ωmega.lean" in r.stdout,(r.returncode,r.stdout,r.stderr))
-    binders=reading("binders.md","New.Forms.existsCase","`α` `β` `γ` `δ`"); r=run(binders,*args); ok(r.returncode==1 and all("Forms.lean:%d" % n in r.stdout for n in (2,3,4,5)),(r.returncode,r.stdout,r.stderr))
-    exists_more=reading("exists-more.md","New.Forms.existsCase","`χ` `ψ` `ω`"); r=run(exists_more,*args); ok(r.returncode==1 and all(("'%s'" % token) in r.stdout and ("Forms.lean:%d" % line) in r.stdout for token,line in (("χ",6),("ψ",6),("ω",7))),(r.returncode,r.stdout,r.stderr))
-    fake_binders=reading("fake-binders.md","New.Forms.existsCase","`αβ` `ε`"); r=run(fake_binders,*args); ok(r.returncode==0,(r.returncode,r.stdout,r.stderr))
-    projection=reading("projection.md","New.Target.foo","`Cited.q` `Cited.weight_pos`"); r=run(projection,*args); ok(r.returncode==1 and "New/Target.lean:5" in r.stdout and "New/Target.lean:7" in r.stdout,(r.returncode,r.stdout,r.stderr))
-    field_citation=reading("field-citation.md","New.Target.Cited.weight_pos","`q`"); r=run(field_citation,*args); ok(r.returncode==1 and "New/Target.lean:5" in r.stdout,(r.returncode,r.stdout,r.stderr))
-    data_field_citation=reading("data-field-citation.md","New.Data.dataLong","`k`"); r=run(data_field_citation,*args); ok(r.returncode==1 and "AdmissibleData.lean" in r.stdout,(r.returncode,r.stdout,r.stderr))
-    phantom=reading("phantom.md","New.Target.foo","`phantom`"); r=run(phantom,*args); ok(r.returncode==0,(r.returncode,r.stdout,r.stderr))
-    string_fields=reading("string-fields.md","New.T.C.message","`C.message` `C.rawMessage` `C.quote` `C.apostrophe` `C.sibling'` `C.μ`"); r=run(string_fields,*args); ok(r.returncode==1 and all(repr(token) in r.stdout and ("Strings.lean:%d" % line) in r.stdout for token,line in (("C.message",3),("C.rawMessage",7),("C.quote",11),("C.apostrophe",12),("C.sibling'",13),("C.μ",14))),(r.returncode,r.stdout,r.stderr))
+    r=run(boundary,*args); ok(quiet(r) and "'k'" not in r.stdout,(r.returncode,r.stdout,r.stderr))
+    euler=reading("euler.md","New.Target.foo","Euler `e^x`"); r=run(euler,*args); ok(quiet(r) and "'e'" not in r.stdout,(r.returncode,r.stdout,r.stderr))
+    fake_doc=reading("fake-doc.md","New.Side.pointsOver","not a free `v`"); r=run(fake_doc,*args); ok(quiet(r),(r.returncode,r.stdout,r.stderr))
+    data_field=reading("data-field.md","New.Target.foo","field `dataLong`"); r=run(data_field,*args); ok(hit(r,"'dataLong'","New.Data field"),(r.returncode,r.stdout,r.stderr))
+    fields=reading("fields.md","New.Target.foo","fields `longField` and `q`"); r=run(fields,*args); ok(hit(r,"'q'","structure field") and "'longField'" not in r.stdout,(r.returncode,r.stdout,r.stderr))
+    fake=reading("fake.md","New.Target.foo","literal ``{lean New.Nope.missing}`` and `q`"); r=run(fake,*args); ok(hit(r,"'q'") and "missing declaration" not in r.stderr,(r.returncode,r.stdout,r.stderr))
+    hinted_ok=reading("hinted-ok.md","New.Target.foo in New/Target.lean","`q`"); r=run(hinted_ok,*args); ok(hit(r,"'q'","New/Target.lean"),(r.returncode,r.stdout,r.stderr))
+    greek=reading("greek.md","New.Ωmega.σ in New/Ωmega.lean","`σ`"); r=run(greek,*args); ok(hit(r,"'σ'","New/Ωmega.lean"),(r.returncode,r.stdout,r.stderr))
+    binders=reading("binders.md","New.Forms.existsCase","`α` `β` `γ` `δ`"); r=run(binders,*args); ok(all(hit(r,repr(token),"Forms.lean:%d " % line) for token,line in (("α",2),("β",3),("γ",4),("δ",5))),(r.returncode,r.stdout,r.stderr))
+    exists_more=reading("exists-more.md","New.Forms.existsCase","`χ` `ψ` `ω`"); r=run(exists_more,*args); ok(all(hit(r,repr(token),"Forms.lean:%d " % line) for token,line in (("χ",6),("ψ",6),("ω",7))),(r.returncode,r.stdout,r.stderr))
+    fake_binders=reading("fake-binders.md","New.Forms.existsCase","`αβ` `ε`"); r=run(fake_binders,*args); ok(quiet(r),(r.returncode,r.stdout,r.stderr))
+    projection=reading("projection.md","New.Target.foo","`Cited.q` `Cited.weight_pos`"); r=run(projection,*args); ok(hit(r,"'Cited.q'","New/Target.lean:5") and hit(r,"'Cited.weight_pos'","New/Target.lean:7"),(r.returncode,r.stdout,r.stderr))
+    field_citation=reading("field-citation.md","New.Target.Cited.weight_pos","`q`"); r=run(field_citation,*args); ok(hit(r,"'q'","New/Target.lean:5"),(r.returncode,r.stdout,r.stderr))
+    data_field_citation=reading("data-field-citation.md","New.Data.dataLong","`k`"); r=run(data_field_citation,*args); ok(hit(r,"'k'","AdmissibleData.lean"),(r.returncode,r.stdout,r.stderr))
+    phantom=reading("phantom.md","New.Target.foo","`phantom`"); r=run(phantom,*args); ok(quiet(r),(r.returncode,r.stdout,r.stderr))
+    string_fields=reading("string-fields.md","New.T.C.message","`C.message` `C.rawMessage` `C.quote` `C.apostrophe` `C.sibling'` `C.μ`"); r=run(string_fields,*args); ok(all(hit(r,repr(token),"Strings.lean:%d " % line) for token,line in (("C.message",3),("C.rawMessage",7),("C.quote",11),("C.apostrophe",12),("C.sibling'",13),("C.μ",14))),(r.returncode,r.stdout,r.stderr))
     string_phantom=reading("string-phantom.md","New.T.C.phantom","`q`"); r=run(string_phantom,*args); ok(r.returncode==2 and "missing declaration New.T.C.phantom" in r.stderr,(r.returncode,r.stdout,r.stderr))
     raw_string_phantom=reading("raw-string-phantom.md","New.T.C.rawPhantom","`q`"); r=run(raw_string_phantom,*args); ok(r.returncode==2 and "missing declaration New.T.C.rawPhantom" in r.stderr,(r.returncode,r.stdout,r.stderr))
-    plain_class=reading("plain-class.md","New.Variety.P","`P`"); r=run(plain_class,*args); ok(r.returncode==1 and "New/Root.lean:2" in r.stdout and "cited-file class" in r.stdout,(r.returncode,r.stdout,r.stderr))
-    class_inductive=reading("class-inductive.md","New.Variety.HasProjEmbedding","`q`"); r=run(class_inductive,*args); ok(r.returncode==0,(r.returncode,r.stdout,r.stderr))
+    plain_class=reading("plain-class.md","New.Variety.P","`P`"); r=run(plain_class,*args); ok(hit(r,"'P'","New/Root.lean:2","cited-file class"),(r.returncode,r.stdout,r.stderr))
+    class_inductive=reading("class-inductive.md","New.Variety.HasProjEmbedding","`q`"); r=run(class_inductive,*args); ok(quiet(r),(r.returncode,r.stdout,r.stderr))
     phantom_inductive=reading("phantom-inductive.md","New.Variety.inductive","`q`"); r=run(phantom_inductive,*args); ok(r.returncode==2 and "missing declaration New.Variety.inductive" in r.stderr,(r.returncode,r.stdout,r.stderr))
-    partial_only=reading("partial-only.md","Mathlib.Foo.bar","`w`"); r=run_combined(partial_only,*args); ok(r.returncode==0 and r.stdout.splitlines()[-1].startswith("PARTIAL"),(r.returncode,r.stdout))
-    partial_hit=Path(td)/"partial-hit.md"; partial_hit.write_text("## What this proof uses\n- {lean Mathlib.Foo.bar} {lean New.Target.foo}\n\n## Proof\n`q`\n",encoding="utf-8"); r=run_combined(partial_hit,*args); ok(r.returncode==1 and r.stdout.splitlines()[-1].startswith("PARTIAL") and "New/Target.lean" in r.stdout,(r.returncode,r.stdout))
+    partial_only=reading("partial-only.md","Mathlib.Foo.bar","`w`"); r=run_combined(partial_only,*args); ok(quiet(r) and r.stdout.splitlines()[-1].startswith("PARTIAL"),(r.returncode,r.stdout))
+    partial_hit=Path(td)/"partial-hit.md"; partial_hit.write_text("## What this proof uses\n- {lean Mathlib.Foo.bar} {lean New.Target.foo}\n\n## Proof\n`q`\n",encoding="utf-8"); r=run_combined(partial_hit,*args); ok(hit(r,"'q'","New/Target.lean") and r.stdout.splitlines()[-1].startswith("PARTIAL"),(r.returncode,r.stdout))
     no=reading("no.md","New.Target.foo","no span")
     r=run(no,*args); ok(r.returncode==2 and "code spans" in r.stderr,(r.returncode,r.stdout,r.stderr))
     absent=Path(td)/"absent.md"; absent.write_text("## What this proof uses\nnone\n\n`k`\n",encoding="utf-8")
@@ -419,10 +453,10 @@ def main(real_root=None, public_repo=None, lean_repo=None):
     original=data_path.read_text(encoding="utf-8")
     data_path.write_text(original.replace("def k : Nat := 0", "def changed : Nat := 0"),encoding="utf-8")
     subprocess.run(["git","update-index","--assume-unchanged",str(data_path.relative_to(lean))],cwd=lean,check=True)
-    r=run(k,*args); ok(r.returncode==1 and "AdmissibleData.lean" in r.stdout,(r.returncode,r.stdout,r.stderr))
+    r=run(k,*args); ok(hit(r,"'k'","AdmissibleData.lean"),(r.returncode,r.stdout,r.stderr))
     subprocess.run(["git","update-index","--no-assume-unchanged",str(data_path.relative_to(lean))],cwd=lean,check=True)
     data_path.write_text(original,encoding="utf-8")
-    write(lean/"ignored/extra.lean", "namespace New\nend New\n"); r=run(k,*args); ok(r.returncode==1 and "AdmissibleData.lean" in r.stdout,(r.returncode,r.stdout,r.stderr)); shutil.rmtree(lean/"ignored")
+    write(lean/"ignored/extra.lean", "namespace New\nend New\n"); r=run(k,*args); ok(hit(r,"'k'","AdmissibleData.lean"),(r.returncode,r.stdout,r.stderr)); shutil.rmtree(lean/"ignored")
     write(lean/"grh/src/New/Another.lean","namespace New.Side\ndef pointsOver : Nat := 0\nend New.Side\n")
     subprocess.run(["git","add","."],cwd=lean,check=True); subprocess.run(["git","commit","-qm","duplicate"],cwd=lean,check=True); pin2=subprocess.check_output(["git","rev-parse","HEAD"],cwd=lean,text=True).strip()
     r=run(mu,"--notation",note,"--lean-repo",lean,"--pin",pin2); ok(r.returncode==2 and "ambiguous" in r.stderr,(r.returncode,r.stdout,r.stderr))
