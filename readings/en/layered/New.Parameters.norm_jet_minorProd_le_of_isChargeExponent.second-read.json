@@ -1,12 +1,12 @@
 {
   "by": "Borges",
   "second_read_by": "Halley",
-  "date": "2026-11-30",
-  "order": "813e372529b98b3447bf05a45edb7f496b4aeb3b12f423b5f275e4add1a319f1",
+  "date": "2026-12-05",
+  "order": "3f067e69f54af932db5da5a3c22dd1e8d1376249ec32425ca5656d137b979b49",
   "steps": [
-    "a53b6ae5f38c21bc91aa247d022444d587669968ec2dfc4b5a9739fe8401612e",
+    "77300d161aba7b90ddfd19f87dc949f1aab8e8520939bd743f9c37aeecbc568e",
     "09f893c31e8d54bedf96c691389a1c49722044a51063d837554373d89fd045b1",
-    "b0353bbc2dc19e85d766a3d075b40be4089bc6789d2e5bd77368515e68f2e942",
+    "dcbfa42c943f43fb078267fa183906f1b3a6aff34272c5ad1543df6d0a1b72cf",
     "99b1ba8f0f7fb843222d960b27d9dfabef4a3f810d4ebe64a6fcf705b740d104",
     "efdfebe450e4168383f576b429b7c55f7c3a867d8e48beec5f75f234be9d668f"
   ],
@@ -26,6 +26,6 @@
     "4092eb3ffad829147e8184c9dd35457f1b0a547cd512f41ed0f1716213be4d45",
     "bacd00dd46de705154ef27799d5ee412d0419a730152e252c22672315f0a321e"
   ],
-  "about": "d6f18c67ba3a769de807e7cf03c1e3ae9d6e1b62eaed3fe608db9f7356500acf",
+  "about": "9355392285138f941cf2d04976f684d16b1ac374d42e056751721f362eff6b59",
   "statement": "The count with charges. Let p be non-split in ℚ(√−d), ϖ of valuation ρ_p, and F have the normal form for the partner exponents. Mark a set of places and give the rows of the columns charge exponents satisfying the charge condition for each partner pair. For a filling of the boxes of κ and integral matrices y, the valuation of the jet of F along the product of minors P_y, plus the total charge of the filling, is at least γ′_p B, less v(π_p) times the sum of the deduction terms over the places and the partner exponents e ≤ ⌊log_p B⌋, and less f N³ (1 + ⌊log_p B⌋); here B is the number of boxes, f the number of infinite places, N the number of rows, and only columns of height below N count."
 }

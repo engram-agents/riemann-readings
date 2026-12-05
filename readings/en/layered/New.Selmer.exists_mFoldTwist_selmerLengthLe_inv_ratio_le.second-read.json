@@ -1,7 +1,7 @@
 {
   "by": "Borges",
   "second_read_by": "Halley",
-  "date": "2026-11-30",
+  "date": "2026-12-05",
   "order": "4f00b94654709273c6e8ab9588bd73b3ac3cf2dd6ed642dc98406f9b00374a4d",
   "steps": [
     "595725fd0f603a88c9a1680836edd79f487e966ecd8f94fc4f5cdca42c63e133",
@@ -9,7 +9,8 @@
     "f6feae76ecac46b60d6a053d70711e69491720e65fe7f52cce5f715dd4e02f0a"
   ],
   "uses": [
-    "4b8646cb59b8bfa50d9b40f75df08f752d4281e2fd9f64310d17f038149a27df",
+    "fd569ff774c5f9c0f8808a7e5ff9efd37247b54918a767da3dae014e99ae1ff6",
+    "c3032a9aabf69751ad617377e3213c8cb81f3a016c5dfc0887e5eaf63b44b9e7",
     "b2c648fff15598a300adfe0fec94fe809acf7428194f07c518136f7993f7162d",
     "a0074d72eed587baff4b9556773b33ad8ac2bed6d52e3867cbd9c9b959d201a4",
     "6697bd03fc20f426f8caa525fff623dd8ac84d7c0bb91a64e19d02d2369bf96a",
@@ -24,5 +25,9 @@
   ],
   "about": "e78936290da6e85d92f3649119354dbe7c0b3c8e731fdd7140592d33b02c6f67",
   "statement": "For admissible data, a prime ℓ, ι : ℂ ≅ ℚ̄_ℓ, and finitely many ℓ-adic representations of rank r or 1 like main summands, some m-fold twist τ makes each ϑ = τ^j, 1 ≤ j ≤ m (ψ the avatar of ϑ⁻¹) have: its modulus Q auxiliary for the places over ℓ, the level primes, the level, ψ anticyclotomic of modulus Q, Σ v_ℓ(ψ(σ_w) − 1) ≤ e′ for some tame generators σ_w; each ψ-twisted representation with, for large O, a lattice where some γ is a scalar and Selmer group in Frac(O)/O (crystalline, relaxed at the level primes, Q, Q̄, zero at γ) of length ≤ e′; for each critical pair (ν, z) ramified exactly at the chosen places and sign s, the partial |L(z, (νϑ^s)⁻¹)|/|L(z, ν⁻¹)| (no Euler factors at the chosen places, conjugates, nor above at Q, Q̄) with inverse of norm ≤ ℓ^e′ at ι. e′: twist allowance.",
-  "statement_compared": {"by": "Halley", "date": "2026-11-30", "sha256": "e19250edd8eb68d381cfda1e0752be9ef075b4c56253f3e4d8d5c5333cfc0a3f"}
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-11-30",
+    "sha256": "e19250edd8eb68d381cfda1e0752be9ef075b4c56253f3e4d8d5c5333cfc0a3f"
+  }
 }

@@ -1,7 +1,7 @@
 {
   "by": "Borges",
   "second_read_by": "Halley",
-  "date": "2026-12-02",
+  "date": "2026-12-05",
   "order": "928762f2b28d6152d4a8b96ca8eec251f1fe2c134f8bc9e59d1ec4473cd071d1",
   "steps": [
     "71d189f8dec2f9c5c7128f629f296b26d8f5a0363050531706635e3fc15ed318",
@@ -29,7 +29,7 @@
     "6b30eba5253fe946da00ab6b34c85f2cd7dcc2dd7ac1a2eadac0b1c87058c757",
     "f8768c8d457915aaf9adff77b4373b48ef72ff7fbac33bfb1f17e5d99c577e0f"
   ],
-  "about": "320b2a2debc3d03478e142f0f4c2c9e609b3c582f04e46acbd188d248d9b42c4",
+  "about": "eccb1e811ca6adbf53978af9703cc98b4dfc5e383fe90d069d8450e6cf0c275c",
   "statement": "Let S be an admissible filling over a CM field E that contains a primitive 5040-th root of unity, with b = S.b, and let Ω be a set of reductions that avoids the cosets ζ R̄₀ of the reduction R̄₀ of the Bessel subgroup, for the integral ζ ≠ 1 in E with ζ ζ̄ = 1. Let C ≥ 0, and suppose the link second moment over Ω of the terms with nonzero discriminant, for the cut Bessel function, is at most C ν², ν the unipotent covolume. Then the second moment over Ω of the terms off the Bessel subgroup, for the full Bessel function, has square root at most C^(1/2) + b⁻¹⁵ 𝒟_id^(1/2), where 𝒟_id is |R̄₀| times the number of pairs of a class and a coordinate.",
   "statement_compared": {
     "by": "Halley",

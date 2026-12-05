@@ -1,5 +1,6 @@
 ## What this proof uses
-- Standing assumptions: data `D`, with field `E`, rank `r`, `m` lifts and `f` infinite places of `E`; a prime `ℓ` with `ι : ℂ ≅ ℚ̄_ℓ`; finitely many `ℓ`-adic Galois representations `R_a` of rank `r` and `R′_b` of rank one; and the allowance `e′_ℓ = (4f + 3) r v_ℓ(#GL(rt)) + 2^(−ℓ)`, with `#GL(rt)` the order of `∏ GL_{rt}(𝔽_w)` over the residue fields at the chosen places. {lean New.Selmer.twistError}
+- Standing assumptions: data `D`, with field `E`, rank `r`, `m` lifts and `f` infinite places of `E`; a prime `ℓ` with `ι : ℂ ≅ ℚ̄_ℓ`; finitely many `ℓ`-adic Galois representations, `R_a` of rank `r` for `a` in a finite set `A` and `R′_b` of rank one for `b` in a finite set `B`.
+- The allowance: `e′_ℓ = (4f + 3) r v_ℓ(#GL(rt)) + 2^(−ℓ)`, with `#GL(rt)` the order of `∏ GL_{rt}(𝔽_w)` over the residue fields at the chosen places. {lean New.Selmer.twistError}
 - The hypotheses: each `R_a` and each `R′_b` is like a main summand, for some self-duality parameter `t_R` and some jumps `J`. {lean New.Selmer.IsMainSummandLike}
 - The conclusion: there is an `m`-fold twist `τ` such that each power `ϑ = τ^j`, `1 ≤ j ≤ m`, with `ψ` the `ℓ`-adic avatar of `ϑ⁻¹`, satisfies the three clauses below. {lean New.Data.MFoldTwist}
 - Clause 1: the modulus of `ϑ` is auxiliary for the bad places, the places dividing `ℓ p₀ p₁ N_D`, and `ψ` is anticyclotomic of that modulus with `Σ v_ℓ(ψ(σ_w) − 1) ≤ e′_ℓ` for some tame generators `σ_w` at its places. {lean New.Selmer.IsAuxTwist}
