@@ -1,0 +1,30 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "33760c98cc2e26708f2fb6aca3f26c86beadd5fc1485b7f1850d4b7ab1f4fa10",
+  "steps": [
+    "87b007889b83799e5c7e9a45dd7baf87cc8366f497e0c2f03790373e61875364",
+    "57a4050bface5a1f9928023553428280d47717a433408b75e0cd217f0d3abc1b",
+    "262fbbadad719b20f8b553a54be89079c207150438fa172a809898986f6aa28b"
+  ],
+  "uses": [
+    "7f256a924be4652f6596c863a5e3bbdffff8eca9981848b6db637ca4579f710b",
+    "74781e04aeeca958a98f44ad3325772aefbf23bd8ae5bdd12fcfa49f69df3a88",
+    "d7f56ff312611f3fa1be68ee824c2f8aa2a74cb8df41bfc408be4e0f805451d9",
+    "595d064043c6513900362f90fdd7ee0813a64fa9f9d5793a12f377c151693349",
+    "62e471903ec98dcad3adaf7a5a006474b25cfdebb93190fff6f2ea85fd888795",
+    "4b85c321fca7d6f369e1cd94a2ca4ff5877ecb3b123b6d864c1bf8b814d5f012"
+  ],
+  "not_opened": [
+    "beb5fa71d322342ff042c896ed088a429cfbfa589cd45dbad7c0b2662613cd1e",
+    "246705575424a66faf7eae07804ee620f0d5f5575334ff55f1223fda1b4855d3"
+  ],
+  "about": "09718845f259fccad64bbc42380f32af919a715c7a87fb07c03ddb09f491d6b0",
+  "statement": "Let D be data with m lifts, j a lift index (1 ≤ j ≤ m), ϑ a twist, and Θ_ϑ the theta lift of the good forms on W_j to the forms on V_j. Let U_ϑ = #GL(rt) hk² glue_ϑ glue_ϑ*, where glue_ϑ builds a form on V_j from a tuple of forms on V°, #GL(rt) is the product, over the chosen places above the two level primes, of the orders of GL_{rt} (r the rank, t = 5r) over their residue fields, and hk the hook number of the weight of the forms on V°. Then for every z in the range of Θ_ϑ, U_ϑ z is orthogonal to the false lifts: at every split place w off the level, it is orthogonal to the forms in the image of e₀ (the sum of the idempotents of the good tuple families) that are killed by the Hecke polynomial operator at w, taken at the lift's Hecke root at w, and are orthogonal to the range of Θ_ϑ.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "9c1766c6956824f579d60bc0e7358a146fd1d7bd8ad8e6ea5409ed7813ea4946"
+  }
+}
