@@ -1,0 +1,34 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "1e84423fca22e4a37cdaf067eb7d31a07210af7e47091f0923fc43fe7323e93e",
+  "steps": [
+    "f3840b34eee1b61386f925316b1007d04485b1c5658fb2e6e27678050bf5dc24",
+    "dac11ca9c99418e0d5d98f7bb1809542057c46f75673f7d632dd77f3a73f8a5b",
+    "9c90d6e1f8e8955229d2438add5a673c6263ff58c080e6d4b7cb7d5919547f33"
+  ],
+  "uses": [
+    "45d2826b1e88587a9084d092b3b3170910c790f27a7ee3c93d8ed0095c3eced0",
+    "4182f3843ae63898abec82fa70217d9696fc5a3bbbcdfa397aa314d7cfe4a7a6",
+    "cd670629466581bec05a898e1dbe6393bcf61f189c41381ecf02fee4401540c1",
+    "baf5da2d30f8dc25bdf4a572a1221927c070ee66d8b65cb133e1ec6fffbd6515",
+    "21fa646f58627a29ed999680fa625f5929818290a309271f91318e546c6af554",
+    "e64a87755c8efd8eb2204990625c1ac56646547e028c57cdd950b8631ec1e15a",
+    "0f381e39e2e4bdfba79b29010d0192a8e512608988c315a604e3a4ed69d30e23",
+    "cd31dbd6c46f177d3c485b32a22fc6a8af5a9ca28cba8632011c72e649c9722f",
+    "594c6035268980415a7ec94c38326171fc77372adc2712e509fc11b6786f2fd0",
+    "9aca90c34aa37831f086df57b689e1fc0d853655d56d4e447cb5c90d151e4263"
+  ],
+  "not_opened": [
+    "e26cacd70884d410d1e151451c395cbe348ca90e38e99231c85aa2991231ccc5",
+    "11108ce10e07020d5c890800c3b8888123f69143fddb36c29c17cec62f6c8f42"
+  ],
+  "about": "33470ff49a953e100268d8835358d20c8b659895d92d8fd8f05758108aef74ab",
+  "statement": "Let `D` be admissible data with `m` lifts, `ϑ` an `m`-fold twist and `R` the residue ring of its grid modulus. Let a corner, with nodes `V′`, `Ṽ′ = V′ ⊕ T`, `W₁`, `W₂` (basis indexed by `B`), `V`, `Ṽ = V ⊕ T` for finite `B`, `T`, be a turn for `ϑ` whose path has other edges `w`, and `Ψ′` a path datum on the old edges with values sums of at most `𝔑` roots of unity. Let `ε` biject the indices of `V′ ⊕ V` with those of `W₁ ⊕ W₂` and `ψ` be an additive character of `R`. Then there is a path datum `Ψ` on the new edges, with values sums of at most `|R^(B × T)| 𝔑` roots of unity, such that for every tuple `S` and `v′ : W₂ → T`, `𝔵 ↦ Ψ(newTuple S 𝔵 v′)` is matched for `ε` and `χ`, the inverse product of the old edges' characters, with `y ↦ Σ_v ψ(tr(v′ v)) Ψ′(oldTuple S y v)`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "161843df16b641af21d2e818e9b4e3b75d6b8ead403895d77760d2c333ab9508"
+  }
+}
