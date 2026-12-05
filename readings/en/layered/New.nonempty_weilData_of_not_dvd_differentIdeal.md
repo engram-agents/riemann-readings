@@ -15,7 +15,7 @@
 - CM types over `E`: the embedding the CM type of `L` chooses at an infinite place extends the one chosen at the place of `E` below it. {lean New.Φ_algebraMap_eq_Φ_comap}
 
 ## Proof
-1. With `s = ȷ g`, the integer `log v(s_u) = log v_u(ȷ) − δ(u)` is the same at `u` and `ū`, and even when `u = ū`. {lean lines 663-693}
+1. With `s = ȷ g`, the integer `log v(s_u) = log v_u(ȷ) − δ(u)` is the same at `u` and `ū`, and is even when `u = ū`. {lean lines 663-693}
    1. It is the same at `u` and `ū` by conjugation of `ȷ` and invariance of the different. {lean lines 668-679}
    2. If `u = ū`, the place `w` below is fixed and the hypothesis gives `δ(u) = ε · δ_E(w)`; with `log v_u(ȷ) = ε (δ_E(w) − 2 log v(α_w))` this gives `log v(s_u) = −2ε log v(α_w)`. {lean lines 680-693}
 2. Fix a linear order on the finite places of `L`, which decides between `u` and `ū`. {lean lines 694-696}
