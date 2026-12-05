@@ -1,0 +1,40 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "bed3d922239015cb14d660fa24f4edb30ea3c72a45e7f4bf6d6e2948dc891d66",
+  "steps": [
+    "9679db9a23fb11a9cc210b7ea14acf004028eb31ad6ff89b5c5a8cb0a69ced80",
+    "772926e8207fe047dd2a2faf546e24be0de76f6b0b5eb680e175a5c159f24dc4",
+    "b2a1f74d74e8b9cb2e88f38d76116d092a722d4b6c3012023edbb86915b0715f",
+    "fb7483dff6510ec91f4f9b722a6a4ac5863b2984b9154aba1ec7ace0176f81af",
+    "d773fc98930c1c525d043399f3f4afc0c82c064844a94f1a1a22086c5ec5797c",
+    "7f98613e74c9f4c29cfffa3e86a2cd57add8548662e1d7e5eb5b78d31d1ac816"
+  ],
+  "uses": [
+    "d04b016fe8e4e9923d45e365b4ad0f89cea98f6fcd98b5b0ab202949a06e8bf2",
+    "53b0cd42e57a8560244a98f4c7e5c56dd05fa8dde6ce46f59de0b57a11c64f4c",
+    "3d1537de6c652ec1965b24cdaa9aeee6341bcc59b02d0245f1b8b7447cc9db00",
+    "0b3a136f37ca89819e37a28b389b1d3debd14da6aad863fd53c894b2b8ce08b4",
+    "e81ee486a2879f8dafbc722374817da6e804c59737f058cc9afbadb3d0fa824a",
+    "2c21997e566b3687e59ea304b571e0f8a9035a97eaf0e11721ba33e9da719b97",
+    "1577a3a559371ecefe8f6ba978f298901a4cda2a7027577f124e9cb7ca7845c4",
+    "0f3dd047f934b038b4beb2532964cf98e6cbc925f3d7e5cac87adbba3c07bff2",
+    "2460349e004f5de9e9a4df0fd00e5877491063b366a5776fc41f4f14b0c49590",
+    "81dddc09d004c026e8cf9f7d3ed8f3afe3cad936cdf02067e4370f083f18f87f",
+    "3fd91299788e8c7d9502c43c937e1d5f1908eae549fae427d6450c3c1482ca11",
+    "00984cbed66a5d3dcea0e8327ffbc43c4dce98430ada02dbd28c018b9b0b494a",
+    "afdf773e21c4045f1c9dee38a2be1e76e0806bfef0c48f2acf52b3d503313143"
+  ],
+  "not_opened": [
+    "599b6148d8d92c6d7a728cceba6c96f6b34b42b4ac8a49f510733c18ea76b25c",
+    "643410fdc8fd5b2755bc0375001ec2fe70136a118ac870390a173459abf7dac8"
+  ],
+  "about": "113b0efd2d46448a4dbffc498b01d339dca97112db388ffec98303622713642f",
+  "statement": "Let `u_z` (`z ∈ 𝒴`) be representations of a group `G` by matrices over a commutative ring `O`, with `g_i ∈ G`, `ζ_g(i) ∈ O` and `u_z(g) − 1 = Σ_i ζ_g(i) (u_z(g_i) − 1)`, and on `𝓧 ⊆ 𝒴` a block `ρ_z` plus characters `ξ_ν` with `ξ_0 = 1`. Let `S` be an algebra of families `𝒴 → L[X_j]`, `L` an `O`-algebra, and `𝒥` a trace ideal for the `u_z`, the ties and `p ∈ O`. Let `λ ∈ O[X_j][G]` be `1` on each character and `0` on each block on `𝓧`, and `θ` be `μ₀` on `ξ_0` and `0` on the other characters. Let `B₀` and the `H_α` be square matrices of rows tied for one normaliser, and `𝔴_α ∈ O[X_j]`. Then some `𝔣 ∈ S` multiplies the determinant of every combination `Σ_g ω_g (u_z(g) − 1)` into `𝒥`, and for `z ∈ 𝓧`, `𝔣(z) = Σ_α 𝔴_α μ₀ det(B₀ through ρ_z) ∏_ν det(H_α through ξ_ν)`, read in `L[X_j]`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "4f1534452d1e91a9d53540db34d7382a1183235c277edf82c43a6517d2b81e1f"
+  }
+}
