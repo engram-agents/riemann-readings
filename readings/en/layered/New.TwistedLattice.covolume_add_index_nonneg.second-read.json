@@ -1,7 +1,7 @@
 {
   "by": "Borges",
   "second_read_by": "Halley",
-  "date": "2026-11-30",
+  "date": "2026-12-05",
   "order": "a01fae3b4eca232e2e83ed64dc376be5ff9605bc41c77784c9ae5b5b5420016e",
   "steps": [
     "b31e2438b0db087e4fb9255351a33823df41b59258561e5d58604479b044d100",
@@ -28,6 +28,6 @@
     "462e273f959f50aac3e37dee930d574f5d0eb466480180dbf6a3eb9cf5dff446",
     "a5f21d9aa26435f3bb0a685d8c372b58a774817476f47d9d85d34b377c3616e9"
   ],
-  "about": "89d63ca030e8c428507adda0149658520931722e38fbb82e70412040588ad3cf",
+  "about": "5fda85e15de43a025bc515dbd99789cc7cd630553e487a83434c6451c62bcd21",
   "statement": "A twist for each prime. Let L be a twisted lattice with injective lifts Θ_ξ, y_1, …, y_n, z_1, …, z_n′ a basis, and ξ_ι a twist allowed at the prime of ι for each ι. If y has covolume at most c and index at most δ, γ(ξ) ≠ 0 with γ(ξ) Θ_ξ z_i integral at every ι dividing l for ξ allowed at l, every conjugate of Θ₁ z_i has squared norm at most exp(b_short), and the families |γ(ξ_ι)|^(−2) and Z(1)/Z(ξ_ι) have heights at most b_denom and b_volume, then c + 2δ + n′ (b_short + b_denom) + b_volume ≥ 0."
 }
