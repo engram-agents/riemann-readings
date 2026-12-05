@@ -2,29 +2,30 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-05",
-  "order": "a8570c80b7c3fcc5ac30143af89843ddf24cdecfad7bb6d93caa59405ac88756",
+  "order": "6f6494cd8e611fe3913170ce21bd34a72edf4b0b7a16145759030d03a020fc35",
   "steps": [
-    "1f90e727b34cb239c4735838c1ceb527d46b451d952d3e2f9756f71c22d5f552",
+    "7955dfd899a7be48a90f151cac5a6d5a6bcd1717205721e3006541d2df8ff000",
     "ebaa69b7e0f952e8af0616a83d7f16cbdaf5268dcf9ab495a4dd5581d0437671",
     "27094e5381e14f0fd4bc022b0dd8a2a6584d78b31869c7b72748ab4f8d66a5d0",
     "6beba0674eb83f48c8431726c5e68e4805cc0341d52ffb842eb6f4344423f469",
-    "e3ef876ba6e014fcfd2e9f235a5475f57f7401154e24507a2da743676692adb4",
+    "e8bf6007454bfb9ced569218560e36af8e24bdbbb6d3c8e5900a0f8780d206fe",
     "f2d4cd1811587032ae8752068f61619063913bab23e968d93b77a6970bf4e8b8",
     "e19d9b5c12cbd4bff79efc21b0c30ecce343a72a6286cb64510a28a1c65776f1"
   ],
   "uses": [
     "140e430276ce58a13fb39681f58a18159d7d33018420954f9f8ff6bb8ca6c027",
     "282ee96c213f3ad5c4d169b896385695da8578717c38298d8fd75455a7956299",
-    "b46a8766ff2d4f6b77a357381975c4f521f2438c0982697cfaeefb2de8c6ec7b",
-    "f2b5a6aae46e984a7d5fa9ea699715b3e27aa37ec5c0427171e33cfc807397ee",
+    "5e769b5ca9fd29a07dcd62a3caec6868ecbb95eb345ca5c8f4d6f85b65dbf5b5",
+    "1b94dabad7c667a3849f003a2b9f455bc6a5431e6591aa933d97fb1b3746f2fe",
     "9a24bfaf60d01ecceed754e57cda5bb5a970bf73a9277d0028fe7342e573727a",
-    "a24bc268890564014c24297c78a8fd8b1f7fe966f92b7fa9cdf85863e64983c1",
+    "0360e3e11f8579126a8f55de1744fdc6be4b7f6bc08324cbe847790d9e772be9",
     "92661a78f1d6014be8b774efd9b8a596f01416f2cc49221bef694cf6c4c48803",
     "1266c48b8e48c2736a9818bd5273d5106b40b997f12759829e3e7269059a70d4",
-    "07cafef8c832a8a44cb40764348ff706edeb4a1dba23a44b3f36fe8500f4a955",
+    "7723deab9d45a77b0a203cbb282fe9c0997019195b5fea2623408f834253b6bf",
     "6792a05e3f9c26b2f1e13883197b73b9d1a5e8c47611266601979e55ed750dff",
     "1db53170cd178187ba8ea48ed493932449126e49bdb6dee2578b27e788d01d15",
     "aae6c18bebd9a9c02d8a2ead65b0e807959b35cd77c344a7ad07db67e39dbc03",
+    "303f97c76875f4e75428adfc56ae62cd91f223eaf49e19a17a5ef50fdbc4ffd8",
     "57d9c9d144a7585cd0feb093baaf95605b876f26aa2ddcc553c01c0f8837a8bf"
   ],
   "not_opened": [
@@ -32,10 +33,10 @@
     "45b658db0a312fb03c7a52f8a14b160a3e0fabe81ef9dfb98c5d81abf6777154"
   ],
   "about": "1989d5b3bbe224599b0299165e52459e737114792e44902ecf6ac5ee7e5c8155",
-  "statement": "Let `S` be a filling of shape `𝔰` over a CM field `E`, with `ϱ` hyperbolic planes and level `M`, and let `T` be a conjugation-stable finite set of finite places with an integral place structure, with `1/M` integral off `T`. Let `G` be a filling datum at `T`, `K(M)` its principal congruence subgroup, `Z` a group between `K(M)` and the integral isometries at `T`, `μ` the measure of the unitary group at `T` and `μ_H` that of the fixer `H` of the basis vectors outside the definite part. Then some real `C > 0` has: the scaled Siegel constant of `S` is `C` times the number of classes times the Siegel constant; and `μ(Z) μ(K(M)) / fl²`, with `fl` the product of the floor volumes below `ϱ`, is at most `μ_H(K(M)) μ(K(M))² |Z/K(M)| C`.",
+  "statement": "Let `S` be a filling of shape `𝔰` over a CM field `E`, with `ϱ` hyperbolic planes and level `M`, and let `T` be a conjugation-stable finite set of finite places with an integral place structure on the product of its completions, with `1/M` integral off `T`. Let `G` be a filling datum at `T`, `K(M)` its principal congruence subgroup, `Z` a group between `K(M)` and the integral isometries at `T`, `μ` and `μ_H` the measures `G` gives the unitary group at `T` and the fixer `H` of the basis vectors outside the definite part. Then some real `C > 0` has: the scaled Siegel constant of `S` is `C` times the number of classes times the Siegel constant; and `μ(Z) μ(K(M)) / fl²`, with `fl` the product of the floor volumes of `G` below `ϱ`, is at most `μ_H(K(M)) μ(K(M))² |Z/K(M)| C`.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-05",
-    "sha256": "bfc2dc336ce56a90279b5ae682071681f259eefb376743c34772c1751432aa8a"
+    "sha256": "26b9fb019b50bcfa94f04305c3f2c76bf0bc3dfd034384f954569d9335b21014"
   }
 }
