@@ -1,0 +1,33 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "2ce6ad5d7e47890a505e4b973f8d1f75b3d0ff60177fd0e7d8f74ed24608e500",
+  "steps": [
+    "f7e0e2753916545af7cabc7e4e1b80bfa69d17a5fee49813c542055c8974f279",
+    "38bfadd7770b47af7d45e1894c60f4561bd72479f39fa672dfd77a74c9f67199",
+    "e9cf56d3a4e83e5f007b22af0bb42f0d310487b9ef5e440315a35bca833356a0",
+    "bea7371562266bc44cb2d5bbaaf708c7aecfdcc842b92f06c6508a8bae494aae"
+  ],
+  "uses": [
+    "b37c4e787c4e5aba9fc10b71a6b736694526eafb58ee3df2e31335b53574fb06",
+    "cffe5ad5bbeaa73ad62336adb333ee8cf63811879023e1c8a997faa2627b6a3d",
+    "370e64af249f384d7b5b22a14ab3cd7d4f0b3cd5b1e6af25660a3983df07fd84",
+    "18b4494c3fb9cecfbe0c822cc531a8102547e798e31bc78bb8a23057eb1e9a57",
+    "a15bee5daba3a09e36e89781bb3b9765de7ba30f7be309691fd6467786691b2c",
+    "dd16e6296ae1f38e6926532d8fd54ae2c7679760cbd3be5e72e486ccc20ddeea",
+    "5a97116fdb628f880ed5c477ce61dca143c99f2e2992dafe303c12bb9a091068",
+    "2fce8cce640cb79d145cc8eddd876fa5c3313475a8af9c21dd436d6c00b35d2f"
+  ],
+  "not_opened": [
+    "ec268f100f1497174d2a8401c82046db616c09cbc83b7ec0a268210906bed54d",
+    "a9bf54d9b683d231dae58c8560fb57c6c232624477200b63e4341c829294cc1b"
+  ],
+  "about": "238c60aec1e2c1b0076c5ba2ca941800465f9a90dd2dc657ab84a2be80c069eb",
+  "statement": "Let D be data with m lifts, z a flag, i < m. Let F be the forms at the corner (0, 0), V those fixed by the base level and σ_i copying F to row i. There is a constant C such that for every m-fold twist ϑ, with theta lift λ, and y₀ ∈ V: (a) every v₀ ∈ F with ⟪v₀, u⟫ = ⟪λ(σ_i y₀), λ(σ_i u)⟫ for all u ∈ F lies in V, and v₀ = 0 gives y₀ = 0; (b) for every u ∈ F, the series of C t_γ(u, y₀) over the cosets γ of the finite adelic points modulo those integral off the places of the triangle's modulus 𝔪 and their conjugates has sum w_0(ϑ) ⟪λ(σ_i u), λ(σ_i y₀)⟫. Here w_0(ϑ) is the order of GL of the corner modulo 𝔪, and t_γ(u, y₀) is ⟪u, g y₀⟫ times the vacuum coefficient at the chosen representative g of γ, over the count of matrices modulo 𝔪 with rows indexed by node (0, 1), columns by (0, 0).",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "30229d3f19e7585ca2ad24f3abbc571e84903b275eea7d8d2cb39df5912ff6a9"
+  }
+}
