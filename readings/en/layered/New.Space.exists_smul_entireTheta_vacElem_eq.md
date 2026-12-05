@@ -7,12 +7,12 @@
 - The dual lattice (`mem_star_smul_idealLattice_iff`): for `δ ≠ 0`, `γ` lies in `δ̄ 𝔞₀ⁿ` exactly when `ψ(γ, y) = 1` for every `y ∈ δ⁻¹ 𝔞₀ⁿ`. {lean New.mem_star_smul_idealLattice_iff}
 - Translates and averages: if `F` is a theta function for `L` and `ψ(γ, y) = 1` for all `γ ∈ L`, then `T_y F` is one too; and if the `γ_j` represent `𝔞₀ⁿ` modulo `L`, then `Σ_j S_(−γ_j) F` is a theta function for `𝔞₀ⁿ`. {lean New.IsThetaFunction.ratShift} {lean New.IsThetaFunction.sum_signedShift}
 - One theta function for `𝔞₀ⁿ` (`isThetaFunction_iff`): in a standard space, the theta functions for `𝔞₀ⁿ` are exactly the multiples `c ϑ` of the vacuum's. {lean New.Space.isThetaFunction_iff}
-- Orthogonality (`sum_ratShift_sum_signedShift`): for `δ ≠ 0` and `F` a theta function for `δ̄ 𝔞₀ⁿ`, `Σ_i T_(−y_i) Σ_j S_(−γ_j) T_(y_i) F` is `F` times the number of the `y_i`; its proof sums the phases `ψ(γ, y_i)` over the `y_i`. {lean New.IsThetaFunction.sum_ratShift_sum_signedShift} {lean New.sum_ratPhase_inv_smul}
+- Orthogonality (`sum_ratShift_sum_signedShift`): for `δ ≠ 0` and `F` a theta function for `δ̄ 𝔞₀ⁿ`, `Σ_i T_(−y_i) Σ_j S_(−γ_j) T_(y_i) F` is `F` times the number of the `y_i`; its proof sums the phases `ψ(−γ_j, y_i)` over the `y_i`. {lean New.IsThetaFunction.sum_ratShift_sum_signedShift} {lean New.sum_ratPhase_inv_smul}
 - The count (`card_representatives_idealLattice`): there are `Q^(|Φ| |n|)` of the `y_i`, and `Q^(|Φ| |n|)` of the `γ_j`. {lean New.card_representatives_idealLattice}
 
 ## Proof
 1. `δ ≠ 0`, as `δ δ̄ = Q ≠ 0`. Fix `i`: every `γ ∈ δ̄ 𝔞₀ⁿ` has `ψ(γ, y_i) = 1` by the dual lattice. {lean lines 355-359}
-2. So `T_(y_i) F` is a theta function for `δ̄ 𝔞₀ⁿ`, and `Σ_j S_(−γ_j) T_(y_i) F` one for `𝔞₀ⁿ`; by the one theta function for `𝔞₀ⁿ` it is `c_i ϑ` for some `c_i ∈ ℂ`. {lean lines 360-362}
+2. So `T_(y_i) F` is a theta function for `δ̄ 𝔞₀ⁿ`, and `Σ_j S_(−γ_j) T_(y_i) F` one for `𝔞₀ⁿ`; by the one theta function for `𝔞₀ⁿ`, that sum is `c_i ϑ` for some `c_i ∈ ℂ`. {lean lines 360-362}
 3. Then `Σ_i c_i T_(−y_i) ϑ = Σ_i T_(−y_i) Σ_j S_(−γ_j) T_(y_i) F`, which is `F` times the number of the `y_i` by orthogonality, and that number is `Q^(|Φ| |n|)`. {lean lines 363-367}
 
 ## About this proof
