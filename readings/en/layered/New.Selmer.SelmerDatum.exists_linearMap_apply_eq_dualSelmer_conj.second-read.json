@@ -1,0 +1,35 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "4295ad470d69ade0bf57068dd51472af5fe8dcb0318936f344544082fb25720d",
+  "steps": [
+    "aefd7e13fbffc06a5bb7ea861af53bcf7dc3105cad99af8c7ec1a943760857be",
+    "cfac0895d9939dfbe718cdb2fb05d5c7ea6a7ca9fed939c72e1a630195d48183",
+    "9c342eb3bdf2ff1be7ede5364114b9abdd8838bacbbc9ede42ae797227a6626b",
+    "fd0e1fd43951069257eb16004fd7440c074d4e652a4322d3b4a09c0c753d5b26"
+  ],
+  "uses": [
+    "5168e59e6b87edf491fd3e357372d6436658ec29035f1f012d337cb8ab65eb4f",
+    "715ad247c425664c4a43769486eb459452119e0a692aaae4bc3a0cad5125e882",
+    "41b144342da3224ba32c96a2c1948b99fa4399b14d21e73f7ce29411746e93c4",
+    "fec73a8cdd3c6b221623d271ca5cd0ebf0ffd3f689ad3f954710140a3dc9d15d",
+    "7098f9cbb05bdb53f677c30fb0f253676b46d3c99f5ac6841c5821a3ba253c21",
+    "5d810d3de4f5f421597585134dcb66097b1b36e8350496034dc9148fb8882bd2",
+    "b2b4d27d550c9b8c6fddd5a2eb18100f18e7ce3a7a8749fe66e78caaafc53b57",
+    "11ec144fe2ab91763f0748af8f9fdb3b3e6a00b69019c17abb9dd873e37282ce",
+    "f671c2181fa9dd9d10d87ba2473c507ca3218ccda24152fd5c4fbf1a74caafd1",
+    "4b4cfb6329405fa5eecaa38e39099f200eaa418e15c80be5ee8e0631111acdc9"
+  ],
+  "not_opened": [
+    "80567a1fe92e338bc8de13ed3d4d64f9c99c787bc4fd57599d4babd76e594d6e",
+    "2a8303e9d47485b58d6a54e859daebdff82eec7f7b53659e031a8344c84c778d"
+  ],
+  "about": "dd3e5020dbd7321ed822d359add4fe35d720839349bf1f3de222a88ca737f818",
+  "statement": "Let T be a Selmer datum over the integers O of a finite extension of ℚ_ℓ for a CM field E, a finite set S₀ of finite places and an element g₀, and i a datum index. Let Q be a set of tied primes for S₀, V, W, L with first prime P₀ and data ξ, V_i(g) meaning g acts trivially on T mod ℓ^μ, μ < L, and q ∣ ℓ^μ. Let y be in the dual Selmer group for places A_v of ℚ̄ over the finite places v of E and a finite set R of them, z in T's tied Selmer group for Q modulo q, where at every new auxiliary prime P for i with data l, z takes at its Frobenius element φ and φ^{-c} the values at its tame generator γ and γ^{-c} of a class with Q's ties that may also ramify at P and P̄, and z(H) spans (O/q)^n, H Sah's group. Then some O-linear η from (O/q)^n to its character module has η(z(h)) = y(h^c) for h ∈ H.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "2858f7e00ba15d95a2712656f6507afe6b2b6211262bf09c822951b60ee9944d"
+  }
+}
