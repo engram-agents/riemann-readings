@@ -1,0 +1,43 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "47a87823400eb0cdbec0f0cb3542eaffcd00313a9c9b01f44ab62a79d96aefd3",
+  "steps": [
+    "9835b2c67deebc85e798c1e2e8222bb760fdc2baed4de3a44f3818a7b85a935a",
+    "15b35c5c3593675e248b7e1e0b3be8685bea1f1c8b023478db658555fe7f68c2",
+    "a44c769bd650aea6326c692b0ac190157b26a9d55587d30589e00f16b254bbf0",
+    "c05b7b3332892601278672ed200a260c59c5dae9798953c547bc9e481d272d4f",
+    "a6f64e0757bd7220c2b7f05c4121dc1b95d4f03c78daf204e0864a8ac898a6ba",
+    "8553cd352aaebeeae8692af0fedc75b171f14aa77127ac34f0abe7dd97486606",
+    "bcc453ba63e85ef037d9db2de6e2f68d363eb4414c0d88abd0cc960bde0e0575"
+  ],
+  "uses": [
+    "eca86b5c420924a602ac635fa59ea3fad7cb486ceeea6e070513b61b9b55ca4e",
+    "cf51c4d40d7f29f5b0c579e08cf0df196278a14e0e5305fd893e8a373a200a50",
+    "7c771042f6ab761de7d2d46ccd39b8aa77fb37e01c2c127443bce90bb9e30aaa",
+    "fcfcfb728d90e9890eb86f77ff516ab8e44d519bbe94d8dfabf934781257f1d2",
+    "66eb984aa779f63cf42ca8263a632bbe111b8edf00bac79a8ae7e24fba1de58d",
+    "962e0068579c874f18b16d6246a15b08de51f1035222fe221039c2a7a5d9d0d7",
+    "37d9c0694556d49c16ac7819716e9949624db4ba98afde9517ea210045f394ef",
+    "fdc37d5bb8166bbe881beb9c6111d6256932f81462c4f0bc60389ef5727e1e27",
+    "83bcba229836a93bb7c47f85b2d275c2012196faf17a3c8a06de70bf624ab458",
+    "912d6de0c6e356abad165a8ea0e96f3f76f293f4a0a3dce6093f9d55a8e7fe86",
+    "aec88e1c27e3bbc41b773b51ccc2e448739054d6727861f97692e51f51b4dc65",
+    "4e35339be640202a5b3e68334a131e43577975e68f1b7f7c103084282cfea617",
+    "62dd824c5fba6d3359b2620f85a9162fbf0572b273633abf19db04b75e03c327",
+    "e70e7cc48f1faba4a40660b00dd46e7fd0387081d4191c82a56b0ce5a5dc6f6e",
+    "734867e712a658819107334d587b63d90e76bb456eda36df60837769b0da5a8f"
+  ],
+  "not_opened": [
+    "05d83b3fbf5d5590817fa83d68f2d7a4bb38d2144f521275ab1046228b579b44",
+    "54ee9913e6c1fc755800cbac754fed7c66eeb63284187c9565b8675857c895f8"
+  ],
+  "about": "639ba74eaac9f73c828e2f29b0222fb859a467c896fc7ce8e0436a0faa261b9f",
+  "statement": "Let S be an admissible filling over a CM field E with Weil data, T a finite set of finite places with the inverse level integral off T, F a filling datum at T with congruence group K, Z a group between K and the integral isometries at T, W the Bessel function at infinity or its cut. Let γ be rational in the floor group, c, c′ classes, h_c⁻¹ γ h_{c′} integral off T with projection g to T. Let n_i in the lattice stabilizer lie in Z at T, with distinct reductions. Let heads a_p, with Weyl elements ν_p, have entries below ϱ and their inverses integral off T, and ρ_p times the head density = w; let R be the Gram matrix of ρ_p ∫ W(y) ⊗ W((ν_p γ)⁻¹ y)^* dy. Then mass(K)² |Z/K| Σ_i w² ‖Σ_p coset sum of ν_p γ at (c, reduction of n_i, c′)‖² is ≤ max(0, Re H), H the head sum of Z against R at g⁻¹.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "f58fa2f402b4cb367d3336b6241e306a561f8ba775eaf2dcbfcad5253f51d663"
+  }
+}
