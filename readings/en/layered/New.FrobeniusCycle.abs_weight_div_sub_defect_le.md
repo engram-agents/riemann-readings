@@ -1,0 +1,26 @@
+## What this proof uses
+- Standing assumptions: a domain `O` of characteristic `0` where `p` is not a unit; a Frobenius cycle `T` with `L ≥ 1` letters, in `ℤ/L`, over a local ring `W`, a prime `p`, `w ∈ O` with `w² = p`, residue field of size `P^L`, `P ≥ 5` a power of `p`; forms with `K` variables and degree `θ` per letter, given by their coefficients `h`, on which `g ∈ GL_K(W)` acts by `ρ(g)`. {lean New.FrobeniusCycle} {lean New.FrobeniusCycle.letterRep} {lean New.Exponents} {lean New.FrobeniusCycle.P}
+- The hypotheses: an index `λ` with `1 ≤ λ < K`, rows counted from `0`, and naturals `ℓ`, `c` with `L θ K (ℓ + 2) ≤ P^ℓ` and `ℓ ≤ L`. {lean New.FrobeniusCycle.abs_weight_div_sub_defect_le}
+- Invariant forms: linear forms `I_i` over `O` on polynomials in a `K × K` matrix, one for each letter `i`, each invariant under conjugation, through the `i`-th embedding, by the Levi subgroup of the blocks of sizes `λ` and `K − λ`. {lean New.Average.conjSubst} {lean New.levi} {lean New.twoBlock}
+- The substitution (`substitutionOperator`, `conjFrobGenericMatrix`): in the frame `g`, a matrix indexed by pairs of exponents whose entries are polynomials in `L` generic `K × K` matrices, the copies, built from entrywise powers of the copies conjugated by `g`. {lean New.FrobeniusCycle.substitutionOperator} {lean New.FrobeniusCycle.conjFrobGenericMatrix}
+- Applying forms in the other copies (`tensorDualExcept`): for a copy `j`, a monomial in all copies with parts `ν_i` gives `∏_{i ≠ j} I_i(X^{ν_i})` times the monomial `X^{ν_j}` in the copy `j`. {lean New.tensorDualExcept}
+- The contraction: `C_j(γ)` is the sum over exponents `γ′` of `(ρ(g) h)_{γ′}` times the entry `(γ, γ′)` of the substitution with the forms applied in the copies `i ≠ j`. {lean New.FrobeniusCycle.contractOtherCopies}
+- Row weight, defect and copy weight: the row weight of a monomial `α` in a `K × K` matrix is its degree in row `λ` minus its degree in row `λ − 1`, and its column weight the same for columns. The defect of `γ` at a letter is its weighted degree for the root `(λ − 1, λ)`, and `c* = 3 K c`. {lean New.rootVector} {lean New.FrobeniusCycle.defectWeight} {lean New.defectThreshold}
+- Copy weights (`copyWeight`): the copy weight at `j` of a monomial `ν` in all copies is the row weight of `ν_j` plus, summed over `i ≠ j`, `P^{(i − j) mod L} / P^L` times (the row weight minus the column weight of `ν_i`), all divided by `P^ℓ`. {lean New.FrobeniusCycle.copyWeight}
+- The conclusion (3.6.336): if `w^c` does not divide the coefficient of `α` in `C_j(γ)`, then the row weight of `α` divided by `P^ℓ` is within `c*` of the defect of `γ` at the letter `j + ℓ`. {lean New.FrobeniusCycle.abs_weight_div_sub_defect_le}
+- A monomial behind a coefficient (`exists_of_not_dvd_coeff_tensorDualExcept`): if `z` does not divide the coefficient of `α` after the forms are applied in the copies `i ≠ j` to `f`, then `α = ν_j` for a monomial `ν` with `z` not dividing its coefficient in `f` and `I_i(X^{ν_i}) ≠ 0` for `i ≠ j`. {lean New.exists_of_not_dvd_coeff_tensorDualExcept}
+- Balanced monomials (`apply_monomial_eq_zero_of_weight_ne`): a form invariant as above under a Levi subgroup kills each monomial whose row and column weights differ, for any integer weights of the rows; here `O` is a domain of characteristic `0` in which `p > 0` is not a unit. {lean New.Average.apply_monomial_eq_zero_of_weight_ne}
+- Weight and defect (`abs_defect_sub_copyWeight_le`): with `λ`, `ℓ` as above, if `w^c` does not divide the coefficient of `ν` in the entry `(γ, γ′)` of the substitution in the frame `g`, the copy weight of `ν` at `j` is within `c*` of the defect of `γ` at `j + ℓ`. {lean New.FrobeniusCycle.abs_defect_sub_copyWeight_le}
+
+## Proof
+1. As `C_j(γ)` sums multiples of the contracted entries `(γ, γ′)`, some `γ′` has that entry's contracted coefficient of `α` not divisible by `w^c`. {lean lines 391-396}
+2. By a monomial behind a coefficient, `α = ν_j` for a monomial `ν` in all copies whose coefficient in the entry `(γ, γ′)` is not divisible by `w^c`, with `I_i(X^{ν_i}) ≠ 0` for `i ≠ j`. {lean lines 397-399}
+3. For `i ≠ j` the row and column weights of `ν_i` agree, as otherwise the invariant form `I_i` would kill `X^{ν_i}`, by balanced monomials, contradicting step 2. {lean lines 400-407}
+4. So the copy weight of `ν` at `j` is the row weight of `α` divided by `P^ℓ`, and weight and defect puts it within `c*` of the defect of `γ` at `j + ℓ`. {lean lines 408-413}
+
+## About this proof
+This lemma ties a monomial that survives the contraction to the defect of the term it came from. The forms are invariant under the Levi subgroup, so in the copies where they are applied only monomials with equal row and column weights survive, and those copies add nothing to the copy weight. What is left is the row weight in the copy `j`, which weight and defect compares with the defect. The work is in weight and defect, which this proof cites and does not open. Its user is `lt_weight_and_lt_defect_of_not_dvd_coeff_contractOtherCopies` (3.6.337), which turns the bound into two implications.
+
+## Not opened
+- The proofs of a monomial behind a coefficient, balanced monomials and weight and defect.
+- The definitions of the substitution and its factors, the root vector and the defect weights, beyond the words above.

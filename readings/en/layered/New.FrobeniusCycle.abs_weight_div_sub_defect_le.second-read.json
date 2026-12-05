@@ -1,0 +1,37 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "9395e4831c47f71ebca8c18302df40a2d138d9de66e1217bebaac6d1d69f9138",
+  "steps": [
+    "8ef9166f6c37d2941078484c5837d1ca48800adae27c2acf61246098a0f152c3",
+    "367ed9fdafa0765b55711342403abecf8bc22c3029f739e7e109c497c77b81a2",
+    "91a6e5d836dc406041bacee007ad7f48c7bdfdfbaa671e88fd9635a8bd35b4c5",
+    "86231884ea45f1e579b1c0585b2cfee89203955705a4a82dd6fc3331d08c303a"
+  ],
+  "uses": [
+    "dd463bbd707aef4170dedade61ced56914f83d83f0f3ee6d3fde46ca22cabebe",
+    "4e4d06c3b9e5ff785bd8676e2373ef85a2c5828304dbfb6d5cb79104d4140bb6",
+    "6b6c161fa81b8048e3596c8a8bc4e24281ab2b6696fcf4b200e2300f2f210611",
+    "2550130a7bc9b5ac9d99153ce33d5257616108006d8cf73ad4f77caf159eff12",
+    "b20f33cb99ecf8afaf4ad61ce303a39ac465047aaccac188d77977afe3e1bb39",
+    "0687c7a7dd137b9901b0603d2ca18e1dae3309446092e19db29acf6fc00f3f24",
+    "bb11c1db6f7304f5b3e1667facc0955f5c7a62298b34ce1f5a100999bfdec370",
+    "f6ad923e1458cf603416423a2e90e8fce77afac1eda83a771ddef66ddc822e1f",
+    "2b6b70596c97fc6dd0bc64d124ed0c098f06ecc00a692c7b108c34937ca695a9",
+    "ab8a085fbc85733948a18433e707f1a7c1e2602ec8ce07f38a0c38c6c74893a9",
+    "19c77d9e93c5e56f9b0c8cdd6892b0b82627c549627d6ae9fe0410521c835b77",
+    "b1899f3817c3ff1e11b4b3746907f7c8c482139db87aee85f88cc15be574d15d"
+  ],
+  "not_opened": [
+    "a6658acb63ffaa326aa6ab847f36737c8df3ababa0b0d70fdbaeb3938f778af6",
+    "f639467f0ac7765c516a3f7c793e1e90b7d223e76292891bea4ab34dc8053112"
+  ],
+  "about": "18f8c04223cd5a2b16a4938a90ee61f7dbd69eb3b85171876ba0b87545e87306",
+  "statement": "Let `T` be a Frobenius cycle with `L ≥ 1` letters in `ℤ/L` over a local ring `W`, mapping to a domain `O` of characteristic `0` where the prime `p` is not a unit, `w ∈ O` with `w² = p`, residue field of `P^L` elements, `P` a power of `p`. Forms have `K` variables and degree `θ` per letter. Let `1 ≤ λ < K`, `ℓ ≤ L` and `c` naturals with `L θ K (ℓ + 2) ≤ P^ℓ`, `c* = 3 K c`, `I_i` as in \"Invariant forms\" (Levi blocks `λ`, `K − λ`, rows from `0`), and `C_j(γ)` as in \"The contraction\", for `g ∈ GL_K(W)` and the coefficients `h` of a form. If `w^c` does not divide the coefficient of a monomial `α` in `C_j(γ)`, then the row weight of `α` (degree in row `λ` minus row `λ − 1`) divided by `P^ℓ` is within `c*` of the defect of `γ` along `(λ − 1, λ)` at the letter `j + ℓ`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "e638af9e58cedbbab769c5bdd095db51cd1693e686110b779326edcefcc29dba"
+  }
+}
