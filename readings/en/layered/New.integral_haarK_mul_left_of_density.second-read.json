@@ -2,13 +2,13 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-04",
-  "order": "219161208a4247d18c58401eca2ef58b4e9e8a8bac75fadae0740f3c956f4684",
+  "order": "9b40001f5cd6de43f91e4f52522177077ae2eefb4cbae664f66ee6eec86a6612",
   "steps": [
     "47837d03adada7b3d7c573b5f30ad5025d74621cbd3291d1fbd494f691a71f61",
     "36438408d1623dfe3c10dbb2f0ee19b13adc9a7f1eb11a22a87c4c8a191fcc46",
     "59a971132af247c6bd2e402ecacb557ebdc44f460b1fcc1c5c0d7a6d2cd66209",
     "9876d8c17855ab50ac10e1ca859f40c5582c57e7764795aef71eb2c6a48c35df",
-    "3f5a7eb1f4c749cf1927de17f5c1d81521e3a6b0c2d13ba78e21cd8750047437"
+    "b9873e4fbdb6b8faef0f5ef583ae935ab5fb6187d0ab25193f6859b89caff017"
   ],
   "uses": [
     "b19f3e789c1adfb9441e52b3c16cfa6758a9aaf17df8486a44bc84f11bef1554",
@@ -23,7 +23,7 @@
     "f4402b874f4138581e336b277ac559fd2ad7115f6866977af571dcd6e9b1b9f6",
     "9bfc0b2b41951a8bdbf3044e3765afb7541be36f0136286fd3179acd81cb6c3a"
   ],
-  "about": "3d37d49ce664dac0bdbb6f65634aa1b56485db463c1e89028e010d63717a791d",
+  "about": "cf9ee98c5e76df1b897e7de39dc5f5fd17448bc328b46f0d55fc73822a434d4d",
   "statement": "Let `n` be a finite index set with signs `ε_i = ±1`, let `K_ℂ` be the invertible complex `n × n` matrices whose entries vanish at indices of different sign, and `K` its unitary matrices, with the Haar measure `dk` of mass one. Let `l : n → ℤ` be injective, and `(2ρ_c)_i = #{j : ε_j = ε_i, l_j < l_i} − #{j : ε_j = ε_i, l_i < l_j}`. Let `F`, from complex `n × n` matrices to `ℂ`, be continuous on `K_ℂ`, with `F(y b) = |∏_i b_ii^(−(2ρ_c)_i)|² F(y)` for `y` and `b` in `K_ℂ` with `b_ij = 0` whenever `l_i < l_j`. Then `∫_K F(x k) dk = ∫_K F(k) dk` for every `x ∈ K_ℂ`.",
   "statement_compared": {
     "by": "Borges",

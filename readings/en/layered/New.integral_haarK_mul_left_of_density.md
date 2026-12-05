@@ -12,10 +12,10 @@
 2. By the compact roots on each block, the law for `F` on blocks reads `F([y s, z t]) = |χ_(2ρ)(s) χ_(2ρ)(t)|² f(y, z)` for `s`, `t` triangular for `−l` on their blocks. {lean lines 752-760}
 3. So `f(·, z)` and `f(y, ·)` are densities for `−l`, and the invariance over `U(n₊)` and over `U(n₋)` gives `∫ f(y u, z) du = ∫ f(u, z) du` and `∫ f(y, z v) dv = ∫ f(y, v) dv`. {lean lines 761-772}
 4. By Fubini on `K`, `∫_K F([y, z] k) dk = ∫_(U(n₊)) ∫_(U(n₋)) f(y u, z v) dv du`, and as `f` is continuous on a compact set the two integrals may be swapped. {lean lines 773-784}
-5. Write `x = [y, z]`, with `y`, `z` invertible as `det x = det y det z ≠ 0`. By steps 4 and 3 (in `v`, then in `u` after the swap) the integral is `∫∫ f(u, v)`, which is `∫_K F(k) dk` by step 4 at `y = z = 1`. {lean lines 785-791}
+5. Write `x = [y, z]`, with `y`, `z` invertible as `det x = det y det z ≠ 0`. By steps 4 and 3 (in `v`, then in `u` between a swap and the swap back) the integral is `∫∫ f(u, v)`, which is `∫_K F(k) dk` by step 4 at `y = z = 1`. {lean lines 785-791}
 
 ## About this proof
-This lemma says that integrating over `K` a function with the transformation law of a density under the triangular part of `K_ℂ` gives a left `K_ℂ`-invariant result. Classically this comes from the Iwasawa decomposition `K_ℂ = K B_K` and the Haar measure of `K_ℂ`. Here it is proved one block at a time: `K` is `U(n₊) × U(n₋)`, the law splits into one law per block, and each block is the case of a single unitary group, the invariance over `U(n)`. Its user, `splittingIntegral_mul_conjTranspose_mul`, applies it to the splitting integrand to show that the splitting integral `I` has `I(p x, xᴴ r) = I(p, r)` for every invertible block diagonal `x`.
+This lemma says that integrating over `K` a function with the transformation law of a density under the triangular part of `K_ℂ` gives a left `K_ℂ`-invariant result. Classically this comes from the Iwasawa decomposition `K_ℂ = K B_K` and the Haar measure of `K_ℂ`. Here it is proved one block at a time: `K` is `U(n₊) × U(n₋)`, the law splits into one law per block, and each block is the case of a single unitary group, the invariance over `U(n)`. Its user, `splittingIntegral_mul_conjTranspose_mul`, applies it to the splitting integrand to show that the splitting integral `I` has `I(p x, xᴴ r) = I(p, r)` for every invertible block diagonal `x`, under that lemma's gap and accretivity conditions.
 
 ## Not opened
 - The proofs of the invariance over `U(n)`, of Fubini on `K` and of the compact roots on a block.
