@@ -1,7 +1,7 @@
 {
   "by": "Halley",
   "second_read_by": "Borges",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "order": "42362f29ca1c56672f993eebae21cbbd294f57d1188d7064205bc52ba0bbfe29",
   "steps": [
     "5d08cbc05f4947941e043d73df000a62c09b15c0d5e5cf6cfb5be67e725f4b15",
@@ -35,11 +35,11 @@
     "5059586f6b3df45c455b28be0abb2cb5401c062b69d3403d8946b3eaf518710f",
     "04d00ffb44fc3aec277ee8cbcb25c055b6fc10a735abfadd774b75d4b53646a8"
   ],
-  "about": "d7b46abcca97bc41414bc06e6830b93ccb4117f7eb8838a79e6f551c36afabd1",
+  "about": "7b84a210e452c4ff1f46aeda097cb67515d8b44df8f3dceeb76ebbc33350794f",
   "statement": "Let `P` be parameters, `q₀` a multiple of `18480` and `d` a prime with `d ≡ q₀/2 − 1` modulo `q₀`, and `K = ℚ(√−d)`. Let `x` be a natural number and `W` a large scale for `log x` with exponent `ν`, and for each power `(q₀ d)^c ≤ W^(ν+7)` with `c > 1`, let each window `[U, U + W]` with `W ≤ U ≤ W^(ν+7)` hold the logarithm of a prime `≡ 1` modulo `(q₀ d)^c`. Then admissible data exist at `x` and `W`: ranks `m`, `r`, an exponent `s` with `2^s = m^22`, a scale `b`, a sparse set `T` of places of `E`, distinct primes `p₀`, `p₁` with `p₀ p₁ = α ᾱ` for an integer `α` of `K`, and a prime `N = β β̄` for an integer `β` of `E`, with the sizes and residues of admissible data.",
   "statement_compared": {
     "by": "Borges",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "sha256": "c92861e83fc726e74793913b67a9b3fc3a02f025f32b09bbde15baacf61934f1"
   }
 }

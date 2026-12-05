@@ -1,7 +1,7 @@
 {
   "by": "Halley",
   "second_read_by": "Borges",
-  "date": "2026-12-02",
+  "date": "2026-12-05",
   "order": "f986001829a984d59bd101224d73e7bd6c566726b7f74cf4555e1e2a78139a24",
   "steps": [
     "117e36228e20c21dff8e15b64d0869267a9ffc6779436c27b38475771ff26de7",
@@ -27,15 +27,15 @@
     "448d9dac3184f74fecb275acb61d1daed3ad3ac4624b41b21788e06fdf869e3f",
     "b761541164c3360e0472caa513c5a5c5a67d3178d3eea434db85ec1dc91f44ec"
   ],
-  "about": "5b0ebe3d69193e779ded4b4aea8a8449caf720311173b5ab785241476ad43b81",
   "not_opened": [
     "cf6d76e45a147c50c57ea12639700f3c3f576481b236aa357e8ebfaa00120ef3",
     "70cc00c8d38c2349125dcffd1d7be9e045dc01b64058846a572c68d2480a0488"
   ],
+  "about": "192fe338a610ae61775858108a9fae98378f9dcaea9106dc34d83bdcd0fce352",
   "statement": "Let 1 ≤ P and 0 < c, and let Q be a measurable set of complex n × n matrices, n = ϱ + 1, each bounded in the cell by P (in the open cell, with |ξ| < 1 and ‖Z‖, ‖Z⁻¹‖ and (1 − |ξ|²)^(−1/2) at most P, ξ the last diagonal entry of Z⁻¹) and with c ≤ 𝗀(Z) = |det Z|² − |det Z₀|², Z₀ the upper left ϱ × ϱ block. Let ψ ≥ 0 on G₁ be measurable and left invariant under the Bessel subgroup S. Then the integral of ψ(γ_Z (u ε(h))⁻¹) over Z ∈ Q, h ∈ U(X₀) and u ∈ 𝖴⁰, with density openCellConst · c^(|X₀| − 1), where γ_Z is the section of the open cell at Z and ε(h) acts as h on the span of X₀ and fixes the other basis vectors, is at most (2P²)^(2n²) times the integral of ψ over 𝖴\\G₁.",
   "statement_compared": {
     "by": "Borges",
-    "date": "2026-12-02",
+    "date": "2026-12-05",
     "sha256": "8254861f5d6ffc3c52557afff9be0a271c167c467c393d07f6c3590c76425c0a"
   }
 }

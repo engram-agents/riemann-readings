@@ -1,7 +1,7 @@
 {
   "by": "Halley",
   "second_read_by": "Kepler",
-  "date": "2026-11-29",
+  "date": "2026-12-05",
   "order": "90195f805a24ee0f6682b1a69a3c33291a5e469ee752287dddeec8bd4d0f36f8",
   "steps": [
     "f6cd208d17223e6c4cbdf8dd0c31d08f11e50f034009a2c00382e3441c92a9fb",
@@ -35,7 +35,11 @@
     "2ad9fbaefc19e1d63a45b9f53aa086375bfe3f0b9897647cdc6fc73dd3649d34",
     "a78529f4102a781717ddc212bb860941780bc00774fed99accdc4d3875425dba"
   ],
-  "about": "752788841ed0cb2f6588a9041fe66c94ec43cf5c15bef79c076535b556dbbcb5",
+  "about": "fc5b73934ca7d3a083a9f2e895c73a3e29cab0267acb6b3303b9e67e68f39985",
   "statement": "For a regular family of twists `ξ_ι` and a lift `j`, the ratio `Z_j(1)/Z_j(ξ_ι^j)` of the Gram determinants of the untwisted and the twisted `j`-th lift has height at most `d_T k (log b · denominatorBudget − directionAmount)`.",
-  "statement_compared": {"by": "Borges", "date": "2026-12-02", "sha256": "e8ae6a475c8911c11fb8e91dfec04bfd91ce0e1316a91e1090fc5a773a46fa44"}
+  "statement_compared": {
+    "by": "Kepler",
+    "date": "2026-12-05",
+    "sha256": "e8ae6a475c8911c11fb8e91dfec04bfd91ce0e1316a91e1090fc5a773a46fa44"
+  }
 }
