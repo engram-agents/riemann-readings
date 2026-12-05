@@ -12,25 +12,27 @@
     "36aec2efb6f41d0c80ba0e3e09ed0344dba0cb34f32567f33e578e855644afb9"
   ],
   "uses": [
-    "24cc99ce6c3ae9e2f2efc0c0f5b22a777ed95e161e3d1b4262cecfaae8c7891c",
+    "76651dbb3b2a3ec326dd85eb8788e5870b0a5e4a6ba2a29242f4e19d355b37fa",
+    "b5214dfa67e227c6cc2ef29c3c872c9f852c1483e704f3932ef1d24042f7fa4d",
     "f40860a24a3b4bc3afaa40fee880cb279791418029e29704faa4fd011c0a85b1",
     "32f541c3e21895ab3e5a34097d8cdc47c55229b81de427f481964ce830d8fc10",
     "08be4ed366630756b411dc6229d547695ce89cc030eba2c99d054a8c837584d6",
-    "23ff24ec39cc424746dffddcef14615525a1c979b0c284d5057832a740fbaf20",
+    "f48181b9eaab9ecb1b2ccaac83849b2f1720284f88e3f4d67de9293e49518b13",
     "67bc8aabdc7c6532e4dce5e60655e33159a0afed87a8a7da0527d43363100813",
-    "a7b92b21d2af72661d5dffa63a9958b4c8ac93434b0c2f4cbfc5b97cba530692",
+    "6aee7e1c1f2a0e3a6cbc5cead94161d98fa4b703860612f1f7960da3d04d9dac",
     "c08eed0ef6da2f70d0f692f0677fbd8fc8ca4b20aba20d1fbb34c12d988620f0",
     "7280c0ffb50592a65303f2bb840147c75a98a9e2e2b6169352b1145d4bf7691e",
     "05254a13f5db5522b1636850221f7b90ed6a3567f57326f9117a094361949f10",
     "fb0a3a5cf8a9689430e13d78167ee43117b086449555ece80c2f066d963174d0",
     "897a441fa8217086814277af8e9cc5c45e6a3b0edb8e67c35118f7ba4b9c5c4b",
-    "89abf54b15333208779956d87e24d233307c2c551723941c3eac3d14c404ccd6"
+    "86b25d2e6284bd01eec4a03772534e4a4c69ea862f2d3be91a92aa94cf049940",
+    "e80ca5c236b010d690e135950a3173568f47ae9ddbd8650d930e9a162ef7fb55"
   ],
   "not_opened": [
     "27a346089ca1820e5d429d7dd518a7cd6eae2b7742c6493fd36c10a1a3e505d7",
     "d4936b636780ad0fd2cca8a84cead00079c7793a03a0f81644af59142f76f9ae"
   ],
-  "about": "99e25899ed7e7d20e533ec8a13dca6dba4a7c342dbdc5ed7c8f553131fc12b86",
+  "about": "06eb576975544815acc04dcc35b366dd63a1a75b838aa51e21b9475b3b547ead",
   "statement": "Let Φ be a finite set of places, and for each place τ let n_τ and m_τ be finite row sets, each numbered in a fixed order, with q_τ + |m_τ| = |n_τ|. Let κ_τ(h) be column counts, and κ′_τ(h) = κ_τ(q_τ + h) those of the diagram without its first q_τ rows. Let T₀ be any filling of the rows m for κ′, and put the first q_τ rows on top of it: a column of height h < q_τ gets the first h rows, and a column of height q_τ + k gets the first q_τ rows, then q_τ plus the entries of the matching column of T₀. Then some integer vector of the Weyl module for the rows n and counts κ has as its polynomial the hook number of κ′ with the row numbers |m_τ|, times the product of minors of this filling. Fillings, the Weyl module, the hook number and products of minors are as in 'What this proof uses'.",
   "statement_compared": {
     "by": "Borges",
