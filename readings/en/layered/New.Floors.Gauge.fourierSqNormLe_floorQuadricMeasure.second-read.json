@@ -18,21 +18,21 @@
     "d1918b8bf430b2e7bc80dabb8046d0b283986a7c4bcd6d8c373fc6244df94386",
     "4f62caadc60e5be96a16fd576bad8be96703df3c1c365a6a5a99212506b385f7",
     "f2321aab775977403b951811d87c670059304e4c026b85aade7640abfdc7de62",
-    "10299932d973d67e0f7a754402e2d4b85f41e90282dcad279851426fcb151181",
-    "feceedb783ea6b59cba379b6f0d6cfd994bad15ac9cfa7a99adc40f26c97e996",
+    "4ec65288d28e73d191d16540c90ced2e91817a4faa5de1231043691cb81799bf",
+    "a3efc34ad67579134f23168eadef5e9ce918033ec9e3e15a3b2de2628834f41a",
     "8b1abc7cc04281b26fd31eef57fe5956de91ffff72a4ca65f98f846813ab0ae3",
     "256b168bf783124acf711f76dadda25a6a7e977164a8d0ccf42c7fc416fe6c08",
     "4169dbfbfbf14e78b60861b358b973b9b5a35ebbc0caae12466149bf754f31ff",
     "0daabc9e56cf027ca1549b53c89093efc9fce48f28db06f651fa7b0bb5b2f91e",
-    "fedbcfa43312b33a3d97a5f5d2013c7f1a8e5bbc9627fc34c702aad06af0f6e4",
-    "9db493aa98ae30bc5db9f0053b243bd3ed81bef6a4c5a0242b54a86dc91696f6",
-    "8c827816fd9aefa43aa454848a0e6577bb7e8705bed029f827f99b1c91fd988b"
+    "3a759dae73d545d0328d7cf899c0947fcc0ec31a9a2aafc8cfba0efe5f1c390c",
+    "d7ea91026ca0b1f000c94a886120f9297b9d87576e1bbc6045d0649c1d337659",
+    "91a9e00c581dd97f030eb7413534f52812963e889165f98573d99a1a4ab8301c"
   ],
   "not_opened": [
-    "1047a724949663fb7bed9f6740ef4d0201625e2bf3e867bd6d168a3b1e095fa5",
+    "e2b55ddf78ac766270fff3a8151ddadccd83a8f7c007df6826889ec5646609db",
     "078e73f522e1f144ded70d74610745310b1cb8ee05737342db7a9f21b2d8f7c8"
   ],
-  "about": "38a0cccaba59d458effd21bd626d5176307e0846d353f499c70550313d681125",
+  "about": "7f88a0013bd142de22288cf8b8b3b5263a1147298f457b17fc75f882ddd2fb66",
   "statement": "Let `A` be a place with character `ψ`, modulus `|·|` and Plancherel constant `c`; let `T` be a form whose split Gram matrix `J` is a hermitian unit, `F` data at the place with `m` further hyperbolic pairs and an orthonormal part indexed by `ι`, `Γ` a gauge for `F` with constant `Λ`, `b < n` a floor, where `n = ϱ + 1` for the `ϱ` hyperbolic planes of the shape, and `r = |ι| − 2(2m + 2)`, the number of orthonormal indices left after two blocks. For a unit `ξ` of `A`, numbers `i` and `j`, and `ρ` either the volume of `V_b` or the measure of the quadric of floor `b`, the kernel `ψ(ξ v* J y)` multiplies square norms by at most `Λ^(99 n (i+6)) Λ^(99 n (j+6)) (c/|ξ|)^r` from the vectors of size `j` with the quadric measure of floor `b` to the vectors of size `i` with `ρ`.",
   "statement_compared": {
     "by": "Borges",
