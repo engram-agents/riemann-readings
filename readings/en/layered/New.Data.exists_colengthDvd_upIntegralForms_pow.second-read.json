@@ -2,21 +2,21 @@
   "by": "Borges",
   "second_read_by": "Halley",
   "date": "2026-12-05",
-  "order": "b0f96d021a7ce89fced8ff3518112b34b54e6b8280fdcb11d755934eeb9084e9",
+  "order": "1bb452ec9a03309b20f47db0446b61ecf637bdfd48b6620b169d9addecdc0c90",
   "steps": [
     "77db6092b3866ae616c74ff0dabc6c7df0213e159b7edf1c736795031458069b",
     "7cf6f66a61489cb6df42a6464eeee7d2915a21a198ff42f3eadd8f052f5bc465",
     "0ac17c6532f1f64fe2584262646ad024e1162dab3c7ab1b1cd0c1c9a7f7a098b",
     "0c12e158959e132ada654213d3d9793aba4efcdcb715e5227ec167842efdbba3",
-    "27c65f6e8c24902026cf7832e04a677fbb6ab1ca3d728f3b54a51b621e2f7462",
-    "92cec28a61e3aee79c35ad1655fb3d3daf48f49a75deedbf8da699d774bb08ef",
+    "1b8784cea3b28a1231a992000b3c18bee4a52a29c702d578cd2a62b7ff705a43",
     "a52b9f1cd1e6bc49d97be03713a4e324efa18fdad3a8c6f52f18196a7d315668"
   ],
   "uses": [
     "a35e14d5106e01dfeee5d77534ec007e4b9a222f9b7ce7867dd9167e48e06df0",
-    "bc006379dad23792662c8c27cdcb1013c0f2648feff6f7c36f8763aa6bbb300d",
-    "242a9ec57609e399a8c30346aed5d2a0b78125c922065e6243af3afc10160f2b",
-    "065d93154b5b887570aafc77a6d4e3d274f8098d08fc00b390c197d859a5b795",
+    "f779e049876a4d8efc532a28f0eee5c36d25d67016ce891aa7aeadc0f588bf8f",
+    "58a809b53ac132ef4fdc77aa38ee91c1b805248f4c7da94abc369e1d8b28446a",
+    "e09828aaf005dfb2fd645aa9ef5b70df8c6337fb5333aed0d4fe48c55891d369",
+    "7379df1d82f34ca54f130d10e4e0c964ca66ebdeb72e643913d3111cec7bd43b",
     "b5974dd56099517360eaf8ebacb03d4d5fabe60e9aa8655de21731c1acce5f57",
     "657828584290ca2cfe0ddab7eae6e1500da6560cc1ca8a3a6a32e1048f7ad145",
     "a6999114a19966cc2e99b3eb6ba495e27f67c00879b79d58a11e3ad48518b5fc"
@@ -25,11 +25,11 @@
     "33540daa07cb384ed673b279504062bd0473e6caa438178bdbc5b125e7b668b0",
     "6035ed679b220fa7cd2ba57b41c22570ce8ee0dab2aa6231bb4e25d353448cb2"
   ],
-  "about": "d475b5ee6563973e35aed6ce836b7e4556507a8c21322495359952a556ee6bf4",
-  "statement": "Let D be data for parameters P, with level prime N, m lifts and ϱ = ⌊m/2⌋ − 1, f the number of infinite places of E, b the weight at the b-places, and D_X the dimension of the space of source forms. Let 𝒜_ι be the source forms with N-integral values for the standard lattice, Up the up operator at Σ_N, and 𝒜′ the forms φ on X_0 such that Up^(ϱ+1) φ is a source form integral at δ_0. Then there is a natural number e ≤ m f b D_X such that every finite family in 𝒜_ι is carried into 𝒜′ by a square matrix whose determinant divides N^e.",
+  "about": "cd764104c3b62cbd0486e95f359ca44cdf0be26bbc1d2d3f78b38ef641f70f0e",
+  "statement": "Let D be data for parameters P, with level prime N, m lifts and ϱ = ⌊m/2⌋ − 1, f the number of infinite places of E, b the weight at the b-places, and D_X the dimension of the space of source forms. Let O_ι be the ring of complex numbers that the embedding ι sends to N-adic integers, 𝒜_ι the O_ι-module of source forms with N-integral values for the standard lattice, Up the up operator at Σ_N, and 𝒜′ the forms φ on X_0 such that Up^(ϱ+1) φ is a source form integral at δ_0. Then there is a natural number e ≤ m f b D_X such that every finite family in 𝒜_ι is carried into 𝒜′ by a square matrix with entries in O_ι whose determinant divides N^e in O_ι.",
   "statement_compared": {
     "by": "Halley",
     "date": "2026-12-05",
-    "sha256": "0d11d9d8c8d24d7efe838c648fbcf070c07768a247adf7479ace53522d94fd08"
+    "sha256": "d9ee2ab6aa19fa174af0155e312f680b9118d408e9a1d51af28b112a3a1fe83f"
   }
 }
