@@ -2,42 +2,44 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-04",
-  "order": "6ae1d9f32311873b8f2245ce2edccc724762917aec6910cdb1c4b39c25f0508c",
+  "order": "a320aa5a89e12a26b1692d0ae69a9233b5bf17262eb4eff3d208184358972475",
   "steps": [
     "eeb5b6c10de22d5aee5d28532b9dc0198ca755a9767f799d1738a6d5728e2637",
     "3b48d70bf2e99174a569cdb67b8de24e9bf736e9d58206bbb68ba42e1c646d79",
-    "a774f1dfb4bd33faf23c70be41831870a5cf5d0edf5f34d59aaab9d29309e91b",
-    "007954641df83174c4eecfbe69d2ee869ea4a033c2d4b41501c8ea2d28c1895c",
-    "0d5d203d922658d0f0113480edc7ce4c7a2748442610d827000a3ae40123dd52",
-    "0a2b8063c1dddb96c84d0855e2f3470c132a32f854018762dcd87b31b6661322",
-    "1cc31f9363275f2c258db44880a0148ef1c577e9f8452bb47bcc0e118a7f7f75"
+    "5d016a5941015230347ae7e5b70e1c79b684414e0f8fddd0a3861a0366c7b10d",
+    "603a3a78df9fbf07c7fb4424700f56ee07f7a3c7f32db71968953cf74b47402e",
+    "6594d5bea301ecdf995a78f84789ba92ee9591ed3d48bdc2d289a5d374ce22ed",
+    "c6427f02aa978e9c6d916864ff1f627eb8b68b089f490d8a33b95af431828516",
+    "704fddfcac6189b4d1759d1bf02f6d6020a25d1bc661eec09fc15323954a83ee"
   ],
   "uses": [
-    "018abe7bedfdb958e6e8d3ad00042251dd6f6925373a77793a3e29970ab5cc37",
+    "b677ace943becf5ec356d028fc5eaa4a561f031560a5c75f665f55360abc3f73",
     "2c4a5ac1b078977fdaf43af2981532b786f586238f525e459949df0d5baf600b",
-    "520aaf3a4134362075dfb8b98fcda5e281de739532d3ac9bf9cb1dbb860b1976",
+    "a9f626b84005f9f5c71e6544f8e9c651553cd1ed91853da49f48fe27ca2f73d9",
     "a637002bae0045ef68e2e663329475c835d9111031e13112b5e4d71d2e1c65c2",
-    "c620911ff144a77433d5daae7dbb04362fb473c9f35826c2f2d2688cae522f16",
+    "e0a10bb460346939ff98a2603346d901f1c2e9c36fadf485d4a9328bbc7b975a",
     "cf07b8188470b79fa65e327da6faa10bc0bba91c34dad4d74b474d1bd8444065",
-    "096bc046de6b9d86e0a6f1cf705c8f7da0a9fbe4f63139e65a96ce0a6d457ebc",
-    "db5614c8cac8254208d57694d33fb1d74b3f04a52c0763e2c5784dde9446b6da",
-    "c87fa32a79f3ca3d858194023b90cf15562679ff0df51aa83d99f881bfb7bd83",
+    "4ec6f50f9acfb029b192d5b7d9614557adedb80427cc514c2dcc0465e718e59e",
+    "5ea9622c0f8dcf5e50362f54fd12da673a5f5fde847cb283c0046f7677b793a0",
+    "c1b7f381232ea18ac10570984d39d4760ef377bbfee72e2a8da7a6329720b6b8",
     "7301ba26cd720730430e75ed3e7498194dda4878440f67b7c3d91caa028ab982",
+    "51df2ae6011c1ed52238b13e5a538ef28956c51b558fe32739fd7466b361e914",
     "b037760062ed9a5eafd056a1ff33dbb6b8b87392eef61f4a98e409a3c3d08c7a",
-    "b4b8cfbf27f5ee7314e7ab2bcc8b31d93b564164b305a666b1ad523df76c080a",
-    "467260bd7cfb3067330f5312b5486d26032beb3302e6e72a89589813bd7cf841",
+    "64aaa48e6ae8da153d67b747e32739dc7fda07b6ed748254724c8033fb43114e",
+    "a2ebe1c244a626148038c0396347c412ecfa6eab8856cf365c103d1c7bb3c557",
+    "e4cefd7a264e5f72a7b5e0cda6502006bcba10f35415332715b5f820d6a68767",
     "cb7eb9aa56d401ab4ead6f9831933e5354aeea537876213d306480254f585d6b",
     "d16295c0e3c5bdb1a69bc22ea0a4aa62f9fcb4573f9a9ab44fa75d26054301c0"
   ],
   "not_opened": [
-    "0188160048ee0ac3d5a93175b1deb0f7dc9be0cd1190b54c386ad584083a65fd",
+    "446ec6f582d6fbef0dc252a4814f0a320a0e8ec309ad6aa3c494b94359c2c771",
     "e8519355a207c9858d4ee7783d538d69aa8cbe51385a0c30fc2fe6a08535d884"
   ],
-  "about": "d9e8349d1548364a78db27087d613cb4e13019eed206cd5c01cff8c35a1ba6db",
-  "statement": "Let `V` be a standard hermitian space of rank `𝔫` over `E = E_s`, `p` a prime with an embedding `ιₚ` of `ℂ` in `ℂ_p`, and `θ` the theta function of the curve `ℂ / Ω₀ 𝓞_K`, `Ω₀` the fixed period of `K = ℚ(√−d)`. Let `δ ≠ 0` be an integer of `K` with `δ δ̄ = Q`, and `𝔣` standard data of level `δ` on `V`. Then some vectors `u_j` of `E^𝔫` with multiplicities `λ_j` resolve the identity, have finite images integral above `p`, and make the Taylor series of the theta function of `𝔣` at `δ̄ (√(2π / √d) / Ω₀) z`, read in `ℂ_p`, equal to `(∏ θ(u_j† z)^(λ_j))^Q` times an integral series in the `y(u_j† z)`, `y` the curve's coordinate function.",
+  "about": "9b8daed231c0dab328ec22e379b4c056a922e6f82bd11317781816a72e293662",
+  "statement": "Let `P` be parameters, `s` a tower exponent, `V` a standard hermitian space of rank `𝔫` over `E = E_s`, `p` a prime with an embedding `ιₚ` of `ℂ` in `ℂ_p`, and `θ` the theta function of the curve `ℂ / Ω₀ 𝓞_K`, `Ω₀` the fixed period of `K = ℚ(√−d)`. Let `δ ≠ 0` be an integer of `K` with `δ δ̄ = Q`, `Q` a natural number, and `𝔣` standard data of level `δ` on `V`. Then finitely many vectors `u_j` of `E^𝔫` with natural multiplicities `λ_j` resolve the identity, have finite images integral above `p`, and make the Taylor series of the theta function of `𝔣` at `δ̄ (√(2π / √d) / Ω₀) z`, read in `ℂ_p`, equal to `(∏ θ(u_j† z)^(λ_j))^Q` times an integral series in the `y(u_j† z)`, `y` the curve's coordinate function.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-04",
-    "sha256": "07203a5f4ac181c2168bd0d7cfbefa8ad214d25677921267a3a6a5a3d933699a"
+    "sha256": "b3d695048d39629d22e8a0b6f903ba0d14d516e2ccf356499f98984ec836a2c7"
   }
 }
