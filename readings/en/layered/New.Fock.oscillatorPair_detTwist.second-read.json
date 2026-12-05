@@ -1,0 +1,32 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "6634d48253adab75477311d579335e29b5fdf1f0671e688bec3956ebf3a04286",
+  "steps": [
+    "180474cbfc16af80e2b148b7d657f8858f96d7b230e06ced40a8cb84a4ee5ce7",
+    "fded5382608b97e9024532bdbf826cedba9aa80687eec9730e53a63172da687a",
+    "f1b0ba071efbcf9b3cb0a26646b8ee54fb9ec13ac9438aec2833c8829d4cc91c"
+  ],
+  "uses": [
+    "fca5e0227fe1709956949e0769e052a255ef74f0f80e09b21da1b86e89d8c052",
+    "0fef9d5cbfb9fcf411231f1fb9a62330f682df27e8032196f8d244e3fc9f9ab6",
+    "80d5e32c4182edccae601040908c2f3d2db5a410d74cff32d0d5e2728b32778a",
+    "f0c720a696e86d6ac60b86071c6750a45d6570a659f87dd31ca7575a69a77ac8",
+    "d83f4ee631005f403017052d8ee600b403d467432f895e14d3a30cdb82d7f512",
+    "804d90ad8946034cf9595981a205080ad42bb4efe120943e2ab396db69b834fe",
+    "d60caa7091db37143a41ced15b5656661b9a1bee3ed58c2f25b78056e1d1640c",
+    "f562f64b510dda37dcc4517081446e67038af380a0e3291e06f33516a7a56c14"
+  ],
+  "not_opened": [
+    "35b709f7e917ca5097ff7421ba0abbcafe689deaef2c3b40069c64f6837c5285",
+    "ae3760b6bbed6f9d769955ac4170b28a171ee8ac08673572f9e9bb7cbd04f021"
+  ],
+  "about": "23f94e2789c7a8cf7027092fa1125ca64c00c387b348c96c78aeea1bdfb1dcee",
+  "statement": "For finite sets R, C with signs ε, ε′ and integers γ, γ′, consider the Fock space of R × C matrices, with sign ε_r ε′_c at the entry (r, c), and its Weil representation ω. Then π(h) = (det h)^γ ω(y ↦ hy) on U(ε) and π′(g) = (det g)^γ′ ω(y ↦ yg⁻¹) on U(ε′) form an oscillator pair for the data FockDualPair.std, with sign 1, row constant γ and column constant γ′ + |R|: each π(h) commutes with each π′(g), π is an oscillator representation for these data, and π′ is one for the data with rows and columns exchanged.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "e74a02bb1e2d6b4385fbe0c2ed8bb9a9976f4091afac8521242ccd63843a4ba1"
+  }
+}
