@@ -9,7 +9,7 @@
     "f72339c10cffc9cc55b81a47ffa56bd925f17e4e2e119f57f9250594a745823a"
   ],
   "uses": [
-    "9c61f7014f686718dac857cb0b8112dc2df32c2b1df48b5226518c2959a392fd",
+    "6176b05a9febf704b1d323388869219ad8b73350faf962a91ca8909a58e55697",
     "e15577e1eb37b559e4e87564412950d690c59b553ef373bda3dcd933d7fbe2d4",
     "bd28d7897278b21aa84df13e163349097cdcb7721a4f68a8379957f6fbf46316",
     "2b9e59b84ced1da2b692be5fc17fb21c010653c51e0725b2f31d70907a579286",
@@ -20,11 +20,11 @@
     "9a041ec584175e05f74a9c98300a62c8f101420ddec447d490312174ad68fc3d",
     "56d6363c1e66f8dc4bb72a0f2ce6fe32eb6c3d8335a88ba00dac341c5b2e4dde"
   ],
-  "about": "efdc2020bd3df3bcb330bda0a102c660c8f993ef2cc32e2cdd971c0186b73e3b",
-  "statement": "Let S be a filling over a CM field E, with level M the product of its two level primes. For a subgroup A of the finite adelic unitary group, let Ā be the image of its integral points in the product, over the chosen places above those primes, of the groups of invertible matrices over the residue fields. Let H be the fixer of the basis vectors outside the definite part X₀ and R the Bessel subgroup, the product of the Bessel unipotent group and H. Then |R̄| = |H̄| · M^(f ϱ (2k + 2ϱ + 1)), with f the number of infinite places of E, k the dimension of X₀ and ϱ the number of hyperbolic planes.",
+  "about": "9c97ab81418adef2149a7912750c71cf93079928cd20eef534efc53659748d13",
+  "statement": "Let S be a filling of shape 𝔰 over a CM field E, on the space V = (ϱ hyperbolic planes) ⊕ X₀ ⊕ Ez with X₀ definite of rank k, and with level M the product of its two level primes. For a subgroup A of the finite adelic unitary group of V, let Ā be the image of its integral points in the product, over the chosen places above those primes, of the groups of invertible matrices over the residue fields. Let H and R be the subgroups of that unitary group fixing the basis vectors outside X₀ and, respectively, the Bessel subgroup, the product of the Bessel unipotent group and H. Then |R̄| = |H̄| · M^(f ϱ (2k + 2ϱ + 1)), with f the number of infinite places of E.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-05",
-    "sha256": "43c51698b640c235e49b1a8edbca96b57c3ced68b56bdeac2a1fadb63e621a8d"
+    "sha256": "93d92c7d972191db0c01273be158e330b888d465375de2d1944d6ffb41d4d432"
   }
 }
