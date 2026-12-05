@@ -2,7 +2,7 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-05",
-  "order": "bde92ada0aef3feafa61a5ab4494ae5e0783bae2d61d3eb9cab6312b8615ba4f",
+  "order": "e52086f172a97ef1c033987bc9b09b71957aff6dbb1edbe62139e4f10459389b",
   "steps": [
     "71ae82e047c00a088ba521b2182cb4ec13cbd54b6a8da9dc504318bf9affde9d",
     "10fe5a3f9a1f8aa7ff2422f247632ada153e5a2463ece6daf0f3bf3deb10b9e1",
@@ -10,7 +10,7 @@
     "72d96a078372466939ec3c148f1825fc9b1152e9b0632b439ddf06be2e6fe55f",
     "bf50c18c4f9bb057475b0d7ccba5cffbf296a8bd47d7d3e9e4ce3ed3c53a752a",
     "69b5722ceb858867709b10866008680e4816009b1f4d9de6117a6c02dc0b8c55",
-    "4320345648a2658d63f2992dac7e64ee9a2ccc2b981648505c3c90bd9c9969b2",
+    "e92c8cfe04b6ccf891ae775a9dd3d430a8b3201d62e384e5882ed7aebc6d0d11",
     "59fca5c030c492f638522f30726219825195d39483afc1285ce021c5463c56e1",
     "c29c9972f6a2001dc1a3423c988eea157acd0331827d01e2e7f0df856e61cb3f",
     "cddd304227a66c229731cff8b1f435f18fae0b8126e1b753907a7a722c79ca3d",
@@ -22,27 +22,27 @@
     "0d920da2a62f138afb721d854f38ed0044d58b395ef8186353ab2531e4c82f6b",
     "50f347def97919c902f3643614ebb34bd8ab045d8b1788bd920c161ef690aeb8",
     "2a02b414e11b61bf9983830962d98536b85cd50f18b7d445088cabf7e979b26f",
-    "4ff7fc8a576a1f683412bbabed65c24a498bb084c8630be0833131eb1dc8467e",
+    "7955d20da5f4ec4778553ccf8f900d253fa3e876c9f1cbd32e08699a20b61da5",
     "14a87f61c8a11d30c5d4a56c85e41a005ae6191465d98c932b12cfd5b7233e61",
     "76068f14520652824036cd5f4a6bf93d894dd2b33194f698bb23e75d88f64db0",
     "857a1facc0658885143ace34ecfb6ae7f509fab1703adad89b1a19b3992152fb",
-    "77fbd13ebab19ae0149389bdda4caa4e38c7ae9c1d68a7e0fbf8e43b08f89024",
-    "f032e968bc2b7558a2bb38814f9769ecaa5511d94107a5bf34e9986be7df0d2c",
+    "9fc55e9bd1ae59f4eb3f95c784d62e68ac721739078fda3124475249e03d98de",
+    "2d763d5400c60f3a168ce51ff81ca0fe6d4faae484709aac097519b010e6b8da",
     "0a8213f9da6b335b162087f982962fa67b1f074db639f26bd1210e0d8540de11",
     "8d56c9ad7d07b4374cf711bcadf1501440697efab7544bc2dc7d7e89754f18fd",
-    "063a9b2b7a15c44bcfe2ddd124d19b3509378109afc1e0184319439a5faac269",
+    "ee1a0a3c17119d47e1dd59741c434a73c43162b4688bda5193e4b0e0fb55879b",
     "e962994a66c84301962be77d669c6de95777596746b8d52dcb7d98550a842d31",
     "4cfbb5707595ff494aaff22065b7fa5738567acd7389135cdb9e1ccfc41c8897"
   ],
   "not_opened": [
-    "7c490d77b766246f8d571c898c34579f8187e31dbd4a59814f2b718ef95b356e",
+    "1377dff072913adb3cfef2819f688bb2073f3080e4c48ac48d8be982379546d0",
     "099db1230dba8d96cfe1c18706480bbe7b6caad304369d82d18946bfd24af0a3"
   ],
-  "about": "5266a4d09ff4c401c511ccca1801c3c05080ce6294c32ffe7d75841625468171",
-  "statement": "Let `E` be a CM field with base place `v₀`, PEL data with index set `I`, and `o = (ϕ, J, P)` a moduli point with `ν` marked vectors. There is an analytic family `𝓕` of theta tori, with points `A(q)` at parameters `q` with the vectors of `o`, such that: `0` lies in its domain and `A(0) = o`; every moduli point with the frame of `o` is a point of `𝓕` with first coordinate in the domain; and whenever, for a similitude `g ∈ GU⁺` and `α ∈ 𝓞_E^ν`, `z ∈ GL_I(E)` with separable characteristic polynomial is an isomorphism `o·(g, α) ≅ o` at the principal level and `J` is the marked reflection of `z` at index `j`, some linear map `K` of the parameters has `z: A(q)·(g, α) ≅ A(K q)` for `q` near `0`, and the local term `L` of `α`, `z` and `j` satisfies `L(Z) = L(0) det(1 − Z K)` for all complex `Z`.",
+  "about": "b580e8393045180a08d12858186dbdc8b77d1d0daebfb3e3d40d8e10b498d14f",
+  "statement": "Let `E` be a CM field with base place `v₀`, PEL data with index set `I`, and `o = (ϕ, J, P)` a moduli point with `ν` marked vectors. There is an analytic family `𝓕` of theta tori, with points `A(q)` at `q` with the vectors of `o`, such that: `0` lies in its domain and `A(0) = o`; every moduli point with the frame of `o` is a point of `𝓕` with vectors `0` at a parameter with first coordinate in the domain; and whenever, for a similitude `g ∈ GU⁺` and `α ∈ 𝓞_E^ν`, `z ∈ GL_I(E)` with separable characteristic polynomial is an isomorphism `o·(g, α) ≅ o` at the principal level and `J` is the marked reflection of `z` at index `j`, some linear `K` on parameters has `z: A(q)·(g, α) ≅ A(K q)` for `q` near `0`, and the local term `L` of `α`, `z`, `j` has `L(Z) = L(0) det(1 − Z K)` for all `Z ∈ ℂ`.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-05",
-    "sha256": "a29f670ec401490779fd904c492adc2cc7bd8e4b229b57b3a09ded5aea5a5eaa"
+    "sha256": "6d25670999545b3352cc0b17ed93678169bfe75f2746f15e2c4c284578d65b5c"
   }
 }
