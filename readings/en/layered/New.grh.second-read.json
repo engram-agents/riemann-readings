@@ -35,8 +35,8 @@
   "about": "b0e159114b04986b3a17cb040fcea7a7d73f14661b2f018e39adb5c7d9078122",
   "statement": "For every `N ≥ 1`, every Dirichlet character `χ` modulo `N` and every complex `s` with `Re s > 1/2`: `L(s, χ) ≠ 0`, unless `χ` is principal and `s = 1`.",
   "statement_compared": {
-    "by": "Halley",
-    "date": "2026-11-30",
+    "by": "Borges",
+    "date": "2026-12-05",
     "sha256": "5e4ab40f0fa6cdc9d0dbe59549d5c0c359a2fbb36d022eece5dc14422e139802"
   }
 }

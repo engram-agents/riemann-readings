@@ -34,8 +34,8 @@
   "about": "01edcf1f8f46c8a6d9d15e7b3a3ae563319392ed408fe8ff3baf6bead6363521",
   "statement": "The target has dimension `d_T ≥ 1`, and there is a set `t` of translates with `#t · dim src ≤ 5 d_T log(1 + 2 b^2)` such that the spaces `s𝔭 src`, for `s` in `t`, span at least `(1 - 4/b^2) d_T` dimensions.",
   "statement_compared": {
-    "by": "Halley",
-    "date": "2026-12-02",
+    "by": "Borges",
+    "date": "2026-12-05",
     "sha256": "169d83fbf0a753ff4cdacd8a9cc62821492efeee23e9c9a400bba29540aca0f1"
   }
 }
