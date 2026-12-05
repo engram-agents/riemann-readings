@@ -1,0 +1,41 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "1f5dd88fa1c7c7fe238cd0a761cea9184e0a491847a953c4b3c1448094c3ad09",
+  "steps": [
+    "7b9a4a83f0f2e38d72da83c6ee4fd0f9654ee1cdd605b3eebcae3705adc42cb1",
+    "22d42140f83b720f96b33de8c1f8ade284c942e872d998ea74c20f0a6a4b4c12",
+    "fcc1e6abd4e7cbb4a0e11a7495dee6fd92e4894fc1549ea653247b89890aec6d",
+    "86311a574f4e6f34938d20079bc4a713ca0a4c91c80414e2d15d677039fa2677",
+    "626da9af63187625e30d71c2e2c4ab8da10b796989996022cae69d27551772ba",
+    "2e30418b503cc7a73ccc092248fc77a2d889ca07043d0c5e5bf9a5b45d9d3d66"
+  ],
+  "uses": [
+    "ed36d06a63f567c75cd7598482ea400e8ba418fa919339054f1eb87c94e3ecdd",
+    "88d45ee794e4883a76b3be3f7bf72e809d18ae6edfd8dcad97d4ed1cc18cf0f0",
+    "9edb1110f058bd4bd85853bcf29eced4ee7667ad9bee00542bb02f9ffa556e23",
+    "1676e48d3a40f9ab605e058032fc7385f1f3e7739c69e40572f3268bbe7d0ba8",
+    "07954e6e9f9bfb82fd528ee8675de465eb186b4734c570b55f3f8c53507a35c8",
+    "df1dfd8501e3ba05ec32feffad804274cdd2dc9413eebca7cd1705430128abe6",
+    "4e93b58f72f5487426d4c20633e06d79b6902852d1b899fc922028ddf3fe0cd9",
+    "ef83b67af0406692526a4e1483d26c80b86ae329c82e9784016806e9c5a1bf5b",
+    "deb7ee2e1a8369b8d5cfa000eb6413116fc6a684ba50496dd1ce5dd43d0e203c",
+    "4abc2d7e70fdd8b22752c17a297a072b454849fb4085052583c671b66f1a9611",
+    "341640cf32026f842d3e0c8029fdb5e04f193fc2015c21275a3f6d4a506db5c2",
+    "6fb95f77c026788cd3f1e8b99c08003ba0506d86d5cfeb6f9a463a5870ddc73c",
+    "989df35a219c84fd11680d931973895a07ada5111e55f57366596d598cd8c348",
+    "eed3c00c4c70c89edeb4e0eab269a9ba222456c6544c99a6dbc5e7f7483b2e15"
+  ],
+  "not_opened": [
+    "f5e2d7060510a9062f65b4d2aa9eaeec49f95bb0d9d35edab0ce79d1522d4542",
+    "b7da3bc30d1ca445a6332bd5eb76a07b70dead1d1f5ff3e0e96ba64d3285c138"
+  ],
+  "about": "2a3dd1a18a454307660bb4901398e460a30e7e6f0d60aa8f15874d367199a6f4",
+  "statement": "Let `E′/E` with `μ` be a step of CM fields, `m` a finite index set, and `u` a split place of `E′` that is the only place above `w = u.below E`, with `w` split and `μ` trivial on `E_wˣ`. Let `I₁` be the pro-`p` Iwahori subgroup, `N : E′_uˣ → E_wˣ` the local norm, and, for dominant `t` at `u`, let `F t` be the indicator of `I₁ diag(N ∘ t) I₁` in `GL_|m|(E_w)` and `F′ t` that of `I₁ diag(t) I₁` in `GL_|m|(E′_u)`. Then `F`, `F′` are matching local data above `{w}` for `μ`, the embeddings of `GL_|m|(E_w)` and `GL_|m|(E′_u)` into the finite adelic unitary groups and the levels `I₁`, `I₁`, with `P` the dominant `t` whose valuations `v(t_i)` increase strictly.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "a3fc1b1b267156d139ca6cab0874c2ea2903c6e75f8364fd48a0a818bfb1f5a9"
+  }
+}
