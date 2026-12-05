@@ -1,0 +1,33 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "cafdf1e103711b0977d3b23189d3e80554fea6559369c09b53825b3b9be388a4",
+  "steps": [
+    "784f33570a53c4cfe45b644e9978e3247b9d3d437991ba5e7ece4c88c32bd9de",
+    "c9674a81695aabd789ad662e1256220ee25488dce2f798eb7746e09196f97d9e"
+  ],
+  "uses": [
+    "3fd6d82d6a49995739434177309660ca2baa69acc7c64a869a68b62d18655e5e",
+    "7a1cb76e502ba3550cd1a3d5ab05fca0ed619b335da8b69d978de07d87fd5468",
+    "226985fc034298a830e2b90e71d1840d02452b4fe44d92ce4838f1022cc52332",
+    "3260bf3d0000272629fcd5bd9517c64a6d285954bdbfe305493a712866eac4fd",
+    "28a21876485bd36d4c315059d015ba2e1e5167e81c7e25f63b0ba0922ad0a110",
+    "fddab47e6f8e5ff5a334dcc04f9bd56cab4ee097d1d1b0e9933e18dd58f6d2e9",
+    "455537fc50fe8e3ae285122e0e7cfe2526b625acd994250b0bc1fd002cf004f7",
+    "6603e153c6b6e08d479c8126511a79c256d1f9f70b5609c51354590e8521e517",
+    "277aabfb0e0633d2f8967047d6b251b5a55f78a405794a63f3917ac4a88babee",
+    "5ed73b75de4beb47b5061c38ef6f6f323b14c23a680ff86cfe1a8e6cb4002523"
+  ],
+  "not_opened": [
+    "840c5cb7d97411478a3024305c2d44aae1919055a1148709ea204023a407d3f5",
+    "3981015fd8257ff6b8cc8407ee0e5b51133565942604094ce0ba628360d1e150"
+  ],
+  "about": "90437f3c09b15d23da0cfd00ccd25e1b079c8da2aa636e05773a84370af367e8",
+  "statement": "Let 𝔑 be prime, E a CM field with Weil data, P one place per conjugate pair above 𝔑, unramified of degree one, 𝔑 = ππ̄, π a finite idele uniformising P, a unit elsewhere, and ϰ row factors in {1, δ} with denominators bounded by 𝔟, 𝔟̄ (δδ̄ = 1, 𝔟 integral; δ = 1, 𝔟 a unit above 𝔑). Let D be a double lift V → V′ → V″, V, V′ graded on X₊ = X ⊕ Unit, X′₊, with grade zero of −V ⊕ V″ = X₊⁻ ⊕ X″₊ ⊕ planes, where V′'s point spans the lattice of the graded basis for 𝔞, π, u′ and every neighbour vector lifts with u, ϰ into the lattice of −V ⊕ V″. Then along D's splitting the finite constant term of the vacuum of Hom(V′, −V ⊕ V″) is a nonzero multiple of the sum over 𝔯 ∈ P-residues × AwayLatticeQuotient of the finite Heisenberg translates by neighbourCosetRep 𝔯 of the vacuum of Hom(X′₊, X₊⁻ ⊕ X″₊).",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "3a0b75ea4af3fd9d44191f1df369c568dd8ad21dfd6dbe9c8f267e93a6b3c792"
+  }
+}
