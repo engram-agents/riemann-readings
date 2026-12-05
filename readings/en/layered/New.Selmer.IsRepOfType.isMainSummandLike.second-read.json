@@ -2,10 +2,10 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-05",
-  "order": "65f6e2a1daad7f4609c2fdfc4d25fdcdafaa4fd690467fe4b3f16f508de39624",
+  "order": "08f98f29ef07ccb2b3f02ee579e18ecb691df73af9c41e683804975ffdb29e36",
   "steps": [
-    "636bf0a9e62445a2b61e54a05728ed2565d9f555e58063047ffa0bc54a87e972",
-    "b7344285eb21513f205060fc527e73852c90ef7347ae2c7c24c3fcd0593f18fa",
+    "a9d2b0a1d07b8da70830abff909e6c452c1ea68149e6054eda1f50ad172dd669",
+    "d5f120bb17fdbd2a1808c8b94b82f90806d956fbd3dc7dd87db91c66e8fd931b",
     "4effc8d23f03cf3ebb5f9c42dfffbda706f3cfbc1d51929815746ae0d2c64385",
     "03eb449a7ab16ee29d320965784ed50ae1358ff8480d0905e432a89a368ff01a",
     "a84bf5f1c27b11171b9952770ef5f158cd135872706f7d2c41de5eb90ef8b189",
@@ -20,8 +20,9 @@
     "4b2d61dd2e36c7571fa05c44a0f9c2ed3e2dba176863ef0a22301268644ee26f",
     "56684a84bb44e6afd879caf28f2b7407d4b185faa5d9fd134906c2e1e24dfba0",
     "01ae927923f859cee64129be67cf028b02bfebd833dc9d27a831d250585c9d85",
-    "40d54a44da05d4e7e420d9ffbffe11e69197c6b17bef3676fef44b32115fde54",
-    "52cd2f3c19fa8b7e606f9827d31f8355a74c1b5f79fde9e617eab914f6364078",
+    "20c8a5a4afec62e58aba90f168a18cb9e4d84d8e2a49a817cbc5d5c69e17bce3",
+    "2e2fbc2b0bb771511815363f2dca109873777dd60b7b4d20ccffe6b0015405f4",
+    "3a36d538be2d06ef695a50e4bf0820f49510c8dd04e2a874a918bdf7b2b049df",
     "7c442580dbb17b2ac68a220044acee6e153827dbdcd0d22a08cf0f65bfae9c56",
     "5f2a7205468e859a072068edc090f88753a127b699387bf21f5f54600c009da0",
     "85c7dea6603896f58d90daec3a85f945e82b1797acc870f6a2c5acf8dbe17f25",
@@ -33,10 +34,10 @@
     "491f120f264b0d113d1d5e958029d0c33c885fba46e13967f5c7a98256098796"
   ],
   "about": "92ed7741f11ffc5f29b5a7796e182ba1a240fc4b845467ec903057f85bbe256d",
-  "statement": "Let `ℓ` be a prime, `D` admissible data with CM field `E`, `O` a descent pair over `E` with chosen places `w_i` and character `ψ`, `ϑ` a twist, and `c` labels in a lift setting for `O` and `ϑ`; let `c′_i` be `c_i` with its roots multiplied by the element of the residue field that names `ψ(w_i)⁻¹`. Let `R` be an `ℓ`-adic representation of `E` of rank `s`: conjugate self-dual of twist `1 − q`, of empty level, with jumps `J`, and with inertia at each `w_i` acting through the roots of `c′_i`. If `s`, `q` and `J` meet the weight conditions, then `R` is like a main summand with jumps `J` and string length `q`.",
+  "statement": "Let `ℓ` be a prime with `ℂ ≅ ℚ̄_ℓ` fixed, `D` admissible data with CM field `E`, `O` a descent pair over `E` with chosen places `w_i` and character `ψ`, `ϑ` a twist, and `c` labels in a lift setting for `O` and `ϑ`; let `c′_i` be `c_i` with its roots multiplied by the element of the residue field that names `ψ(w_i)⁻¹`. Let `R` be an `ℓ`-adic representation of `E` of rank `s`: conjugate self-dual of twist `1 − q`, of empty level, with jumps `J`, and with inertia at each `w_i` acting through the roots of `c′_i`. If `s`, `q` and `J` meet the weight conditions, then `R` is like a main summand with jumps `J` and string length `q`.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-05",
-    "sha256": "a2d840bd428d6f83061264947bb64bf171f338e219060c786a3b359b99623dcc"
+    "sha256": "9b1279af5ac1b7c6cf3749cc3e83169badfb037025b6dc671b95887b782ed2cb"
   }
 }
