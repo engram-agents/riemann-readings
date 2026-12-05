@@ -13,7 +13,7 @@
   "uses": [
     "c964b0c8b8da8672de165c0f4a9d00eafaac127a9491be9a69bbbb73a50acaa0",
     "bf6b3415b64edf6bedaa3d49f87f299ec5cff90b62c92bdb5c005a0f5b6b2306",
-    "6669b28531e4972b8f04a93eeb6ca1a5fa9ff5bb42641d22476b0fba0f68b1e5",
+    "f1a956de9f50e2cf2f1f7ea49a0447502a93333c84f0c56807278a151f401ab7",
     "8aaf9d2e22b7a7f2ac6e5115486b4156820cfb65cadc78d0bfa62bec5bdca82e",
     "ee1467067e40333ad9f6e1b1c32a60050f5c173cf125bb547ae6be0d87e15965",
     "dafc189d8a578550067cb2e421f827d31dc631b5cf15908300ff763e4d0a721c",
@@ -26,7 +26,7 @@
     "a818fd35f2aa2269aff5aee4f7a04c18000ce205efc2d0b2ec1d42c0e39894a6",
     "be479a5c0a060d657ff1bbbcabd7833f63290b81c4ff38806d1fcecb12b8d719"
   ],
-  "about": "ef14780ed27b598b7f882d9f23c19fe80f0e6c6dcc2a103a36cf7c606b2b69f6",
+  "about": "8bfbbc026722015a0bd13929d3655455ebd038761334b1ba5ef7702aee56e5ec",
   "statement": "Let `d ≡ 7` mod `8` be a prime, `C` a lattice with complex multiplication by the integers of `ℚ(√−d)`, and `p` a prime that does not split in `ℚ(√−d)`, with `ℂ` embedded in `ℂ_p` by `ιₚ`, which reads `π_p` in `ℂ_p`, and `𝒪` the integers of `ℂ_p`; all series are power series in `z` over `ℂ_p`. Let `π_p`, `q_p`, `i₀` be `√−d`, `p`, `2` if `p = d`, and `p`, `p²`, `p + 1` if `p` is inert. Let `T` be the formal parameter of `C` and `𝒪[[y]]` the series in its coordinate `y` with coefficients in `𝒪`. Let `g^♭` be the part of `−log θ`, `θ` the theta function of `C`, in degrees `≡ p + 1` mod `q_p − 1`. Then `q_p g^♭(z) − g^♭(π_p z) = π_p (λ T^(i₀) + T^(i₀ + q_p − 1) H)` for some `λ ∈ 𝒪` and `H ∈ 𝒪[[y]]`.",
   "statement_compared": {
     "by": "Borges",
