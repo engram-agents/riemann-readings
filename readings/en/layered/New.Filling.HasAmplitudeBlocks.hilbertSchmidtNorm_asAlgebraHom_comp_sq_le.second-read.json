@@ -1,0 +1,36 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "a020b5f3975fb70899b5e785690b4a927a0157f7177899b43fcc416874ebe6ab",
+  "steps": [
+    "1157b07cc2930c17dcc18c22074fe555a0c6dcfdbfaae7d325993ffcc16a7e49",
+    "041ddda07d010b6fee4b0fbdca749e8120d5f111196daa01dce276e1758b62e2",
+    "52a213f51f12b07e69709569208fb104b90f07d5f9344bfd677dcdf3fae20258",
+    "ab86e0479f337f4e8f21208382f65158b341b47540474ea392e9b6e310bfe63a",
+    "6ccff8061cc5a55666afecca40f19b1a23f083f00d347d387e12ba856322aa73",
+    "8a5c94727b8697ca51573728961ca820b94df3b612ddd91a64675710133fcc7d"
+  ],
+  "uses": [
+    "deccb8f6ad8285acce832f0636b7fc747a0c1207248102cd56c3d98f641835e0",
+    "3dbea08bd2123c5fef51bd70bdfb130ef9590c8165ff79e65eebfe6a7c03d8ed",
+    "4f6afdbfe1f849754eac8a2ab720b5c650b763eafb24918e81d1b7488901cf39",
+    "06516fba893be7b9e9cebe7f42ce0ec42a89fd5509ddb3c7c75bcf751f5745d6",
+    "298c1445e4d13ba397d01a81664bf271baad61dddcab7b9d487d59a0d5f1b2ed",
+    "9a3d70ba75c7c5333667500d64a14e166bdac528c281352fd1e83f32de64bff0",
+    "7ffd5b461a3e9fb75fe0f26cd92fd22547701eb15f9f6bf6eb094adad831e2d3",
+    "52b994a55eabf8a442eb94869fc6a9409696b02bd675b62b129615ec88fbe4a8",
+    "a96ba5ab12a0c3602a021d18839c365e139f0671610027a68d11dc05db2407c6"
+  ],
+  "not_opened": [
+    "6f9b474ed7fa96c9b9f61b4ee4cbd195bf838cb53a525f9e9db5db2deeb8ddb9",
+    "692acf73c5d312e2537d99330b1e541554cb73068bebda5003cf6b5542500751"
+  ],
+  "about": "d17ab7bdddcc41ad16d6c17e012e9ef815289410e3a093523fd11f250495cefd",
+  "statement": "Let S be admissible filling data for a unitary group over a CM field E with Weil data, with size parameter b; let Ḡ_i be the factor of its finite group above the level prime p_i (i = 0, 1), ρ a unitary representation of Ḡ on a finite-dimensional complex inner product space V, ρ_i its restriction to Ḡ_i, and P a linear map to V from the source, of dimension D_X, with amplitude blocks: the block (c, c′) of P* ρ(s) P is the conjugate of A(c, s, c′)/ν, where A(c, s, c′) sums an amplitude integral over the rational γ with h_c⁻¹ γ h_c′ integral of reduction s (h_c represents c), and ν > 0 is the unipotent covolume. If x is a central idempotent of the group algebra of Ḡ_i whose coefficient at 1 has real part at most b⁻⁸/2, then ‖ρ_i(x) P‖² ≤ 2 b⁻⁴ D_X in Hilbert–Schmidt norm.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "a8c3fa8afbffb4ebbfb17132e8f3959f1e9ac549f075b4eed11724025a073b7e"
+  }
+}
