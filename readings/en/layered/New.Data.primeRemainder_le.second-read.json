@@ -30,6 +30,6 @@
     "bf8ec21965f50b252f6719d4b99339b7e32350ad2f121c7e94018f4a243ec327"
   ],
   "about": "212a3a5e5c2f9fbc3a1f58bfb6ef2702ba6e945df96972b74d1ecf73f6068693",
-  "statement": "For parameters `P` and admissible data `D` with scales `x`, `x₁`, `b` and `m` lifts: `R(x) ≤ φ(q₀) log⁶ b / m + |R(x₁)| + log b · |R₁(x₁)|`, where `R` is the remainder modulo `q₀` and `R₁` the one modulo `1`.",
-  "statement_compared": {"by": "Borges", "date": "2026-12-05", "sha256": "27cfff7b65940d4e9584062386d67e588ad635f2d5b48aeb2e5d270788680a6f"}
+  "statement": "For parameters `P` (a modulus `q₀` divisible by `18480` and a prime `d ≡ q₀/2 − 1` modulo `q₀`) and admissible data `D` for `P` with scales `x`, `x₁`, `b` and `m` lifts: `R(x) ≤ φ(q₀) log⁶ b / m + |R(x₁)| + log b · |R₁(x₁)|`. Here, for `q ≥ 1`, `R_q(y) = Σ_(1 ≤ n ≤ y) λ_q(n)(1/n − 1/y) − log y / φ(q) − c_q`, with `λ_q(n) = Λ(n)(1 − (n/d))` for `n ≡ 1` modulo `q` and `0` otherwise, `Λ` the von Mangoldt function, `(n/d)` the Legendre symbol, and `c_q` the constant for which `R_q(y) → 0` as `y → ∞`; `R` is `R_q` for `q = q₀` and `R₁` is `R_q` for `q = 1`.",
+  "statement_compared": {"by": "Halley", "date": "2026-12-05", "sha256": "e90608f1dec2a164bc46f57ff57a5fd6fe3ab302143cc26d932a21ee3215bc11"}
 }
