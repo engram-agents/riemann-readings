@@ -1,0 +1,42 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "f899f0c73232cf45352e0e0ddb339677201b7239c0eb4bfa33c77f8ebbd4c629",
+  "steps": [
+    "2e7f3115332611b8b644046b967425af5b02f7d5147d6110c1d53e329da5b12a",
+    "690d9da26ac094ac225e08dfb893932623c8f2faeab3f34634a2d54ba77b5b23",
+    "2e8e9a241771801f1fab413f8b205aa140c838e3af80efc5482c093da01c1a5e",
+    "66d09e4b5affac1cec05cbbe6686d74e4c650c22ace1bd208a2d6651a203df56",
+    "dea95b2aeac04073671d032dc94d97877015393a7da22439b1cad3eb5ff801df",
+    "b803ecd7cc2ccc8ca09b4faf31dc995ce1ebe0e5912c18a47cc82e7f64bd9995",
+    "d020bf56f8c06c13e6c888a8624feb103a52d53dc730d61bfb8686e4ff73a207",
+    "751459ce016ab077f68c6bf1729a88689652e9300eb3b8de377fdabd8412a45a"
+  ],
+  "uses": [
+    "f4983f7bf35abdb7f8d9c8506a3124eb4e633624683dbbc376e18f630332da7b",
+    "4b4774250849e870262675119fed0cb018b5b50a3c2b34bda58e694fa35b7478",
+    "e90c6dd8a876ea906e1693a48fe7f1786341fc2aef474d8ee8310748c02b3b67",
+    "e9941620ef0766eeab4ee330f892552e8b577b30018be3da1e444d861519e3bd",
+    "77b9b046b3720e13d206b533de00b258e97b05ece01724331a282819b403900c",
+    "167d43e887d880265bbf4e6489afda3a06a374ed577c0916d50cbcbdb1feb01f",
+    "6455d7fee2c05ec7947bc7265b69b4be3d8a873c5085d52e01db08c59e129fa3",
+    "d5110640f045a74c03ed3b21292139db4f20c8797ab3e3ec91e33dba2e249bff",
+    "31dc274010e07f8e7a852e534b38dfc38b73ecb4ff7b0809c4f2fa57057bc2d9",
+    "98214fd4c15f8f32dcf56d549b1ee16d380e28bbb1c4d352f2c55f5a6db44dfa",
+    "0bbfbf36646936fb2e55704d67e5a61577659cb8e06f9dd3a37d04b4d19bd727",
+    "887d46fcfa892b503e84b6332dd9f265009f0a5ccd9fce5947be83fe79268696",
+    "11b5b21b9900d39f64a3c42abd29e91063fef4d354c90a441ba44935792f7ef3"
+  ],
+  "not_opened": [
+    "558736ad9f55c0edc6e3772121251da6cff78ccac7940d8adf5509540fb83bd4",
+    "77239393028450f6906ce0365e48fe3278a6c6f5d14bcb663d298edb313504f1"
+  ],
+  "about": "f3b7cb86598f399397360b5cf615022f895c77fb3d412c095e9d1005e8f98547",
+  "statement": "Let E be a CM field with Weil data, W and V spaces over E of ranks r and n with V definite, Y an automorphic function on U(V), ω an automorphic character, and A a set of finite places apart from the set Ā of their conjugates. Suppose the descents of Y to W, twisted by ω, vanish for all data that are the vacuum at the finite places off A and Ā. Let w be a split place off A and Ā such that the base change of ω is unramified at w̄, Y is spherical at w, and Y is killed by the Hecke polynomial at a point X with |X| = (√q^r q^(n−r−1))⁻¹, q the residue field order at w. If W′ is W plus l hyperbolic planes, by an adapted splitting, and 2r + 2l + 3 < n, then the descents of Y to W′, twisted by ω·υ^l, vanish for the same data, υ being the character of the Weil data restricted to the norm-one ideles.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "5da2726830a31c4dce20ef0df13ea8573029133aa27c3c0cec9d07cd4ad93007"
+  }
+}
