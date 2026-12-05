@@ -19,8 +19,8 @@
 3. Let `S` be the set of places dividing `ℓ` or above `p₀` or `p₁`. By 7.2.6 it lies in `S₀`. {lean lines 310-313}
 4. By 7.4.317 the global term of `u` is at most `rank(R) ord_ℓ(o)`. By 7.4.321 the local terms at the places of `S` prime to `ℓ` and at `g₀` add up to at most `(4f + 2) rank(R) ord_ℓ(o)`. {lean lines 314-319}
 5. As `γ` lies in inertia at a place prime to `ℓ`, the cyclotomic character is `1` at `γ`, so by 7.4.313 `(γ^c)⁻¹` also acts on `u` by `ζ`. {lean lines 320-323}
-6. Let `T` have the action `u`, continuous by 7.2.59 and with image spanning all matrices by step 1, and the places `S`; `R` has rank at least `1` by 7.4.311. Outside `S` it is unramified: there `R` is trivial on inertia by 7.5.81, and so is `u` by 7.2.60. {lean lines 324-332}
-7. Let `Z_v` be the crystalline cocycles at `v ∣ ℓ`: they are cocycles and contain the coboundaries, they are finitely generated as `u` is potentially crystalline at `v` by 7.5.87, and their ranks are bounded by 7.4.316. {lean lines 333-340}
+6. Let `T` have the action `u`, continuous by 7.2.59, and the places `S`; `R` has rank at least `1` by 7.4.311. Outside `S` it is unramified: there `R` is trivial on inertia by 7.5.81, and so is `u` by 7.2.60. {lean lines 324-332}
+7. Let `Z_v` be the crystalline cocycles at `v ∣ ℓ`: they are cocycles and contain the coboundaries, they are finitely generated as `u` is potentially crystalline at `v` by 7.5.87, and their ranks are bounded by 7.4.316. The image of `u` spans all matrices by step 1. {lean lines 333-340}
 8. The global and local terms are finite by 7.4.310, as step 4 bounds them. Take `γ_* = γ` and `ζ_* = ζ`, which serve by steps 2 and 5, with the place of `γ` in `S` by step 3. {lean lines 341-347}
 9. So `T.ρ = u` is a lattice in `R` by step 1, the places of `T` are those above `ℓ p₀ p₁` by step 3, and its local relations are the crystalline relations by definition. {lean lines 348-348}
 10. Finally `β_T`, the global term plus the local terms, is at most `rank(R) ord_ℓ(o) + (4f + 2) rank(R) ord_ℓ(o) = (4f + 3) rank(R) ord_ℓ(o)`, lengths counting `O/ℓ` as `1`. {lean lines 349-352}
