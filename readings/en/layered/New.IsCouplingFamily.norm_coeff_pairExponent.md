@@ -20,7 +20,7 @@
 5. Taking norms, the coefficient has norm `|η|^|j| / |ν″!|`, that is valuation `|j| v(η) − v(ν″!)`. {lean lines 408-408}
 
 ## About this proof
-This reads off one coefficient of the product of copies exactly. Differentiating `G` `j_τ` times in each partner variable `z″_(τ⁺)` brings out a factor `η` from `exp(η Ξ)` each time, together with `∂Ξ/∂z_(τ⁺)`; at `z″ = 0` the product is the integral series `U`, and the coupling family makes the coefficient of `z′^ν′` in `∏ Ξ_τ^(j_τ) U` a unit. What remains is the factorial `ν″!` from passing between derivatives and coefficients. Its user is the bound on the least valuation at an inert prime (2.5.86), which applies it to `F = Θ(ϖ z)`.
+This reads off one coefficient of the product of copies exactly. Differentiating `G` `j_τ` times in each partner variable `z″_(τ⁺)` brings out a factor `η` from `exp(η Ξ)` each time, together with `∂Ξ/∂z_(τ⁺)`; at `z″ = 0` the product is the integral series `U`, and the coupling family makes the coefficient of `z′^ν′` in `∏ Ξ_τ^(j_τ) U` a unit. What remains is the factorial `ν″!` from passing between derivatives and coefficients. Its user is the bound on the least valuation at an inert prime (2.5.86), which applies it to a rescaled theta product.
 
 ## Not opened
 - The proofs of 2.5.73, 2.5.78 and 2.5.79.

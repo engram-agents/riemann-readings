@@ -132,6 +132,8 @@ The layered format has four sections, in this order:
 - **Proof**: the numbered steps, each with its Lean lines.
 - **About this proof**: a short paragraph on what the result is for, where it sits
   in the proof, and what is new or surprising in it.
+  An About may name its user; any formula it quotes brings its letters' meanings
+  with it.
 - **Not opened**: what you did not read, honestly listed. This list is a record
   for the second reader, who picks up from it (section 10); the page shows it in a
   closed box at the foot of the reading. Keep it a list, never prose.

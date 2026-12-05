@@ -27,7 +27,7 @@
 9. These are admissible data at `x` and `W`: `exp(log x / 2) = √x`, `exp(5 log x) = x⁵`, and `towerDeg(s) ≤ #T W⁶ ≤ #T log b`. {lean lines 878-888}
 
 ## About this proof
-This lemma (1.3.216) finds the data of the reduction at one integer `x`, given a large scale `W` and primes in short windows of logarithms. The ranks `m`, `r`, the exponent `s` and the scale `b` are fixed by `x` and `W`. The `b`-places come from a sparse-set lemma, and the primes `p₀`, `p₁` and the level `N` from windows that all start between `L = log b` and `24 m L`. The large scale makes room: the modulus `q₂²` is at most `W^ν`, and `24 m L ≤ W^(ν+7)`, so the given windows cover these. Its user, the existence of the data (`New.eventually_exists_data`), supplies the windows from a prime-window lemma at `W = x^(ε/6)`.
+This lemma (1.3.216) finds the data of the reduction at one integer `x`, given a large scale `W` and primes in short windows of logarithms. The ranks `m`, `r`, the exponent `s` and the scale `b` are fixed by `x` and `W`. The `b`-places come from a sparse-set lemma, and the primes `p₀`, `p₁` and the level `N` from windows that all start between `L = log b` and `24 m L`. The large scale makes room: the modulus `q₂²` is at most `W^ν`, and `24 m L ≤ W^(ν+7)`, so the given windows cover these. Its user, the existence of the data (`New.eventually_exists_data`), supplies the windows from a prime-window lemma at a small power of `x`.
 
 ## Not opened
 - The proofs of the ranks, sparse places, the scale `b`, the weights, the prime pair and the level, and of the consequences of a large scale.

@@ -23,7 +23,7 @@
 5. By twisting, `α(det h)` times the `(W, I_a)` kernel with `υ^l`, `1` is the kernel with `γ`, `1`, and `α(det g) α(det x)⁻¹` times the `(V′, W)` kernel with `υ^l`, `υ^l` is that with `γ`, `γ`. So 5.3.265 for `γ`, with step 4 as its hypothesis, gives the identity. {lean lines 757-769}
 
 ## About this proof
-This is the explicit exchange: the exchange identity 5.3.208, which compares a theta integral over the definite space `I_a` with one over `V′` for a real datum, is made explicit for the products of determinants. Lemma 5.3.265 moves the identity from the datum `v` and the polynomial `Q₀` to the stacked determinants and the matched polynomial, at the cost of a constant `c′`, possibly zero. The proof mainly chooses the characters: `ν⁻¹` for the exchange identity, and `γ = υ^l α` on `W` and `V′`, which twisting turns back into the standard characters `υ^l` and the values of `α`. Its user is 5.3.267, which restates it for kernels with characters built from `α` and `β`.
+This is the explicit exchange: the exchange identity 5.3.208, which compares a theta integral over the definite space `I_a` with one over `V′` for a real datum, is made explicit for the products of determinants. Lemma 5.3.265 moves the identity from the datum `v` and the polynomial `Q₀` to the stacked determinants and the matched polynomial, at the cost of a constant `c′`, possibly zero. The proof mainly chooses the characters: `ν⁻¹` for the exchange identity, and `γ = υ^l α` on `W` and `V′`, which twisting turns back into the standard characters `υ^l` and the values of `α`. Its user is 5.3.267, which restates it for kernels with characters built from `α` and a second character.
 
 ## Not opened
 - The proofs of 5.3.208 and 5.3.265.
