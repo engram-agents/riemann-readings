@@ -1,0 +1,31 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "fe732a82e65d8aa560282e33a491cfdcda0a7489da38b97b45183eb0a5cb742f",
+  "steps": [
+    "f02b032d55bd92c1f52acf9e88c68acc841240b864bd1bcda83ba63a5bb5ea04",
+    "55211ec45a55adedc76277ec71182f2596fa24e8cf036fcfb61b27f1313ddff7",
+    "f5998408b8336876c82541ba299a3fbe1f2fefe45c62c995c767de901ac47364"
+  ],
+  "uses": [
+    "dd463bbd707aef4170dedade61ced56914f83d83f0f3ee6d3fde46ca22cabebe",
+    "d3c75346eaa6688bc71ad23764e68e6f56f4be8a3917bdd469675a709170640f",
+    "76abacf1ab7edf62098faaeae5acb092c2c2a7680b2a2a2ce45adc4a1cef6f1f",
+    "5f98fa72de06dc736bf0c1333238d8cde4130f26101f1d47b931e5aff619d3f6",
+    "773e9d0a2f77122d90e866e51db4c3611132deb3d8e974ed0f3344a244f35031",
+    "626a2d69c15e76581d199b7a321557d2ea18710f43e848d9ec073c793a80d745",
+    "f0a25477588ae04a0c4763dfa4a008e308a550ef2ec032e7593bb52549813aa0"
+  ],
+  "not_opened": [
+    "7347cbce09a07bf750bf7ce9d18236d8339608ef0205c41ca1eae1f91e519852",
+    "2af5a98ceb28a75a0544722b6be148bd1dec649d0b5a3478e15607d5809d9126"
+  ],
+  "about": "82f0c73d6ad5bf4d83d5f5e34ba22071cd97972383e92a6f3a86b53853c60158",
+  "statement": "Let `T` be a Frobenius cycle with `L ≥ 1` letters in `ℤ/L` over a local ring `W`, mapping to a domain `O` of characteristic `0` where the prime `p` is not a unit, `w ∈ O` with `w² = p`, residue field of `P^L` elements, `P` a power of `p`. Forms have `K` variables and degree `θ` per letter. Let `1 ≤ λ < K`, `ℓ ≤ L` and `c` naturals with `L θ K (ℓ + 2) ≤ P^ℓ`, `c* = 3 K c`, `I_i` as in \"Invariant forms\" (Levi blocks `λ`, `K − λ`, rows from `0`), and `C_j(γ)` as in \"The contraction\", for `g ∈ GL_K(W)` and `h`. If `w^c` does not divide the coefficient of `α` in `C_j(γ)`, then a defect of `γ` along `(λ − 1, λ)` at the letter `j + ℓ` above `3 c*` makes the row weight of `α` (degree in row `λ` minus row `λ − 1`) above `2 c* P^ℓ`, and a row weight above `2 c* P^ℓ` makes that defect above `c*`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "1334021c81d4d9731522ec708511ec81a6c81d820d0316e7f0a94dee7f17afeb"
+  }
+}
