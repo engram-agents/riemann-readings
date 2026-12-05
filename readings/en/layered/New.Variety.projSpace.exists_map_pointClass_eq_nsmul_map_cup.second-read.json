@@ -1,0 +1,40 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "68355c262d241987483973d9600a23877d8faa2b9a67d29769a31136b3c76d4d",
+  "steps": [
+    "ff4fc74331bf4cef7cf2aadda876abaa293e1c04f6d80ee1893508dba7103672",
+    "87ce71a9c1f162bdf22a9f08162f4df3cc376b6c33c626029218e88d3c8a8ef7",
+    "825329d6fa353edacaebe469d204dc4be211276166e1f5342bf9ecdcbbfb5e85",
+    "057338b5031f81d6ad18d8cd1f15de885dc62e1760838d1e87f747bc13d052bd",
+    "19550610211591e4ae2606a75d8881a3b93080919b893cf1f68df114d5643902",
+    "3b6eb87e70dae1eb6376c0a322096684bef660c82db4e9cc1f684abb83976ce9",
+    "ecf074847d6116203560f087d265e1a85cf8191f51d5f13ea2800f274dce1005"
+  ],
+  "uses": [
+    "695823790dd7371c1b0170130dec8b71b2e733906d4ec8504dac0bff372435d2",
+    "52dff70c70feb4d43c5300e3045c62efbeb14f33026a61cc682101d1ab367fe1",
+    "76291c15a2b28ccbe7bee5ce7ff9cb8684a00af9bfc6abc2271e7ace09b69718",
+    "5281d078be76a86636c2c6d03df2b7155df6cae6b5d37d20f505ca2eae56d72d",
+    "66fc281a373a8f91bd27e60a00a87531c8a05f93e64d9d235b2af42911f6ed23",
+    "3f8957b0faa0ffd557b7cff7180beeb24ac8d2e71f5acac2a6d54d14911b1825",
+    "a8edb08568ef4a74b679a82a09afc3108722fad39c691e01047612571b1e28b5",
+    "7d5de9cf7964830074a6b9957622b5fd599bf9773935acd8e1df4a5c645f9d41",
+    "669f2829deed72377da82978e6bffac790486332227744a3e66163eb0339ae40",
+    "e67526630c375fae1718a6b41590c971946102d8b5de2b72aba2e25a0978822d",
+    "f94f216dba19ff2059b38f323f209176d2a9c56458544f0292856318cebef1d2",
+    "5215515b813b8af88efa6ad8db15d7583855c923a38b921724343ad39df0722e"
+  ],
+  "not_opened": [
+    "dd1f40b87cec7b45808810d14a717ee2c3bfc2195a2307efb337e7f285ae970d",
+    "8e3b540fbff580f596dbed204c2b8afa23dcb1b25f622bac90c41c464634d9f2"
+  ],
+  "about": "140a6468e7d8581ef8bab09b416ca30483d1e5779c3d5e89330dc7b472a88a72",
+  "statement": "Let k be a field of characteristic 0, n a number and z a point of projective space ℙ^n over k with coordinates in k. Let L : ℙ^n × ℙ¹ → ℙ^(n+1) send ([v], [w₀ : w₁]) to the point with coordinate w₀ Σ_i v_i in place 0 and (w₁ − i w₀) v_i in place i + 1, for i = 0, …, n. For a k-point P of ℙ^h, let [P] be its class in the Hodge cohomology of degree h of ℤ[ℙ^h]. Then for some number m ≠ 0, L pulls [1 : 0 : … : 0] back to m times the image in the Hodge cohomology of ℤ[ℙ^n × ℙ¹] of [z] ∧ [1 : 0], the product of [z] and the class of [1 : 0] in ℙ¹ through the exterior algebra.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "b28d6c7c040051fe100b7417a281de85e22470b891fdeb459d6acee78fa25255"
+  }
+}
