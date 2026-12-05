@@ -1,0 +1,28 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "dc00d3fd759454c314f63d45b4ff67c2cfb42813f2806cdd6f0bf749243f7974",
+  "steps": [
+    "eef5f705bafa6bd7f3478b768a1383215c9db41d1e483db7cf9024ed9b775e07"
+  ],
+  "uses": [
+    "5cacb29a2e3e348ca7e4742a0608c872c250cb71056f8575045b705d6a901f8f",
+    "5cf7d1e457d270df92ac591e37c7643286dd25810cdd704a054097e7193ebf6e",
+    "17881fe65b679aea613aafab4577be89773f7ac140085e21fcd4e2277b2ba30d",
+    "8cacea5b5b5647ab66c3b94fed740327bdcb509b395fdb19f2b4ecfc2c388ac0",
+    "92db2fbedf1a5e4e8fa9d6c51a0e6f309631d6d09222d11e62b8a97fc6c1d3b6",
+    "32ce81fef276b878984341c2b9435b4b4321be5909d30cb29215412d9974419b",
+    "203ca1d9d8ea3fa79cb8095cfc85620ccf8a7ba60f15241b05d623f11fed60b2"
+  ],
+  "not_opened": [
+    "e5358e2cb1590fca8b12155142e69328099ad368a5e919139a65bc6fb560b05d"
+  ],
+  "about": "ad84e4c0fc795b0621c425b3948625a49442ddf63ffc4d9bb45e956f917d3a1c",
+  "statement": "Let E be a CM field with a primitive root of unity of order 5040 and S admissible filling data over E, with level M and size parameter b. For every class c, the reduced indicator ω is a partition of unity in boxes for c: ω is measurable, at most 1, left invariant under the fixer of the frame, zero unless each y_v has frame vectors of norm at most b^27 times its Bessel length, and Σ_γ w(γ) ω(γ y) = 1 over γ ∈ 𝖴_c(M) for every weight w on 𝖴_c(M) with sum one over each right coset of 𝖴⁰_c(M). Here ω is the indicator of the points whose triangular entries above the diagonal, read in the rational frame, lie in a residue domain: a measurable set of representatives of the complex tuples over the infinite places modulo M times the integers of E, of modulus at most b^26.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "f6ba8ad3056ea0f6274df2774980e4d76055ff5737d8aee6b879e0442b1cafd8"
+  }
+}
