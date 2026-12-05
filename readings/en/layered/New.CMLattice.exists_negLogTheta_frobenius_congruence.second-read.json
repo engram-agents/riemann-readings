@@ -1,0 +1,37 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "e0043e11194af8a7991c2ba6e4c707048dabd178a7c9c374542189246d1b0506",
+  "steps": [
+    "d83267050654ee1455f11966719a8bfef5a609c0b9524d7076cb728bdc46043e",
+    "80e77c289e8d322dd43941d8b290388b870468a118be51721d86932f616c1e89",
+    "9ad5177dae5ec9d68fec8140fd7901ac1f60cae461618065ba18d6ed5d2611a3",
+    "fdd7326bdd7dee335844db33c74bce7e4106d1811e65b4807d166292f6e40bd1",
+    "3f57fffa16560daf671458610365e41fd0a34d9d32e50d1922bc24d644428e6f",
+    "4ad50848426a6ce8a1fbc328ee78d6563919dbab85eac50209e48c315290117f",
+    "3a44146c2b78aae7b1024d4abdd4ea3870c5cddc32a4adcc27e23194053f7968"
+  ],
+  "uses": [
+    "c964b0c8b8da8672de165c0f4a9d00eafaac127a9491be9a69bbbb73a50acaa0",
+    "929a32d251197350c9b44cb4da0aa4c52e3e02772c8a6f13979cfc8f9cd65c32",
+    "d8cd45fd311cf672d2cec2c1e9538b10dae6e2312761dc783af0a9c5d55d60c7",
+    "233afbeb2e4c43917c7fc2c77e5cbf71b93428201af9c99d5ee17e349bac886e",
+    "7d2e52e252d89c695678cabf6ea33d08b980fc7864c573573843133875b999b9",
+    "5b8d7c78a98264c786675927f5d478f29feb5db409656d2d1a0aed3d7d32d8cb",
+    "7b7e28324ae6d6260e5868cce43adf562190c41596209c5b019debefa596b37a",
+    "a8f28dbd7f626de43c2572b531bdfac8871ccc13afb8b55d17935e2bd38dad8d",
+    "c924f3ef576154d6ea2e61a96313bfbb7fe53a3f0513239e285198d30a37ba27"
+  ],
+  "not_opened": [
+    "fb391e73dca44541c755d2ec7f5dedde4fafdedbc824cd83266d35347c0aeb3c",
+    "4f9b8955c8d1e0202d6a177e25cb7dea4fa26d64dd3a308f577d4350dffa4fad"
+  ],
+  "about": "b8e4970ca288a9d18b232397d2d677527a2ef587af17c06ccbe5486d70859a88",
+  "statement": "Let d ≡ 7 mod 8 be a prime, C a CM curve for ℚ(√−d) with its chosen point of order two, and p a prime that does not split in ℚ(√−d), with an embedding ιₚ : ℂ → ℂ_p and 𝒪 the integers of ℂ_p. Let π_p be √−d if p = d and p otherwise, read in ℂ_p by ιₚ, and q_p be p if p = d and p² if p is inert. Let g = −log θ, for θ the Taylor series in z of the theta function of C read in ℂ_p, and 𝒪[[y]] the series in the Taylor series y of the coordinate y of C at its chosen point of order two, with coefficients in 𝒪. Then q_p g(z) − g(π_p z) = π_p Q for some Q ∈ 𝒪[[y]].",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "c5b5e6e4f170f485824416d6f9d27284d8262569e15fa85c980276546c325b98"
+  }
+}
