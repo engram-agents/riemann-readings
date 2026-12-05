@@ -2,29 +2,31 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-05",
-  "order": "3e07c99092531d435f49a98e1d9c81bef95e774310a62302f12c8df561301e93",
+  "order": "b4fc9fc317d34e7199f5a3df661afb94afd58675540182abfc1ceb3fddfa3664",
   "steps": [
     "fbed39830310f0eb3103581f5307c4402990b9009f88289cd16f91fd957fcd7b",
     "c3ec53a1b7d07bd8b71d4736b5b78289cbecf08fc7d5c46580336fe2d77eb12f",
     "a963051de48cc1c90ec6b3263cf7e1ed023662eceeaac9e5a7a67d8487140366",
-    "fc4596d5e70ab3a9b2355abe0d61ebfd5628de97b5cc1503a437f107823ec217",
+    "73821e7781e44ca7a1a497d6d99e4cae12bd0090e3a8bd0583cecb4704d7eb3d",
     "6f150c96acdff085d3322392938c1606390aa3d878ac912ef848dc3d7add16e6",
     "a87d4b16f9f70bf03c43fa068e7f4faee4d318dc9b502976cde2e82099c1d9f8",
     "8cbf401694479942da6eb2f042f845e78ce138eae72193683f3dac00efda57c7",
-    "4eaaed707dda430eeec35c2bc3b7c8444e516db94e5157fd271172e01aca786f",
-    "bb302864bd74ba1a9ef477d9b3007975d19af2298cc72ddb40b9adfeae321ebb"
+    "16b84a68bab8082a01f40bc2cbf2bc419eef77d36dd0c9ee374cf58186a2f38a",
+    "ec99b8d0e87bd067d75a6c53bfe26a4cf0f1ded92149ec55502d04f94239ecb2"
   ],
   "uses": [
     "0b082e9013d3eaa960d0b00a3515999e9e4ea63fee4ce5386a80dcc4f3a8a9bd",
     "d1edc3e9a21713ead86666dc1c3bcd03a19303fa9b222c5e6b01f9e86200ba99",
     "3d9b2b97a71c7c81ae8f1e03f32d8115fa259189b1e43c193200da59a28ec127",
     "4f2c4319e609aafa783e059a379ba9a8e1010af7bb8a0c0461fe50f05a57f5c1",
-    "c26e46c443f9cd734240d1eb7fbeba0b44d723e1543acbb0cae183b8577d1944",
-    "d70ff80f503e96e54ac4cde1b455bbc06271aebb2642e8b2baafb1579026ae67",
-    "c2ff0fe8932f9a65caba2a435c327cd5e04b5e0f19eeb0b7a55008c98af68f5f",
-    "94ad2a4732c14feca7326583b3c2f99259f86552204f96ef8f09c1d6e789b30f",
-    "9f78ec6b87aae1e2e669b5954fd0da4546a615452782d51cd5be45312d252725",
-    "24a5b7d093432c63daff9474788df273566d83de754b154052188a84d6043921",
+    "4326e297e9ea216ab20a3f0796bbe543726c2d19dc5ae30aab1a52ae5d5d74d5",
+    "63749cdcf2bff37b78196e22f3b05b1e0cf4bac89be22281bfd24e627cb90e66",
+    "fc0d03f35db5093af97867a712e2b02d015e7f2080a8b5dc6ab4a4d426894472",
+    "9f5c0ba8c5f8a820641c8715908ae6c913e133ea42a8910fbfa51ab1ededa600",
+    "9c2513312f3475abc7b8916a55f1ec00788907637160dd8c580a7c41ebbc9f03",
+    "fb671542c6b7dac18b98af4bf0028e638f6e45105ef3b5bbc97a887e4e6936d1",
+    "d32379492fe796462b91e1b9c2a38bfe2ef075579988db89286acfd5b44f7d2f",
+    "f1aefcbc29a4330cd3cf6577530c4f2b7b1273188825a2a04d82dae6a45592da",
     "2850493e4eff704adb209b9696083209bde985e7d01abf6850ff3cb30f6df311",
     "f7e871c35d0d9ea9e14ed22ee33d2fa46dfd5b4fedd895a89c4f6a8831dc6dcc"
   ],
@@ -32,11 +34,11 @@
     "8f8a3331b6705a9ce672d137b17156e98a224b61d978aa3827e03ce6662326c5",
     "664c83626096489d889a2d37ea8dd440c7f4f4c50bb66e8a657bdf53d241881d"
   ],
-  "about": "2a2d74a90b41debff53c9d4684ec5353f3e4725ec8359581ad1002075bc02180",
-  "statement": "Let W, V, V′ be hermitian spaces over a CM field E with Weil data, on n, a and b, with σ : b ⊕ a ≃ n and rk W even; let 𝔠 be a split tame character with ramified places S; let v, v′ be Schwartz vectors in the real data of (W, V) and (W, V′), and λ ∈ ℂ. Then there are a space 𝓜 of functions on n × b matrices at S and a linear map 𝒟 from them to functions on U(W), an equivariant lift on 𝓜 (𝓜 is Schwartz–Bruhat; 𝒟 has automorphic values; for g supported on S and its conjugate, y ↦ Ψ(g_S y) lies in 𝓜 and its image at x g is 𝒟 Ψ at x divided by (υ |·|^(1/2))(det g_S)^(card b), υ the splitting character; 𝒟 Ψ is right invariant under integral points trivial at S), such that every locally constant Ψ matched with some Φ for σ and 𝔠.semilocalChar lies in 𝓜, with 𝒟 Ψ = thetaLarge Φ − λ thetaSmall Ψ.",
+  "about": "603069e1f4f051760370ed062863817af5f6b24880efff485b143f47f6cacaf6",
+  "statement": "W, V, V′: spaces on n, a, b over a CM field E with Weil data, υ its splitting character; σ : b ⊕ a ≃ n, rk W even; 𝔠 split tame with ramified places S, character ν; v, v′ Schwartz vectors; λ ∈ ℂ. thetaLarge Φ (thetaSmall Ψ) integrates over [U(V)] ([U(V′)]) the kernel of v and Φ at S (v′ and y ↦ Ψ yᵀ at S̄). Then some 𝓜 ⊆ Schwartz–Bruhat functions on left invertible n × b matrices at S and linear 𝒟 have, for Ψ ∈ 𝓜: 𝒟Ψ automorphic; for g supported on S ∪ S̄, Ψ(g_S ·) ∈ 𝓜 whose image at x g (x ∈ U(W)) is 𝒟Ψ(x)/(υ|·|^(1/2))(det g_S)^(card b); 𝒟Ψ right invariant under integral points trivial at S. If Ψ is locally constant and matched with Φ (zero off rows a of k⁻¹ / columns b of k, k and k⁻¹ integral, split by σ, there Φ = ν(d/d̄)Ψ, d = det k), then Ψ ∈ 𝓜 and 𝒟Ψ = thetaLarge Φ − λ thetaSmall Ψ.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-05",
-    "sha256": "37d574f9aaab650ac2758052fe7ebe626b91658e3911e6d9b5aef2d93fccb649"
+    "sha256": "ce483c78733a1a5282d3868fc006cfc80e896fbb1c9e3285d84e11f8c281f5c9"
   }
 }
