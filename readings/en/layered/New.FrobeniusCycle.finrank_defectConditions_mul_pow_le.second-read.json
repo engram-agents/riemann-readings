@@ -1,0 +1,40 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "28962ffc6bbe3e282ae69934d7436eea301a0ae140a40ed17f612db621aeeefa",
+  "steps": [
+    "00e9cc3529b168b9deb1f2dfc82517bf6ce5e876be1a99023987d08347a14753",
+    "afff2c9f2c69e33982ed899ccbdf1fe6ea6ed9934b78dd8a9ae2897c52d3921b",
+    "91a8a7183ea294ce8af3508e09b3e098ff6b063b1ecca7537532a4caf88af14f",
+    "d345db077bc1d18536ee0176c6420ee4a8ed34e33ded87162c132acfcc5a2709",
+    "bad6508d49c92efe42548cd065543d75584c09d4d0d7abaedaf3d7187234d062",
+    "b257f9a4cf0627637cd46db97cba4cff6c420baa6d9a41a6256ae1a889ea977d"
+  ],
+  "uses": [
+    "0a9d2ff986895cf00bf02137e9f73f48df93f58f7bd7008195a1395700de0366",
+    "76f5f848af03dff0126f0780ba99f1a4ec9d3786cdb1862a8d1fe32dac3a3772",
+    "3aab2e4f0402bc541810f640cc00238a29c31f09c8de7835f414a858a6d19b9a",
+    "dbce74c54da17be84395bc7ea1d15ba2ba726fed9df9a299065e82599f44dc69",
+    "eca0082f08792a0505afe4a7eba88998876598adc91954268e3c7b9cc32654a0",
+    "140caf3e1a4c0bc6165e6624402e2491dae78df6f48e62e02be87e06c1e9cc65",
+    "87b6c8fd57f5447c83d77d4c9dc44eb0b307c82ee525c176520ec9c81bfc4974",
+    "9aa5230a25bcf7f2157b73fc72a623f49b07522d8bcaab6f7096a904e374e107",
+    "2c3049930d640c8567c063d863e974c2e8a637b28d1319e37a2fa46d8ea2153b",
+    "71f9189e6202b972169ef6e3df5efb0e3e5bfd24150320cc3e26a253ac9596ba",
+    "7fb844e129b6bb8aa8f41ba238666725e11dd9a89e1028d924b95ce6bba822a8",
+    "c82647862993e612c969f8cfcf178dcc0910455f0d324f09dfc6ecc2f6aaf9b3",
+    "b20b869d8ecaac709f3ec3e0d0a999aaeb6ac1b47f311c1f6a7740e96230fce7"
+  ],
+  "not_opened": [
+    "7b05baeb7fc7b5605699f262a17d6853ff133b06bd74cdb25ba188733993b9e5",
+    "9368a329d130738bdfed69de186ca107ccbd9b4086b7c3af3aac698dfb7331f0"
+  ],
+  "about": "b7e8724de738a79df9fb9d0867056549e02b224224f5cabfb6d87e74d216677f",
+  "statement": "Let `T` be a Frobenius cycle with `N ≥ 1` letters from a local ring `W`, with residue field of `q` elements, to a field `K` of characteristic `p`, acting on forms in `k` variables per letter. Let `a + 1 = a′ < k`, `n`, `j` and `t ≥ 2(k + 1)` naturals, `m = q^j`, `σ ≥ 0` an integral vector in `C_{−1}`, and `D(s) = n + k + 1 + 4t Σ_b σ(b, s)` for each letter `s`. Then `m^(kN) dim S ≤ |L / (L ∩ I⁻)| · |C₀ ∩ Σ(D) ∩ m⁻¹ ℤ^(kN)|`, where `S` is the defect conditions of degree `n` with ideal `0` above `3t` along `(a, a′)`, `L` the block diagonal subgroup of `GL_k(W)`, blocks `a′`, `k − a′`, `I⁻` the lower Iwahori subgroup, `C_h` the vectors of defect `≤ h` along `(a, a′)` and `≤ 0` along the other simple roots, and `Σ(D)` the vectors `β ≥ 0` of degree in `[D(s) − 1, D(s)]` in each letter `s`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "9503b0d6b9d90fcc7b9f1d60af7e6186fa9286c472a7ac409d886b1684179c8b"
+  }
+}
