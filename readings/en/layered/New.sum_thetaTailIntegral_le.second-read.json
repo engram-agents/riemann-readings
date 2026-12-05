@@ -21,7 +21,7 @@
     "c6b068ff215b1a091eeb727a8b15723c74338a2912eafbd467dceacb4b07d311",
     "b54fb9a7c05c3f0f3f707a1a78dbe2a38c41c9f1370c9304fe8da1370f47b918"
   ],
-  "about": "d74e357b8e2a0d86919b942bcc3a4bb17ed40e9b89dce19d44ddff4b8c8c90f1",
+  "about": "ff8aa3adf73863a33e96bf3f268870c10a339d75ba423e88c9f785b9c31532cc",
   "statement": "Let j ∈ {0, 1} be a parity and δ > 0 a real number. Then there is a constant C such that for every real T > 0 and every sequence α of complex numbers with |α(n)| ≤ 1 for all n, the sum over the whole numbers v with 0 < v ≤ T² of J_j(c_v, T) is at most C T^(2+δ). Here c_v(n) = α(n) (−v/n°), where n° is the odd part of n and (−v/n°) is the Jacobi symbol; J_j(c, T) is the integral over u > 1/T of (|θ_c(u)| + |θ_{μc}(u)|) / u, where θ_c(u) = u^(1/2) Σ_{n ≥ 1} c(n) w(n u) with w(z) = z^j e^(−π z²), and μc is the sequence n ↦ c(n) μ(n), μ the Möbius function.",
   "statement_compared": {
     "by": "Halley",
