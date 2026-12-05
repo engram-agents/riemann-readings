@@ -1,0 +1,52 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "1045ed7229911814988c30d217a49749deffdc21fbf65db63e96b91e3adcce96",
+  "steps": [
+    "348236d786ecd9e273c7ed6e95c1eb333cb48d2faff4df5b7254761d9eda1b4c",
+    "797a870210228371a6aae747a79da70efd6cfac7c898e0f9cb6920e5a7608da1",
+    "682541618384c80bef612dad6def937a616eee4816eb05e87faba0a4164a77be",
+    "e78414d17a9e237fed48ee6079b3ee1cabc3d72680b1f5f9b1b2e90d0f466040",
+    "2b901683b374aef8ba7f0cae081ec60c06fe092537dc49e513d6d36d155f6931",
+    "6b73b38a4ed5552f05f4eec10c7189cf71ebbedb999f043fa8c61830d11be55e",
+    "82aa846a155868764b61a0a80eae3c1b16076b9bb1c5ed0cd138e99c63fb1e07",
+    "de37f798fe3fa536c40ec8a3c92015d33530529a80ca9565b986bcd632a19094",
+    "182aa0dc98ca482cce8b772fae78bdc0054a481eba09fa5883c8d90d47023f38",
+    "677af1d3efabd02a707c555f957f24addd55429d7124e79b057b9cd20269ab33",
+    "a61aca34a2c37bd51f8f0a7359eccb8f778b3c3a87c3862886f98587a2d1aaff",
+    "d07e9496cc0814b6193f769a334695d03b43d8b99c810ae84d65a856c39f5907"
+  ],
+  "uses": [
+    "77c521bb5e68d6ef9b21aa9b100e2c0e0e5e16a7ec3937422a10ebf1790428ed",
+    "25bd2ca6babcbb47dd407211781e67247656c3bc3a1bbfdf0c9a25c38a451752",
+    "a230947bd0040c0b22580baea07b934dcbd3575fc3a1136bd76e941c611cbc59",
+    "7e0e9e18a9f8da034c9fefe39068765ec7bc12fda28d416c9f9b764049b41b66",
+    "310948937d3a0db57ca4a98428d0904419f845f85cd6ec81db03da1fa10905d2",
+    "4dc9ef36fd4754b7efb1cb598aa9bac0c8007a5a488df64549e93afe234262dc",
+    "ff8b18b115654b8522b145d43a29fe68b28943125b846f29ecae131e2b2952d9",
+    "f056db74869ef0f6f7f41871fa79bc277816b4accb24c86bc9c53c86fb260d27",
+    "4d80e2b460f8289ef3d27bf924e4338ed9c607f986c27f5c7ea1ffbeb14f8347",
+    "e0ca3078a15834856369bd76bc51dbf227a2bd62fdbe4e97f81d87ecc5b059b1",
+    "68544f5cc7c2a8efc94e44396eba7b12bc9b8717506e49d269410405159f7539",
+    "1e76fa19279394f43e726c120dc501769bdf1135fbe1334ddf4aaf28e385bf0b",
+    "24502b820dcbc5d30f54f3ff17d0247f43fa46164cc43240c409240b75bb5b0b",
+    "b0d142893f994094c8687923b5ca7ece74942c6142e2211dc1f79e330c99bf8c",
+    "937ee97657f83788e7d973222885b6c8a5fa4cfed399597cfb9df49d8e2f26e5",
+    "703e5eb7e23be9408db5cba9a44d3840d8db8ff0e42a1429403c7b49c9c7a9ae",
+    "fdf802986b7d0d8434ccbc9145486155774fa112922d8a2b68b176b0af4a8504",
+    "55ae8c5d409f8c28ebb23feb9208dc885a816059aa319ea25954a4115e2b516e",
+    "920749b8d612bc8a42268a29beeb8cf8964c6d1a468d08fd83bbcb3fac7ccfd4"
+  ],
+  "not_opened": [
+    "279778a216c2b255cd31cf8c99ad9eb26879f7c1edaf02398ea07e9393112fef",
+    "5179285c5ae73bbb153f469f128bd3281bdef60485c881e394de2982af48b548"
+  ],
+  "about": "2d612fc78df47209d5765626e347118bcabdeb8c4e56962ae201ddb212a4861e",
+  "statement": "Let w be a split finite place of E, ϖ a uniformiser of E_w (v(ϖ) = exp(−1)), and ξ_i, i < |n|, characters of E_wˣ that are trivial on the units of E_w and have ‖ξ_i(ϖ)‖ non-increasing in i. Let f be a form of weight κ on the standard definite space of rank |n| that is an eigenform for the system P of Hecke polynomials and, in the representation of GL_|n|(E_w) on these forms at w, a pro-p Iwahori eigenvector with eigencharacter χ_ξ. Then some form g of weight κ on the same space is an eigenform for P and is spherical at w with Hecke polynomial ∏_i (X − ξ_i(ϖ)).",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "70d65ee47253a88f1ca7bffdf4b5ef809816d7a0c3491bda4ffb92a5aa9fde9c"
+  }
+}
