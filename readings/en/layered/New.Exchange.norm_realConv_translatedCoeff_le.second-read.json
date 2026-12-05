@@ -10,16 +10,16 @@
     "7b974aa7b017671d6e95abdadb125ff6fe37fa006cc211771fd32174877e32d5"
   ],
   "uses": [
-    "6a597b708b4730076146f9cd4d821ed39983f5fe0081f459d4d5ebc10fd62ce7",
+    "b3f438593778200a14927ff080a850e35487b8b11cba8048d6c50af71b5beda6",
     "9bc05ce2a8aec0ba2de7c92bcd52badb52e533ae967c59ef8a7b1a26ffc56b63",
-    "0a1aa96e89338eef5e197bde6da6038ec74e071814820fbc65a84e05c8fc048c",
+    "34ac327936577ba49ae5401dcb9fdc46e0cc4af1dfd00b0565f4081c98587636",
     "075d318191aae5af7b89674173843d05a83247fdad8a7738ce85d7bc05ca3e9d",
     "f5e3c2899205b74697cb8d90a236199043c03459bc2a1f7ba7e4e05c1cedc246",
     "48537bde851b7be900a604c442c6acb30e9dbd1e3283f078c8ef14af1511ed7e",
     "d3074fe1fc65239ff3ab20ca148682367ebd3d0631e2a57545c716d5fdd356c2",
     "b439e637fbb71e57e414690206bdf72df499f6bc07b9fd24e17b1806e0a2d198",
     "c2e4057368ab2858b9d29a8c060d6371b2d028fc35a8561e48a605833b287388",
-    "0a1fbbcbbcdb87ce0c631ca5bc85aeb5c448fa4f681e212bd3a96463bfd58101",
+    "20985e3e2096f24d5fb82e4f055fe36d17a74afa1af8fd4f858e1db7cb96840d",
     "230468e901f51e7f089dd92cb88f44fcfd3e4265d7eb18de894786bce9844eb7",
     "7fff738b38618a34f05402a6749d638c2f4ca0752907e49f81eb5a328644c2d4"
   ],
@@ -27,11 +27,11 @@
     "1c3b087529c6e8c32daf852cd94d8ce3617482cdc2a5e959d97185f04271ecb1",
     "bc764c9473b95f292d574e2395aee5aa92cdb335d0ec34a24861d824c6c3283c"
   ],
-  "about": "b4a26f23ec188912137a27e1a99867e03977aad90c40d893909d9d4e2e926f44",
-  "statement": "Let `D` be data with field `E`, `V` a hermitian space over `E` with indices `ι`, and `A`, `L`, `ϰ`, `Δ`, `𝔯` satisfy the deep-level sizes. Let the parameters `l'_w` for `V ⊕ ⟨1⟩` have large gaps for `2A`, let `ω` be a real point of `U(V ⊕ ⟨1⟩)`, and let `y` be automorphic on `V`, of the deep level (the principal level of `𝔟 = D.gridLevelGen`), bounded by `S`, and Petersson orthogonal to `φ((· ⊕ 1)(ω, 1))` for every form `φ` on `V ⊕ ⟨1⟩` of type `l'` and the deep level. Let `z` be a point with `𝔯² ≤ 𝔯^(3|ι| + 2) λ(z)`, `λ` the first minimum. Then for every real point `α` of `U(V ⊕ ⟨1⟩)` the slice `ψ(ζ) = c(ζ ⊕ 1)` of the translated coefficient `c` for `l'`, `α`, `ω` is integrable on the real points of `U(V)`, and `|(ψ ∗ y)(z)| ≤ 𝒞 S (10/𝔯)`, with `𝒞` the slice constant of `A`, `α`, `ω`.",
+  "about": "5f17d737dbdf8de643957f250276e1bccc6c54939305135bbe5860f2c2f30d37",
+  "statement": "Let `D` be data with field `E`, `V` a hermitian space over `E` with indices `ι`, and `A`, `L`, `ϰ`, `Δ`, `𝔯` satisfy the deep-level sizes. Let the parameters `l'_w` for `V ⊕ ⟨1⟩` have large gaps for `2A`, let `ω` be a real point of `U(V ⊕ ⟨1⟩)`, and let `y` be automorphic on `V`, of the deep level (the principal level of `𝔟 = D.gridLevelGen`), bounded by `S`, and Petersson orthogonal to `𝔤 ↦ φ((𝔤 ⊕ 1)(ω, 1))` for every form `φ` on `V ⊕ ⟨1⟩` of type `l'` and the deep level. Let `z` be a point with `𝔯² ≤ 𝔯^(3|ι| + 2) λ(z)`, `λ` the first minimum. Then for every real point `α` of `U(V ⊕ ⟨1⟩)` the slice `ψ(ζ) = c(ζ ⊕ 1)` of the translated coefficient `c` for `l'`, `α`, `ω` is integrable on the real points of `U(V)`, and `|(ψ ∗ y)(z)| ≤ 𝒞 S (10/𝔯)`, with `𝒞` the slice constant of `A`, `α`, `ω`.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-04",
-    "sha256": "adaa1f2877842ce7c3039a403750125f7ca205861ba88b5d5c7d80318277c739"
+    "sha256": "a855715df78bf72b6880744a683590539c02f35f8ef6b2b5a56b3433fe82f009"
   }
 }
