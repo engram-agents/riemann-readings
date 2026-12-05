@@ -1,0 +1,35 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "b7fb517a19ef25bad397adf08cafddd2b14c0e55d65f39027fa51710a7819423",
+  "steps": [
+    "32a914707e7ddbf9532417c2c67b1c31fd88aee3f15d3b613a5ebee7f699f380",
+    "163c16e900d7e39c67c4d4188f846e4f635fd06545779100cfb032aa39630e27",
+    "e9bcd920a70a312642da7126f0158151461aaf2ce4f31b70c85293237848e12d",
+    "a578e59554f3255731e6a6364250f9c44bd3c8f23e38924ec1901ee4c923d614"
+  ],
+  "uses": [
+    "d94a6e469dbace8d2317c82d0b9783a2267d14f861fb2cd3b282e397a117f21c",
+    "be39400b7af30640ca0fc275bd8529f983e89b51f65738b1e9ab82fa0a1241c6",
+    "d3a0a01ae6cfd512fb91494f3b4331052f66934c19af515660ceabc1e17cfa98",
+    "f74e835a74f36fa2586081f323f8f8a8f9e2634207200d0efe774bd4a03c62c7",
+    "d67c335cdbd70a0d30d9a1699f74cc172aae4496d4a0b665dacfba2d1a8afc41",
+    "6215e481bc84a34049a20f9d78462a065ad1b568e6c6e95c4857333f23c4cd1e",
+    "20889c0bb4d46624a5fb119057f15b4aba28de8a9460864ce17aec341d95597f",
+    "c19d3b377970b3d55a1fedd3f2b816c4979b06bc1507d88de3e8bb18d43e431f",
+    "f35d26b767efb4839c771e74e318cb2d8e814225093408e75692f4305a81a42c",
+    "518595b92809e3c9624ad235ec24dc023ab24ddcfe295a5fd289b4d3d8496409"
+  ],
+  "not_opened": [
+    "81154004f21ae9116dfbd16d0e338a5aaf782ea5677a966b21522115a2a129d2",
+    "2348da59427d3c97b6420fd86cf19f75086df1197243d913824c2033300738c2"
+  ],
+  "about": "6c30f1d81e9cb5a32e205a9767cd8930a52736656c54450ab6d007fd398ad72a",
+  "statement": "Let D be the data, with CM field E, prime N and π the integer of E with π π̄ = N; ϑ a tame character with places Q; φ a ramified source form (at each prime w dividing π, its translates by z_w^i, 0 ≤ i < N − 1, sum to 0, for the chosen scaling z_w at w) with a linear form λ on its values; (ξ_i, y_i) points of U(Y_i); and j with 2j + 2 ≤ 2ϱ + 1. Let 𝒲_{2j+2} be the function on U(Y_{2j+2}) that the first 2j + 2 unfolding steps leave, where Y_{2j+2} is graded as a definite part X plus a string. Let w be a prime of E dividing π and g_f a finite point whose lattice Λ′ splits along X at w: there the projection of Λ′ to the span of the string lies in Λ′. Then 𝒲_{2j+2}(γ (g_∞, g_f)) = 0 for every γ in the Bessel group of the grading and every archimedean point g_∞.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "3171e03886968a34a98cec10ceb4d38d332d6256c3c405233b568365e4fece16"
+  }
+}
