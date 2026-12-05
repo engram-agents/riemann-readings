@@ -9,7 +9,7 @@
 
 ## Proof
 1. Take `R > 0` and a fundamental domain of volume one for the image of `K` in the adeles, inside the ball of radius `R` times the integral finite adeles, and take `δ` and `C` from the estimate. {lean lines 432-437}
-2. The image of `K` is a lattice, so discrete, and so are the principal ideles: that is (a). For (b), fix `l > 0` and its `i`: as `Θ_r(b) ≤ |Θ_r(b)|` and `C l^δ ≥ 0`, the estimate gives the bound. {lean lines 438-441}
+2. The image of `K` is a lattice, so discrete, and so are the principal ideles: that is (a). For (b), fix `l > 0` and its `i`: as `Θ_r(b) ≤ |Θ_r(b)|` and `C l^δ ≥ 0` as `C > 0` and `l > 0`, the estimate gives the bound. {lean lines 438-441}
 
 ## About this proof
 This packages the theta-sum estimate in the form its user needs, the continuation to `s = 1` of the Euler product of a Hecke character (`exists_analyticAt_one_mul_eulerProd`): the unfolding there needs the principal ideles to be discrete, and the common approximation there takes a bound with `|Θ_r(b)|`. The work is in the estimate itself, which this proof only quotes.
