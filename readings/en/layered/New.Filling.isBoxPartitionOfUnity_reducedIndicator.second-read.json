@@ -1,0 +1,30 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "dc00d3fd759454c314f63d45b4ff67c2cfb42813f2806cdd6f0bf749243f7974",
+  "steps": [
+    "eef5f705bafa6bd7f3478b768a1383215c9db41d1e483db7cf9024ed9b775e07"
+  ],
+  "uses": [
+    "ba103d3af6ca84b451f809a23eb5815b8a3c6802294eab6d6a35194d9ea8c85f",
+    "5cf7d1e457d270df92ac591e37c7643286dd25810cdd704a054097e7193ebf6e",
+    "6d8b93fcc3890970f4ab2d7ce02faeed7b334fd4246f55b4db423da0a9349711",
+    "d1e68138c773970bc6f3053047e8ca56e527fb5ea1b6142af65e52720a1b91fa",
+    "e7c955b0ec6b619886e0c58310ebfe10c80ac891c3852f4e952bc5b8649bccd4",
+    "22cdde1cb123e428faef0e6a16964792e4a6e5c6a287003184230835cb963596",
+    "1fe0227a7a753d05af0d68425caec63fc5e3866c217fe8f74152eff60637e510",
+    "32ce81fef276b878984341c2b9435b4b4321be5909d30cb29215412d9974419b",
+    "203ca1d9d8ea3fa79cb8095cfc85620ccf8a7ba60f15241b05d623f11fed60b2"
+  ],
+  "not_opened": [
+    "e5358e2cb1590fca8b12155142e69328099ad368a5e919139a65bc6fb560b05d"
+  ],
+  "about": "86fd1a5815c1097fde35edfa7c2d5160c9b2829e91d63f445aab621d99c97693",
+  "statement": "Let E be a CM field with a primitive 5040th root of unity and a chosen complex embedding per infinite place, and S admissible filling data over E (level M, size parameter b). For each class c, ω is a partition of unity in boxes for c: ω is measurable, ≤ 1, left invariant under the frame's fixer, and for all y, ω(y) = 0 unless each y_v has frame vectors of norm ≤ b^27 times its Bessel length, and Σ_γ w(γ) ω(γ y) = 1, γ ∈ 𝖴_c(M) acting by rescaled images at infinity, for each weight w ≥ 0 on 𝖴_c(M) with sum one on each right coset of 𝖴⁰_c(M). Here ω is the reduced indicator of the y whose above-diagonal triangular entries, in the rational frame, lie in the chosen residue domain, measurable representatives of complex tuples over infinite places modulo M times E's integers, bounded by b^26.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "cb1141cb197799b8d879b001482688a2a8890691d92d5417212900da16b84996"
+  }
+}
