@@ -16,20 +16,20 @@
     "fec73a8cdd3c6b221623d271ca5cd0ebf0ffd3f689ad3f954710140a3dc9d15d",
     "7098f9cbb05bdb53f677c30fb0f253676b46d3c99f5ac6841c5821a3ba253c21",
     "5d810d3de4f5f421597585134dcb66097b1b36e8350496034dc9148fb8882bd2",
-    "47788bb4a6e04fa587cfa8ed19e90734a089d73d2a8e884f89e3b0b0b658b69d",
+    "b2b4d27d550c9b8c6fddd5a2eb18100f18e7ce3a7a8749fe66e78caaafc53b57",
     "11ec144fe2ab91763f0748af8f9fdb3b3e6a00b69019c17abb9dd873e37282ce",
     "f671c2181fa9dd9d10d87ba2473c507ca3218ccda24152fd5c4fbf1a74caafd1",
     "4b4cfb6329405fa5eecaa38e39099f200eaa418e15c80be5ee8e0631111acdc9"
   ],
   "not_opened": [
     "80567a1fe92e338bc8de13ed3d4d64f9c99c787bc4fd57599d4babd76e594d6e",
-    "60fae24e0ae6838e596bc79f368593aa799e26875d640ef633be14ce12ba6597"
+    "2a8303e9d47485b58d6a54e859daebdff82eec7f7b53659e031a8344c84c778d"
   ],
-  "about": "e1661fb767ad87f5bd6fda9cb45cfcf60547350bdba247b7fed3aa276ba704c2",
-  "statement": "Let T be a Selmer datum over the integers O of a finite extension of ℚ_ℓ for a CM field E, a finite set S₀ of finite places and an element g₀, and i a datum index. Let Q be a set of tied primes for S₀, V, W and L with first prime P₀ and data ξ, where V_i(g) means g acts trivially on T mod ℓ^μ, μ < L, and q ∣ ℓ^μ. Let y be in the dual Selmer group for places A_v of ℚ̄ over the finite places v of E and a finite set R of them, z in T's tied Selmer group for Q modulo q, where at every new auxiliary prime P for i, z takes at P's Frobenius element φ and at φ^{-c} the values at its tame generator γ and γ^{-c} of a class with Q's ties that may also ramify at P and P̄, and z(H) spans (O/q)^n, H Sah's group. Then some O-linear η from (O/q)^n to its character module has η(z(h)) = y(h^c) for h ∈ H.",
+  "about": "dd3e5020dbd7321ed822d359add4fe35d720839349bf1f3de222a88ca737f818",
+  "statement": "Let T be a Selmer datum over the integers O of a finite extension of ℚ_ℓ for a CM field E, a finite set S₀ of finite places and an element g₀, and i a datum index. Let Q be a set of tied primes for S₀, V, W, L with first prime P₀ and data ξ, V_i(g) meaning g acts trivially on T mod ℓ^μ, μ < L, and q ∣ ℓ^μ. Let y be in the dual Selmer group for places A_v of ℚ̄ over the finite places v of E and a finite set R of them, z in T's tied Selmer group for Q modulo q, where at every new auxiliary prime P for i with data l, z takes at its Frobenius element φ and φ^{-c} the values at its tame generator γ and γ^{-c} of a class with Q's ties that may also ramify at P and P̄, and z(H) spans (O/q)^n, H Sah's group. Then some O-linear η from (O/q)^n to its character module has η(z(h)) = y(h^c) for h ∈ H.",
   "statement_compared": {
     "by": "Halley",
     "date": "2026-12-05",
-    "sha256": "2f44367e1ef5d7306d2b05b687c2cc2597af925c932f7022812fb6691b327f70"
+    "sha256": "2858f7e00ba15d95a2712656f6507afe6b2b6211262bf09c822951b60ee9944d"
   }
 }
