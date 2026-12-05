@@ -19,7 +19,7 @@
 ## Proof
 1. Expanding the gluing writes the glued tensor of `Ψ` as the combination, with coefficients `Ψ`, of `S(s) = Σ_y ungluedVacuum(s + g(y))`. By the chain-datum conditions, it is an admissible combination of the `S(s)` with denominator 1 and, when `Q` is empty, size `M^(3 f m n_m²)`. {lean lines 361-367}
 2. The magnitudes of the data give `M^(3 f m n_m²) N^(f m n_m) ≤ exp(x^60)`, through a bound on its logarithm. {lean lines 368-369}
-3. Each `S(s)` is an admissible combination of unglued vacua over tuples admissible for `N(ϑ)·N`, with denominator 1 and size `N^(f m n_m)`. By substitution the glued tensor is `Σ_s Ψ′(s) ungluedVacuum s`, with denominator 1 and, when `Q` is empty, size `exp(x^60)`. {lean lines 370-375}
+3. Each `S(s)` is an admissible combination of unglued vacua over tuples admissible for `N(ϑ)·N`, with denominator 1 and size `N^(f m n_m)`. Substituting, the glued tensor is `Σ_s Ψ′(s) ungluedVacuum s` over those tuples, with denominator 1 and, when `Q` is empty, size `exp(x^60)`. {lean lines 370-375}
 4. So the glued tensor of `Ψ` is the plain tensor of `Ψ′`, which is therefore invariant, and by joint invariance the sum with `m` single factors is jointly invariant. With its coefficients, this makes `Ψ′` a weak chain datum. {lean lines 376-378}
 5. Since `m = 2(ϱ + 1)`, the chain of double lifts of `φ` with the plain tensor of `Ψ′` as data is the `Ψ′`-combination of the chains of `m` single lifts with the translates as data. {lean lines 379-381}
 6. Unfolding the composite lift and substituting both equalities gives the restriction to `Y_m` of that combination at the index `m`, which is the restricted chain of `φ` by `Ψ′`. {lean lines 382-383}
