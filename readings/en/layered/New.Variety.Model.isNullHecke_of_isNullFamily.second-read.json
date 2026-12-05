@@ -2,42 +2,42 @@
   "by": "Borges",
   "second_read_by": "Halley",
   "date": "2026-12-04",
-  "order": "cc76bef52bbd69583a3c67bd099dfb45f635c5bcc9b4290b87f8fd97f56196ff",
+  "order": "d4e63995b9a47d174a814e4b410c11183fa1c76a3f11702899e4e1097e8b2188",
   "steps": [
     "37dfebf49bb344690831a05240d97b0bcfc4d1ba501de34c59884b3d0ccafc53",
     "8fa20505684dd68a6ef0da7e8b3008b4c72c56c82cc0193a2c3c7d4bb41f176a",
     "65034cf66de11ddc0acc2f610cf2a49e25f9e081368f6aaa19bb6cc7bc18820d",
     "0f08831d3a84abb78ab04ad61c46de4836dfdea3e63b2efa7bfb014463249130",
-    "5f43a09866de54fbfa560977d4edb7ffd7160ab903091f59a4f3bc8190570876",
-    "1c29b8d6ce0153e6a4772a985570a5dea9638e3b063444a6bf2254f79ddc0d8a",
-    "21bb5e1c838cc8dcadfb60be35f09e9321a602f11ab6bd18abc415a2ac3f5ccb",
-    "d1ecf488b3bfbc04b0670208d9d54770665bd204c9bf0f0bc5141c5e5115cf4b"
+    "fc65c6f6775dfdfbf1ddc9ffa4f143391d24883e6c906e8d514090fd7f4419d9",
+    "928121af27629f48fd21ba4c9c7b19a8af5eb3e4a7f6a5bdcbb26b6d1b566b3c",
+    "4cc6362a3bc3484a4069d467f9b7ea5fb988bd0db53efdd1cbc3a015223c5eed",
+    "0e7943a02143e62e4207ee6c386652de8ae570b2c2c273030d2d58841e52f486"
   ],
   "uses": [
-    "02d7e2347ae2f433a6a0f08f4822f0a69ee94c8fe184d02499fa48b86cdef518",
+    "1dc1df5006926de6a726812228b6de2a4fc65927eaa055c83a2f3e5015081d99",
     "b4f74dc8bfdda83d36fa029a0c340dd5b766d9be7d2152b50a41081a963d3cd3",
     "e73cba89371bb7aaea42058acaa3d51b3912d85bb87ed4b4a7051d6b64c71492",
     "8a01c3874eb86f9aefd570c6ebef4ba83ba3510a42e54724f0c0a2bd6535ef66",
-    "370d7a841ac3ac7154dbd91812084cbb1cfe429f2ecc56d5d3c8a27dcbad7e57",
-    "5d0ade67b18c0664b4cc15bcd36a361ff051d335b5cffb50f8bb619871cabb1b",
-    "13c00658ff7e1e11ad8b33e92dcdba6be6f7f71936eef59957f8498f9ee8838e",
+    "18bcf4e47cc706ba8c37e2f5d106b738c121f88b20445dece1ef2b9b4b112be4",
+    "d072ab84c4fdba5add1d70c520626ac4798d2f095aa36014f816078a5ceb627c",
+    "69518c18b81c04e5c3f2579a8b434e8b542d67e9adc0e691f22c37790a95f229",
     "ebdef482dad0aa29a24f799314165a1a864fafcdf16f7c57285f17a3cd5e82c2",
-    "5eb18473a19dfc0ce30116d2c210aa8d6a98ab5bf12a4d3f06fb70554a25c874",
-    "bdd37408e32e34f48a49a3ad2aace2f51a6ac429ac429fa46b37a472d2e07bb6",
+    "fbfbb397a1513d8513d09bbd56616f79dd8968541e4b31e6e154ce4f706177e2",
+    "d4ad875b6e938335cc195086a50e1163e058381265c0a93fd2ecbb4b5a48d279",
     "8fa3272b287b3413317776b1c470c59b44847a09409f25a47ac8070ea16f23fb",
-    "480c5a223d5052f637cccd8d832ced3f8531917fca6d6691a5e956199e7975b9",
-    "99dea096cfe90ebda52175bdebba1ad30de66233900f003591f7016f311c3f2b",
-    "36fcd7808f1aab4503f6a8d1b51b910c7f2998d455e64107a102f039812373b8"
+    "619352d1f7362a9f6612b5217a9d7f4abfa18475dec3eebb05bdfa2cda6248cf",
+    "d58880e754c840b3b102a32c98d50674f5ed430dc4852aef11236c4933b17033",
+    "8d2d10200715cc2c5888fad75d91e2b9d655dd926b7420cc7245c77953d079f3"
   ],
   "not_opened": [
     "3d55d3d651cc7243b348742c8a9916c3514b44030e60a220161f04781540f5d4",
     "c1b2ec1d3a3157bfb1d407e557faa7ce5ec1e0728b41e64edeb5cffc9cfa8413"
   ],
   "about": "64acd434fd68807b7662813f92d320d74741503d5b2176d0c58ccf212257af92",
-  "statement": "Let `E` be a CM base field, `I` a nonempty index set for the group `GL_I`, `𝔑` a neat level with group `K`, and `𝒳` a model: a base `Z` of dimension `δ` with maps `m_α`, and covers `W_i` at the levels `i` with legs `p_(i,γ) : W_i → Z` for the cosets `γ` of `K`. Let `ϑ` be in the Hecke algebra of level `𝔑`, read as a function on cosets, and `h ≥ 0`. Suppose that on all large levels `i` and for every `α` the combination `Σ_γ ϑ(γ) [p_(i,γ) ≫ m_α]` is null in weight `h` for tangent polynomials of rank `δ`. Then `ϑ` is `h`-null: if `ϑ` is regular, then for every `α` finitely many classes of marked triples have a non-zero term, and their terms, read at `X^h` of the local term at `2α`, sum to `0`.",
+  "statement": "Let `E` be a CM base field, `I` a nonempty index set for the group `GL_I`, `𝔑` a neat level with group `K`, and `𝒳` a model: a base `Z` with maps `m_α` (`α : Fin ν → 𝒪_E`), and covers `W_i` at the levels `i` with legs `p_(i,γ) : W_i → Z` for the cosets `γ` of `K`. Let `ϑ` be in the Hecke algebra of level `𝔑`, read as a function on cosets, and `h ≥ 0`. Suppose that on all large levels `i` and for every `α` the combination `Σ_γ ϑ(γ) [p_(i,γ) ≫ m_α]` is null in weight `h` for tangent polynomials whose rank is the dimension of `Z`. Then `ϑ` is `h`-null: if `ϑ` is regular, then finitely many classes of marked triples have a non-zero term with weight `1`, and for every `α` their terms, read at `X^h` of the local term at `2α`, sum to `0`.",
   "statement_compared": {
     "by": "Halley",
     "date": "2026-12-04",
-    "sha256": "7c26073fd6202be974458a64bbca62d4f9443661603ba3f65d05b073b0c2d594"
+    "sha256": "d23a55c4fd98e5694d5c2d1d781c48476076ad15c4c596d2cd25d175876d56f8"
   }
 }
