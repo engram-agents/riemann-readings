@@ -1,0 +1,34 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "11c964a5a6f2651a3cb4bd5ce1107c59151d5512ec3c2c6805461a42c8a85c66",
+  "steps": [
+    "1c1d80ec9cd0cefb602fe611418a08f47895454d2c916a8d41cc66c9988aaae2",
+    "03fe8d7935769bb4833c0b3db1939cb5408c42ccb1c05a11138cb0beecd8be9e",
+    "75c94cf660e1e801d2c7afc17a9d674a2258c625533de1b6616ebd7901f9ceac",
+    "9c24a2d5ccef581440705642d9018c072bcaf8cc66e8129995d511c5187fb110"
+  ],
+  "uses": [
+    "b929f93e725aa812e35d4e3ab0b69a4ce86dfafa2142a5c0bd812813331f442b",
+    "662f432531300c645f7076179ae898e213ab34620cabc83a54c31ecd6c272e2f",
+    "69456b6f2211a77d21d818ee8bb454ba065df278fdb997d5ec0c1738fce344e9",
+    "21a447b67d1b2ac5eba01da81bbf140e8c9f619c0a43a53ae9782c808ba42375",
+    "ba36c3e8560115302bc3a9a7f0c7c441720168ab07db1a66822587d5ed1a06cd",
+    "9519a3953b8ef789074e5e02d00d5b5737ec71be00a6a21d8651b53170ca5388",
+    "ef528563627380b8961ebb13431f29ec6e5d141f2734e7403121de5ac876d9cb",
+    "73d4c4026ab3f8cf5a7bdb4a0aebaa5042f61cbb81f41fe3881250c499ffb8c8",
+    "c4f9678288da67ff0042b7ed72d454a58fa954cb2b91c183f6e46c28ac4257bc"
+  ],
+  "not_opened": [
+    "03747c958679da448c5d7968a050a41fdf1387b05a6ecbaf8cd331bb0122afc1",
+    "0d26f9572b7661ad56629e53782e29551f4338172cbf2d30272e2c33e1dc4e6e"
+  ],
+  "about": "7f0e18aac8fac5d84760e056ac80a24f59ce1517e617720bc4fe0578bfcd7c66",
+  "statement": "Let `ℓ` be a prime invertible in `A`, an absolutely integrally closed local domain, and `D` a compared theory along `g` into tests over `A`. Let `S` be an `A`-algebra with `S[Z]` presented as the polynomial ring over `A` in `d` variables, and `(f, h)` a standard étale pair over `S`. If `D` is good (finite Leray–Hirsch) at `ℤ[pt]/ℤ[pt°]`, where `pt°` is the part of the one-point functor over the tests in which the maximal ideal of `A` generates the unit ideal, then `D` is good at `ℤ[G]/ℤ[U]`, for `G` the unit locus of `h` in `Hom_A(S[Z], −)` and `U` the union of the part of `G` where `f` is a unit and the part `G°` of `G` over those tests.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "1d9643db35e2a930060c5756b0ff2bf48603bd782d5eb0a2cd3638e144ac2cf1"
+  }
+}
