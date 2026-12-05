@@ -1,0 +1,34 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "1e668b781f36cc7a797e1410891a50c4215d534a6519cb258be64f58e877a612",
+  "steps": [
+    "9826c91ced5899dabe317a20bdb268a82f15982e7a9227b1201e62632171f6d8",
+    "f7ccc0cbaa466a8a0925b7ef8e870d12b73e060f8af565e4a994b2989d85a52e",
+    "b2815e40edfd3f2bed06206457d03fcec2fadaf990c482e53e31263dcc8b25c9",
+    "47eb2570d41f4b760026760d0a72720f5f83021a79e3005205b5c522853d0d2e",
+    "80555d4f8b23240b5159474c6791194611f47bae66cfb50ca00d8b572d72fdae"
+  ],
+  "uses": [
+    "c964b0c8b8da8672de165c0f4a9d00eafaac127a9491be9a69bbbb73a50acaa0",
+    "bb4a57ff6209a9f606d7fb4c7146f9c38d342852b5d517d9e382b22e413b40c1",
+    "cfafff580de45c3c5c61a57181b109f026bb0628beed5590049fabb38e2c52f4",
+    "8aaf9d2e22b7a7f2ac6e5115486b4156820cfb65cadc78d0bfa62bec5bdca82e",
+    "9b117a6559f744686cf12a65ec49b751e79b5ef36dd1888a706f51cb5a9f78a1",
+    "a5f192a52c092559be6c91b4c556c9da54cf68bcfc8a3622139491ae9f11c87e",
+    "c8cc6ed6183f411240ed5e4d374f93cfee7443751c9fbbcde4002cf2295db1e5",
+    "0a2241aed5b7d44dce1d2bea7fcca930a1d4e2d8b9fe627bff75bba69f5a54ac"
+  ],
+  "not_opened": [
+    "d02adf50c3dccdef587e79d414f790d05fffa7d9cdbed3f3b170fed40ed7f815",
+    "f37d7f627d9a508bc22d68d1bd4bff3c3d49f7d7c89a0ffdab6040a5f7d3e8f6"
+  ],
+  "about": "c70d5cdd9cf66c42832dc6e6f9a5d1f61269c46d7b804b400c6a7cb42089a540",
+  "statement": "Let `d ≡ 7` mod `8` be a prime, `C` a lattice with complex multiplication by the integers of `ℚ(√−d)`, and `p` a prime that does not split in `ℚ(√−d)`, with `ℂ` embedded in `ℂ_p` by `ιₚ`, which reads `π_p` in `ℂ_p`, and `𝒪` the integers of `ℂ_p`; all series are power series in `z` over `ℂ_p`. Let `π_p`, `q_p`, `i₀`, `ρ_p` be `√−d`, `p`, `2`, `1/(2p − 2)` if `p = d`, and `p`, `p²`, `p + 1`, `1/(p² − 1)` if `p` is inert. Let `ϖ ∈ ℂ_p` have `‖ϖ‖ ≤ p^(−ρ_p)`, and let `T(ϖ z) = ϖ η` with `η` a series over `𝒪`, `T` the formal parameter of `C`. Let `ψ(z) = g^♭(ϖ z)`, `g^♭` the part of `−log θ`, `θ` the theta function of `C`, in degrees `≡ p + 1` mod `q_p − 1`. Then `q_p ψ(z) − ψ(π_p z) = π_p ϖ^(i₀) (λ η^(i₀) + ϖ^(q_p − 1) R)` for some `λ ∈ 𝒪` and some series `R` over `𝒪`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "aec2cff8454743e3bee583a1832a769d6318337847f0f8fd7f66eecfc72dae92"
+  }
+}
