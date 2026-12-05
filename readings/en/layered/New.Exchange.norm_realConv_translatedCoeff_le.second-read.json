@@ -2,34 +2,36 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-04",
-  "order": "01b68bc3fddcc4cde12776658c0b12fca5726650bbe35d30ec0063e78f6fc215",
+  "order": "f893d8443f04ec0220b0757ffe99d669b1ae7a2ac9619fdd6ebf06fd04dcbcf7",
   "steps": [
     "a084cd399bc2f6a10f60efdc1f7558e9015e167e660fbead82c86b3b03187750",
     "2f1f30384304c36d0c6f743fcfb47d484e8b6c4600218db57b951f024ee78418",
-    "d8ac7c513d2c3056b065bedfcab9f23e81db117c00eec42808a3a8554e35fcb0",
+    "ed6f54990e360688a4b0b9b0b5963158c488f922a196bfb35ec55c46d50f55bf",
     "7b974aa7b017671d6e95abdadb125ff6fe37fa006cc211771fd32174877e32d5"
   ],
   "uses": [
     "6a597b708b4730076146f9cd4d821ed39983f5fe0081f459d4d5ebc10fd62ce7",
-    "5b0fa5117f38be398dc08a7e96799f086b1885eabc73a1efc8aebbbd96849c1c",
-    "948696fe2eeedd0dd47dbe161fcc28a8ce63f559ef0c9688cb58c07a7ae883a9",
+    "9bc05ce2a8aec0ba2de7c92bcd52badb52e533ae967c59ef8a7b1a26ffc56b63",
+    "0a1aa96e89338eef5e197bde6da6038ec74e071814820fbc65a84e05c8fc048c",
+    "075d318191aae5af7b89674173843d05a83247fdad8a7738ce85d7bc05ca3e9d",
     "f5e3c2899205b74697cb8d90a236199043c03459bc2a1f7ba7e4e05c1cedc246",
-    "537a2b55961ccf3b47fb4a9a64ac63159b04b34bc765063692082c16e98a494e",
+    "48537bde851b7be900a604c442c6acb30e9dbd1e3283f078c8ef14af1511ed7e",
     "d3074fe1fc65239ff3ab20ca148682367ebd3d0631e2a57545c716d5fdd356c2",
     "b439e637fbb71e57e414690206bdf72df499f6bc07b9fd24e17b1806e0a2d198",
     "c2e4057368ab2858b9d29a8c060d6371b2d028fc35a8561e48a605833b287388",
-    "24e9a177fbdddf114f3483377353becbcbba5fc1666749b44776457353eb3a64",
-    "b1441afc98f9dfe4bcf145431537b86e625cafb9416801bb0efa8f96a52c8202"
+    "0a1fbbcbbcdb87ce0c631ca5bc85aeb5c448fa4f681e212bd3a96463bfd58101",
+    "230468e901f51e7f089dd92cb88f44fcfd3e4265d7eb18de894786bce9844eb7",
+    "7fff738b38618a34f05402a6749d638c2f4ca0752907e49f81eb5a328644c2d4"
   ],
   "not_opened": [
     "1c3b087529c6e8c32daf852cd94d8ce3617482cdc2a5e959d97185f04271ecb1",
     "bc764c9473b95f292d574e2395aee5aa92cdb335d0ec34a24861d824c6c3283c"
   ],
-  "about": "7ec00e830804fa609b04fdd6079905352c44137102580c445378359374353b98",
-  "statement": "Let `D` be data with field `E`, `V` a hermitian space over `E` of rank `|ι|`, and let `A`, `L`, `ϰ`, `Δ`, `𝔯` satisfy the deep-level sizes. Let the parameters `l'_w` for `V ⊕ ⟨1⟩` have large gaps for `2A`, let `α`, `ω` be real points of `U(V ⊕ ⟨1⟩)`, and let `y` be automorphic on `V`, of the deep level (the principal level of `𝔟 = D.gridLevelGen`), bounded by `S`, and Petersson orthogonal to `z ↦ φ((z ⊕ 1)(ω, 1))` for every form `φ` on `V ⊕ ⟨1⟩` of type `l'` and the deep level. Let `z` be a point with `𝔯² ≤ 𝔯^(3|ι| + 2) λ(z)`, `λ(z)` the first minimum at `z`. Then the slice `ψ(ζ) = c(ζ ⊕ 1)` of the translated coefficient `c` for `l'`, `α`, `ω` is integrable on the real points of `U(V)`, and `|(ψ ∗ y)(z)| ≤ 𝒞 S (10/𝔯)`, with `𝒞` the slice constant of `A`, `α`, `ω`.",
+  "about": "b4a26f23ec188912137a27e1a99867e03977aad90c40d893909d9d4e2e926f44",
+  "statement": "Let `D` be data with field `E`, `V` a hermitian space over `E` with indices `ι`, and `A`, `L`, `ϰ`, `Δ`, `𝔯` satisfy the deep-level sizes. Let the parameters `l'_w` for `V ⊕ ⟨1⟩` have large gaps for `2A`, let `ω` be a real point of `U(V ⊕ ⟨1⟩)`, and let `y` be automorphic on `V`, of the deep level (the principal level of `𝔟 = D.gridLevelGen`), bounded by `S`, and Petersson orthogonal to `φ((· ⊕ 1)(ω, 1))` for every form `φ` on `V ⊕ ⟨1⟩` of type `l'` and the deep level. Let `z` be a point with `𝔯² ≤ 𝔯^(3|ι| + 2) λ(z)`, `λ` the first minimum. Then for every real point `α` of `U(V ⊕ ⟨1⟩)` the slice `ψ(ζ) = c(ζ ⊕ 1)` of the translated coefficient `c` for `l'`, `α`, `ω` is integrable on the real points of `U(V)`, and `|(ψ ∗ y)(z)| ≤ 𝒞 S (10/𝔯)`, with `𝒞` the slice constant of `A`, `α`, `ω`.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-04",
-    "sha256": "43565a6136b2c86b7de6f2c9e5c6ff269d9130557deb86aefddf43a8ed3ae4c9"
+    "sha256": "adaa1f2877842ce7c3039a403750125f7ca205861ba88b5d5c7d80318277c739"
   }
 }
