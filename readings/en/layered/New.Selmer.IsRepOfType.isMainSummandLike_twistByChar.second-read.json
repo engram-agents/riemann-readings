@@ -2,37 +2,37 @@
   "by": "Borges",
   "second_read_by": "Halley",
   "date": "2026-12-04",
-  "order": "3c2694f41bbcb574fc59b737b83329617b8d7a539e3efcb2cda1e435c0dea1bc",
+  "order": "d45efa23b6c53f198f932bed631d47ec9f1a2784b3c731a0a3c1a5b043d3fa73",
   "steps": [
     "437c169ac0c7e1e80ce94ade596fbae466362278cdf8d152f8b075fcca0663ba",
-    "0b01dba30661cb39e343a82d5772ee421c3cd0b747b68a768a982ec2699caea7",
+    "9168f73f87d6727ba6e4db6dee8f66470175bc05ed079fec76e65c0dfdc36eec",
     "e6c3ca56a69d503d8c6712ff5d4b47b9ff42b52f8efdcd98294eccbcaf97accc",
     "be41831454ca08dac47b2879c48be54d3aba0ae1634a26112338761af36fe483"
   ],
   "uses": [
-    "04593c18226bbc2c40459fcbb405f55db60a2d2d557d50516c447e93b50ff2f9",
+    "6517c05300d66086b5cefd92645cb17a1f02fa7fefa7dab2e0fb912dd454aa9c",
     "2f16ca45e9df662d158edcd54cd1b5e7ea430be7e68642972813cfb469954df5",
     "dab18f65fd32badb65ede87bd5513d644354c0158b6e64f6f88455f7452b0a87",
     "a027faa62d3d61a736864d9d1161259ac117a72fc8b4947e297f55661d806306",
-    "2f12237aa472d084c06bed83d26dbd4a689803bf24375f00fb008b90c0ddf610",
+    "d9140878c86a583c0ae5ab75fb39c3726919ec2f46174a2de7bd27447a5fc847",
     "f5de43b94b1bc65355cb79c851387440357c87e05eeb8d36dd784ac23537d581",
     "63e08ea494ada935b7eb1d36d5bec57289d56bcdf1c50314ca5bb9db6063f65c",
     "27e0165d3ed1979ce128f190e234fd4613dfa0e1516be9272815e4f07c9582ff",
     "432b15326750595a74fd6f481f55313458552bbab7d2cfcf0798e94289f45aee",
-    "0e3935e123ef177fb63b5f490a75b11af9d45b6ef7a8fe891cfecbe4e57dd6e5",
+    "7ac9e95357f1e55eda62338e49f2df2e06da363b468f3714a1cf6e830565df29",
     "2f2272c89b53ce5e8f23185f09fad471f15079b2e31ec3db4c847e4b47b1f72a",
     "945b1b2953564a4f9b27cb144340a58f90516f5d9a927d61159029a6cd764c43",
-    "d2029bd4e929a45f751557b9adcbfe1afa14c50ddaa51531e7d7d50856b4c269"
+    "34c23f505ca8624426fcc1f230b7947bf0ff5e6caa44871f34c6cfc943e41a1a"
   ],
   "not_opened": [
     "e55f9ab5b103c13685b99ff439ce3b1dc92ffca8cc8b95578b6f829bbc029137",
     "d11e0eb3509b0ae185e0c010ce359ec9403df2d2870ad88736ef2d6d748ce518"
   ],
   "about": "a4b74e12aeb5dacb9f9a5917d58b7e12bb52f7d746182722e6f11489e2d80f49",
-  "statement": "Let `D` be admissible data with CM field `E` and `O` a descent pair over `E` with spaces of dimensions `|W| < |V|`, a character `μ` of `U(1)` of weight `e`, and labels `c` in a lift setting; let `t′ = |V| − |W| = |W| − 2h`. Let `R` be an `ℓ`-adic representation of `E` of rank `|W|`: conjugate self-dual of twist `1 − |W|`, of empty level, with jumps `J` and inertia at the chosen places acting through the roots of `c`. For an embedding `σ`, let `v` be its place and `ε_σ` be `1` if the CM type chooses `σ` and `−1` otherwise. If the jumps `u` at each `σ`, lowered by `h − ε_σ e(v)`, meet the weight conditions for rank `|W|` and string length `t′`, then `R` twisted by the avatar of `μ⁻¹(z / z̄) |z|^h` is like a main summand with these jumps and string length `t′`.",
+  "statement": "Let `D` be admissible data with CM field `E` and `O` a descent pair over `E` with spaces of dimensions `|W| < |V|`, a character `μ` of `U(1)` of weight `e`, and labels `c` in a lift setting for the trivial twist; let `t′ = |V| − |W| = |W| − 2h`, `h` an integer. Let `R` be an `ℓ`-adic representation of `E` of rank `|W|`: conjugate self-dual of twist `1 − |W|`, of empty level, with jumps `J` and inertia at the chosen places acting through the roots of `c`. For an embedding `σ` with place `v`, let `ε_σ` be `1` if the CM type chooses `σ`, else `−1`. If the jumps `u` at each `σ`, lowered by `h − ε_σ e(v)`, meet the weight conditions for rank `|W|` and string length `t′`, then `R` twisted by the avatar of `μ⁻¹(z / z̄) |z|^h` is like a main summand with these jumps and string length `t′`.",
   "statement_compared": {
     "by": "Halley",
     "date": "2026-12-04",
-    "sha256": "0f3e56daf5afd8714a48bb835a00fadc9c3ccb7d0e24a7b9bd71f3d93f6a4af7"
+    "sha256": "467300926cad5a15b81b236b6749080816cd05ecbee906717196dba3899748c4"
   }
 }
