@@ -1,0 +1,42 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "3e07c99092531d435f49a98e1d9c81bef95e774310a62302f12c8df561301e93",
+  "steps": [
+    "fbed39830310f0eb3103581f5307c4402990b9009f88289cd16f91fd957fcd7b",
+    "c3ec53a1b7d07bd8b71d4736b5b78289cbecf08fc7d5c46580336fe2d77eb12f",
+    "a963051de48cc1c90ec6b3263cf7e1ed023662eceeaac9e5a7a67d8487140366",
+    "fc4596d5e70ab3a9b2355abe0d61ebfd5628de97b5cc1503a437f107823ec217",
+    "6f150c96acdff085d3322392938c1606390aa3d878ac912ef848dc3d7add16e6",
+    "a87d4b16f9f70bf03c43fa068e7f4faee4d318dc9b502976cde2e82099c1d9f8",
+    "8cbf401694479942da6eb2f042f845e78ce138eae72193683f3dac00efda57c7",
+    "4eaaed707dda430eeec35c2bc3b7c8444e516db94e5157fd271172e01aca786f",
+    "bb302864bd74ba1a9ef477d9b3007975d19af2298cc72ddb40b9adfeae321ebb"
+  ],
+  "uses": [
+    "0b082e9013d3eaa960d0b00a3515999e9e4ea63fee4ce5386a80dcc4f3a8a9bd",
+    "d1edc3e9a21713ead86666dc1c3bcd03a19303fa9b222c5e6b01f9e86200ba99",
+    "3d9b2b97a71c7c81ae8f1e03f32d8115fa259189b1e43c193200da59a28ec127",
+    "4f2c4319e609aafa783e059a379ba9a8e1010af7bb8a0c0461fe50f05a57f5c1",
+    "c26e46c443f9cd734240d1eb7fbeba0b44d723e1543acbb0cae183b8577d1944",
+    "d70ff80f503e96e54ac4cde1b455bbc06271aebb2642e8b2baafb1579026ae67",
+    "c2ff0fe8932f9a65caba2a435c327cd5e04b5e0f19eeb0b7a55008c98af68f5f",
+    "94ad2a4732c14feca7326583b3c2f99259f86552204f96ef8f09c1d6e789b30f",
+    "9f78ec6b87aae1e2e669b5954fd0da4546a615452782d51cd5be45312d252725",
+    "24a5b7d093432c63daff9474788df273566d83de754b154052188a84d6043921",
+    "2850493e4eff704adb209b9696083209bde985e7d01abf6850ff3cb30f6df311",
+    "f7e871c35d0d9ea9e14ed22ee33d2fa46dfd5b4fedd895a89c4f6a8831dc6dcc"
+  ],
+  "not_opened": [
+    "8f8a3331b6705a9ce672d137b17156e98a224b61d978aa3827e03ce6662326c5",
+    "664c83626096489d889a2d37ea8dd440c7f4f4c50bb66e8a657bdf53d241881d"
+  ],
+  "about": "2a2d74a90b41debff53c9d4684ec5353f3e4725ec8359581ad1002075bc02180",
+  "statement": "Let W, V, V′ be hermitian spaces over a CM field E with Weil data, on n, a and b, with σ : b ⊕ a ≃ n and rk W even; let 𝔠 be a split tame character with ramified places S; let v, v′ be Schwartz vectors in the real data of (W, V) and (W, V′), and λ ∈ ℂ. Then there are a space 𝓜 of functions on n × b matrices at S and a linear map 𝒟 from them to functions on U(W), an equivariant lift on 𝓜 (𝓜 is Schwartz–Bruhat; 𝒟 has automorphic values; for g supported on S and its conjugate, y ↦ Ψ(g_S y) lies in 𝓜 and its image at x g is 𝒟 Ψ at x divided by (υ |·|^(1/2))(det g_S)^(card b), υ the splitting character; 𝒟 Ψ is right invariant under integral points trivial at S), such that every locally constant Ψ matched with some Φ for σ and 𝔠.semilocalChar lies in 𝓜, with 𝒟 Ψ = thetaLarge Φ − λ thetaSmall Ψ.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "37d574f9aaab650ac2758052fe7ebe626b91658e3911e6d9b5aef2d93fccb649"
+  }
+}
