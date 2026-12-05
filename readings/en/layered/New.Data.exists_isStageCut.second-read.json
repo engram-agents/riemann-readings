@@ -2,18 +2,20 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-05",
-  "order": "50582d800c0c454047ae2b843303195195bdc0da70610db0398e3e357f5e130e",
+  "order": "49e5616c62c640b7f3bb147399dddba6f4292d966879367c69ab98a7e4ee384b",
   "steps": [
     "327c0e76fcf23fbe9f6bc9e76afeaabd08812cb5124ba673bced1fb2f59cb84d",
     "dc9d90b479cf87637695e886fc61b593fa05ccad329400f751d3ccd8c782426e",
     "d5c4505177b2b0c0be2fb1a231bc0c19ac555a22f6b788acf94c715688dcba52",
-    "54f21783017ae6c5a8a05dddb9d587c0d6113dd37c52f269fe25a285df778ecd",
+    "5c84b7575bac11afe8a7286d6c7b3fcb75dcaecab5a3b3eb4a64192cd789022f",
     "0de02a11a6dddeedcde278f66703303871c07efe53ea549a1995741db3b402da",
-    "3055c143e91c70297add19f601c2cd3a475e34d7481686e8eb6cc8d40aa0b3e1"
+    "dc0ad2bbf3e94012bf7ead4b09a9b54d665888f4bd920e19040bea50db0ba41f"
   ],
   "uses": [
     "2b33adaae0e243c1618570db171a23bec0b33bd8891dd7e9d2956b324de4d77e",
-    "2edb74ad69fa25e0e590bf59dabdcdab178289d493068bee1a79c5e11dc95c17",
+    "e360d91e1697513935667c8b7a69c512cc0913a445b35067fdc41e41215ec594",
+    "aee8b5d2ee6ca8d2838daf6befac39839685e2d14784ee6d4ba6dc38f5ee98e6",
+    "57cef6850ee68c3bd10bcde1db921b30a11aa7aacd71b1dfaa289284ad547c8a",
     "c856f8f1fcf6b6d73e4daaf78ce20f48b407c4c4d2bab72b6bdc08f17712ce86",
     "30ad4a105817e9914fb8726066ac1efb8a0931fbba7e5bf011a3e613050798b9",
     "90889ac28ff0d6add3dd6b2dd7d2fe086f8bc5a3e18c8504a4810d7dd2b0b0df",
@@ -23,7 +25,7 @@
     "562f3dff73325c09091d903fb8fbe80df02791afe53d933cbc4b3f1a5b5b2aeb",
     "58dd4b42216fac31068f8ac44928a173185c075f90b1b1360449239f2be193a6",
     "f6ed3d528874dcb3801ed035eeec0a5c442013df12413cf151344db92be36897",
-    "a032e592daef05c4df5e3f1b8c9b9b3a843d457b94e332d3578127e82c3d65d0",
+    "e7ea6517cf9c8e390c7d55e2e02e7a1d0791f1c840e784db2f56326f9a80cb6b",
     "9dbd4423a68ef7d5b013be96f9b940bdeb5e0d147ab854bb15c2dee07f59b981"
   ],
   "not_opened": [
@@ -31,10 +33,10 @@
     "f99db97754a0f22513dd6a003d3d11aad77bc4a98e7cd2db4fb8654d6d544cfb"
   ],
   "about": "7a7fafc9d9fa50973bc2db7a3e75143d4c514345d2938efd5988a51e002148c6",
-  "statement": "Let D be the data, ϑ a tame character with its finite set Q of places, q the product of the norms of the places of Q, and 𝔱 the twist idele of ϑ. Let j ≤ 2ϱ + 1, G_j the finite adelic points of the unitary group of Y_j, R_j its finite Bessel subgroup and J° the stabiliser of the standard lattice. Then some finite set Ω of classes of G_j modulo the level of ϑ on Y_j is a stage cut: R_j ∩ J° permutes Ω; every point with class in Ω is integral at each place not dividing q; at such points the cover multiplicity divides a power of q; and the cover multiplicity is not zero at every point whose R_j-orbit is bounded for 𝔱 and j. The level, integrality, the cover multiplicity and bounded orbits are as in 'What this proof uses'.",
+  "statement": "Let D be the data, ϑ a tame character with its finite set Q of places, q the product of the norms of the places of Q, and 𝔱 the twist idele of ϑ. Let j ≤ 2ϱ + 1, G_j the finite adelic points of the unitary group of Y_j, R_j its finite Bessel subgroup and J° the stabiliser of the standard lattice. Then some finite set Ω of classes of G_j modulo the level of ϑ on Y_j is a stage cut: R_j ∩ J° permutes Ω; every point with class in Ω is integral at each place not dividing q; at such points the cover multiplicity divides a power of q; and the cover multiplicity is nonzero at every point whose R_j-orbit is bounded for 𝔱 and j. The level, integrality, the cover multiplicity and bounded orbits are as in 'What this proof uses'.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-05",
-    "sha256": "d17518466d905383ffce22244ddcd66ba8db188029fab2d8dd9b6a5658ed9fdc"
+    "sha256": "f3d6a97b7ae966871f70924f40e153b6c6a7fbcc4085d661fbf83afd9a3cc19d"
   }
 }
