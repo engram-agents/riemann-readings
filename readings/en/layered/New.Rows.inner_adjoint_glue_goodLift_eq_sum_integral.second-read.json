@@ -1,0 +1,37 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "2054de95f492130df2b2b400ecfcfe85654d68bdb8f87ecebb7b23ab0cd1d97d",
+  "steps": [
+    "93e8b2aab6e86ebb039d12ae4a69bd3efb1bf99063ac6976d375d514deaaa8ea",
+    "d8ff7ce0c5f5c6bbbc5bae3ac358cc1ee76f03e31c537a50301ea72379795e62",
+    "c83e1a4e2a7c30a85188ef22703ea3a4e974b610f7f3ce76aa1d79248d7b8244",
+    "fb24be509c48dcc5ef42d937f9346736f3dbbd030478e45a6e5d0514f4b1f523",
+    "57f5438529fa783734faf6d47daff68175851487eb588a038db4cb904f02a12e",
+    "676f74706050e5df3bdb129ec8c7bca065b70ab971bf6eb5acbd0aa4abb2c7cc"
+  ],
+  "uses": [
+    "836325566fd512a0f265cdecb40e63a6f52e822087da5825ad74873c0358f1d1",
+    "f25db9e9d4c940299d966e29dc1e95b9b6d9d6c19396f09b77e80b562e0479aa",
+    "f398c54be62c2049f085c89dce4fda8b3f6aa5fcdc45c26c17f6b6fa7d9285be",
+    "7ff9bcc9945e8209ce7e96062572cc50ac4ba2c2c407045d782d91962ed967bf",
+    "c0afbf3ca0d4a4013b7beeb5fa43addd5586dd5d0a9ddd3f3e13a125c5c41aa6",
+    "63ac92965eb41a9bbf1255b88f4ee318341f03abe46c92be266ec3b3f9f39056",
+    "0353f91587c90324b00fc97db1179c28226051c4eb2109f4cd5442b487a575f3",
+    "0c510f1d500c8e4247abf2223fcefa2c9af383bcfbd1101332fc2cd49d9d3077",
+    "8742a9cfc76d49e8a32f5aa12d071950cadf15526afb400884736dda43bd226e",
+    "51d71174e519925cf79ab75cc4de3036b0a4709c9cc8546b7d627c4768ba022f"
+  ],
+  "not_opened": [
+    "aa7a1bd7adc52812a943df6f46a6775edfec49127b4233238456f2113f9f5700",
+    "bba742bca35f613bd27283e8eef8b9b9489be40738815208224a71537c3cf2f6"
+  ],
+  "about": "877013372c8e8890dfb28024e84fed0374b3564ee20723a40a21ab15006b597d",
+  "statement": "Let D be admissible data with principal level M, j a lift index with hermitian space W_j, and ϑ a twist. For a good form y on W_j and a tuple ζ of forms on the definite space V°, one copy ζ_i for each choice i: ⟨ζ, glue_ϑ* Θ_ϑ y⟩ = Σ_i M^(l₁) c_𝗀 #J̄¹ ∫ y(g) Ξ_{ϑ,i}(g) ⟨ζ_i, θ°(g, ·)⟩ dg, over U(W_j) modulo its rational points. Here Θ_ϑ is the theta lift at ϑ of good forms on W_j to forms on the space V_j of lift j, glue_ϑ* the adjoint of the gluing map, Ξ_{ϑ,i} the series firstFactorPairing of i and θ° the theta kernel of (W_j, V°). At the trivial twist, l₁ is the denominator exponent, c_𝗀 the Weil scalar of the lattice of i, and J̄¹ the congruence group of matrices modulo ϖ² that are 1 modulo ϖ, where ϖ generates the product of the chosen places.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "0b89e3b99ed804db8357ac463705e2e51e4076bd99ce50bdec00239e63ec7207"
+  }
+}
