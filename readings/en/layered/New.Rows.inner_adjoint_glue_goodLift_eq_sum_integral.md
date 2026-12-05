@@ -19,7 +19,7 @@
 6. No term depends on `𝗎`, so the inner sum is `#J̄¹` copies: `Σ_i a_i #J̄¹ ∫ I_i`, which is the statement once `a_i` and `I_i` are written out. {lean lines 541-544}
 
 ## About this proof
-This lemma (6.2.340) turns the single integral of 6.2.338 into one integral for each choice `i`, the form in which the twist factor lemma 6.2.361 uses it. The descent of a glued form is a sum over `J̄¹` of translates (6.2.337). The sum collapses because `y` is invariant under the lifts of `J̄¹` (6.2.336) and, over `U(W_j)` modulo its rational points, the integral of a continuous function invariant under the rational points does not change under right translation, so each element of `J̄¹` contributes the same integral and their number appears as the factor `#J̄¹`. Rapid decay (6.2.339) is what makes each integral finite, so that the sum may be integrated term by term.
+This lemma (6.2.340) turns the single integral of 6.2.338 into one integral for each choice `i`, the form in which the twist factor lemma 6.2.361 uses it. The conjugate of the descent of a glued form is a sum, over the choices `i` and over `J̄¹`, of translates (6.2.337). The sum collapses because `y` is invariant under the lifts of `J̄¹` (6.2.336) and, over `U(W_j)` modulo its rational points, the integral of a continuous function invariant under the rational points does not change under right translation, so each element of `J̄¹` contributes the same integral and their number appears as the factor `#J̄¹`. Rapid decay (6.2.339) is what makes each integral finite, so that the sum may be integrated term by term.
 
 ## Not opened
 - The proofs of 6.2.336, 6.2.337, 6.2.338 and 6.2.339.

@@ -27,7 +27,7 @@
     "aa7a1bd7adc52812a943df6f46a6775edfec49127b4233238456f2113f9f5700",
     "bba742bca35f613bd27283e8eef8b9b9489be40738815208224a71537c3cf2f6"
   ],
-  "about": "877013372c8e8890dfb28024e84fed0374b3564ee20723a40a21ab15006b597d",
+  "about": "b50c434e7a9fb36006a875b0923509209423f968663b2e85f084482db764c671",
   "statement": "Let D be admissible data with principal level M, j a lift index with hermitian space W_j, and ϑ a twist. For a good form y on W_j and a tuple ζ of forms on the definite space V°, one copy ζ_i for each choice i: ⟨ζ, glue_ϑ* Θ_ϑ y⟩ = Σ_i M^(l₁) c_𝗀 #J̄¹ ∫ y(g) Ξ_{ϑ,i}(g) ⟨ζ_i, θ°(g, ·)⟩ dg, over U(W_j) modulo its rational points. Here Θ_ϑ is the theta lift at ϑ of good forms on W_j to forms on the space V_j of lift j, glue_ϑ* the adjoint of the gluing map, Ξ_{ϑ,i} the series firstFactorPairing of i and θ° the theta kernel of (W_j, V°). At the trivial twist, l₁ is the denominator exponent, c_𝗀 the Weil scalar of the lattice of i, and J̄¹ the congruence group of matrices modulo ϖ² that are 1 modulo ϖ, where ϖ generates the product of the chosen places.",
   "statement_compared": {
     "by": "Halley",
