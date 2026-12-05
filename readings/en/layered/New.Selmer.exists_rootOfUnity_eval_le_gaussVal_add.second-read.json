@@ -1,0 +1,35 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "89941b9428061ad1fdfac651163b9e1bd56e1abd19f3c148d0946317b6e293f8",
+  "steps": [
+    "85720e7172f7c67ec4336ed214356df38c922bab083718a12df75e6f20a3f5eb",
+    "b84694aaef39bab5b62540470be4b38213b9d41301228f880dbbb1e3c8e5eccf",
+    "b5e4edd6ab8773bef257c305d6c346bd2ebad1e4f13da5aeace5982211cc2517",
+    "971d0d0f9231de447ee58348bb994c2103a6ca9d1b086799acb394d4182e86ba",
+    "3853991aaa6d4aa054c71808cd1e3929a329f818f57e2a3ce09fa70af18d36b3"
+  ],
+  "uses": [
+    "6ce0ef350aacf5460aef67b56185f5f67dbc7b96fda589f797ef632cc2380bf3",
+    "132b52119607a536610c916606fa45abaf81db14168c4edfdcfa1fa5586e000e",
+    "46776d172289d86b6f26d03db1da77f51ed46dd99235d1a840077e7d8a406644",
+    "c6899206ae1c534dd1b75baa8153042a3009947bd44eac10d9cbf5e516fd4eb2",
+    "aa2062d07417526f071b5a0d66e2c2917553badc65f76f8c5a1185ed8e81716b",
+    "d3a112d9679c8d48bafcfa588cd8e46b8bf5897bd5901de10b87404b772ddfc4",
+    "25d4cda62b133061bb410e521eb87e5afd5a11734701424c991202f2b7410112",
+    "a1b9ae1ec4627e6277e693f72879ffb392578221597e09af28b522577ca21d43",
+    "a0d83f0e5965465bca5147780b416ccc78d399a590e9cb61e3c29514305b3e8d"
+  ],
+  "not_opened": [
+    "7e793e214eb59af2cf2b116b812573cd480eabdaddfe8c86940be094e98e20b3",
+    "8ab0d0572273a0be9c99319e03cb3477810e1e33001ded51aaa971b6945a2ebd"
+  ],
+  "about": "138323154b25f2a07a7e7784d4cd1ae98371a8b076c4de864f5ef4ddec11eaab",
+  "statement": "Let `ℓ` be a prime, `v` the valuation on the integral elements `ℤ̄_ℓ` of `ℚ̄_ℓ` with `v(ℓ) = 1`, and for a polynomial `g = ∑ c_n Y^n` over `ℤ̄_ℓ` and a rational `r ≥ 0` let `v_r(g) = inf_n (v(c_n) + r n)`. Let `ρ ≥ 0` be rational, `h₀` natural, `ρ_h = 1/φ(ℓ^h)` with `φ` Euler's totient, and `H` the set of `h` with `1 ≤ h ≤ h₀` and `ρ_h ≤ ρ`. If reals `B, δ ≥ 0` have `δ < 1` and `B < δ ∑_{h ∈ H} 1/(h + 1)`, and `v_ρ(g) ≤ B`, then for some `h ∈ H` and some primitive `ℓ^h`-th root of unity `ζ` in `ℤ̄_ℓ`, `v(g(ζ − 1)) ≤ v_{ρ_h}(g) + δ`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "17e5352d8bc3d7269dbbe56918e0e9aa35b99fb45c4ca46989a29fc1edc5996b"
+  }
+}
