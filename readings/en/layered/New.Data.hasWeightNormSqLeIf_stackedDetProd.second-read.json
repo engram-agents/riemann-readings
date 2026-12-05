@@ -2,11 +2,11 @@
   "by": "Borges",
   "second_read_by": "Halley",
   "date": "2026-12-05",
-  "order": "038733853681a072d9ccd24fdee514813a5bffef083c204e9456131ae56a778e",
+  "order": "48ce2bbbd74fab29ae636d39998632386f086dc5f1e4f7e6192ca4e76048d69d",
   "steps": [
     "773bf559b3aa4514044bf328a15956135a3d0e7748d6c6022059b216a86fa754",
     "dfe0521f42cf431ea78cbf906d3328c6db689fc0b25e2942e84e1d32d0a7491f",
-    "fb2bc6c14b79ae2284364f5e69686aa573a56dff25e2f6beb4340630083e9e0c"
+    "d0b1ebdfbbd8b79527f894360a92d7de2468357f5d13ab94920bbc68213e6ec0"
   ],
   "uses": [
     "075cc17e0344b63c6f7d9a5d32b1e9df7c156d3053cb9e2a05965ec89d1fa957",
@@ -25,10 +25,10 @@
     "c736d8edde05d765f6e4dde100fe47d825e59b1e67a40d49359dd7eb7b2d8e09"
   ],
   "about": "e6b97c604dc5d16e393aaacc73f28874d268eb214d34e36a65c5404474787b92",
-  "statement": "Let D be admissible data of rank r over the CM field E with m lifts and principal level M, j a lift, i a choice of rows, Y a matrix over E on the indices of W♭, φ a ring map ℂ → ℂ, and z values for the variables in the columns of W^add at each infinite place. Take the product of the determinants of the constant rows of j, i and Y stacked over rows of variables, as a polynomial in the first r + j − m columns. Specialise the other columns by z and apply φ. The result is the polynomial of a vector of weight μ⁺, the diagram with colsPlus τ h columns of height h at τ, and, if φ of each conjugate of an entry of Y and of each value of z has norm at most M⁴, its squared norm is at most M⁹ to the power 12m + 1 times the number of all determinants.",
+  "statement": "Let D be admissible data of rank r over the CM field E with m lifts and principal level M, j a lift, i a choice of rows, Y a matrix over E on the indices of W♭, φ a ring map ℂ → ℂ, and z values for the variables in the columns of W^add at each infinite place. Take the product of the determinants of the constant rows of j, i and Y stacked over rows of variables, as a polynomial in the first r + j − m columns. Specialise the other columns by z and apply φ. The result is the polynomial of a vector of weight μ⁺, the diagram with colsPlus τ h columns of height h at τ, and, if φ of each conjugate of an entry of Y and of each value of z has norm at most M⁴, its squared norm is at most M⁹ to the power (12m + 1) times the number of all determinants.",
   "statement_compared": {
     "by": "Halley",
     "date": "2026-12-05",
-    "sha256": "ca312082d555161368596af9198498f7e6202b16c0b31d435b513939bbbc64fe"
+    "sha256": "7cb19b0744b16deebdbbdf1249a217c4db6256edb09e8bd6887d69eede6f8c0f"
   }
 }

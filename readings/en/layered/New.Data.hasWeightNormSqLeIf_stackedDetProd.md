@@ -13,7 +13,7 @@
 ## Proof
 1. The specialised determinant of a column `l` at `τ` has weight one column of height `h(l)` at `τ` and, for small specialisations, squared norm at most `(M⁹)^(12m + 1)` (one determinant). So the product has the sum of these weights and the product of these bounds. {lean lines 526-534}
 2. The sum of the weights is `μ⁺`: below `r₊` each height `h` occurs at `τ` once for each of its `colsPlus τ h` columns, and `r₊` occurs `Δ′` times, which is `colsPlus τ r₊`, with no columns above `r₊`. {lean lines 535-543}
-3. Specialising and applying `φ` commute with the product, so the specialised product is the product of the specialised determinants. The bounds multiply to `M⁹` to the power `12m + 1` times the number of determinants. {lean lines 544-545}
+3. Reading in the first columns, specialising and applying `φ` commute with the product, so the specialised product is the product of the specialised determinants. The bounds multiply to `M⁹` to the power `(12m + 1)` times the number of determinants. {lean lines 544-545}
 
 ## About this proof
 This gives the weight and size of the polynomial map `ζ`, the coordinates of `P_V` in the columns `X`. Its users read off the coordinates (`toPoly_comp_eval_stackedDetProdCoords`) and bound their squared norm (`weylNormSq_comp_eval_stackedDetProdCoords_le`). The weight is the point: each determinant contributes one column, so the product, one determinant per column of `μ⁺`, has weight exactly `μ⁺`, while the bounds multiply, one factor `(M⁹)^(12m + 1)` per determinant.
