@@ -1,0 +1,39 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "0349b18767d8f320e67ab2cadf9eeb9a52afd01c48230b41fbf5425de1435321",
+  "steps": [
+    "4a0abbff422a2804b5e238ba4a33b1bf529b9a38c46e78b48239c6716bc942f0",
+    "ee3576492226996a2499cd2f6f7ecda5a28477617862d9a41bb065fc41b6fa8d",
+    "8bd17dc73e32852b03424e9c5b693e81da0ae86739d4d2764478ca14a2a9d34e",
+    "32b82eeebf1263c4e0df6098d89379d1830797cd484fbac8b90134e1c6530675",
+    "9ec1a6937355c102643b3a3c46b096861a9ec702c50b2c2bc6d2fa8f07a58d8a",
+    "640626e65e47acb41db66df160dc7c461582d3a3d121919d661a411ea25d3ea5",
+    "732fbaaec341c323405264a66aea94e510aa1ea5b9c8dea504a2d6e8ae3c8e84",
+    "748e684b5954132bf1396b2446b16458643f566ebd9ab7c8607b728fe14a5a0a"
+  ],
+  "uses": [
+    "d23471c93bd10f14edda1b955b11180de0a65bcc58ff35a72fba628060ebaf51",
+    "ef96e2b3d1e68b77893d516968c028a480adab66f88f72207bdaacea43265fcc",
+    "94413d3d74c46159fa4ff3ecfb699d80d559b316188927bfdd70933f52c03081",
+    "d721f627de3109facb460710a7d1248918775bf5b7e95e2233e39983664c5b15",
+    "182d8c76032a3a9e165c88351511d5d09c22d9f51ad390b55c2235a46f26cf8a",
+    "085bcf6be5bba699217f29724740029f8c93591c6e3664e7583ba48d69836b1d",
+    "74a96f1ba7f8df5981cecc142bcfed75f82d1e1221a0e9431decbf2b705cd750",
+    "c449bbd482d5ebb41698c347091bbb51667393b55b39b3dcd2b3be5769f15feb",
+    "70b36381b334a2f901e6012ba12f66ef837f3e893f1030613944941492797ca8",
+    "0d916f016153246f63e41d678647c2643d8d275f2ad4276bd07b62515ae09b58"
+  ],
+  "not_opened": [
+    "021efe45e10584ce8a60b7bc7b1477c3edfcee1483d8046e0edbdf08c840616c",
+    "90d2bd6120ee76f5350f417cc5edcdfd8a825dadc7098c42cb3a4d5f6f47625e"
+  ],
+  "about": "576d831ca772df142a0c0016a8eadfdb74dd89d23d8b266bba03d7957a8057ee",
+  "statement": "Let `S`, `T` be hermitian spaces over a CM field `E` with Weil data, of ranks with `2|S| < |T|`, and `χ₁`, `χ₂` characters that twist the Weil representation `ω` of `U(S) × U(T)`. Let the datum `φ` be clean, let `φ′` be any datum (by default `φ`), and let `y`, `y′` be automorphic functions on `U(S)` of rapid decay. Then `I(g) = ⟨φ′, ω(g) φ⟩ ⟨y′, R(g) y⟩`, with `⟨φ′, ω(g) φ⟩` the matrix coefficient of `ω` twisted by `1`, `χ₂` at `(g, 1)` and `R` right translation, is integrable on the adelic points `G` of `U(S)`, and the Petersson product of the theta lifts of `y′` by `φ′` and of `y` by `φ` is the volume of `[U(T)]` times `∫_G I(g) dg`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "bf48f00635c16a8fbb551bdfc90d74d47430b78c813d6e5ca35263d0c5182093"
+  }
+}
