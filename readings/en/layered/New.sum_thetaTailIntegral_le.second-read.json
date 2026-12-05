@@ -1,0 +1,31 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "1ec5f53b65fea300da715f95347d0fac2b71e05a794af7be0ffa4cc900a41959",
+  "steps": [
+    "184965448726c6e876748231b2e3a3048843678a4ea1736a3634b86036390ef0",
+    "81e39ae4952a01c68c022029964855e644a4992930bf8436195b7adbcbbb3b3b",
+    "d97371a43d8b223ca8f8813fdb29848bce85fe7d66d7a70d9af42bd5d80b6968",
+    "f57227a28de9616ad88c3a348d26c98ad135ab7bc0cfdb130fa18a50380b05ab"
+  ],
+  "uses": [
+    "147c9c8234c0942a328af21a49c65a8954e0f09b5cfeabd110c90a527540caf9",
+    "18ee1d96be74e345a7564e6f8bcd4a1faad2c8d0f0413742f3479ae781d66196",
+    "df784808f9d1fb9a89cc185c19fa841e3773e898fccbf7b7ab20e16dfdff41ed",
+    "c69011628a07428b58e02984e05a052c055956e59e9404384b9dea13620c9a58",
+    "61b716430b4d4ccbdef22b8f2b76fed6680b66de540704dd9eced0fff84b305a",
+    "5cf305a201c8879588958a08a3079b6e7daa2ec1a3f377276e982bb55cf68529"
+  ],
+  "not_opened": [
+    "c6b068ff215b1a091eeb727a8b15723c74338a2912eafbd467dceacb4b07d311",
+    "b54fb9a7c05c3f0f3f707a1a78dbe2a38c41c9f1370c9304fe8da1370f47b918"
+  ],
+  "about": "ff8aa3adf73863a33e96bf3f268870c10a339d75ba423e88c9f785b9c31532cc",
+  "statement": "Let j ∈ {0, 1} be a parity and δ > 0 a real number. Then there is a constant C such that for every real T > 0 and every sequence α of complex numbers with |α(n)| ≤ 1 for all n, the sum over the whole numbers v with 0 < v ≤ T² of J_j(c_v, T) is at most C T^(2+δ). Here c_v(n) = α(n) (−v/n°), where n° is the odd part of n and (−v/n°) is the Jacobi symbol; J_j(c, T) is the integral over u > 1/T of (|θ_c(u)| + |θ_{μc}(u)|) / u, where θ_c(u) = u^(1/2) Σ_{n ≥ 1} c(n) w(n u) with w(z) = z^j e^(−π z²), and μc is the sequence n ↦ c(n) μ(n), μ the Möbius function.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "d09ecb12bc107fa05cdd0d321b5869581c15d10259a2e0a07f3f57ca237da65a"
+  }
+}
