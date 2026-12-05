@@ -2,28 +2,28 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-05",
-  "order": "c272bbeb89b0e8d46ae144cf3a351f575b7de56fa671be80a4c65ba5459ffff9",
+  "order": "8cd11be0c5ef4cfd6064f7d3d43241db183e0ca5bd1cd1a494e834160d71d648",
   "steps": [
     "178b22e07c55b538552a9e07f41a2665bd8543e6a3854c9aa7bca574695414dd",
     "ad32bbc2f639aa80768fafddd03938bf8182e76da22abbef251eff24beb7603a",
-    "88973baf09e129da21e3b9942e975c72d4401cd4adf94572bfe887f32c4509af",
+    "d64f2808fd9f1f11a79c3ccfd88a33161e7c4fb40cfd25ff9c0536c5796b8385",
     "12d6d74b5de568fda4502d1f52b058bebea241022cc306918b79c261b573d92c",
     "20de8fdb377b037767baaf422026789ec17cf9b28d0c87d49e8287ea6dc52624",
     "1040a310e415a2bc5397f06ef692c676b192ed46d40b2a7f0629013198f5acfd"
   ],
   "uses": [
     "aebf8664b7f316d0079c61e3377228dcf96f1a500d13fffebe1ef7bc2cc8d396",
-    "d5a8b4188cae077acafd38d84390a3ea896d520418a4ddaa3868c594366dc9b9",
+    "c336f40e52c3266757a8136655bfb9446f636bbd1fc0d7e42ca5406b7bc639c2",
     "37ca87043edcb1d48f3893f23031f5f05d62cb45b753609919f86a6790c104f3",
     "e9f18b90133e897210629c3403478487350647f2ed7f73a02fb85b84f46f98d3",
-    "a4fe454114323f6133e99900914b82089f9bf7a427b01adb0823c3458cb6e480",
+    "b9de013a824661c40cd8e8a47ec7554f20844a8208c13cd9399e7b09608d6308",
     "b276e95e74e4d4926a7885623243184f295b0a62a9a2d94f2ffad0bccda3f28f"
   ],
   "not_opened": [
     "b44cbb6a1117c3208d69d18072ea046502da6cc1ced4a0a009cbe986f7c4af1d",
     "fcbd19d914c8208e6b4835581e61dad9f842629a3ad78b172e916e861d7c04df"
   ],
-  "about": "804fc4be65bd06d5d35e8a8caa94fc4044c641d66dbf4b47e1894a48c644e8df",
+  "about": "99ee258644102f9d507be4fd7f8d2eecb3f93ac345d9f0fdee32ff065373a539",
   "statement": "Let `P` be parameters with modulus `q₀` and prime `d`, and let `ε > 0`. For `q ≥ 1` let `R_q(y) = Σ_{1 ≤ n ≤ y} λ(n) (1/n − 1/y) − log y / φ(q) − c_q`, with `λ(n) = Λ(n) (1 − (n/d))` for `n ≡ 1` modulo `q` and `0` otherwise, and `c_q` the constant for which `R_q(y) → 0` when `d` is odd and prime to `q`. Then for all large integers `x` and every real `l ≥ x^(ε/12)`, both `|R_{q₀}(e^l)|` and `|R_1(e^l)|` are at most `x^(−2)`. Order: ∀ P ∀ ε, eventually in `x`, ∀ l.",
   "statement_compared": {
     "by": "Borges",
