@@ -1,0 +1,39 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "fe7b7fd505f52a545529ef573e4f83cc9b1158feb56df915bdf1507cb40104f2",
+  "steps": [
+    "3efd62924e08e7d6776be5ed44a57b511a699b0befdc25500796f6e5635b0567",
+    "74a5927932fb57ee89ffce5159a60de4e14a085b14d7fa75e2d4d1219a8bca19",
+    "8c219228942458bb3a9b1068f3d8e288e1434ffb5674d430e4572e1654bcc4f5",
+    "12da8349730f3999aa04f6683b7d0980dfd0acc06cb125eeb736359feed0ceea",
+    "9373ca97c6d77ca57a36192973fa0919e4232d36eccf4a93538ab04338c4a570"
+  ],
+  "uses": [
+    "ffb7577f39496e2fb13e062c39f561ccf9264d9587e5c367916e5dff65dc3583",
+    "ab1eeaf1eb9a4a2cbd1b54dc7f98a1e226506e4384e6da3cc792d3a3da68b68f",
+    "c464ca2f9736ff1e73314d9105d9aff0f48077f77a2003ad8e812a0afcdcc67a",
+    "8ac0ebfa7dd6f3e194ed0cea7366afd371bef02bbc30c826735a4e1f6bd629ce",
+    "d003bc0620e0f13b43c6a5f9eb727a3a1e1ff2811435b8f34ad9dbe103285bb2",
+    "520fce41d12d27d066da287bd4be398f2ca18315f20b0d7815ac6ffee3ce7073",
+    "8ec7460d107270b5def76214221f8a4b51499943291885902603901dcd0e50b4",
+    "96dc9d07ea67d3f64fd621d405134c03ba88b7ca5d41faf8aaa8e72abde1ef8e",
+    "e73cebea53f7a40d8ced694d4cdf04be381387e35380bc14e336f469e2f428ca",
+    "8debdb31b6f7fc5ab4114aa810851c78518d622c21780bed6a9d886c1370ca83",
+    "43af578ce5f099b7da94eacc92baaf3e1a578c1fe927924ca192ebf886de9db3",
+    "ff3be34822a27cc61d7b3d022851a1d850491f06392eabfe51d3e39a83c10288",
+    "ffbf01d0ff4be886c49db437a537b1ebaa1d4cc74fc90de4365341854d79112a"
+  ],
+  "not_opened": [
+    "dd7c99d23835eacd5e58cbfe4ab4bf5783bb329bd1a9cba26d18d466caf63e40",
+    "2cef123cbdd980a24de0549e4d039ac6be30e2f3e362fdb6943e5b9e435c15e3"
+  ],
+  "about": "7f8f9af5639e22de612dcec078c2e1626a70eeeee39b6b40452e14f7e51fc115",
+  "statement": "Let `E` be a CM field with Weil data, `N` a prime, and `P` one place of each conjugate pair above `N`, each split with `N` a uniformiser and residue field of `N` elements; `E_P` the product of the completions at `P`. Let `π_j` be complex representations of `GL_{X_j ⊔ ∗}(E_P)`, `X_j` finite, and `L_j(Ψ) : π_j → π_{j+1}` lifts, linear in `Ψ`, each obeying the lift law with factor `γ_j`. Let `d_i ∈ ℂ`, `φ ∈ π_0` ramified and `p ≥ 0`. With the lift law, ramified vectors, `G_i`, `κ_i`, the data and `Up` as in \"What this proof uses\", the composite of `G_0, …, G_{p−1}` takes `φ` to `∏_{i<p} (d_i κ_i ∏_{l<2i+2} γ_l)` times the composite of the first `2p` lifts `L_l(directDatum)` applied to `Up^p φ`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "0079037e9bbe9a641d902365ca95310e795d988e11a22369430cd663a6413f31"
+  }
+}
