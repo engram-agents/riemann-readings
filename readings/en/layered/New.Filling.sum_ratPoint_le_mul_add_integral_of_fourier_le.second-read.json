@@ -1,0 +1,43 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "cf70f1715c3ebb91cbd1d6245aa710a06252aa8765017fd680ac07dcca803dbb",
+  "steps": [
+    "967c68b1e6df2e5ed81d79824855232923dc3e7c24bef67c47b5001073dedb5f",
+    "d23874743527dc477a1eb5379bc54dd1092162a98c704acf800e5f9ed3d7bd8e",
+    "f2f4504d5c79a6f47e187a36852060ddef810dfff04b2af962bafe6a00e0c3c2",
+    "42715d58e80ec0d884f6afe81361e6673ea184f939f2dd52476f800cd75c8269",
+    "aa5264b7a7d3b3cd03106c7ade1800ab8e58c722f1e6122cc1e95ced94e59560",
+    "8218fb4b83008cf317a4b182bdce078500b24165499df7f2805775519fcdbbe9",
+    "63bda13e43a095db55ab5649a110401a16b26e44e1a374711cfb66b821e90ab4",
+    "12660b986eb3329f4f3e4f71aa4e70897ce66533aca1e2081468de8dbe91de13",
+    "16d4b403f8a193459c0d7caa87c3612ebdaf6c13a3ceb090e3b2a2304020e44b"
+  ],
+  "uses": [
+    "5ab3f5499d6bb611fe26567dd00529d4bdc7914e0391d1e216ad3fc838174d98",
+    "047837d782101e0f8ebea55817ea14762c47d7e2a43dfafb9ea1151560a617fa",
+    "7310920b66782720b319790013de0aaf1b45068e950b2e7e32b43f678af83efc",
+    "6bffd631130f49c1ae481eee80fb627b4d9f7d998b4e3e1eed078b9eb65a9ec9",
+    "72c4a910ea4d38904bf5e83fa3b26b465e1ad93c3ade33794915d3b37209a112",
+    "8b8618baf9b3860c55805f3f67c3f0e5e5ba1e34a2c1701ce4125241c4fc408a",
+    "41af068f5907c5eef1bd3243879671cd5ee4b2d14be8f1ca475106aeaebfda38",
+    "2e1a3248a5ee610ccbc5dcc159c7a67e242f7fc2523f873bdb7045eacc4b50a7",
+    "270deb67bedb16b6b887d77f3ce5a43e74dbbe478d2d947e96bb06e7173531ee",
+    "3f4ad898c8d36d6f9ca3b32a8a033a6780f08b23b6c2caa3821b03862b9e2a85",
+    "fcffa7b62838c4ce0d6a347ec509d0dfca0bb0b2027ecd58e6c644a3004419bd",
+    "655e2badab335c3bae7af116c99a5190f8b7b3e52556e54999c707265012bfa4",
+    "bdd5bebcd500943275b353f41659399569aa12616a8d5647e5208b6f7d121602"
+  ],
+  "not_opened": [
+    "107fc361ccb4f6cf28f5abc1fba255b97fa144b6de8da23f1323caae84c10372",
+    "221cd2f728ee7e9bb18c22d0714c8b4e17ca3150b08c0b9c67d6352a7c9db546"
+  ],
+  "about": "ce4ca0b6799c5b05334339adbeba1b30249765f46a545b7b34345b5f8e6aafe5",
+  "statement": "Let S be a filling over a CM field E, ϖ the generator of the different of E, Φ_v the chosen complex embedding at the infinite place v, and T a finite set of finite places. Let u_v > 0, V a finite set of units of E integral off T, and t_u the point with components u_v Φ_v t at ∞ and the image of t at T. Let f ≥ 0 be integrable on the product of the infinite places (in ℂ) and the completions at T, lower semicontinuous at each t_u, t ∈ V, with |∫ ψ(ξ z) f(z) dz| ≤ Δ(ξ) s at invertible ξ, s ≥ 0, ψ the product of exp(c − c̄) at ∞ and the self-dual character at T. Let Δ(ξ_y) sum to at most ε over each finite set of nonzero y integral off T, ξ_y the point of y with scales 2π√−1/(Φ_v ϖ u_v). Then Σ_(t ∈ V) f(t_u) ≤ vol(Ô)/∏_v u_v² · (ε s + ∫ f), vol(Ô) the volume of the integral finite adeles.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "494c33d1abb147fec08c871aeadf26b449d328ab6d38c5cff279f6f4ac0c96bb"
+  }
+}
