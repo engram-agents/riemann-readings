@@ -1,0 +1,43 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "f9def13644ba1ac9dd13c66facfb3e207a87542014a2b1f9cf0e50d2133fd3bc",
+  "steps": [
+    "7b9a4a83f0f2e38d72da83c6ee4fd0f9654ee1cdd605b3eebcae3705adc42cb1",
+    "22d42140f83b720f96b33de8c1f8ade284c942e872d998ea74c20f0a6a4b4c12",
+    "fcc1e6abd4e7cbb4a0e11a7495dee6fd92e4894fc1549ea653247b89890aec6d",
+    "86311a574f4e6f34938d20079bc4a713ca0a4c91c80414e2d15d677039fa2677",
+    "307028e832b42f9399052b4e550c7a351b540172763b52b8aa0daa5fbdd68d53",
+    "2e30418b503cc7a73ccc092248fc77a2d889ca07043d0c5e5bf9a5b45d9d3d66"
+  ],
+  "uses": [
+    "6ee662287df12cdec765119241211bc266f1a5aa979be9474f03a8389a327302",
+    "31d1eb7123bfd67d30e119185ce1629f921f40e047cfbbddd12a48f94e349998",
+    "9edb1110f058bd4bd85853bcf29eced4ee7667ad9bee00542bb02f9ffa556e23",
+    "1676e48d3a40f9ab605e058032fc7385f1f3e7739c69e40572f3268bbe7d0ba8",
+    "e7224aa760c6ba3d52639db5d20885179be86c91c7de0e2aa621e0211395c39b",
+    "53a1fdba267afbbf2f99e989dd97c6da4d28150e5ec0ba77d704db118533489e",
+    "544d2469ac42fc099f445dfbc9dfa7c7cf0ef4d8cbd274ee1ef9288db4eddf3d",
+    "4e93b58f72f5487426d4c20633e06d79b6902852d1b899fc922028ddf3fe0cd9",
+    "ef83b67af0406692526a4e1483d26c80b86ae329c82e9784016806e9c5a1bf5b",
+    "deb7ee2e1a8369b8d5cfa000eb6413116fc6a684ba50496dd1ce5dd43d0e203c",
+    "3d87ba4b35b36ecec506cdcea85deeb389392b052b25d78f8cb0bb44fdd86c9c",
+    "4702f1c6f2fe84b97f1d33eaf66f29af871ad02e1adc37595f920c6220c0dd2c",
+    "341640cf32026f842d3e0c8029fdb5e04f193fc2015c21275a3f6d4a506db5c2",
+    "65b083e7c786c4768de40050514f3ea00f5bcf68a52b52ec1e233d344814d85a",
+    "989df35a219c84fd11680d931973895a07ada5111e55f57366596d598cd8c348",
+    "10fe0ea648e007690eca7f1f01c7265110b93153962fb606fac99be0e112af50"
+  ],
+  "not_opened": [
+    "f5e2d7060510a9062f65b4d2aa9eaeec49f95bb0d9d35edab0ce79d1522d4542",
+    "b7da3bc30d1ca445a6332bd5eb76a07b70dead1d1f5ff3e0e96ba64d3285c138"
+  ],
+  "about": "2a3dd1a18a454307660bb4901398e460a30e7e6f0d60aa8f15874d367199a6f4",
+  "statement": "Let `E′/E` with `μ` be a step of CM fields, `m` a finite index set, and `u` a split place of `E′` that is the only place above `w = u.below E`, with `w` split and `μ` trivial on `E_wˣ`. Let `I₁` be the pro-`p` Iwahori subgroup, `N : E′_uˣ → E_wˣ` the local norm, and, for dominant `t` at `u`, let `F t` be the indicator of `I₁ diag(N ∘ t) I₁` in `GL_|m|(E_w)` and `F′ t` that of `I₁ diag(t) I₁` in `GL_|m|(E′_u)`. Then `F`, `F′` are matching local data above `{w}` for `μ`, the embeddings of `GL_|m|(E_w)` and `GL_|m|(E′_u)` into the finite adelic unitary groups and the levels `I₁`, `I₁`, with `P` the dominant `t` whose valuations `v(t_i)` increase strictly.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "a3fc1b1b267156d139ca6cab0874c2ea2903c6e75f8364fd48a0a818bfb1f5a9"
+  }
+}
