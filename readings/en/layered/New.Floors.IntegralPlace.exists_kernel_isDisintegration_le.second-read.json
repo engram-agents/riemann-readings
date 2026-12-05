@@ -1,0 +1,38 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "7d84ce88faa152804c48919f84709794150ba1a12f2ac7cd622c4df99bf58472",
+  "steps": [
+    "0b205436c5f0fe972fe60ead8919169e426215d3e9986032fb913dc572bc6279",
+    "3d3e2de1d9bc5a6ded4193eba3305f3148b34cabc7c31b2004d057901c17caaa",
+    "3057f229543536045fbea73a18b801bcd9f50a56e1c9821bdbff3c1f9de5b0e5",
+    "490d4b30150103fc4536511cd786fd22271ad4205a994f1f37037cbe2ab0e13c"
+  ],
+  "uses": [
+    "380138f9122930498a319ef9abb5e3b771d07a4669a8c9198ffdebf200ef93ea",
+    "fc68fa6605df49cec1b008c4bd7b322566bb474a8fe23bf1baaa76798d0fff8d",
+    "3b35e948b27afdc1572792b849170f1f6d1668496ebee5723cc30bc1800eede7",
+    "3c5b2879b4f18a27c3531aa701f751c323536c60959365907d0622217d150368",
+    "27b684f5d7d49377c7c5a05047d47ee65347228c9de6b773e11e577df9f50f48",
+    "34c6179781358e3de1be1461145fbf87a0ff41c2847d99879bf2def8d360bbef",
+    "e141a15f3d4a49c9fcdfa460472eece22c4bf454078df1cf1320aafad5d71703",
+    "13edfb2e1fd7ad014bd308b75de9e4e53b9781cfd27e6e409240608dfc65d789",
+    "8a35f3b8b3a6026389becf694bc2c5e7aea76f5d7e5a3f469ea3e0ab537b6797",
+    "98608d2d8571dd722d265991166b5d334ff6e7a7fe8ffd99172292badac8232b",
+    "eef3dd448337a6ff2d225ae4d33730363b1eac8703b4671f7f7ced96da569da1",
+    "92f8a810da149b897f3b7c524000a3d43773926d1a239b1bc5a1cc56bddce3b9",
+    "9f7f06d5ff7052121ed8d9817acf23b4dcb4191e16f9b11904765364ed3ab65a"
+  ],
+  "not_opened": [
+    "dd01ccf4fbab5dd81448099fd460d4865fce8a57c3b00881048625591f982b58",
+    "587b9f2d06b2dccdc9e6f33fcdc7c202260ba77f0f1c4a1f771bccc637ea2c12"
+  ],
+  "about": "b54e4acd753fedfa9f5ffb1afbfc76bd20971392793d6d67b7974db8c0b462ac",
+  "statement": "Let `A` be a finite place with involution `c ↦ c̄`, ring of integers `R` and additive character `ψ` with `ψ(c + c̄) = 1` for every `c`, and let `ζ_R(μ) = Σ [R : I]^(−μ)`, over the ideals `I` of `R` of finite index, be at most `2`. Let `Q` be a finite set of `s + 1` elements with `2μ + 1 ≤ s`. Then the volume of `A^Q` disintegrates along the standard form `v ↦ v* v` into an s-finite kernel `l` over the skew elements `ε`, and for every skew `ε` and unit `u` of `A`, `l_ε` gives the points `y` with every `u y_i` in `R` mass at most `ζ_R(μ) |u|^(−s)`, where `|u|` is the factor by which multiplication by `u` scales the volume of `A`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "e7da284278bd2007521601b5e0d051f92f5283e72620bc52fd445bb4a8baa175"
+  }
+}
