@@ -10,7 +10,7 @@
 
 ## Proof
 1. Replace `σ` by an automorphism over `K` with the same norms (2.4.74); the hypotheses on `c` and `Q` hold for it unchanged, and write `f = Σ_ξ r_ξ ℋ_f(ξ) Θ₀` with `Σ_ξ ‖σ(r_ξ)‖ ≤ B`. {lean lines 743-753}
-2. For each `ξ`, the action of `(g, h)` is the pair character times `ω` at a finite point `γ`, and `ℋ_f(ξ)` moves past it as a root of unity times `ℋ(γ ξ)`: so the term is a scalar of norm one after conjugation (3.1.28) times `ℋ(γ ξ) ω(γ) Θ₀`. {lean lines 754-768}
+2. For each `ξ`, the action of `(g, h)` is the pair character times `ω` at a finite point `γ`, and `ℋ_f(ξ)` moves past it as a root of unity times `ℋ(γ ξ)`: so the term is a scalar of norm one after conjugation (the character by 3.1.28, times a root of unity) times `ℋ(γ ξ) ω(γ) Θ₀`. {lean lines 754-768}
 3. Cauchy's estimate (3.1.22) bounds the jet of each term by `𝒞 A`. {lean lines 769-769}
 4. Summing, the conjugate of the jet of `f` has norm at most `Σ_ξ ‖σ(r_ξ)‖ 𝒞 A ≤ B 𝒞 A`, which is `jetSizeBound B L w · A`. {lean lines 770-777}
 
