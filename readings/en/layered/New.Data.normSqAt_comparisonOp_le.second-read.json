@@ -1,0 +1,36 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "548ed8257f576b49e611ceaa1feafaa1a98aedfc41eb694b4e5c8430988ffd9a",
+  "steps": [
+    "22e6eeff018f7de032ca911be8da3b499ddea3e8bfa1882a0dac713603c1c6d3",
+    "a8dcdcecce411fc14134879ce4ab5f51888b77834faffa8f2051af50d819ca5e",
+    "0178f43c94e51f06c5db43ae2477fbb3321cf6b75a5920219f7070657a6d71d2",
+    "04d04cd020949ccf79bdbb7177cca346ef25d0f40299bf9e7143395e0ec7cfdb",
+    "bd0799f063674e9d21ef053b60c993f97c80a88add68c3b842a101a180622334"
+  ],
+  "uses": [
+    "52f95c6d129d564877d4bdf6f81ad77946ccacbcde999c30cf0f655ed6e1f079",
+    "430a42dfe644640a85168081c9d07d3af4137c1d75a8fda1a6d550d884d5358d",
+    "8af339d51c7c11434775d59a677964142c2e9498c6fed414c3de2b2830e7a343",
+    "c240df5a2cc4869011b6b0685f682f28d85418627fe27714b4333450cfe4a287",
+    "2db0d50b9fbf8e7eff5cc637faa7c4222aabec721345e2a15a863a59c0bc76d0",
+    "6b6dfd9a647c6ea8444128a6d46b44bd8d54c3238f8c900f01417b6a156b0e24",
+    "53f44094f66345db8e40e7194a2b588784b3443e7af3f0407a4614471dd163e9",
+    "aba2d34cc7be45277417a025489067f85288b60fd06c9bae82ed1dd6b17eebc4",
+    "f0ae0782cb78daef5935eaefc74e667244682519202283c678e02d81f104c321",
+    "3e4576b23a3a9f7ba1351df5cb775d939b8a3c7944f8b0e71b09945251434f43"
+  ],
+  "not_opened": [
+    "7d79a601e273f4e77ea2ef5964ba48942ae9d9a39734793ffce02101d010fcaf",
+    "894426243ac131b336ea294da04456ea1b6abe7aa342a8624127ba40a749595c"
+  ],
+  "about": "e2e777ec6191be124ab138ab2c52341bb51c23a5ddd9cfa03a48e0f786f67393",
+  "statement": "Let D be the data, j a lift index (1 ≤ j ≤ m, m the number of lifts) and V_j the target of the j-th lift at the trivial twist. For a form φ on V_j and an automorphism σ of ℂ, let ‖φ‖_σ² be the class sum of the squared Gram norms of the values of φ after applying σ. Let U_1 = n_Aut hk² glue glue*, where glue is the gluing map at the trivial twist from tuples of forms on the definite space V° to forms on V_j, glue* its adjoint, hk the hook number of the diagram giving the weight of the forms on V°, and n_Aut the chosen group order. Then ‖U_1 φ‖_σ² ≤ exp(3 f m b log² b)² ‖φ‖_σ², where f is the number of infinite places and b the weight at the b-places.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "65b835fd592777c8db82862c3eb73598ab56f4c9692660111e3c8fcb67d79f14"
+  }
+}
