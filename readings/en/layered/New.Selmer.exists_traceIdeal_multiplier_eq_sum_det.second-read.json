@@ -18,7 +18,7 @@
     "4d287348337c058a223c10bfd7e5bc5ded5644cac5c441bda93cd1fd56015383",
     "afc46bf6de08c40f8d66a878e4290f4c464698b4e7527b0ea67c1dc5cf670e3d",
     "5e61c03735f2869f414a9834d559c4be2de53f55e72282aa5293ed8c32c1d7b6",
-    "2c4cd6781017751a9e519609017b0f8a1ef9068fdc770027d14a3e94a121b750",
+    "4e0d2ba8441a9f1d6c1ded293ffebe917ddecaf1f65f7c499413294c599a4ad6",
     "bb5866b6805e804f8075cc79d6c80147e97df33aa1bfa6cc828aa357f0f103dc",
     "e0468cd73be35323d224518ea1cae6268e3c4e8cf784cd09910fff40b23d1391",
     "2460349e004f5de9e9a4df0fd00e5877491063b366a5776fc41f4f14b0c49590",
@@ -32,10 +32,10 @@
     "643410fdc8fd5b2755bc0375001ec2fe70136a118ac870390a173459abf7dac8"
   ],
   "about": "53c786d2b3ac913f1466c2262ee8a6b8facc8d83574030c19a4bb73ca20fdeb8",
-  "statement": "Let `u_𝔶`, `𝔶 ∈ 𝒴`, be matrix representations of a group `G` over a commutative ring `O`, with finitely many `g_i ∈ G`, `ζ_g(i) ∈ O` and `u_𝔶(g) − 1 = Σ_i ζ_g(i) (u_𝔶(g_i) − 1)`, and on `𝓧 ⊆ 𝒴` a block `ρ_𝔶` plus characters `ξ_ν`, `ξ_0 = 1`. Let `L` be a commutative `O`-algebra, `J` finite, and (`S`, `𝒥`) a trace ideal of families `𝒴 → L[X_j]` for the `u_𝔶`, one `p ∈ O` and ties `τ_l`, `φ_l`, `ε_j`. Let `λ`, `𝔮₀ ∈ O[X_j][G]`: `λ` is `1` on characters and `0` on blocks, `𝔮₀` is `μ₀ ∈ O[X_j]` on `ξ_0` and `0` on the others. Let `B₀` and finitely many `H_α` be square matrices of rows tied for one normaliser, and `𝔴_α ∈ O[X_j]`. Then some `𝔣 ∈ S` multiplies every `det Σ_g ω_g (u_𝔶(g) − 1)`, `ω ∈ O[G]`, into `𝒥`, and for `𝔶 ∈ 𝓧`, `𝔣(𝔶) = Σ_α 𝔴_α μ₀ det(B₀ through ρ_𝔶) ∏_ν det(H_α through ξ_ν)`.",
+  "statement": "Let `u_𝔶` (`𝔶 ∈ 𝒴`) be matrix representations of a group `G` over a commutative ring `O`, with `g_i ∈ G` (`ι` finite), `ζ_g(i) ∈ O` and `u_𝔶(g) − 1 = Σ_i ζ_g(i)(u_𝔶(g_i) − 1)` for all `g, 𝔶`; on `𝓧 ⊆ 𝒴` a block `ρ_𝔶` plus characters `ξ_ν`, `ξ_0 = 1`. `L` is a commutative `O`-algebra, `J` finite, `(S, 𝒥)` a trace ideal in `𝒴 → L[X_j]` for `u_𝔶`, `p ∈ O` and ties. `λ, 𝔮₀ ∈ O[X_j][G]`: `λ` is `1` on characters, `0` on blocks; `𝔮₀` is `μ₀ ∈ O[X_j]` on `ξ_0`, `0` on the other `ξ_ν`. `B₀` and finitely many `H_α` are `ι × ι` matrices over `O[X_j][G]` of rows tied for `ρ₀ = 𝔫₁ + (1 − 𝔫₁)(γ′ − 1)`, `𝔫₁ = c₁(γ − 1)`, `γ, γ′ ∈ G, c₁ ∈ O`; `𝔴_α ∈ O[X_j]`. Then a `𝔣 ∈ S` multiplies each `det Σ_g ω_g(u_𝔶(g) − 1)`, `ω ∈ O[G]`, into `𝒥`, and `𝔣(𝔶) = Σ_α 𝔴_α μ₀ det ρ_𝔶(B₀) ∏_ν det ξ_ν(H_α)` for `𝔶 ∈ 𝓧`.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-04",
-    "sha256": "f4b3a4a37f2fb26e623b1714acd9eb0a0bfa41e5d69345f4d6486dd84d17258e"
+    "sha256": "f2c9330c74910c9ec7401b5af36fc4a790c3debd845daa5c8ecc14f9e618f8f2"
   }
 }
