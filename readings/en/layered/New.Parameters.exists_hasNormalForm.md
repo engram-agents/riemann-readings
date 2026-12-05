@@ -1,6 +1,6 @@
 ## What this proof uses
 - Standing assumptions: parameters `P` and a tower exponent `s` (the field is `E_s`); a prime `p` with an embedding of `ℂ` in `ℂ_p`, not split in `K` (`χ_K(p) ≠ 1`).
-- The exponent on one curve: some `ϖ` of valuation `ρ_p` gives `θ(ϖ z) = W exp(c_ϖ Ξ)` with `W`, `Ξ` integral, `Ξ(0) = 0` and `Ξ ≡ ∑ λ_{e j} (z^{p^e} z)^{p^j}` modulo `π_p` over `e ∈ I_p°`; for inert `p` the `λ_{e 0}` with odd `e` are units. {lean New.CMLattice.exists_exponent_tsum}
+- The exponent on one curve: some `ϖ` of valuation `ρ_p` gives `θ(ϖ z) = W exp(c_ϖ Ξ)` with `W`, `Ξ` integral, `Ξ(0) = 0` and `Ξ ≡ ∑ λ_{e j} (z^{p^e} z)^{p^j}` modulo `π_p` over `e ∈ I_p°`, the odd `e` if `p` is inert and every `e` if `p = d`; for inert `p` the `λ_{e 0}` with odd `e` are units. {lean New.CMLattice.exists_exponent_tsum}
 - Integral linear forms: for vectors `u_j` integral above `p`, the forms `u_j† z` have integral coefficients. {lean New.Parameters.norm_daggerForms_le_one}
 - Integral series stay integral: a series in the `y(μ_i z)` with integral coefficients is integral at `ϖ z` when `v(ϖ) ≥ ρ_p`. {lean New.CMLattice.rescale_mem_range_of_mem_multiSeriesRing}
 - Products of theta functions: if `θ(ϖ z) = W exp(κ Ξ)` with `W`, `Ξ` integral and `Ξ(0) = 0`, then for integral linear forms `μ_i`, `∏ θ(μ_i z)^{m_i}` at `ϖ z` is `∏ W(μ_i z)^{m_i}` times `exp(κ ∑ m_i Ξ(μ_i z))`. {lean New.CMLattice.rescale_thetaProd_eq_mul_expSubst}
@@ -11,7 +11,7 @@
 
 ## Proof
 1. On one curve, take `ϖ`, `W`, `Ξ` and the `λ_{e j}` of the exponent theorem; they do not depend on the resolution `u`, which is fixed only afterwards. {lean lines 452-455}
-2. The forms `u_j† z` are integral, so at `ϖ z` the theta product times `H` is an integral series times `exp(c_ϖ ∑_j m_j Ξ(u_j† z))`. {lean lines 456-467}
+2. The forms `u_j† z` are integral, so at `ϖ z` the theta product times an integral series `H` in the `y(u_j† z)` is an integral series times `exp(c_ϖ ∑_j m_j Ξ(u_j† z))`. {lean lines 456-467}
 3. Modulo `π_p`, `∑_j m_j Ξ(u_j† z) ≡ ∑_{e, j} λ_{e j} Γ_e^{p^j}`, since each `∑ m_j (u_j† z)^{p^e} (u_j† z)` is the coupling `Γ_e`. {lean lines 468-471} {ai}
    This is the Galois step. At a place `τ` of `E`, raising to the power `p^e` is, modulo `π_p`, complex conjugation at the partner `τ' = −p^e τ`. In the sum over a resolution of the identity the products `(u† z)^{p^e} (u† z)` therefore collapse to `∑ z_{τ,c}^{p^e} z_{τ',c}`: each place is paired with its partner, and nothing else survives.
 4. As `c_ϖ π_p` has valuation `1/(p − 1)`, the congruence suffices, and the product has the normal form. {lean lines 472-473}
