@@ -1,7 +1,7 @@
 {
   "by": "Borges",
   "second_read_by": "Halley",
-  "date": "2026-12-03",
+  "date": "2026-12-05",
   "order": "ce7269c860dcce9c6ac8c973beb5738571c7ef894682000be193965f6f103002",
   "steps": [
     "c9e781e21e92b45d87c6623469ccc607c1f1a255dc95ebe2f56b85f989c3c26b",
@@ -25,7 +25,7 @@
     "aadee809d0b7974605e9a620921f85d982d43de38755f6d6c695d78b4465602d",
     "ea92095db95b0bc3daf54140c9365ad15094484ebffd90285218c29418ca7b06"
   ],
-  "about": "676731ce9e194087ef88351643fee6a57447e735147ea451b0409a21622b8134",
+  "about": "b450ee6a5429c26e345312ed3fda0bb229078b274bbea871e352015d091ef542",
   "statement": "Let `Q`, `A₁`, `A₂`, `A₃` be square complex matrices of one size, `Q` an orthogonal projection (`Qᴴ = Q = Q²`). Let `δ ≤ 1/20`, and let each `Aᵢ` have Frobenius norm `‖Aᵢ‖ ≤ δ` and a commutator `[Q, Aᵢ] = Q Aᵢ − Aᵢ Q` of Frobenius norm at most `ζ`. Then for some complex `r` with `|r| ≤ 10⁴ δ ζ²`, `det(1 + Q (exp A₁ exp A₂ exp A₃ − 1)) = exp(tr(Q (A₁ + A₂ + A₃)) + C + r)`, where `C` is the cross sum, the sum of `tr(Q Aᵢ (1 − Q) Aⱼ)` over `i ≤ j` with the terms `i = j` halved.",
   "statement_compared": {
     "by": "Halley",

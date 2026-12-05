@@ -1,7 +1,7 @@
 {
   "by": "Borges",
   "second_read_by": "Halley",
-  "date": "2026-12-03",
+  "date": "2026-12-05",
   "order": "af7ef3c0af76523c893baaebd88ab4058796763e738b5dcf75d52218e09aca1b",
   "steps": [
     "b9f4682c77e9f1b456a2d88f540789673d4b3040974c33c7bac743cbadd312d3",
@@ -26,7 +26,7 @@
     "2f5e3cc2402aa36078dbc4fc20b321cad551cda84e4dc46c019d041ea115f2c9",
     "91bee1541ebc42f624a8ca71ecd78f42fc3665174fb30b7caa8b22cb46c7fe75"
   ],
-  "about": "31b4708354ef2e54ffd61e353abe90b73239b7a0054718aa48b054406ad30ef9",
+  "about": "4f6a39d4d805854dc1a1a667ca9ac7f0549995d1e16b8da5e3c44d8a27f2b2fb",
   "statement": "Let `E` be a CM field with Weil data, `𝔠` a split tame character of weight `μ`, and `k ∈ ℕ` with `k ≤ μ` at every infinite place. Let `W`, `V`, `W′`, `V′` be hermitian spaces over `E`, `σ` order an index set `b` and that of `V` as that of `W`, and `σ′` likewise for `V′`, `W′`. Let `j ≥ 1`, `W′` have the rank and the number of negative signs of `W ⊕ H^j` (`H` a hyperbolic plane), `V′` the number of negative signs of `V ⊕ H^j`, `W` have even rank, and `−k ≤ rk V − rk W / 2`. If the theta integral of `(W′, V′)` for `𝔠` and `σ′` vanishes throughout the unitary group of `W′`, on all Schwartz vectors and data `χ⁻¹(det (y′; z))` if `(y′; z) ∈ GL(𝒪)`, else `0` (`χ` the semilocal character of `𝔠`, `𝒪` the integers at its ramified places, `y′` integral there), then so does that of `(W, V)` for `σ`.",
   "statement_compared": {
     "by": "Halley",

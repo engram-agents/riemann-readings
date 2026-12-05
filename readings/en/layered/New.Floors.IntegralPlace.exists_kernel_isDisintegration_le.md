@@ -20,7 +20,7 @@
 4. As `|Q| = s + 1 ≥ 2μ + 1`, the mass of a class gives `l_ε` of it at most `ζ_R(μ) |u⁻¹|⁻¹ |u⁻¹|^(s + 1) = ζ_R(μ) |u| |u|^(−s − 1)`, which is `ζ_R(μ) |u|^(−s)` as `|u|` is neither `0` nor infinite. {lean lines 171-179}
 
 ## About this proof
-This lemma bounds the mass of a box on each quadric `v* v = δ⁻¹ ε` of the standard form at a finite place. The kernel is explicit: a hyperbolic basis turns the standard form into a hyperbolic pair plus an identity, whose quadrics the flat chart parametrises. The box of points with every `u y_i` in `R` is the lattice `u⁻¹ R^Q`, of volume `|u|^(−(s + 1))`, and the general bound on classes allows at most `ζ_R(μ) |u|` times that volume. Its user, the bound at a large lattice datum (4.7.462), takes for `Q` a block of rank `2ℓ + 4` and `μ = ℓ`.
+This lemma bounds the mass of a box on each quadric `v* v = δ⁻¹ ε` of the standard form at a finite place. The kernel is explicit: a hyperbolic basis turns the standard form into a hyperbolic pair plus an identity, whose quadrics the flat chart parametrises. The box of points with every `u y_i` in `R` is the lattice `u⁻¹ R^Q`, of volume `|u|^(−(s + 1))`, and the general bound on classes allows at most `ζ_R(μ) |u|` times that volume. Its user, the bound at a large lattice datum (4.7.462), takes for `Q` a block of even rank at least `4` and for `μ` half that rank less `2`.
 
 ## Not opened
 - The proofs of the hyperbolic basis, of the disintegration from it, and of the mass of a class.
