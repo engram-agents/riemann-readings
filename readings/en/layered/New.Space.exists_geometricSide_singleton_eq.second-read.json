@@ -2,26 +2,26 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-05",
-  "order": "24674bc538acfe2507f024a6a021773adba0958803d919b4cc56c9050a23918a",
+  "order": "3d845211cb5d3a8c7a26421abb5970a75690d942c524dfd18059c78752527826",
   "steps": [
     "f69d568e4d4ca2ef906745f6fd0c81dddbf818180988c1a9a7a364d9395ccad7",
-    "aba46cf24bb2161cf51e95a1d0722185c938e0eefd9e9287664baab2245f40ba",
-    "84c78464c1548677d1ca53c96dc4b64ffea2de19fa50ac9a06a9e78bd4c2bd8b",
-    "a82ce53b25cb9685fb42836fb04e2e14488d376e709ca977a12fbfd85ff13d7a",
+    "22858c52bdfb6b6e98dd251c2122eb4a326a07a37a92da88567d4dbc48712ad3",
+    "97988b5dbebb6c0d398366ac205afd1243eea02fe248ad5487c441d537ae84eb",
+    "c8c88cf4564c615f95cb788f0d3c0b601d5e9abb8a8e255e2271b57fa6cafaeb",
     "3b54005c6bb33f92ddfaa1a180f1d2715c52b3e1a58a5b6f6d8c8a3eab701611",
     "092494f19dcd832cd274e226e469cde802847b5bba7a97b0411f4ff113c6f7fe"
   ],
   "uses": [
     "3717df2f628b09b33df3521a699d0bea283f63e11e39ae25fa33cec48c92b2fa",
     "b58d2db83f746030089f272341e7e2b2bdfeddb031e27e00f2d54c35de67a828",
-    "0b32329bd2a6bcab24dcd8a4b2db95e8c22bd42ad42071182878b63f449a8798",
+    "c54b21bb38e3e933cc492550903952f8482f4f3dc0dcd1502ca7be2c413b2bc3",
     "f42ac014caafcb772ec8b29e69c5a99bb6a2f7d4012cf5db68f109bb2a8a3865",
-    "2af498bf5a93a26164a2ac83eaffb0d5e276bb9546e8fc690f69051abedcd809",
-    "0ed3d9d5110bfd826c6a4eadeacd23de79ee9a3bb865ddc1b7076ced28c588be",
+    "5ab2f5b776a84f7b2a09296ca9e25cdf842dcd1b8955113ebee7e7442091ed4a",
+    "95b69eacd5cd2f08bce72da1d6753966e6e51b091e64df41753b6b57cb71a6ff",
     "25230ccf83d5221d149f9259aa99fafe42e098b3ef102ac454896d7b896804bd",
     "976fa0e6aa86b0cf0a801cf05d2bda8208f82656c7cc5584f89fd5bc2fa876f2",
     "980f1b6f4c72328de955173a87e8b8684e1d95244470491384e31242f7981d59",
-    "ef93c891e0a5860bfbf26b10ea5fea2371e36b088d0e608b815299189f31e6d6",
+    "98071594640f96ec61f9006d2048ecf2044617d9a5d9fce56d52b8dfc1436af9",
     "2b09dac787d8f487fcc5498015808ce8a49e7cfccfa31e70a2f83fe213a78b2a",
     "6466f87c64156fa103005b0f5b731321efa0c06156ab603d340318c130c9f1bb",
     "4571421cd66ab50f084121a096396275bc48f54612ff3d4841925b92649e9f5c"
@@ -30,7 +30,7 @@
     "c75e0797e6b4f12cd1f94047ff0c55fe68ee272ef6cde8f9b02ac3267696312e",
     "da212cdec63bed85a4e41c31e53533bfc1391fe9a42621732270ca320fdd1758"
   ],
-  "about": "63f5e833df907c1116c1d56e5d393d366d04dfc80df749a50510b8256a6ba4ac",
+  "about": "45d5cfb393d4189ec42c8da1a563665ebdaecc980816775d02d51914ca5aadb0",
   "statement": "Let E be a CM field with a chosen complex embedding Φ_w at each infinite place w, containing a primitive 5040th root of unity and with an even number of infinite places. Let n ≥ 1, B ≥ 13n³, φ a test function on the finite adelic group, and R ∈ E[X] irreducible, with Φ_w-roots z_w(1), …, z_w(n), numbered as chosen, on the unit circle. Then there is c ∈ ℂ such that for all signs s, every space V of rank n with signs s, and every family l of doubled Harish-Chandra parameters whose type kernel is a cusp kernel of order B and with gap at least 500n³ + 10n⁵ for s at each w, the part at R of the geometric side of V at φ is c times the product over w of the conjugate of the lowest K-type character of l_w, for the signs 1, at diag(z_w).",
   "statement_compared": {
     "by": "Borges",
