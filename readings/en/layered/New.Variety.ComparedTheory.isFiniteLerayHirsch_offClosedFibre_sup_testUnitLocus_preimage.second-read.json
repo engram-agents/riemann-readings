@@ -2,16 +2,16 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-05",
-  "order": "11c964a5a6f2651a3cb4bd5ce1107c59151d5512ec3c2c6805461a42c8a85c66",
+  "order": "e449657dc5c45dcd5fa1996c59deb3d33192607df1d25e476b7c9cd7f82669e5",
   "steps": [
-    "1c1d80ec9cd0cefb602fe611418a08f47895454d2c916a8d41cc66c9988aaae2",
-    "03fe8d7935769bb4833c0b3db1939cb5408c42ccb1c05a11138cb0beecd8be9e",
-    "75c94cf660e1e801d2c7afc17a9d674a2258c625533de1b6616ebd7901f9ceac",
+    "8068b5d93e0dbeaec8aded0593934d348cc8a49768b4d424706669da6060c1a7",
+    "00f0fe1800c110b2e19a72a08978c1bd6a9f1dc03a1392edecae1223cb48048b",
+    "00f3200caeb603bfc8529b22e4414b55a63ce64fdb1db9c360163873414f848e",
     "9c24a2d5ccef581440705642d9018c072bcaf8cc66e8129995d511c5187fb110"
   ],
   "uses": [
     "b929f93e725aa812e35d4e3ab0b69a4ce86dfafa2142a5c0bd812813331f442b",
-    "662f432531300c645f7076179ae898e213ab34620cabc83a54c31ecd6c272e2f",
+    "187e43a835028eaaf1761c7c7f7730c512e7d69c5902582aaf5c89baaa6af3c0",
     "69456b6f2211a77d21d818ee8bb454ba065df278fdb997d5ec0c1738fce344e9",
     "21a447b67d1b2ac5eba01da81bbf140e8c9f619c0a43a53ae9782c808ba42375",
     "ba36c3e8560115302bc3a9a7f0c7c441720168ab07db1a66822587d5ed1a06cd",
@@ -24,7 +24,7 @@
     "03747c958679da448c5d7968a050a41fdf1387b05a6ecbaf8cd331bb0122afc1",
     "0d26f9572b7661ad56629e53782e29551f4338172cbf2d30272e2c33e1dc4e6e"
   ],
-  "about": "7f0e18aac8fac5d84760e056ac80a24f59ce1517e617720bc4fe0578bfcd7c66",
+  "about": "191fba4eafd334f1259ad396806ab354fe546f826f750dcf7694173f32779ed2",
   "statement": "Let `ℓ` be a prime invertible in `A`, an absolutely integrally closed local domain, and `D` a compared theory along `g` into tests over `A`. Let `S` be an `A`-algebra with `S[Z]` presented as the polynomial ring over `A` in `d` variables, and `(f, h)` a standard étale pair over `S`. If `D` is good (finite Leray–Hirsch) at `ℤ[pt]/ℤ[pt°]`, where `pt°` is the part of the one-point functor over the tests in which the maximal ideal of `A` generates the unit ideal, then `D` is good at `ℤ[G]/ℤ[U]`, for `G` the unit locus of `h` in `Hom_A(S[Z], −)` and `U` the union of the part of `G` where `f` is a unit and the part `G°` of `G` over those tests.",
   "statement_compared": {
     "by": "Borges",
