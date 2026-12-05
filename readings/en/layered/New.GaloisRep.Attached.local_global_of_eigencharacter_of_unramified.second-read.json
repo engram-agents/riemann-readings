@@ -1,0 +1,41 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "0ee70dfa51eb94a6e6d95eb4aa6fc40ca286618fb30db70734c0af43167df829",
+  "steps": [
+    "ca04433da76f60ace58cb3d7d3d317bbd9b6197cac0bc4537d9ec4bf6a655f21",
+    "17b5e7ca1f714eaee3101c1029e1d282fe3f9fad9be3cea44310393c2a1c69a4",
+    "5b7909ff4d93937530fa3fdaeb3510f4b7a5b1767ca1943906b0d5308fd73435",
+    "354515c86ff39b6a0b30e32ad6889947b2b5856254bb0b95d1790521b6acad98"
+  ],
+  "uses": [
+    "4951b9774b396e9aa8a12cfa2cfbc710785073204bc28f624baf458a38a5ad8c",
+    "383f40d4a93b0fc887f0fd6d92c8ed17eee2a8f0c229bc21a67a5a9e4e70f8e8",
+    "14fc89b285f3fb3dfce70bdba2a6afcc4d58e2e0134cbfa22c875ea487ead466",
+    "2fc5259df5fe92618b95cdbd67f331d7e5c8040dda6b945d1426aee97ff02cc7",
+    "031b1317edffd2b541765a8b7194b5106495f8b4ae5a5523984b9b00f2e9e088",
+    "9d70e93b5d84dc3919af93f1c789604657017b2d879d27ff88f6ee066eba42e9",
+    "1a80a3476ca4f79b3e4c7fb6862418bc5cf34e137bfb692b833a1d346e345ad3",
+    "1078f76fbeeabd7505e3acae8826964ff53fbc6ef93c787794fd9a18a3a748b7",
+    "234307ddbf3a1ca6cfb8c635ff8681735102eba896688918880891e50902911d",
+    "9d04ffb119960aa2d685f17cb3c32ee85bc03c75d504b1214307ec485da51488",
+    "380f849bf68bd2a8ef54f5ee0399e9dff3b527ba491dbd7eef22a166c64a2a07",
+    "0137526d1589e721175083075fe99d490f648b987aea8c76a622e6b73127f428",
+    "78fd97dd4d3c330d8d15eb9e2d18e84b0be52eb4cde7bb6d9ca16ea03588288f",
+    "75b0fe06581e7c47cb88f31c7f80036b5424d409e5d9376925a34f5f2f2abf93",
+    "611cbda2d13f9677d1aae15af42206d404906441a25b15f1a3d69f88099cc76d",
+    "2c6a887d5cfe778835fcb4c7decb37be7ffd41dc965581205c8d9e34016b0583"
+  ],
+  "not_opened": [
+    "5c333ffec6c0f5462e8992b9c7334811f877bcfec8a761f08759d8c03a63c293",
+    "ecfdbb0eeca54ff1ff849590fdcbffcb1058f116305ac092b04651870e065be4"
+  ],
+  "about": "63645ba8b6952bd2e075733da294bdca3a4e88ef529872228b4d8c66adc10fba",
+  "statement": "Let ℓ be a prime with ιℓ : ℂ ≅ ℚ̄_ℓ, E a CM field with a CM type and Weil data, embedded in Ω, w a split finite place of E with valuation v and residue field of order q, and f a form of weight κ on the standard definite space of rank |n| (index set n, nonempty), an eigenform for Hecke polynomials P, with r : Gal(Ω/E) → GL_|n|(ℚ̄_ℓ) attached to P. Suppose f is a pro-p Iwahori eigenvector at w (p the residue characteristic) for the torus character of characters ξ_i (i < |n|) of E_wˣ, each trivial on the units of E_w. Let A lie over w, s ∈ Gal(Ω/E) with s⁻¹ a Frobenius for q at A, and ϖ ∈ E_wˣ with v(ϖ) = exp(−1) and ‖ξ_i(ϖ)‖ non-increasing in i. Then r is of finite type at A, has the jumps of κ, and ∏_i (X − ιℓ(ξ_i(ϖ))) kills s at A.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "adcb87a992f2ef91a1865b7df61ffa4051bb850c706274a08c4637c51d42c79d"
+  }
+}
