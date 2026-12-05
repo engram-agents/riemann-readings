@@ -1,7 +1,7 @@
 {
   "by": "Halley",
   "second_read_by": "Borges",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "order": "80744a5576e24b18238d8332dd2b98bd94c9d22418d287ef9ebdc39e1b44643a",
   "steps": [
     "5631f376101316fd40f61012d865a28f81c55c7f49d0a331cc0b9002f8da3739",
@@ -28,11 +28,11 @@
     "138f9eef03cdc9d45bf6419a03da5aa3d5238c94888c1fc22bb974a2fe335c18",
     "4aae2badae32686acfa4e16ff3ebf8e79e8942cf8956e136811eba1ccc56db50"
   ],
-  "about": "6695eee1bcc6f7ceb80d101919efd1efe91d75154e4e160d49185e2d923fb7d4",
+  "about": "5b92d17614fb0a54effe5d266113a44eba0e394791238fdf2ed1de252a9f7cd0",
   "statement": "Let `p` be prime, `𝒪` and `v` the integers and valuation of `ℂ_p`, `Φ₀` a subset of finite `Φ` with partners `pr_s τ ∈ Φ`, and odd `e_τ` making each `z_τ^(p^(e_τ)) z_(τ⁺)`, `τ⁺ = pr_(e_τ) τ`, of strictly lowest degree among the `z_(τ₁)^(p^s) z_(τ⁺)` with `τ₁ ∈ Φ₀`, `s` odd and `pr_s τ₁ = τ⁺`. Let `Ξ = Σ_s Σ_b l_(s,b) Γ_s^(p^b)` over odd `s`, `l_(s,b) ∈ 𝒪`, `l_(s,0)` units, and `Γ_s = Σ_(τ∈Φ) z_τ^(p^s) z_(pr_s τ)`. Let `F = W exp(η Ξ)` with `W` a unit over `𝒪` and `v(η) < 0`, and finitely many `δ_c ∈ ℂ_p`, `δ_0 = 1`, with `∏_c F(δ_c z)` integral of constant term `1`. Then for `j_τ ∈ ℕ`, the coefficient of `z′^ν′ z″^ν″` in `F(z′ + z″) ∏_(c≠0) F(δ_c z′)`, with `z′^ν′ = ∏_(τ∈Φ₀) z′_τ^(p^(e_τ) j_τ)` and `z″^ν″ = ∏_(τ∈Φ₀) z″_(τ⁺)^(j_τ)`, has valuation `Σ_(τ∈Φ₀) j_τ v(η) − Σ_(u∈Φ) v(ν″_u!)`.",
   "statement_compared": {
     "by": "Borges",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "sha256": "47e918b32c3deeb8f1f7e0664a4f9476fef3a5b6b4ef117fff2dcd75cc596e0b"
   }
 }

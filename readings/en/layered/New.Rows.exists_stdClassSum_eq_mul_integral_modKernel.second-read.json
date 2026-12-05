@@ -1,7 +1,7 @@
 {
   "by": "Halley",
   "second_read_by": "Borges",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "order": "0ef901a63d553c7e5da5884d46c9ef6acb49e5c224669c75880cede94218bf8d",
   "steps": [
     "abed634bbd416ebdd3db47a815f61a2eeee05fb6f67882f6439a5d93c1998d11",
@@ -31,11 +31,11 @@
     "cd1ee9e0458845777ab258d70460b4fa3bdce0dbafdf590284918eeed732b2a1",
     "ec092b1d658b08910a45b7be2aaeff99f79782a239d977e86e631af0a855c495"
   ],
-  "about": "df707beb48be72301fda4691e2aa452b98dd867010ae87f329c52fa638d6abeb",
+  "about": "e702eb625331d2a5c84a4067166a4fdcd0854a608c8069902e30e0d3fac78e9e",
   "statement": "For a CM field `E` with Weil data and its `υ` on `U(1)`, let `W`, `V′` have ranks `n`, `b`, signs `−1` exactly on `l` via `j : m ⊕ l ≃ n`, `f : p ⊕ l ≃ b`; `σ : b ⊕ a ≃ n`, `e : p ⊕ a ≃ m`, `a = b + 2d`, `n = 2l + 2s₀`, `s₀ ≥ 1`, finite `ι(τ)` at infinite `τ`: some `C > 0`, `c′` have: each `α` on `U(1)` of weight `−#ι(τ)`, tame for `𝔪` and `χ` on `O_E/𝔪`, has `c` with `|c|² = C L_*(d) ≠ 0`, the `L`-value product at `𝔪` of `(α/υ^{s₀})⁻¹`, with, for all `p × m` matrices `η` on `ι(τ)`, `g ∈ U(W)(𝔸)` and `Φ`, `Ψ` matched for `χ⁻¹`: `c′` times the `U(I_a)` class sum of `α(det h)` times the `(W, I_a)` kernel with `υ^l`, `1`, `Φ`, the stacked determinants is `c α(det g)` times the `[U(V′)]`-integral of `α(det x)⁻¹` times the `(V′, W)` kernel with `υ^l`, `υ^l`, `Ψ`, the matched polynomial.",
   "statement_compared": {
     "by": "Borges",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "sha256": "ac9d26217a3101cf9335ba71ecb119e4515b2e9b29e09c5ee14ea97981fe5d78"
   }
 }
