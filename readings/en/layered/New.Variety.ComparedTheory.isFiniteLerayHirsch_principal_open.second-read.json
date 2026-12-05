@@ -1,0 +1,57 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "3481254a0d36aec9767d4935c954d6f3a2bc3d920483288c282af3d8b680958e",
+  "steps": [
+    "d0e49aee5250e5d582e3eecb768c2700735ec435af7709eaef4bb61e9f9d8be0",
+    "29272246b15193b384b9ba53adc7dcced7697313a0703987aa1112afa48224f9",
+    "0e75f76acc1632feeac2eedbc7cb81085572c44db59752c8f183824f3c271cdf",
+    "961e70b5c7ec2d0ea94fbd68145dba00c1127b5c0bf7ce53aa12c61255a90d09",
+    "ee115f2b32b946941a2de5c5cbf787c5913aef98e3db2bddddf05b0a3e6bb629",
+    "1a9b1328d223ecfdb807ddb8d6253cbb4e53f92ce43753683343e611a75bbf1c",
+    "8b71201469bde4267195e04b77ffee2ff1ae4b793effd16f0414f3db1af8d3b5",
+    "76828c9b8f85a41609f645ee806328d5bab3ccab0cda5e4f352bf72df3b1381d",
+    "657d0bbfc115222f46b7f776ba2efd23dc11ea2df1bb7abbe817d2bea41c4cf0",
+    "48408a779708d75b3e2686d7eafb203912a9f43d9f33afd0f6d6f7b319570cc6",
+    "98e096f1b8638062058d800b7deb489c1b5b94ae917298b7c623c7fdd3792e0b",
+    "017343cd29cca934279ac50c43cbf89016a8ee932941066afd133bf935c96cc8",
+    "cd1b04aaa2bc8c5da2f0d88a35822dfd238fa4279cf11aa85263f83c46e16267",
+    "d0c08d1bc99061378b460c84380b13540cfa8f1d74d07ae0af9b9bcad3a994e2"
+  ],
+  "uses": [
+    "fc72b9046b5424cd15df7666243a105afa07cb5484bac9a76a410a287a93b063",
+    "015eb98203737e5a5d18c53003134ccb09450a0b6bc07e515c830388a02ee7c1",
+    "fba01975779964402e0f9e8531b5b0efc5d91cf5dbd9aa9b19dbf74f36f2ba2e",
+    "8c375761f7718ba63b2cb7445ba57d8961ad0f81d38b1e2c7aacbfe95584013c",
+    "21a447b67d1b2ac5eba01da81bbf140e8c9f619c0a43a53ae9782c808ba42375",
+    "65ae27182b31f790480a044bece1b87efdc48d8530ae61d09d868831f06c3896",
+    "334fd0f42042388cc41e822a45f0a156570a0d86b061d0946fe50f918118a4fc",
+    "9c74488bd114e6f4087d21ac272a4ee1942a515fce6df5955984ff831f4e601c",
+    "4776c63e4d2af9fa5bf984fd3cac938eb156172c938d12e2659b6d7cac47c793",
+    "a414d3579eedccf11d74a674ff6ac483563e4d9ea671693ace3dd12dd6757954",
+    "05c87a38113851f1e4865bce23c08b45b5eea06222194981eec38d254b42ef53",
+    "227a55eaca5ab585e37b94712aee33b59277a62efa0e37f2b529968c43dc33ca",
+    "c1bc8142109b97a2f5fc7e8edaa0134257c0eb7554c117693b1cde865f2a37c5",
+    "c475803d5d876cf7830d0835fdb12ee919b0eab8a7da18310e55be9d5ca84433",
+    "1efb5e5578d51e9d3b5494e9b6155b4893bcf1d5828f2d492a0cc4cfbfec814e",
+    "5388b96d051f34b25c903ba48fc00ddae5886c3b6e862c82543ee3d23149c0a9",
+    "f5fd25249ae9e4a9641bc9ace75bb44de379f3bf589ecd6cdddaf5f059eac9b8",
+    "ba8899fb1c91fb8e012fa3ab7a47732f570e8e53be1dc3b688340ba296932d6f",
+    "79317c859f4320fc209a51ee3b17cd82c71a9487f50b7238cbe722bb0bc4a128",
+    "fa5889efc24d95b729267a8ec3b0d14635c8202672582cf08cb6cd6278b46cde",
+    "c72111e9876214272811413df8997edcb50ccd0a572ac578207d7895038a46c3",
+    "2e5eff7620238e32b7674dd41ab7ef762393f57e9df8e73efe9c0897e22fbd28"
+  ],
+  "not_opened": [
+    "d39776c3e5cfcd6b7d9c760ad48e84a2d89556efe829d427ecc217f0eaa213ff",
+    "070bf03b5efb4392c4cf0d3564897c16825ddcff2e526717144044b94aab293a"
+  ],
+  "about": "e7238bd934c6d6a0f768b2673e12da81c09c5ff541ac8c0c9a0e3a6468098527",
+  "statement": "Let ℓ be a prime invertible in A, an absolutely integrally closed local domain with maximal ideal 𝔪_A, and D a compared theory along g into tests over A. Let T be an A-algebra presented by e as A[X_1, …, X_d], a ∈ T, and j : Hom_A(T, −) → (ℙ¹)^d send ψ to the points (ψ(e(X_i)) : 1). If D is good (finite Leray–Hirsch) at ℤ[pt]/ℤ[pt°], where pt° is the part of the one-point functor over the tests in which 𝔪_A generates the unit ideal, then D is good at ℤ[(ℙ¹)^d]/ℤ[U], for U the union of the image under j of the points ψ with ψ(a) a unit and the part ((ℙ¹)^d)° of (ℙ¹)^d over those tests.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "56f98002a2ac44dfb982b4b07edaf3913c201927a840415888b6cefc44597652"
+  }
+}
