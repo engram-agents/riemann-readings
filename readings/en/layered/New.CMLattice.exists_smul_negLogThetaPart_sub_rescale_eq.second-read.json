@@ -1,0 +1,36 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "53bedc75b2bd7f1ef4c10731d6fcc330935fccbf5ba4fe9b509ea9c8d8d6b40f",
+  "steps": [
+    "6faef5e8d54b68e860b8fb6b2bf168865b84d161f91b30b34593a6a9a14154d4",
+    "08bfadb782decf19a22789063965229e94483d121035c68171eb3814bb4a11bc",
+    "c29d6f63dfa5358a8ff5f2f596b4eb26322a85fe028a5b9e2459e5c8603d7801",
+    "2601eba8c229844de550ce17f6a00a9ceff573d988337e34f792cd3cf0c643f2",
+    "2306c750d5d720255ceef946f8aa35fdf4fcd467ea03c31e4ad70dfc8b4a9b6a"
+  ],
+  "uses": [
+    "c964b0c8b8da8672de165c0f4a9d00eafaac127a9491be9a69bbbb73a50acaa0",
+    "bf6b3415b64edf6bedaa3d49f87f299ec5cff90b62c92bdb5c005a0f5b6b2306",
+    "f1a956de9f50e2cf2f1f7ea49a0447502a93333c84f0c56807278a151f401ab7",
+    "8aaf9d2e22b7a7f2ac6e5115486b4156820cfb65cadc78d0bfa62bec5bdca82e",
+    "ee1467067e40333ad9f6e1b1c32a60050f5c173cf125bb547ae6be0d87e15965",
+    "dafc189d8a578550067cb2e421f827d31dc631b5cf15908300ff763e4d0a721c",
+    "30a9d8a9e411f3a944c04930e72956c36a7710a481694f44d6ce9acb58930cb5",
+    "bda66a29d9371c4d05cee3a723dcbce172346b6b32616dee4952ca7f9b603cca",
+    "b03b6ebae008f1409a7649a5d988d4a6b2f52ce4ab7b80bcd0b5b1a1554d93e8",
+    "23dba6acba400b0303b31c039e938bb21e4b8cd6236ffbd0cfe6e6aa14169bd9"
+  ],
+  "not_opened": [
+    "a818fd35f2aa2269aff5aee4f7a04c18000ce205efc2d0b2ec1d42c0e39894a6",
+    "be479a5c0a060d657ff1bbbcabd7833f63290b81c4ff38806d1fcecb12b8d719"
+  ],
+  "about": "8bfbbc026722015a0bd13929d3655455ebd038761334b1ba5ef7702aee56e5ec",
+  "statement": "Let `d ≡ 7` mod `8` be a prime, `C` a lattice with complex multiplication by the integers of `ℚ(√−d)`, and `p` a prime that does not split in `ℚ(√−d)`, with `ℂ` embedded in `ℂ_p` by `ιₚ`, which reads `π_p` in `ℂ_p`, and `𝒪` the integers of `ℂ_p`; all series are power series in `z` over `ℂ_p`. Let `π_p`, `q_p`, `i₀` be `√−d`, `p`, `2` if `p = d`, and `p`, `p²`, `p + 1` if `p` is inert. Let `T` be the formal parameter of `C` and `𝒪[[y]]` the series in its coordinate `y` with coefficients in `𝒪`. Let `g^♭` be the part of `−log θ`, `θ` the theta function of `C`, in degrees `≡ p + 1` mod `q_p − 1`. Then `q_p g^♭(z) − g^♭(π_p z) = π_p (λ T^(i₀) + T^(i₀ + q_p − 1) H)` for some `λ ∈ 𝒪` and `H ∈ 𝒪[[y]]`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "ffc8af0476b25bc000f405dc6a84acde7c1cac7fe73e678a7f3d24dc31d71120"
+  }
+}
