@@ -1,0 +1,30 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "1d0e4e1227024ce1cf48ffe71bc8266fb782cb4fa2b6a01127d94851305ffaac",
+  "steps": [
+    "68c5d1ce86fa6e2cd20898b809847e124f353ec12075545bf2300600b390cf92",
+    "2ba61ed938ac51d2a7bac73e5ce102e81785f0e30b8bcf5f698e047dafee7cf9"
+  ],
+  "uses": [
+    "62ff825a6f37699fc4891e25b6f7121ef434dfc07b6f7f87a571b76550258585",
+    "f3f7a7577b71a600e876e9abaa096dd061c44cbfb4ddd30adb7afbf61e471282",
+    "8233bbf78f6c3385ad2b08de3ce4101fa3469814c33810921df0d7245f4f58f8",
+    "da7a37f45b0b9e4f7153d5d3e3e678f06c7b9a5e0596590ec569ebe39cfa57e4",
+    "eb3f89632acee33986b85fdb29df26cddc5c5b74b57ac62d4dfd7aa2cf934ba3",
+    "1cadce13ab9d455350f8d1dada96795a37352f6334a7708f60b051540697848d",
+    "1f5d95d3a94310a1fca53d8a70fd97b75975980a2ab9b31a1d62ae9e4236e571"
+  ],
+  "not_opened": [
+    "b815ade08fb1b59da5b53838e2a97f5c39093e38bf78a95636d3498725828287",
+    "160b7e42ce6f8f9a21103d6c52d3036f5dc94c5e6d4d3d0abca089a52a495b88"
+  ],
+  "about": "004b7463c5534ed0d555b6f3ba5d050bc1ad55a2ad0277d33d8f48afb627dc1a",
+  "statement": "Let K be a number field, 𝔡 a finite idele of K, and 0 < r < 1. For real ρ and an idele b, let Θ_ρ(b) be the sum, over the principal ideles γ, of the tent of radius ρ at γb, where the tent is max(ρ − dist(u, 1), 0) at (u, ξ) when 𝔡(ξ − 1) is integral and 0 otherwise. Then (a) the principal ideles are discrete, and (b) there are δ > 0 and C such that for every l > 0 some real i has |i − Θ_(r/3)(b)| ≤ C l^δ |Θ_r(b)| for every idele b of module l. Here an idele b = (u, ξ) pairs a unit u of K ⊗ ℝ with a finite idele ξ, the principal ideles are the image of K^×, and the module of b is the absolute value of the norm of u times the module of ξ.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "fa3fc32e43c17a8a8c06fc7b76fa15e95e57556fb7b3f568da9e0bd85219ccee"
+  }
+}
