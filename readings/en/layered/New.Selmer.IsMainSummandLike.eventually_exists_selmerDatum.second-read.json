@@ -1,0 +1,44 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "581394ff831ab271a13fc2b6ba77056ad09e4daabca0c3738b792736c8b8ce30",
+  "steps": [
+    "c1fdb764222e9aab1de6ce7dd98b3a5ece5c36f78a9171f9b09fbf808c326f23",
+    "6bb2c6a6eff88de2073b4520819b92ad5882444732db35720acbc913986ca19a",
+    "f24ad8c1a57d48080f63b68ded9cb8848c87d85dd7d49881bfaf0c280fcaae10",
+    "342e34f979f854f0804749ca829f63815f4226a08ad2115925ef6f9e0e34a5a2",
+    "8211560004a17db3fa39dd741a341d7eee40622e323243fff1f1228b32b5799f",
+    "75695d9fb5764cddea7287bbff25ad0ced76042b530e85ba55d44fc83c7b1fa5",
+    "d82b4c894c6fe5479109e59a8a7e8dd54ec039f35a6b042535e093dcb66dbe41",
+    "d6ddf6d4cc843221df03c143f486c004acd3bbdac59ad0351a1134bb36093e66",
+    "2b4ceb86df2d4a91554b50fbac15748a822250b450618778aa09af23f3975ad1",
+    "a2fb97efda9cd32007c6d24eeb7799461939df430ad1e50eba08305423e8bfb9"
+  ],
+  "uses": [
+    "2181d2b469b97c8b2b555c9ac60f48c3b8ff68727d108f8ae826592cecd01bf1",
+    "44bd81586894568115b507f8c75f891e228edaa18603a669d218613220cf6070",
+    "d64864d4ac5ec5cb8b2a260b67d01a95a1fc07271e0eddb7a0ffe3fb82e479c8",
+    "c32ec18fdc8c49a3d89dbd60b8625c5ca4949620dc13c1318dadaa8d018cd225",
+    "4fe2ac73542918267fe856b5d65c0b41d8c5d36a2bdff238bf85627c13d79b8e",
+    "3314e3233adacc0a1bc2ed72bf411f0138b80439590cd556e756d43c84228845",
+    "fa82b4d60c2ac67c0e22460d96a57d28ee331138a7741968ace314f7c171ba73",
+    "9f8a285ebd7dae7dd4fb5008c5b86eeb6b7a951058a3579d11b7f356a30795d1",
+    "d3d93ed22953ec7efed844b1211568af5d09180fe3cbbafea5f058c3361710b2",
+    "9f5351170deb1a0b5470b86c61f775adee33ed7e2223436fd2108c28748e4d49",
+    "4ff037ddb636878280002f3d92b4e4b07726ad8312f8991542b8e667463a78d3",
+    "497655879a49ab7af26a03fd10d17d78b2b97b1ca0d5872289f4ee6cb3ccb9e8",
+    "cf692857b9b0dd2e7450519856058d3e04ee2e67b3e774ac5c9101a2e16c84be"
+  ],
+  "not_opened": [
+    "10119f7e0c37e31424c642e33681aacfa2d2df34b47494772cb12cef8b1854ac",
+    "a4295f7ca44e4a25d00d52bfca0598c180ffe081a8b355eb3c36ea936561086e"
+  ],
+  "about": "5373500448960348211b763df6fb68353f97f39ea3ca389c66d2cf3b23249ca7",
+  "statement": "Let `D` be admissible data with CM field `E`, `f` infinite places, primes `p₀, p₁` and chosen group order `o`; let `ℓ` be a prime with `ℂ ≅ ℚ̄_ℓ`, `R` like a main summand (7.2.31), an `ℓ`-adic representation of `Gal(ℚ̄/E)`, `w` a chosen place above `p₀ p₁` and prime to `ℓ`, and `g₀` the chosen generator of tame inertia at `w`. Then for all large coefficient rings `O` there is a Selmer datum `T` over `O` for `g₀` and the places `S₀` dividing `ℓ p₀ p₁` or the level of `D`, such that `T.ρ` is a lattice in `R`, the places of `T` are those above `ℓ p₀ p₁`, its local relations are the crystalline relations, and `β_T ≤ (4f + 3) rank(R) ord_ℓ(o)`, with `ord_ℓ` the `ℓ`-adic valuation and `β_T` counted in units where `O/ℓ` has length `1`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "b40c80ba38117846e133cf397c224e91ec8c4da0f63889c0a5797f08b455d609"
+  }
+}
