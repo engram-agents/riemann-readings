@@ -1,0 +1,42 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "f9576bf7d561b07ab30526578d564afc111bc386b97593709fefbe8e7a23a91f",
+  "steps": [
+    "df51a604dde7b568dad0c806bc909d55402546de51ff872f44a6a042c85d17e6",
+    "a36422ac1174fd73a17f8c787a269ab6dfa68c651b06d5d2f7af256ad34ec859",
+    "689ee2b39732839d4b87f27ee475409f93c3b96a17fb3593ee54eb75840453a6",
+    "0aac42f85f724df2fe826d321ce9f4d130631bd74262bd258753dafab0bd0222",
+    "65184da7866f8e31f0d4d43f73167ee33bb21e3d61cc7c72f62c9907bdd0b702",
+    "2e6d82042f01c88b3b6fcb64f3738a1505bd943ecc517808799bd0b1ec92e1bc",
+    "95523875009bb94ac600e08e081ecb835958f69c98343dff9362d34fe02e8e95",
+    "c5b136200515cae450c0c9bce66542a04348fc1af0a451f5cea934c2b631f55c"
+  ],
+  "uses": [
+    "22cbd38b8a93cea3765753a43d623ef1542f6f447e74ac53c918dc60570457c3",
+    "d60d986d65ce7f6142c556fcbb2de287817944cb9971dd83dc28691c5b904584",
+    "79552c42486b41f1dc76ae05ecc60ef469703bf32ef3a38fcc0cf988d9b866de",
+    "750b342ab292f6ad8bf9d1ce46af0693ba3e3b664922410df69fe2605616961d",
+    "18bc477b89b27ec2801ae862110e1a10cd38ec10ffc4f4b8a3415077db05d8a4",
+    "209116f73f18af3c8d1fdb8a075fb24fe02b5770e7b54044d1fc2db35ba031fb",
+    "bc2795f50b7464868c614304012281bbfce93b42b28365728956ac7cdd1d216c",
+    "fefd21fd1aaa24f7a33671385e1fb54f8b8c51cc86bc2ca6e8ab619ffd877008",
+    "caf5c952c76f15d5b2a92a82ca3059ee5e952a9efb786c27afd615edd73033b7",
+    "a870b45d20d81394a792f3d1e956944e283ec542b7257d2b4a30b03f9bceacf7",
+    "4c0dcb4023bab16cd86d61ac30f98778146ef349e718f62410016cc4a5413343",
+    "0c19f4bcc31bc50af78137a6830afc0a97f8ab455af7d0b840e1946d5d19187f",
+    "b2846be23d2d00a8b754f4f229bb2932cfd6d8bba2f5da04e5a71e8d88db3659"
+  ],
+  "not_opened": [
+    "6cb58d73361e9295dab50cb0f83e16b4f544cd27dca15bb8c71eb6d6c9ccf16a",
+    "f76e970ac93376047230e4a7240f7827d386b32f7668fe45b6d58066df9d5025"
+  ],
+  "about": "a2356dce17c36988ce481abce7590d5487a71444ceacbc7b0d0c7da6027e4dd4",
+  "statement": "Let `S` be a reduced scheme, `J` and `ι` finite sets, complex points `η_n` of `S` with the `η_{j(m)}` (`m ∈ ι`) dense, and `P_a` (`a ∈ I`) linear systems on `S` with charts indexed by `J`. Let `1 < r`, let `i` be a cut degree for `J`, `r` and the ranks `σ`, and let `θ_n(v) ∈ ℂ^J` (`v ∈ W`) be nonzero vectors such that at each `η_n` the `P_a` cut out the set of the `θ_n(v)` with `r`, `i` and `σ`. Suppose every point of `S` specialises to a point over an algebraically closed field at which the `P_a` cut out some set. Then there are `A` over `S`, a line bundle `L` on `A` with charts indexed by `J`, and points `p_n(v)` of `A` over `η_n` that form a flat closure of `θ`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "e330114403b2955354318479d999a3a186f0416067ef48543a0c8e971f5821a2"
+  }
+}
