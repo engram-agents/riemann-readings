@@ -6,7 +6,7 @@
 - Reproduction (4.3.276): convolution with `e = deg · c_l`, `(Ξ ∗ e)(y) = ∫ e(g⁻¹) Ξ(y g) dg`, gives back `W`. {lean New.DiscreteSeries.convolve_besselAverage} {lean New.convolve}
 - The kernel: for `l` of large gap, `deg · c_l`, carried by the frame, is an idempotent kernel; in particular it is integrable. {lean New.isIdempotentKernel_dsCoeffInFrame}
 - Continuity: on a second countable locally compact unimodular group, for `Ξ` bounded and measurable with values in a Hilbert space and `e` integrable, `Ξ ∗ e` is continuous. {lean New.IsBoundedMeasurable.continuous_convolve}
-- Square integrals: a bounded measurable function lies in `L^∞`; for `Ξ` integrable and essentially bounded, the lower integral of `‖Ξ‖²` is the integral of `‖Ξ‖²`. {lean New.IsBoundedMeasurable.memLp_top} {lean New.lintegral_enorm_sq}
+- Square integrals: a bounded measurable function lies in `L^∞`; for `Ξ` integrable and essentially bounded, the lower integral of `‖Ξ‖²` is the integral of `‖Ξ‖²`, so it is finite. {lean New.IsBoundedMeasurable.memLp_top} {lean New.lintegral_enorm_sq}
 - The ball (4.3.267): the ball whose volume is `besselBallVolume g₀` has nonzero measure. {lean New.DiscreteSeries.besselBallVolume_ne_zero}
 - Scaling (4.3.288): a finite nonzero `q` can be scaled to any natural number by the square of a real number. {lean New.exists_enorm_sq_mul_eq}
 - Multiples (4.3.287): a continuous Bessel function times a continuous bounded real function that is left invariant under the Bessel subgroup `besselS = 𝖴H` is a Bessel function. {lean New.IsBesselFunction.smul_of_invariant}
@@ -21,8 +21,8 @@
 2. `W` is continuous, as `W = W ∗ e` with `W` bounded and measurable and the idempotent kernel `e` integrable; and `W` is integrable on `𝖴∖G₁` (4.3.278). {lean lines 428-431}
 3. `‖W‖₂² ≠ 0`: otherwise the hypothesis on the volume makes the ball volume `0`, which it is not (4.3.267). {lean lines 432-434}
 4. `‖W‖₂²` is finite, as `W` is integrable and bounded; so there is a real `c` with `c² ‖W‖₂² = |I|` (4.3.288). {lean lines 435-437}
-5. Let `F = c W`. It is a Bessel function (4.3.287, with the constant `c`), `‖F‖₂² = c² ‖W‖₂² = |I|`, and `F ∗ e = c (W ∗ e) = F`. {lean lines 438-447}
-6. The sizes and the volume hypothesis give a decay majorant `w ≤ C` of the pair `F`, `F♭` (4.3.302). {lean lines 448-451}
+5. Let `F = c W`. It is a Bessel function as `W` is continuous (4.3.287, with the constant `c`), `‖F‖₂² = c² ‖W‖₂² = |I|`, and `F ∗ e = c (W ∗ e) = F`. {lean lines 438-447}
+6. The sizes, the volume hypothesis and the normalisation of step 4 give a decay majorant `w ≤ C` of the pair `F`, `F♭` (4.3.302). {lean lines 448-451}
 7. The cut pair, field by field. {lean lines 452-463}
    1. `F` is a Bessel function by step 5, and `F♭` is one by 4.3.299; `F = c W` is integrable on `𝖴∖G₁`. {lean lines 452-456}
    2. `‖F‖₂² = |I|` by step 5, and `‖F♭‖₂² ≤ ‖F‖₂²` as `‖F♭(y)‖ ≤ ‖F(y)‖` (4.3.295). {lean lines 457-459}
