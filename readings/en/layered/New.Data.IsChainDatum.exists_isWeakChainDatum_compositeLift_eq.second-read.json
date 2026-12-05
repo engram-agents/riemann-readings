@@ -1,0 +1,43 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "2d9442556fc669d14364b9bde1163564a99b3b8fe54ce57b300080261f5c0b9c",
+  "steps": [
+    "bdebdf1164dc83a74d9476a01b429bff23b454a5b3ee3b4748a890a831d70365",
+    "b4b5c76df8e802c75d857f77722e942147b84c56407bf911abccb8992acc525a",
+    "153a779add11d85f38a9c21d7375c20743750f87a755899a1003a7fb12dc9bd2",
+    "eb82c5cdcb9263cf3418f6ef482fd45a997bd12c012a5ede37baea2d03c6e824",
+    "1ec74f3dc6bdad41ea496f2b104cee20dfa7b8924fe70cab167ff8de95d79dd0",
+    "6ee0f30b41646f65817df2666000b0dd7e7bb2d680bec25af81cab600c300754"
+  ],
+  "uses": [
+    "ceb9316875b3d24b77c0a5ac7de351ae98e3aa86d4814ad96a3cb4ccae7c86da",
+    "02bb53fe15c4f6637133063f268ab0e73af7a09cf4f3104cf7258186f270089f",
+    "4cb423f61460bfec1a57b0f371b59786ace8bf775cf3c932b1c423497731da4f",
+    "3a2a1a7aee5b97c4d6c59bd1f694b4670a1eef69c146ea219f4f39a4db1487c2",
+    "85e7b37c6714716a7d6f2f5066f5417088c64e54fff27dd25b25118d80afc626",
+    "009c8af57daff96aa87f4b3df688c9ee78828f6d494eb036173003a695794abf",
+    "fce5a11ed6fb91750c70a9a5aff211c6e65ffa33411e31d45af436f10572a4cc",
+    "b9ea54af4589b412265377cfeb5e0fbd42a56ff32ccf1e86fb1b1c19141cf0b9",
+    "d37c5a15804cee40fb4f5abf3af2e6a7cb8e459ae821317b82a92f9d91b1adad",
+    "77d4deadaa42766651cf60335230ce082a5f4dd3a44721e091d07e98f8cbbbaa",
+    "691806a5ed5c857287c34377300b7342b24bfec8336dab0f58eb0db744412aab",
+    "8aaa2b69a4e2301eb9064fdfa1bdff0c4775c87ecd505de0828d77bcec799159",
+    "13c721ea274d1405e7d5edb4011277656c2a2e6321dd37aa1f42d3a1eb6d9434",
+    "bb5b53a10acf0aaabb8765514d88f768936df646dcdb0623d8022dbc04c2b100",
+    "0866b09676b8e516f49d0e795dbd59709101f737c65f07f9bf11b63b5477f68c",
+    "56b40ad9c3fcd15a3a10491364b91d759a8c7e801700ac556549820e08266a08"
+  ],
+  "not_opened": [
+    "ae9c31fe65c7062dba38d0c21773c9266caf135ac8694f9e98068250daeb1588",
+    "d88e52fc7abf2fc29ec9d26e4bd3ea4ec6791862500f68236d0d4ae43465c59e"
+  ],
+  "about": "68e44fe215097ed04779801b1265916afe305fed28986e073188c5425e4edf1c",
+  "statement": "Let D be admissible data over a CM field E, with a chain of m theta lifts X_0 → ⋯ → X_m and a subspace Y_m of X_m, ϑ a twist and Ψ a chain datum for ϑ: coefficients on tuples of adelic translations, with glued tensor fixed by the levels of X_0, …, X_(m−1). Then there is a weak chain datum Ψ′ for ϑ, coefficients on such tuples, which may now have denominators above N, whose sum of translates with m single factors is jointly invariant, such that for every source form φ (a form on X_0 of level D.levelX 0), the composite lift of φ by Ψ, the chain of double lifts of φ with the glued tensor of Ψ as data, restricted to Y_m, equals the restricted chain of φ by Ψ′, the combination by Ψ′ of the chains of m single lifts with translates of the integral vacuum as data, restricted to Y_m.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "f17fe9a4c74efb5f311aaf679912ddaea1d419fc4933867c478eee4b5db73d4f"
+  }
+}
