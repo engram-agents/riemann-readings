@@ -1,0 +1,39 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "58db671ef99deb7254d153cb8ada84f154791b4d7ddf908e02466b52dda7ba8c",
+  "steps": [
+    "505ddcf9188d38b0c6ad6815e694710ca3c39d1ac26094bde40babfc5288f962",
+    "a2d4db33348988296cbeeeae8414e8fe80ccb654a6b6648f61b9f17f5efbd796",
+    "0c67b99208a660ed32d957bbe4719eeab680de163bded501dbc72fd6609332a7",
+    "1cc4aa62da71d30fb77f965063edcf69a83a7e307d54a37d3003ff2d4d6c0579",
+    "8ec13e16d27dfc5fd13194b6202a05ba77bfa708b892c324e129a69bc4f267fb"
+  ],
+  "uses": [
+    "24c84d9b65310cc260516fee0310e6368080ceb98f94ce6ce9c9a808374ea3c1",
+    "348d252e1cd63d5e84409bf6542b39e790435ffd20c3c6d97d17d9ee8dc477b0",
+    "08e90c59eb5cdc257e5270821f5eb49bc074d5405a504f1a75f8212c54dbe644",
+    "62a286ceb549ed3ba545f30b7073ea4f9dc42db8b1c524a003b032ebed5d563c",
+    "5635b8f405f94cd116f089101b2c78a3914bfe745f8d05411799a05545999d21",
+    "b9a4cfb238815c0c27281dcc5bb40aa52f975c15a3a6d656d88632444f3838bf",
+    "6952aa3b3ddc8673aa1d2dbae535ba2779ab2145ddc97a809b7e8f6fe50ed75d",
+    "716abd501f9feda124944ecdaaef7d1917d4757f9c8f712245c73442eb1fc219",
+    "be4147b06b479051e028c01aa89e563bd9a1a1ca952f3b9f3571a34551e32b58",
+    "281be8c64d5f1cdfab76fdb2383f76abc018ef3cc4ccf22855bfe5fcad2501f1",
+    "9d09f669e826abf3dcf703a0cbbee9b7f94bc49be8a55e741188befafb3eaa6b",
+    "e0d312a2efe5b57979b11191fe80a9e39437264bceb892b18744bc7d7822a117",
+    "2bb3316341aaabf29b39f535805e5ef20e6c2ff4d91b2ee771b89548b0898d8c"
+  ],
+  "not_opened": [
+    "e9ed2d29858b2423f3c541dc8d5ae667bbff23f0aa95d86556fa842431be4fa6",
+    "e77622204c4f756901c42a3f9a476035a823a4f0fa618b214839edffd5809267"
+  ],
+  "about": "b662a2ec204ceb6e92acd362d1c7026dc91f2590b7f56c54c63aa8ec9b6b5337",
+  "statement": "Let `E` be a CM field with Weil data and `m_w` a natural weight at each infinite place `w`. There are `b, b′ > 0` such that every split tame character `𝔠` of weight `m`, with character `ν` ramified at `S`, has `η ≠ 0`, `ε`, `ε′` with `|ε| = b`, `|ε′| = b′`, and a function `𝒵` from ℝ to ℂ, analytic on ℝ, with `𝒵(x) = ε P(x)` and `𝒵(1 − x) = ε′ P(x)` for every `x ≥ 1`. Here `P(x) = |α₀|^x ∏_{w ∈ S} q_w^(x − 1/2) L^S(x, ν) I_m(x) η`, `α₀` is the scale idele of the Weil data, `q_w` the order of the residue field at `w`, `L^S(x, ν)` the Euler product of `t ↦ ν(t / t̄)` without its factors at the places of `S` and their conjugates, and `I_m(x) = ∫ e^(−Σ_w |a_w|²) ∏_w |a_w|^(2m_w) |a|^x da` over the archimedean ideles `a`, with `|a| = ∏_w |a_w|²`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "16fd43f87d88434f55fb0313810ca5c0fc3411d1a865191c54ed8824e8528ac5"
+  }
+}
