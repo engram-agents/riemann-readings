@@ -1,0 +1,31 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "8543d66e00c303945b3d0efe7cc395345d8acf4d60c6ef52457356b6c5477a3c",
+  "steps": [
+    "96f3e7ec658f82f26e882b2e47f876d68d3bbaafaf8d5359ef25f30e1bc5c700",
+    "393c01764e50d3911ae9b74b13cb81c6ab27afddb2da4dec2dc158ec74a2a691",
+    "40f8fbc8f06409529ad6f6db08c1d9d707e0a419380c229f41fbf96e7e1b3bfe"
+  ],
+  "uses": [
+    "f2cc3c8efc8c95212d18f47649ac15f03a1abd9667c0b207c7c210378a82dfcf",
+    "9650be95a0da78f9efb78c7b84c51269cff1e6871f641748dc16b4f750ef64ab",
+    "75a41e2177d3bb2bd27aa51d83e96e4fdbaa22bf02cd51e919dc8b5a3aa95818",
+    "fd4b584eca9c81214c74e0e169ab4caadae3b5d2de8c2495890d2a0deddbb927",
+    "6b22386c25bd91a07aa4c0cdb7866a930d36f96f9db9442c6cb1419cbdc877c3",
+    "6ba7f60842cdc3878f6cb2eefa47e2417176c6be77ace02d4cf37e32427f5292",
+    "555e99b4b754fa999f31c67409ff0e81736a28e12039f72f9372dd74581c789b"
+  ],
+  "not_opened": [
+    "2ed1a47825926e9377ee9cc966c1e787947d8502d58ebf9f91dcd2a06fda21e3",
+    "21f10702c3e3973f6343454ae437364cd80cf385d2da0e79b6a2c4816f7c7447"
+  ],
+  "about": "7a686f61865e45d70b4cef14eb4490e093bdc575fd8f33bbe3d5a5698064fa8b",
+  "statement": "Let Y be a grading that presents a hermitian space V over a CM field containing a primitive root of unity of order 5040 as a definite part plus a string of graded vectors. Let q be a finite adele, i a natural number and g a point of the finite adelic unitary group of V. Suppose that every h in the finite Bessel subgroup of Y (the finite points h with (1, h) in the Bessel subgroup) such that the lattice of h g is graded gives a point h g with the bounds q̄^i Λ⁻(1) ⊆ Λ⁻(h g) and q^i Λ⁻(h g) ⊆ Λ⁻(1), where Λ⁻(y) is the intersection of the lattice of y with the span of the string. Then the orbit of g is bounded: some h in the finite Bessel subgroup makes the lattice of h g graded and h g have these bounds. A lattice is graded when it contains the part in each grade of each of its vectors.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "4a6c96ca95663618fc7f5323b52fcb9f0c1f73a9b7c5cbe243ad8a8b092f429f"
+  }
+}
