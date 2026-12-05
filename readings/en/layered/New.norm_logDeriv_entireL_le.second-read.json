@@ -1,0 +1,32 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "fed6b9c90a5f308aad7673628e4c6e2287d44d14e23814608270cd81ae5b398f",
+  "steps": [
+    "921450b4fb5581d2dc94cf78cbcf0174c062407a4077c219ebbe711ad040a423",
+    "2f237ba10f12b7b7a1170b1d8684800f3198b4c91ff22829c0a89228ef0776b6",
+    "0eaccc096273676cb604c9f8ab6107ffaaf7f9edc9a965ef650acd4e13460896",
+    "c7999814bdd173a95e880b0bc2c22c9d38bfb9842e37aea5cb7e604d08f7e5a1",
+    "2e5d4ce9a235495fd4957e0f0acdacbe892d77ba6f349e4a727cbc5e2bdd594f",
+    "5707c80bd297e263d279bb9e4fa344c09826f9b726ee0e1d28a71fc077fc5ed9"
+  ],
+  "uses": [
+    "85239c0f82cb134bad4c099f2e17fa1fb766020b2fef146b0fc1272f591180e4",
+    "7fc71681cfb7d59422c5439cfeb79e3798af4180399acaa2e536368e41163868",
+    "5611f3af5704dd223527169fa7db3136c437dba95cf8599d210d0fc3fe66a475",
+    "da28b6fe62cc93e0ae43352c740a6b8657b2fc810737af34bbed60ee675bf677",
+    "256fc129b17cffd7653fa0a9e2d460c932b8f5dd4d250047cf0e35adf22adfeb"
+  ],
+  "not_opened": [
+    "7863a313746898637b295c06f55f3ce10c6baa1591aec813e3d328f5861bf7c4",
+    "c2f26811bcb291a551c1fe96843b4230b6f105265b15705e3e83fe449d11e5fb"
+  ],
+  "about": "9ec5eb3d04b72d497d8970f1918ec6b7738b398d3ddfa4c941b9693a8c6effe8",
+  "statement": "Let N ≥ 1, χ a Dirichlet character mod N, l ≥ 10¹⁰ a real number with N ≤ e^l, and s a complex number with re s ≥ 1 − l⁻²⁵ and |s| ≤ e^l. Let entireL χ be the function z ↦ L(z, χ) if χ is not principal and the continuation of (z − 1) L(z, χ) if it is, and let 𝖿_χ be entireL χ, divided by z if χ is principal (so L(z, χ), times (z − 1)/z, away from z = 1). If χ² is principal, assume |𝖿_χ(z)| ≥ 1/l whenever |z − 1| ≤ 1/l. Then entireL χ does not vanish at s, and its logarithmic derivative there has norm at most 2 l²⁵.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "c7c8a0ed0da95bda6c0b202b091e072536a9067f33f254fb210f3add8436f56a"
+  }
+}
