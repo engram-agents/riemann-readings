@@ -11,7 +11,7 @@
 
 ## Proof
 1. Take ideals `𝔠_𝒞`, one in each class with product `(1)`, CM lattices `D_𝒞` with lattice `μ_𝒞 𝔠_𝒞 Λ`, and `u` with `u^(12h) = ∏ (μ_𝒞)^12 disc(D_𝒞)`. At each `ιₚ`, `|ιₚ(u)|^(12h) = (∏ |ιₚ(μ_𝒞)|)^12 ∏ |ιₚ(disc(D_𝒞))|`, and both products are `1`, so `|ιₚ(u)| = 1`. {lean lines 703-715}
-2. Fix `σ` and put `E_𝒞 = D_𝒞^σ`. If `Λ^σ` is `w` times an ideal, `E_𝒞` is `σ(μ_𝒞) 𝔠_𝒞` times it; the `𝔠_𝒞` times that ideal lie one in each class, so the summed limit formula applies to the `E_𝒞`. {lean lines 716-725}
+2. Fix `σ`, put `E_𝒞 = D_𝒞^σ` and write `Λ^σ` as `w 𝔟`, `w` a nonzero number and `𝔟` a fractional ideal (ideals and lattices). Conjugating a multiple, the lattice of `E_𝒞` is `σ(μ_𝒞) w 𝔠_𝒞 𝔟`, and the `𝔠_𝒞 𝔟` lie one in each class, so the summed limit formula applies to the `E_𝒞`. {lean lines 716-725}
 3. Let `B = area(Λ^σ) |σ(u)|²`. The product lemma gives `Σ_𝒞 (log area(E_𝒞) + log |disc(E_𝒞)| / 6) = h log B`, and with step 2, dividing by `h`, `log B = c + log(2/√d) + 2 log π`; as `B > 0` (`u ≠ 0`, the discs being nonzero), `B = π e^c 2π/√d`. {lean lines 726-755}
 
 ## About this proof

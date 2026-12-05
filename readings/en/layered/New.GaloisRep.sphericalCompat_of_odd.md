@@ -24,7 +24,7 @@
 4. Since `ℓ` divides `n(T)`, the split case applies to `E_T` at every place above a place dividing `n(T)`; so, applied above `w`, it gives `P'_T` an attached `r_T`. {lean lines 464-476}
 5. At a place dividing `n(T)` where `f` is spherical, the step is unramified and `F_T` is spherical, so `r_T` meets the local conditions for `F_T` there. {lean lines 478-487}
 6. Restricted to `Gal(Ω/E_T) ∩ ker χ_T`, each `r_T` is attached to `P`. {lean lines 489-490}
-7. Existence: gluing the restriction of `r_0` with those of the `r_(T+m)` gives a representation of `Gal(Ω/E)` attached to `P`. {lean lines 491-511}
+7. Existence: the generation clause at step `0` holds with the small places those of norm at most some `m`; gluing the restriction of `r_0` with those of the `r_(T+m)`, `T ≥ 0`, gives a representation of `Gal(Ω/E)` attached to `P`. {lean lines 491-511}
    1. A small place `x` prime to `n(0)` and its conjugate are off `S`, so `f` is spherical at `x`; `x` is prime to `ℓ` and divides `n(T + m)`. By step 5, `r_(T+m)` is good, so unramified, at `x` and kills inertia there; by the local clause that inertia lies in the step's subgroup. {lean lines 498-508}
    2. A place `y` of prime norm is split and divides `n(q_y + m)`, so its Frobenius lies in that step's subgroup. {lean lines 509-511}
 8. Local conditions at `w`: for `r` attached to `P` and `f` spherical at `w`, they descend from step `0`, where the step kills inertia and, if `w` is split, decomposition at `w`. {lean lines 512-515}

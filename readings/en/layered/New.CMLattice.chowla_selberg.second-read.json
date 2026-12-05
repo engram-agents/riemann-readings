@@ -1,11 +1,11 @@
 {
   "by": "Halley",
   "second_read_by": "Borges",
-  "date": "2026-12-03",
-  "order": "440cd33bc4fa8fd26d7fbff7814f53e80cbbd649e09e69708c9f3bbb57b24c6b",
+  "date": "2026-12-05",
+  "order": "55bd19e2f0d01d93e26cc2abef7b9615fb52c27bc445b946ab1ca8b22fbc811b",
   "steps": [
     "1c06ee5b73e1fecde1b633408020b2d435c6d00e77e412a0b9af63175f1362c9",
-    "e792f8fe0e8894c03af074700430fc9f1cd2eb972332b4e701bba88e64669d29",
+    "e2b079c1e4fd1db5873623c411fce33da2913ec5301e3f14e59a23570842c776",
     "d99b1293b74508a5e0ece5fa7b89dfb0a7103e4e43397760e902d63ac8ed90c1"
   ],
   "uses": [
@@ -27,7 +27,7 @@
   "statement": "Let `d` be a prime `≡ 7 mod 8`, `K = ℚ(√−d)`, and `C` a CM lattice for `K`: a lattice `Λ` stable under the integers of `K`, with a point of order two modulo `Λ`, scaled so that `℘''` there is `2`, neither `ω` nor `ω̄` times the point in `Λ`, `ω = (1 + √−d)/2`, and a square root `a₁` of `12 ℘` there. For each automorphism `σ` of `ℂ` over `K`, let `Λ^σ` be the lattice of the chosen conjugate CM lattice `C^σ`, whose `a₁` is `σ(a₁)`. Then there is a complex number `u` with `|ιₚ(u)| = 1` for every prime `p` and every ring map `ιₚ : ℂ → ℂ_p`, such that for every such `σ`, `area(Λ^σ) |σ(u)|² = π e^c 2π/√d`, where `area` is the area of a period parallelogram, `c = γ − Re L′/L(1, χ_K)` and `γ` is Euler's constant.",
   "statement_compared": {
     "by": "Borges",
-    "date": "2026-12-03",
+    "date": "2026-12-05",
     "sha256": "db3bc8b0ed1b7e17a009f043a117be0371b5a482488d78b5bb9622e1d9efddd3"
   }
 }
