@@ -1,0 +1,43 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "f74aeea561b702d299d4057d9754be9e1a9ef1629e7c58a1002e5856ba6fd18d",
+  "steps": [
+    "df51a604dde7b568dad0c806bc909d55402546de51ff872f44a6a042c85d17e6",
+    "a36422ac1174fd73a17f8c787a269ab6dfa68c651b06d5d2f7af256ad34ec859",
+    "689ee2b39732839d4b87f27ee475409f93c3b96a17fb3593ee54eb75840453a6",
+    "0aac42f85f724df2fe826d321ce9f4d130631bd74262bd258753dafab0bd0222",
+    "9ffe52864854362e6f6b05f542273f767485f443033e1c213857ac87220c7de3",
+    "2e6d82042f01c88b3b6fcb64f3738a1505bd943ecc517808799bd0b1ec92e1bc",
+    "95523875009bb94ac600e08e081ecb835958f69c98343dff9362d34fe02e8e95",
+    "c5b136200515cae450c0c9bce66542a04348fc1af0a451f5cea934c2b631f55c"
+  ],
+  "uses": [
+    "f91ef5c8c6ac0eb7bb6de208d74a6520e6a18db87afd84f4e1f77286013ea991",
+    "cc360a8837dee79cce1cde6f7de32715e2fedc6d77582cfa7e261e0748708ebd",
+    "79552c42486b41f1dc76ae05ecc60ef469703bf32ef3a38fcc0cf988d9b866de",
+    "8bb21f0b0829cfeba4354e831763a4caa59bbb2ac5b26cfa5ff2407fd2f76f45",
+    "7b408b8104fbf9ee40b132ec99aeb6b0a0a0038f9a783ab4a8f5d4533386e7f1",
+    "18bc477b89b27ec2801ae862110e1a10cd38ec10ffc4f4b8a3415077db05d8a4",
+    "209116f73f18af3c8d1fdb8a075fb24fe02b5770e7b54044d1fc2db35ba031fb",
+    "bc2795f50b7464868c614304012281bbfce93b42b28365728956ac7cdd1d216c",
+    "0003b6724a55a133970b47a0eef95a08c88ed74c7520abeb08a4ec87ab558555",
+    "a8b74b2aaf712fc0864a23e85e101be985ed7c8deb2d4c05165694d779178588",
+    "851476b74b04da8bb7a17c8d17446bc5f8443f2c169dab322a8cdef01e1b401e",
+    "6f5e69e62a7e6b7cfed479fb520f01506cdd181421930fe119adadca070b1ac3",
+    "0c19f4bcc31bc50af78137a6830afc0a97f8ab455af7d0b840e1946d5d19187f",
+    "192dec84c7ae10e72fd68b5fa04a0f93e1f2b505b6c457c64d2e9313d913910b"
+  ],
+  "not_opened": [
+    "6cb58d73361e9295dab50cb0f83e16b4f544cd27dca15bb8c71eb6d6c9ccf16a",
+    "f76e970ac93376047230e4a7240f7827d386b32f7668fe45b6d58066df9d5025"
+  ],
+  "about": "a2356dce17c36988ce481abce7590d5487a71444ceacbc7b0d0c7da6027e4dd4",
+  "statement": "Let `S` be a reduced scheme, `J` and `ι` finite sets, complex points `η_n` of `S` (`n ∈ Ω`) and a map `j : ι → Ω` with the `η_{j(m)}` (`m ∈ ι`) dense, and `P_a` (`a ∈ I`) linear systems on `S` with charts indexed by `J`. Let `1 < r`, let `i` be a cut degree for `J`, `r` and the ranks `σ`, and let `θ_n(v) ∈ ℂ^J` (`v ∈ W`) be nonzero vectors such that at each `η_n` the `P_a` cut out the set of the `θ_n(v)` with `r`, `i` and `σ`. Suppose every point of `S` specialises to a point over an algebraically closed field at which the `P_a` cut out some set with the same `r`, `i` and `σ`. Then there are `A` over `S`, a line bundle `L` on `A` with charts indexed by `J`, and points `p_n(v)` of `A` over `η_n` that form a flat closure of `θ`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "1be84d99fc320e48f4ee2011663854414b2982650580e98109a9cf7e97f6d2f6"
+  }
+}
