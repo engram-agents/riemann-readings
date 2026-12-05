@@ -1,0 +1,37 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "d903c3de7e63d6d37f70f31dc7e4db5392ab70a90a1dd4152c273524edadd660",
+  "steps": [
+    "4dc1f473af0f0fce2fbbff1f739fdf840cdcbfda124f3efcb6b9d0e93b12d768",
+    "9b8cf5e5817984b086cc9e75ed9d0ba75ca1ee7322eb31ea437ef18830be5cdf",
+    "69c961144cc675c2284a8ff372db7263c64acf888a29cb62a420480fa5cba205",
+    "c78069142c279c02cf19e124dcb96e90f17c506965cea0e55725802af9ad1b5e",
+    "31cd1a0302bfca1fa037942e03e5a1d923d15a992ab0b8436732d7c2868d6eb9",
+    "c3ed13d4419519af75fdb585dba107000b6ef9ec723c4cc316552b5e6165c9e6"
+  ],
+  "uses": [
+    "4d84577e35024ca4aeab052d793c1defa3e5789fae762731dcfc9327f1dd1d01",
+    "7d4dff6e06131378b3ebdec78c9c46a2de3189059834fb650ab89711dee730d7",
+    "07825543e9ad31d3aab34312c924d1e5bef6b1c3acf7ac4b54ef1ae85355f770",
+    "6a77ae0aef7e606d9cf80e85b63221cb7d8c1e271feeeef86ba93d9b5bb91b31",
+    "dc3dd66759ed97b852a3e26f31e8351b12b0f5bc52724ed3ab7ffe57b3a7063d",
+    "8b1c805108ffcb9d9a219754db5288327db9113a8df7405325572fa5626c34e6",
+    "c768f51b61bc0e364cdd155f6057896c57109d72ce732cf910083aea9046c096",
+    "39078f6f5604be1c676d0e5bfa1d3f9654e28dc5a2985b0af880055fe38b46a6",
+    "4e36687788390079dd419aea93ba60b210ff7ab119c4619d67480f84e33a537f",
+    "ea563f201ac2f8e038926b12b36bd0823abf7e3f3c88deaab203507e1e844f3c"
+  ],
+  "not_opened": [
+    "00a7c3089eb0362d3455a0ec7885987f89726e88508582665c9dbbdcd57a02ba",
+    "906a03e3f1711d78b203020ade9ab8e200c0d257cc39369f9be63aac9d9ed7ef"
+  ],
+  "about": "9b94b2428b6080981ca47785814604d1bb170e053dc23889a5cfb84f928f9011",
+  "statement": "Let `F` be a level whose group measure is Haar, with a shape of `ϱ` hyperbolic planes, `Γ` a gauge, and `K` a pairing kernel at floor `j` for an element `w`. Let `j ≤ l ≤ ϱ`. Then the integral over the position ball of `Γ` in `h`, for the group measure, and over the measure `θ_l ∗ ⋯ ∗ θ_0` of the floors up to `l` in `g`, of the weighted square of floor `l` at `g` and `h`, is at most the product of the costs `γ_i` of the floors `i < ϱ` times the integral of `|K|²` over `U∖G` in each variable. The weighted square, the costs and `U∖G` are as in 'What this proof uses'.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "36141495df1202e6e53c38d8c285823a256ff3528056b32733a8f7f616262e92"
+  }
+}
