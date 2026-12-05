@@ -1,0 +1,42 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "65f6e2a1daad7f4609c2fdfc4d25fdcdafaa4fd690467fe4b3f16f508de39624",
+  "steps": [
+    "636bf0a9e62445a2b61e54a05728ed2565d9f555e58063047ffa0bc54a87e972",
+    "b7344285eb21513f205060fc527e73852c90ef7347ae2c7c24c3fcd0593f18fa",
+    "4effc8d23f03cf3ebb5f9c42dfffbda706f3cfbc1d51929815746ae0d2c64385",
+    "03eb449a7ab16ee29d320965784ed50ae1358ff8480d0905e432a89a368ff01a",
+    "a84bf5f1c27b11171b9952770ef5f158cd135872706f7d2c41de5eb90ef8b189",
+    "f7e7bd4389b94446e427837a5b918046834ae697b6f2621fe9ab0a47b55c4e5e",
+    "374c43b027b1a399a94e815513442e4e839f1f2239221a89a50ed7b1c553718d"
+  ],
+  "uses": [
+    "71cde4a7d0ea33b73712befd78a5b80b6939904a96322aab699c2723bc0234b5",
+    "a49080dda48d6b428ddd17005e6d7c77943bf1f44cc116ee0dc753c8ee0640f6",
+    "08c763f149fc264aa643bccee929f22a270be35543d99beb2d3dbed73e14ee7c",
+    "eec44f8f5c6bfe0215090fd332bb9b60aa7626abacee5fa0491d76baa8ed373e",
+    "4b2d61dd2e36c7571fa05c44a0f9c2ed3e2dba176863ef0a22301268644ee26f",
+    "56684a84bb44e6afd879caf28f2b7407d4b185faa5d9fd134906c2e1e24dfba0",
+    "01ae927923f859cee64129be67cf028b02bfebd833dc9d27a831d250585c9d85",
+    "40d54a44da05d4e7e420d9ffbffe11e69197c6b17bef3676fef44b32115fde54",
+    "52cd2f3c19fa8b7e606f9827d31f8355a74c1b5f79fde9e617eab914f6364078",
+    "7c442580dbb17b2ac68a220044acee6e153827dbdcd0d22a08cf0f65bfae9c56",
+    "5f2a7205468e859a072068edc090f88753a127b699387bf21f5f54600c009da0",
+    "85c7dea6603896f58d90daec3a85f945e82b1797acc870f6a2c5acf8dbe17f25",
+    "5e158ba5a055af65caee67dbc7751b21a2828226e72a151e208528f4c13be669",
+    "764e2c965b1e8b24233587f41179fd8381927ca9f7c441e4bd0eb07508059ec5"
+  ],
+  "not_opened": [
+    "223c4be6a14e5dff2e0b86a6579a82d73e61bde675e15ebd2ad15c64b9c4d97b",
+    "491f120f264b0d113d1d5e958029d0c33c885fba46e13967f5c7a98256098796"
+  ],
+  "about": "92ed7741f11ffc5f29b5a7796e182ba1a240fc4b845467ec903057f85bbe256d",
+  "statement": "Let `ℓ` be a prime, `D` admissible data with CM field `E`, `O` a descent pair over `E` with chosen places `w_i` and character `ψ`, `ϑ` a twist, and `c` labels in a lift setting for `O` and `ϑ`; let `c′_i` be `c_i` with its roots multiplied by the element of the residue field that names `ψ(w_i)⁻¹`. Let `R` be an `ℓ`-adic representation of `E` of rank `s`: conjugate self-dual of twist `1 − q`, of empty level, with jumps `J`, and with inertia at each `w_i` acting through the roots of `c′_i`. If `s`, `q` and `J` meet the weight conditions, then `R` is like a main summand with jumps `J` and string length `q`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "a2d840bd428d6f83061264947bb64bf171f338e219060c786a3b359b99623dcc"
+  }
+}
