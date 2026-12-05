@@ -14,7 +14,7 @@
     "748e684b5954132bf1396b2446b16458643f566ebd9ab7c8607b728fe14a5a0a"
   ],
   "uses": [
-    "d23471c93bd10f14edda1b955b11180de0a65bcc58ff35a72fba628060ebaf51",
+    "a6d761e5c9e274ceec639f55f4d489d3636cfa40e4a355e91bfef14411d6d232",
     "ef96e2b3d1e68b77893d516968c028a480adab66f88f72207bdaacea43265fcc",
     "94413d3d74c46159fa4ff3ecfb699d80d559b316188927bfdd70933f52c03081",
     "d721f627de3109facb460710a7d1248918775bf5b7e95e2233e39983664c5b15",
@@ -30,10 +30,10 @@
     "90d2bd6120ee76f5350f417cc5edcdfd8a825dadc7098c42cb3a4d5f6f47625e"
   ],
   "about": "576d831ca772df142a0c0016a8eadfdb74dd89d23d8b266bba03d7957a8057ee",
-  "statement": "Let `S`, `T` be hermitian spaces over a CM field `E` with Weil data, of ranks with `2|S| < |T|`, and `χ₁`, `χ₂` characters that twist the Weil representation `ω` of `U(S) × U(T)`. Let the datum `φ` be clean, let `φ′` be any datum (by default `φ`), and let `y`, `y′` be automorphic functions on `U(S)` of rapid decay. Then `I(g) = ⟨φ′, ω(g) φ⟩ ⟨y′, R(g) y⟩`, with `⟨φ′, ω(g) φ⟩` the matrix coefficient of `ω` twisted by `1`, `χ₂` at `(g, 1)` and `R` right translation, is integrable on the adelic points `G` of `U(S)`, and the Petersson product of the theta lifts of `y′` by `φ′` and of `y` by `φ` is the volume of `[U(T)]` times `∫_G I(g) dg`.",
+  "statement": "Let `S`, `T` be hermitian spaces over a CM field `E` with Weil data, signs and ranks `2|S| < |T|`, and `χ₁`, `χ₂` characters that twist the Weil representation `ω` of `U(S) × U(T)`. Let the datum `φ`, a Schwartz–Bruhat function on `Hom(S, T)`, be clean, let `φ′` be any datum (by default `φ`), and let `y`, `y′` be automorphic functions on `U(S)` of rapid decay. Pairings are conjugate-linear on the left, and Petersson products integrate over `[U] = U(E)∖U(𝔸)`. Then `I(g) = ⟨φ′, ω(g) φ⟩ ⟨y′, R(g) y⟩`, with `⟨φ′, ω(g) φ⟩` the matrix coefficient of `ω` twisted by `1`, `χ₂` at `(g, 1)` and `R` right translation, is integrable on the adelic points `G` of `U(S)`, and the Petersson product of the theta lifts of `y′` by `φ′` and of `y` by `φ` is the volume of `[U(T)]` times `∫_G I(g) dg`.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-05",
-    "sha256": "bf48f00635c16a8fbb551bdfc90d74d47430b78c813d6e5ca35263d0c5182093"
+    "sha256": "67c89cfd1a05e14d7cfe02944123c1def4eb5716353364ea1b25889edb9ac0ed"
   }
 }
