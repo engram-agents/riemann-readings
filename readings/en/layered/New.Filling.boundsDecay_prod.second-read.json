@@ -1,0 +1,32 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "e4429c1fede3cb696d18498ae12c4224d74466c59463c0af084bdfd57b5aff59",
+  "steps": [
+    "40650b1aad1875183d65e08e0d090d69457de1a5e8126f9d4d67dc9da4deb79a",
+    "662b535eda5ed1af66ee9c98abb3ee17e8871757d3be5102a96d7e1c0aba6b64",
+    "487d9bebe3096d5c3beb6be61b3cca87b737bd69562b1aa5f95a8783e12a205b",
+    "3ec5fceba9f8d67bea4902e1962dfcfefdd382995f1c2aefd7f4b381c3025f68",
+    "627ff8c7e35530ce066a6bc889661e4bd7f8c867733d5b7d8cd3b45b52857d6f",
+    "37d2a02a114870772ab498e1fd62b0b026a06e413a724f51b18083c398b9bf42"
+  ],
+  "uses": [
+    "867f9434388fb94f929bd473318d0e02367b2963d5d3d29bd19e4ab89e80bf4f",
+    "89d9ea782b6df0e3baa318581cb7fe4fbc59c4e63868673b3fd78d408319a7fc",
+    "1bb4d22d9a2a75a30bd441e6c0de661d1eaf918c79d47451761ce9d8d085c1c5",
+    "59d4992a371bfa511a41f260c4821ca6303c45482c4c46b6d8216e357b329c96",
+    "1e987e28a159296470cb18697b0837158608e79a92d10b10b67020855f693c8b",
+    "b2a729f0c13aea0ab13f6df3df02e4f16469a464949899c9e3986f6bfa712c8d"
+  ],
+  "not_opened": [
+    "124b446a160600425e40bf9ed237a126d0e7267477e17f64365b88b10500c00d"
+  ],
+  "about": "a5037c3d3f4fd9e813e93f6f48b17e956b14145a43f8810127073c2483087b07",
+  "statement": "Let S be an admissible filling over a CM field E, with shape integers ϱ, n = ϱ + 1 and k, the number b, level M and prime N; T a finite set of finite places, O the integers at T, f the number of infinite places; m_v = M Φ_v(ϖ)/(2πi), Φ_v the CM type's embedding, ϖ the generator of the different; frameScaleSq(v, j) = m_v^(2(ϱ−j))/N. Let Δ(ξ) = (∏_v Θ b^(2000 n⁹) dampedPower(‖ξ_v‖⁻¹)) · [O : ξ_T O]^((k−n⁷)/2) / [O : O ∩ ξ_T⁻¹O]³ · b^(n⁹ f), Θ the shape's scaled volume ratio, dampedPower(r) = r^(k−n⁷) min(1, r)⁶. Then for every j ∈ ℕ, every c with ‖c_v‖⁻¹ ≤ |m_v|/M at each infinite place v, and every finite set X of nonzero y ∈ E integral off T, the sum over X of Δ at (c_v Φ_v(y)/frameScaleSq(v, j), y) is at most (∏_v Θ (|m_v|^(2ϱ+1)/(MN))^(k−n⁷)) · b^(2002 n⁹ f).",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "fc19371685926c329118d438bf29cdd50de647df3ad7c25e3182ad9650b068c7"
+  }
+}
