@@ -1,0 +1,39 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "679b51cd7ed715ef62e6565916d7e9c20587fb7fc8c9dcc02737209d383f4a35",
+  "steps": [
+    "9ff5154473a10d57659e3af548799748a2aeb55e19effe42d536c9c863e55362",
+    "c3a3ff8df1e541372c18a4eb38f309dc9e772402377d52c61f6318afcb631198",
+    "dfccb90d0b934907a06379722dd737bd4c77bbd1ddbb2d44411bc8ce8e53c005",
+    "9589c2107ae7de3d30e3d475ab02eb53d14b7e6e54c0579534780c774f532e94"
+  ],
+  "uses": [
+    "be81d88cff2b683e355739516b9be339e089f28da5c182b3d9a3123423214177",
+    "ed864d5d6feb22c23973ed0dc63516289cb29e11734f922818f1e74891a448f1",
+    "40a349c9c0b95645c54ea2688e344d3af3fc4845b0596c43cba3539a917b33a7",
+    "b2cc7a6fbd4325e55ff6e1a150c00917e9251f8c92b25b58bdf72d8f07792101",
+    "bc955ec5ec69330f652f222e70689ab79da45cdd4cdadea184d57f733310faa1",
+    "59e100448b1a1be0019eff3a1e4a04e3cd2ba42f7ed15a72d8675c030227cf95",
+    "17e4f07e8838ad300a3065fa9329eb58540b1f0d542d944b5fe7823df304a07e",
+    "ab935dadcdebf2c000b71d3137f13428ec5554dab004ba104c799bcad31de5d9",
+    "44378822123d454061075f4c4e8cb22a71a6dfdc2eaea36bc79dfe041dc6bdae",
+    "4c45d77bb8fb020c43a08fea55360a421c0743d81f23a1f5ce0022b7b577ca35",
+    "1539136c5d1fda2b3b222b1d82786d48f33fcf0360aab8e77a1207413a7ce51e",
+    "7b3b0c1b2a2b77af330708104dc3c92d5ed15e6439c0247dcb5b589d5bfd8bd7",
+    "8e9ba9ead8129febcd02390d6c4b48826da393f67052a64873af0e8b1cadbb3d",
+    "f31e1451ffbbee46a18f7bb6d61980f9c6082c75f841a71f960994758e1b1f5b"
+  ],
+  "not_opened": [
+    "8cf930b31302e3f89c91059df93365e5d289aacec857dd7e2afd42c91313bf14",
+    "f1ef965c9d2c1e15b1c711d9c8427b6e4e70b9167d845df66959501f4609c5b9"
+  ],
+  "about": "3f6fdb35086904902987b0b547abab795cf3d2431f1c4c1d66e77c9dfc5890f6",
+  "statement": "Let base-adapted A, X split hermitian spaces W′, V′ over a CM field E with Weil data into W, V and a hyperbolic plane, rk W even, σ listing the standard data's finitely many rows; 𝔠 split tame, of character ν, ramified at S; Schwartz v, a matrix y at S, g ∈ U(W), u an idele; 𝔣 a datum factoring along the line for v, y, g with constants k_τ; c a finite idele whose translation removes the finite factor's uniformisers at S; K = c⁻¹α₀, α₀ the scale idele; ρ a Haar measure on the finite ideles splitting the ideles' Haar measure, in ω or ω̄⁻¹ (sides τ true, false), as Haar times ρ. Then for λ > 1 Tate's integral of 𝔣 at λ or 1 − λ respectively converges absolutely and is the side-τ cone kernel's integral times k_τ ν̃(K) |K|^λ L^S(λ, ν) vol, ν̃ the base change of ν, vol = ρ(unit finite ideles).",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "94c723eff999ae734e35a18040ef85dd0d11d61e35920687ff158a1e4bdb9b83"
+  }
+}
