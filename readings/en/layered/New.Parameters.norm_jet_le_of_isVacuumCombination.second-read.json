@@ -1,0 +1,33 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "16595b7be2c67cb4dfbef6a739a6c29454570afa250d0391c8e9f1850ace7003",
+  "steps": [
+    "1cb93dea11c0122a3d0281f0f5ee331967bc287fe2974bebc3e1509596edf81f",
+    "1f015eb451a01bd0cfb06ed050683585b5dc28ecb13953384b21f678aadf84e5",
+    "bc239eb1525a1cc499de6e29ff4882cfd23612c9c7c48555cdc60b56e4c2cc64",
+    "7fdf197ae2eefac0b5c4fdf9e9a0d5f546377cdff5b9387d07a890b35553d94d"
+  ],
+  "uses": [
+    "c1bb625b6e607e0066cd0d967be9ba0e5c0e122d8305414be1f126483c7c0a5c",
+    "e42ab27b392cf49f781c7f3073004f07559881905f8f9079aaa4e639c5dbbe71",
+    "ecfab425338db9a1ed4b9faf2ec4d85f290fe3722014785417d61ab6c5dcb72c",
+    "f5ed0ed96d34c6e157cac9dd2ac028cf90cb2eb7ff94384c3f35b469ef9d6856",
+    "8caa3662a52398c69ef8d57a2e1500260df1d2f6ed33414d16607fd0cbf5645f",
+    "ec5f1a7f068c4a6a5ab5b6b20178b6f74eca9a9244732626947f194ae6657036",
+    "cfb002ebfbfd3dd20738ad2074e8983921c9f677c19ca5a640df261cb9c1c789",
+    "42f6388439f77824731e9652c77d1d71b1523af7d86878d23b66ec673609b59b"
+  ],
+  "not_opened": [
+    "02a0ef39507fbfe814bf1aaa008458394ebae25fe9a2729429b3159cc727a7ff",
+    "02ad09a1e0b22bd6f7b8e73d5af80c88c239976de912d689230945d2620ed9b7"
+  ],
+  "about": "cba69eceed38325b9e36a7a2ed1e70bb4db43a9e3ec84e10dff4d3e677e6cc8a",
+  "statement": "For parameters `P`, a level `s`, its field `E`, infinite places `Φ`, let `f = Σ_ξ r_ξ ℋ_f(ξ) Θ₀`, on maps between standard hermitian `E`-spaces of ranks `n`, `n′`, be a finite sum of finite Heisenberg translates of its integral vacuum with `Σ_ξ ‖τ(r_ξ)‖ ≤ B` for all `τ ∈ Aut ℂ`. Let `χ, χ′` be weighted automorphic characters, `g, h` finite unitary points for `n`, `n′`, `σ ∈ Aut ℂ`, `c ∈ ℂ`, `L ∈ ℕ`, `w`, `A`, `T ∈ ℝ` with `0 ≤ A`, `‖σ c‖²/Ω ≤ T` for `Ω = bigOmega`, `Q ∈ ℂ[Φ × n′ × n]` with `‖σ Q(z)‖ ≤ A exp(w + L R)` for all `z`, real `R` with `Σ_i ‖σ z_i‖² ≤ T (2L + 2) R`. Then the `σ`-conjugate of the jet along `Q` of the Taylor series at scale `c · jetScale` of the theta function of `f` moved by `(g, h)` under the `χ, χ′`-twisted Weil representation has norm ≤ `jetSizeBound B L w · A`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "0aa1de3b62bf50b3be496b50a6e5ad302b959d66217dee22bff06bcbc259adb3"
+  }
+}
