@@ -1,0 +1,45 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "5cb7f898273dc00c3830f17f23c6801e79791d5eb6e3bfcf3df3d4c2d63d677d",
+  "steps": [
+    "803578484ee5abafda32a3daa350d9b4d31c2c157915d5c96026ee4bca850056",
+    "51aaf6705b4d8e5994128d8cd76ac738377b278aae9fddb289e3ee098791a68c",
+    "0483fa9ee65ae4b4ba75f8943a33d1565cb5a348bf82de2222b13d5714d29724",
+    "8e1228f0f549cafce0ef6cedc1cbc963ca39c57df8e6083a77bac968be5c10f9",
+    "e4d2b7d20a697202da248bfd196c53426dd4792ce7aaccd8e0390f9f84964062",
+    "bb0f85820529646990d6db29864de321958aa1f6b418eb59a4cfa2476167d55e",
+    "b7d1b6e4819282d684fdd073bcc6d4d4ebb51a861e3c03015a6cac09928090f3",
+    "1b495dfafdd7e921b03ec96b81705c18d32a05f2270c2b251f13102c1ccbac57",
+    "c70c714fe6998612ce9d34407743ec4a1fba927f84eea02665d99ed5b4dd19fc",
+    "f267f8e57f48deacc297f36e38a7f182dbd4af206eea2919a613b017e9190bed"
+  ],
+  "uses": [
+    "48862da1319dcab20c99f4484eec933bb3cb31ecbc5d281afdd65083d9feb176",
+    "6b25d6e41731c19c1e082be9f07f758f84f432ad881af08feb7b5c09ac3653d5",
+    "98c90c8d8db98d25258df2e3491417d57b2c093d812b996ab7cfdf8749c3ff05",
+    "0f6c43cbb4413194c63caae766ca83438335b542fa11d392c0e0600a1429ad37",
+    "1f10a48ce4c745128a83806e6d0343215f5c45b65f7113116cfc9bfa50bc9d44",
+    "e0105a7c4be4a0123fcf1749f7f5a08af329d45d4ffc6d81b0e49f8010e9c5c4",
+    "6cb7fdea7fa0aed0158306867f5b2b4960b914efb4d3db2b50354dafd636d5b7",
+    "6f3521fd7d9a8117c454987471faa6d440094de13b4b8bfca3cc2c208df7e401",
+    "da7ae48736c76782c6a4a86f762a77ebffaf486a9a21e808fa3e3bf4622a70fa",
+    "691564eb3fe8c5779cb17eacd2d8957d5c2e8423336877950613cd8ddb0a31bd",
+    "9aaeb67f5e4410f322b01a5fcbf9e9cba480fe506f274b57c41f05aafb203eb4",
+    "028d6f3960fcfdf6305d79ad594f60cfc02e8ea6119505bb9249361ba2fc523f",
+    "f89f725e51e1a6b0ca16f63dacd2f6b84f81e2fcf1b581f259aa234cd8fe8304",
+    "281c274070112437fc62df8097bda579ed69230acc726efffd28ea2bf271717a"
+  ],
+  "not_opened": [
+    "cdb5a15d5b5ed02541260516ef54c0b21396ab4201c5eab2cbf0469de4616761",
+    "1e2e0277c06101f57693e5948122a0c5dfaeddedb120416289c91f28693c861b"
+  ],
+  "about": "3bd463876264786a0841998b7618bb0f8065e6c0d549569883aa5354f0da357a",
+  "statement": "Let L/E be an extension of CM fields, the CM type of L restricting to that of E, with Weil data on E and a primitive 5040th root of unity in L. Weil data on a CM field are such a root of unity; ȷ with ȷ̄ = −ȷ, Im Φ_τ(ȷ) > 0 for the CM type's embedding Φ_τ at each infinite place τ and (1 − ȷ⁻¹)/2 integral; a finite idele α such that at each finite place, log v(ȷαᾱ), v its valuation, is the multiplicity of the place in the different; and a splitting character (a unitary Hecke character υ with υ(x̄) = υ(x)⁻¹, equal to ∏_τ x_τ/|x_τ| on ideles whose finite part and its inverse are integral) that is −1 at the chosen uniformiser of each finite place fixed by conjugation. If no finite place of L fixed by complex conjugation divides the relative different of 𝒪_L over 𝒪_E, then L carries Weil data.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "189ff31680834f6cb0099cf96070bf7714f382e37ad173fea39a3cd53769cfd0"
+  }
+}
