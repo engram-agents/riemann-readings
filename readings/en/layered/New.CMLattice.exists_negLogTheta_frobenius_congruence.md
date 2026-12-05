@@ -16,10 +16,10 @@
 4. Let `G = π⁻¹ (q_p g(z) − g(π z))`, so that `π G = q_p g(z) − g(π z)`. {lean lines 266-268}
 5. `G` has constant term `0`, as `g(0) = 0`. {lean lines 269-270}
 6. By step 4, step 2 and the exponential lemma, `exp(π G) = exp(q_p g(z) − g(π z)) = 1 + π H`. {lean lines 271-272}
-7. As `|π| ≤ p^(−1/(p − 1))` (2.3.5), `y` is a series generator of `𝒪[[y]]` and `H ∈ 𝒪[[y]]`, integrality through `exp` gives `G ∈ 𝒪[[y]]`; take `Q = G`. {lean lines 273-274}
+7. Integrality through `exp`, from `π ≠ 0` (step 3), `|π| ≤ p^(−1/(p − 1))` (2.3.5), `G(0) = 0` (step 5), `H ∈ 𝒪[[y]]`, `exp(π G) = 1 + π H` (step 6) and `y` a series generator of `𝒪[[y]]`, gives `G ∈ 𝒪[[y]]`; take `Q = G`, with the equation of step 4. {lean lines 273-274}
 
 ## About this proof
-This is the Frobenius congruence 2.3.12 taken through the logarithm. That congruence says `θ(π_p z) / θ(z)^(q_p) = 1 + π_p H` with `H` integral, and `g = −log θ` turns the quotient into `exp(q_p g(z) − g(π_p z))`. A logarithm need not keep integrality, but here `π_p` is small: `|π_p| ≤ p^(−1/(p − 1))`, the bound the integrality lemma needs, so `exp(π_p G) = 1 + π_p H` with `H` integral forces `G` integral. Its user is 2.3.40, which takes the part of `Q` in one class of degrees.
+This is the Frobenius congruence 2.3.12 taken through the logarithm. That congruence says `θ(π z) / θ(z)^(q_p) = 1 + π H` with `H` integral, where `π` is `π_p` read in `ℂ_p`, and `g = −log θ` turns the quotient into `exp(q_p g(z) − g(π z))`. A logarithm need not keep integrality, but here `π` is small: `|π| ≤ p^(−1/(p − 1))`, the bound the integrality lemma needs, so `exp(π G) = 1 + π H` with `H` integral forces `G` integral. Its user is 2.3.40, which takes the part of `Q` in one class of degrees.
 
 ## Not opened
 - The proofs of 2.3.12, 2.3.5 and the integrality lemma.
