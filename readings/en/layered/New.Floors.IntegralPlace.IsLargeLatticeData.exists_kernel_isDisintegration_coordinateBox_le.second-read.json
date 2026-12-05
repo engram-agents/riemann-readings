@@ -1,0 +1,31 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-04",
+  "order": "87501642e5568cb463a454330d73dff214092ad2266e88da6bb06ae81643214d",
+  "steps": [
+    "3987c5b897d5a04fed51eab31753649b4ca2174938ecb1d7b40af9970ff70b34",
+    "47d2fce683831d158a41fb39af78a0e37e5c285f478db2efd747498ceeb356e7"
+  ],
+  "uses": [
+    "988bf0abaa69e81afe54e9517e4d27ccd88b9ce0ad97245c35b040d79050a9b4",
+    "a4da67958ee3cd3fa8ff5bdbd74d875f9ef408e5ca80d90818f8ac63fa9801b4",
+    "fc68fa6605df49cec1b008c4bd7b322566bb474a8fe23bf1baaa76798d0fff8d",
+    "724dda44064925d7f6b3ff0d5a8baa5e61d84f1503e23d67be66998521cf15fa",
+    "3b35e948b27afdc1572792b849170f1f6d1668496ebee5723cc30bc1800eede7",
+    "4cd97b34f713fe70ffd54d9ab01d01e74f37a4d59889529801e80a6a75dc9cc5",
+    "b7f81ff9af28705d03e33e0f73c5e2ed2a0d0af5a138f7eb6ede6cca21bbe687",
+    "fa6d61442fd57e9c88b4cea61aa513da3448eba2837aa475c9509a967a4ee378"
+  ],
+  "not_opened": [
+    "194389029caf19a0c9a16204ef539be7e4416af1f157075d76badc21f2463b82",
+    "ba9111957621d1fd06106eb1db9ce5cfb3195ff550500684bfdf8b091a29625b"
+  ],
+  "about": "b014f039330992e3cdd16ff98c5094aed8aec29eaac241814149b3cc47e8f43f",
+  "statement": "Let `A` be a finite place with ring of integers `R`, `F` a large lattice datum at `A` with `ℓ + 1` further hyperbolic pairs, and `p = 2ℓ + 4` the rank of its blocks. The volume of `A^p` disintegrates along the standard form `v ↦ v* v` into an s-finite kernel `l` over the skew elements `ε`, and for every skew `ε` and unit `u` of `A`, `l_ε` gives the points `y` with every `u y_i` in `R` mass at most `ζ_R(ℓ) |u|^(−(2ℓ + 3))`, where `ζ_R(ℓ) = Σ [R : I]^(−ℓ)` over the ideals `I` of `R` of finite index and `|u|` is the factor by which multiplication by `u` scales the volume of `A`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-04",
+    "sha256": "1657b2a01c342e324f2406bba717e0d0897d5632a9720cdc9c308f6c25398545"
+  }
+}
