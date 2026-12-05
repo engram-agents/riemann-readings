@@ -2,10 +2,10 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-05",
-  "order": "a3c068e9edd77a21e544c0530b7a7746423eb0874063a89cac70bfa00f9ce335",
+  "order": "e9666e3073fea35b3bb48d02dc47a428b735e48ede488ecbeb5ce6103bfbbd6f",
   "steps": [
     "53b8c075ddbb10bbf61829b9f511ad51916a837661dade047531685a755b11f6",
-    "f3085e20138d53c2b67f38635c0c511cd12c7a9b78a980b293046c1b1b2b55ca",
+    "3ea06ad07ac7090e59c24772f343598c018adef4eae52403ca01d043013a6fa6",
     "f72339c10cffc9cc55b81a47ffa56bd925f17e4e2e119f57f9250594a745823a"
   ],
   "uses": [
@@ -21,10 +21,10 @@
     "56d6363c1e66f8dc4bb72a0f2ce6fe32eb6c3d8335a88ba00dac341c5b2e4dde"
   ],
   "about": "9c97ab81418adef2149a7912750c71cf93079928cd20eef534efc53659748d13",
-  "statement": "Let S be a filling of shape 𝔰 over a CM field E, on the space V = (ϱ hyperbolic planes) ⊕ X₀ ⊕ Ez with X₀ definite of rank k, and with level M the product of its two level primes. For a subgroup A of the finite adelic unitary group of V, let Ā be the image of its integral points in the product, over the chosen places above those primes, of the groups of invertible matrices over the residue fields. Let H and R be the subgroups of that unitary group fixing the basis vectors outside X₀ and, respectively, the Bessel subgroup, the product of the Bessel unipotent group and H. Then |R̄| = |H̄| · M^(f ϱ (2k + 2ϱ + 1)), with f the number of infinite places of E.",
+  "statement": "Let S be a filling of shape 𝔰 over a CM field E, on the space V = (ϱ hyperbolic planes) ⊕ X₀ ⊕ Ez with X₀ definite of rank k, and with level M the product of its two level primes. For a subgroup A of the finite adelic unitary group of V, let Ā be the image of its integral points in the product, over the chosen places above those primes, of the groups of invertible matrices over the residue fields. Let H be the subgroup of that unitary group fixing the basis vectors outside X₀, and R the Bessel subgroup, equal to the product of the Bessel unipotent group and H. Then |R̄| = |H̄| · M^(f ϱ (2k + 2ϱ + 1)), with f the number of infinite places of E.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-05",
-    "sha256": "93d92c7d972191db0c01273be158e330b888d465375de2d1944d6ffb41d4d432"
+    "sha256": "f0f981b1be414e013a8ebf95d574f55b730829b268fd623efe6252885b32c57f"
   }
 }

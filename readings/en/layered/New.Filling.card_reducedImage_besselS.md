@@ -8,7 +8,7 @@
 
 ## Proof
 1. Multiplication `(u, h) ↦ u h` maps `Ū × H̄` into `R̄`, by 4.4.496. {lean lines 616-618}
-2. It is a bijection: it is injective because `Ū` and `H̄` meet only in the identity (4.4.495), since `u h = u′ h′` gives `u′⁻¹ u = h′ h⁻¹`; and it is onto by 4.4.496. {lean lines 619-624}
+2. It is a bijection: it is injective because `Ū` and `H̄` meet only in the identity (4.4.495), since `u h = u′ h′` for another pair `(u′, h′)` gives `u′⁻¹ u = h′ h⁻¹`; and it is onto by 4.4.496. {lean lines 619-624}
 3. So `|R̄| = |Ū| |H̄| = |H̄| M^(f ϱ (2k + 2ϱ + 1))` by 4.4.477. {lean lines 625-625}
 
 ## About this proof
