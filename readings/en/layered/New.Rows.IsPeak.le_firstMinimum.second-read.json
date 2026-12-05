@@ -1,0 +1,36 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "ee93e1e1442eadd41bb3ab271c4a66d3e99ff47049974383e0f26c47e8b470a8",
+  "steps": [
+    "cb7bf1886529bb2bb3e0a5b0abee439fa9fa827970f10da214070c48c1c61679",
+    "b56495aa9989b5f6d001e54debbd284ecac2a4cd7c43cd59edfdd12827478409",
+    "4a0bfacaeaf153f27572647f18c0fa7c916add6c0289ed8aae95c216fc5525a9",
+    "8151e4a5a299684e4bfc8911f20ff2473b274c12c8307d878b83ce6ef3327b37",
+    "6fa94d2022f79340eaaa2f010536ea9c638a0f7d7b4993a99e3800d834a85b4d",
+    "b26bcfbcf929dd484e3917cb54ffc4c8943839b4c77b7efcdd62a35a857fc1b5"
+  ],
+  "uses": [
+    "08c1e0e98c19fa22147b671bfed03a76c1ff105cdb21eb42da42706b54f7063c",
+    "b6f4680263d22767af9e6ed37e8a08c7baaefe4b9d93b0735e6ac167c1d612b7",
+    "9be64afedbb4621d0dba9e3eb0110b2d9f8dfd81ef84bb25774181c697dc7381",
+    "f43faddb2461858337ba58fd695fbdf4bc7bc0da06f95fc7f9855c1d75b954e1",
+    "ed0c266a81677ab77f46c7bda6606a2aec039f8cf2b868926d4ff60a1141dcd2",
+    "ce63a2a10e035e90be90e9760305cd4c7137d0320dd4ae320f76d7184921cb16",
+    "76710a511eed15376d45f9fc56bf5a620b220505cf397bf184cc2ad205364879",
+    "c5dad6715b6708ac986d9387051f2cde2119a4bd1abcad38526127f394d90cdd",
+    "a1ce277ed1e6015c83b3406493b382f519adbb0e4d68f3e1ae43fbb82d218aa0"
+  ],
+  "not_opened": [
+    "b96c18c782d41e78dc52c79dc29795d05229d897d6d4ad33b939e3eccdca298f",
+    "5f4d035473181754354bf1535f9968a482c9e077136ba1c70588d441d1868ade"
+  ],
+  "about": "0379ade6ad04216997d82cf4ec340d14f96ee5330237a40568470018baaf4792",
+  "statement": "Let E be a CM field, V a space of the adelic unitary group G of signs s, o an order putting the signs +1 first, and u a weight with gap 1 (u_τ(i) + 1 ≤ u_τ(j) when s_i = 1, s_j = −1) and entries in [−A, A], A ≥ 2. Let p be an integer of E with p̄ = −p and Im Φ_τ(p) ∈ (0, A′] for the CM type's embedding Φ_τ at each infinite place τ, A′ ≥ 1. Let F on G be left invariant under the rational points of V, right invariant under the principal level K(p) (k integral, k ≡ 1 mod p), and such that h ↦ F(x(h, 1)) is holomorphic of weight u for o for every x ∈ G. If g is a peak of F (|F| is bounded and |F(g)| exceeds half its supremum), then the first minimum of V moved by g, the length of the shortest nonzero vector of its lattice cut off at 1, is at least (AA′)^(−1/2).",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "4ba87cf5fb56c63086b0910664f8658f86563ef8de1b21a62a8f8bf508dbe62a"
+  }
+}
