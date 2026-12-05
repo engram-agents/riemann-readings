@@ -2,9 +2,9 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-05",
-  "order": "a0c11f70d41a7b25e0f4ae1b23dc27c0262bd4968380fce07d686bd48b955808",
+  "order": "53e1e0be448f288aca7c11ec85fcac0d1cf792384528f9961783b53249fd72b2",
   "steps": [
-    "60dc19b2e9a31b0504d838f27db44a982addabf75d5240e3df83d63046ca6a82",
+    "9082963dfd8434e5066d7fe01f523c176c3de6c3d9635eab4ca96fa2f6f0451f",
     "aef8ede0ca71583e4cc389f5fd84d0bccd7fddcda973b5f79e988edfd5e1a8de",
     "01b111dfbc91b42e04e03dd03f49c78b6a3b59367d06d8b3137c8e71354bceeb",
     "1b7a8cad78da8b874443a32c78c28e0f011bbb8fe52c7aa0318dd3696dcff294",
@@ -15,28 +15,29 @@
   ],
   "uses": [
     "feaefef13db4ad95dede6dc398385e3f3c9e02b99b789b89c2be8eaa8b19a413",
-    "d9b394c92ec0b137a339a38076452e1756a03498d2bcf7f9c36932908d270e31",
+    "b504c3e0d24952724f1de8f5a54a16b0951a65c861d17306bb201198dedd4dc2",
     "e98991d4311919a47c10301dee658a74aafa72b29a91753fc2f70c6c20290c5a",
-    "5c7bf28ed42c7e77d54da32e9cd467104ff2499cab442a5bb7d00661731baf50",
+    "e260448b0734da26d084b9663587322755a1fb01aebed281de96252528b32c87",
     "a74ee99ef2ac262004e0e8851b494ca0ec5495b554a5745d86ef4455431c7c26",
     "ba810d2fb6a53bf743252af77c12190a7b72f23a7c1c49bb32ff89c6fc0e46af",
     "fc3ffd6e6b04557bf16fc89c6c9a41903d574592abec4c2c1db9f9209dd49c3d",
     "c641378d341d17965b3804c9b186110a5a5da939c4fe44300f021c94f3528996",
     "cbfb4843de4cbd4965d5ab6b896df0c8a4c0ce1c2d5f96596c7dd7c76041172c",
-    "957e173eb48a273f47832d4bd069b4caba06ef0878947bcad71e531175e13673",
-    "e08bd90f12a29fb13be45221ef274a88797c4589d28f3f487a6ccce435038322",
+    "97efce0d3521804e726b4080df2717e71b47f889ed5cdfffb810f2d3feb4aa21",
+    "d001bc190fe1e59916e0b7c91f4999a316212496cd1d8866278aca4b18907c4b",
     "68114bcbe22529f0a8743950f61c86d155a04dc349686aa21a0bf3ee169e0d74",
-    "e275b181704013588cc0ead958fbf5a35d6ad8a6b53b8175bb2be8164df04be4"
+    "3fdd171324d58348523d57024785e55eae135058e838d88b6c0e8ec9b2262327"
   ],
   "not_opened": [
     "207444cfee9f91afe527002126abc0b2278de2847f2a383d1b404fd7fce3a308",
+    "c75a018642d73bdd763bd7b44762a677d38f0fb37c661d201fc1ba6cefa69bc8",
     "873ebb087e2b648bf8ccacb6baaf6f3bd4b48c231a21a219b0146091e01b2e95"
   ],
-  "about": "c0a08b498adf8a07fc2dcb42aef80836f7be8ab6107f3b8b2008877a56706427",
-  "statement": "Let `ℓ` be a prime with `ιℓ : ℂ ≃ ℚ̄_ℓ`, `D` data with ranks `r`, `t`, and `O` a descent pair with hermitian spaces `W`, `V`, `|W| < |V|`. Let labels `c_i` at the chosen places form a lift setting with a twist `ϑ` whose modulus `Q_ϑ` is auxiliary. Then for some jumps there are base data `B` of the weight of `O` with: (a) every `P_c y`, `P_c` the type projection, is a form of `B` with no extra level; (b) `#GL P_c y` is integral above `ℓ` if `y` is, `#GL = ∏_w |GL_{rt}(k_w)|` over the chosen places; (c) for finitely many places `U` off the bad places and a system `ε` of `B` of level `U`, its normalised representation `R` is of the type of `c`, of level `Q_ϑ`, `U` and conjugates, and `(R g − ψ(g))(R g − 1) = 0` on inertia above `Q_ϑ` and conjugates, `ψ` the avatar of `ϑ⁻¹`.",
+  "about": "8b4338bd902db9c10845a8f19b127abe8950558354f547d022bed49da551f7b9",
+  "statement": "Let `ℓ` be a prime with `ιℓ : ℂ ≃ ℚ̄_ℓ`, `D` data with ranks `r`, `t`, and `O` a descent pair. Let labels `c_i` at the chosen places of `O` form a lift setting with a twist `ϑ` of auxiliary modulus `Q_ϑ`. Then there are jumps `J` and base data `B` of the weight of `O` with, for every form `y` of `O`: (a) its type projection `P_c y` is a form of `B` with no extra level; (b) `#GL P_c y` is integral above `ℓ` if `y` is, `#GL = ∏_w |GL_{rt}(k_w)|` over the chosen places of `D`; (c) for every finite family `U` of places off `ℓ p₀ p₁ N` and every system `ε` of `B` of level `U`, its normalised representation `R` is of the type of `c` with jumps `J`, of level `Q_ϑ`, `U` and conjugates, and `(R g − ψ(g))(R g − 1) = 0` on inertia above `Q_ϑ` and conjugates, `ψ` the avatar of `ϑ⁻¹`.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-05",
-    "sha256": "244bd35c44c3ae98d702579cd093b871b4779ee7f0677162b8140faf71e05a8e"
+    "sha256": "0364bffee6442d77665ec56a7384e7a8d3ac053a6102f051661fc3cfa3a508f8"
   }
 }
