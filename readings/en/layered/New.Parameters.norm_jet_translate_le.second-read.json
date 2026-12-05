@@ -2,35 +2,35 @@
   "by": "Borges",
   "second_read_by": "Halley",
   "date": "2026-12-05",
-  "order": "b5e80be73d73227f48949e269bde87dad3e38037895d729f2a405a48d7e3a5f0",
+  "order": "a9bf1360c912261a58fe5a53edf5ae0047c786b02cc999ef216056aef1aab0ef",
   "steps": [
     "9b50e111fd9c3123e8b8d7c349fb91e362bae194cad0361fa3cf13850d23808f",
     "09ea18de14e6503e063721327b5df446434963587dbcab5332e96911cf6bce3f",
     "935360fa1ea3deb4098a20e794595eef7e741238662faff4dffd622dd6635c39",
-    "a91fab6321b23f168db7d7b9f5492a0835f98c7b3b0468d90ee1adbf74e8c78a"
+    "64926b5da97338a0f69b4cb8e32c3a74e5b10a73e814538b56e6c1b51183ef2a"
   ],
   "uses": [
     "4ac306c0d78c3c634adb72ec47794ec19ef6b6746a8197a2344f24eae00d424c",
     "6e79715bd9bd1cd3aa5ff969f0a304edb92518f85e811c1f4e12e893e0a17f5d",
     "f7b374ed8563b8ee4e46cee9c86ce2c1d9526d53c87f7b1c81ff6205f036d50c",
     "a9b563b389e0e88c369f72de94e94a0cada7349b557f671c9d574cbe87549d3a",
-    "ecfab425338db9a1ed4b9faf2ec4d85f290fe3722014785417d61ab6c5dcb72c",
+    "9bb189142894dbef5d709ef0c7265a24a2c9879bf9f8806a97a6d74ee16dae00",
     "488e671f5808e8c6e33341266b67192eca1e90b53faf1a4ee3418beb84141555",
-    "07e5f3d1a51d1de687e20750a11b769be62c30b3825dbd40aa9f0e84ea77e6fe",
+    "d2420bde482833b53a17d51917a9321c15b429524875ff94287a5fcdc738fb09",
     "f093d10ffdf6fa82cb3b560aaebbf5653438b554175bfa287e9f565e4927332a",
     "59087d59734de2be5279562b9e3cd961cae846f27e6e128940b32bdd18bba07d",
-    "aa62e7c8e80e24d88906b59cbe4cce6752dff22c4e9b9573069f9875fb586c35",
-    "72d46fb9479a30c633356b6c5e3c06b2c4cb166497aaf9c68b5ed742c420734d"
+    "6fa6c4f3d5d83ad23f57fe47942ef06bc155b0667873246ed087905e459d0f94",
+    "593ca2252a2f9a49b733ecec25b92d0c3912726f3fc40f8f30afc96fa2e3ae0b"
   ],
   "not_opened": [
     "97ddb4a375298d88f109d3393a8b84daca67b55544361a03748a1547d419dc66",
     "de27d52a2acf38155bdef0ef20b693a6df4163e7ce1aafbab1301a35795995eb"
   ],
-  "about": "12ed6e959adce58c9b148884413366a9baf2cba654dabb508a1ab36c8d916618",
-  "statement": "Let P be parameters with K = ℚ(√−d), s a level with field E and infinite places Φ, n and n′ finite sets, and V a standard space over E on n′ × n (signs +1, identity point). Let σ be an automorphism of ℂ over K, c ∈ ℂ, L ∈ ℕ, T, w ∈ ℝ, A ≥ 0, and Q a polynomial on ℂ^(Φ × n′ × n) with ‖σ Q(z)‖ ≤ A exp(w + L R) whenever Σ_i ‖σ z_i‖² ≤ T (2L + 2) R. If ‖σ c‖²/Ω ≤ T (Ω of 1.3.22), then for every finite adelic vector ξ and point γ, the σ-conjugate of the jet along Q of ℋ(ξ) ω(γ) Θ₀ at scale c times jetScale has norm ≤ exp(c_P (q₁ |n′ × n| + 1)² + w) (2L + 2)^|Φ × n′ × n| A. Here Θ₀ is the integral vacuum of V; ℋ, ω are the Heisenberg and Weil operators; jets are Q(∂) at 0 of Taylor series of theta functions; c_P is the constant of 1.3.56 and q₁ the order of the root of unity generating E.",
+  "about": "1a950ddd571dfa50082dc833125b2c4b4fea7d5981b5acc45cc0262923cd4a6a",
+  "statement": "Let P be parameters with K = ℚ(√−d), s a level with field E and infinite places Φ, n and n′ finite sets, and V a standard space over E on n′ × n (signs +1, identity point). Let σ ∈ Aut(ℂ/K), c ∈ ℂ, L ∈ ℕ, T, w ∈ ℝ, A ≥ 0, and Q a polynomial on ℂ^(Φ × n′ × n) with ‖σ Q(z)‖ ≤ A exp(w + L R) for all z, real R with Σ_i ‖σ z_i‖² ≤ T (2L + 2) R. If ‖σ c‖²/Ω ≤ T (Ω of 1.3.22), then for every finite adelic vector ξ and point γ, the σ-conjugate of the jet along Q of ℋ(ξ) ω(γ) Θ₀ at scale c times jetScale has norm ≤ exp(c_P (q₁ |n′ × n| + 1)² + w) (2L + 2)^|Φ × n′ × n| A. Here Θ₀ is the integral vacuum of V; ℋ, ω are the Heisenberg and Weil operators; jets are Q(∂) at 0 of Taylor series of theta functions; c_P is the constant of 1.3.56 and q₁ the order of the root of unity generating E.",
   "statement_compared": {
     "by": "Halley",
     "date": "2026-12-05",
-    "sha256": "d8e225f5df5aeb635773cd607273ec7aee815f2086b52ecf7ef1d9052b64ce59"
+    "sha256": "718200d5f9673d08ca83dfb5bd35adea4eeb907fb051d6955a4fa2d9104ba4e4"
   }
 }
