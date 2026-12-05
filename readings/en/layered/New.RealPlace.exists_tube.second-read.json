@@ -2,13 +2,13 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-05",
-  "order": "65d77b7698bd293383dd89bae30a42241185d6e9ca66e8859abc7e785617da06",
+  "order": "e519e7b4bd2e79b24d22ab6c20c3a6e90c7a95ac77e5386323cc533be7af1289",
   "steps": [
     "6db4275c813edf2b9e38ad41deef867d528353909940c752f8ad8e20cf3a9ee8",
     "7e7102a7f3227f0ae515a5c18cddc63c2e77d0744b828a12aca308e9e08fac85",
-    "706bd46a714d7fc04ff2e4cb2a5fae78ba4c15d5453f99d60cb68c1c208260fc",
+    "5008c6e0dbc6fd922d576b2a371a74cd946acc783ce92bf50a611a7bf90a1631",
     "c1a7e5a2f36a4c5b030a377d61ba0087453578fb11c6eef028ca90cddef1b74f",
-    "024a2ebac71b4924e7a9ef0fd5935c8b44d4b9945100337e74c88906d1b9ee37",
+    "1c0a2eb7d24c67f06ac50f8ecf33188c734e5fe2f804b30035c33d31a8fdd7f1",
     "7f864edec3e3634bfcd6ffab8d5b39891f61c5a0bc39025e7d5054ed7eff04cb"
   ],
   "uses": [
@@ -25,7 +25,7 @@
     "783085fd1495176ab99998e22bc776e7f00ee3af51e60202c9e809d06ac98172",
     "e76e6284566bb7f7d19e3dbc04efa58ce680dd9f489c9134c4ecad0431842863"
   ],
-  "about": "01e93e3401e9eb756529882ce92e313eaa474568c95845a76a72bff4999aaf35",
+  "about": "83d418f023198c348fd23492a5b7f75d9ec7aa41fc2f410d25730a33f577b79f",
   "statement": "Let a Bessel shape have r basis indices, and let T ≥ 8r. Then there are a set C in its unitary group G₁ and a set Ω in the frame-fixing unipotent group 𝖴⁰ with the following properties, for the measure on 𝖴⁰ pushed forward from Lebesgue measure on its parameters and the operator norm of matrices. C is compact; Ω is measurable, of finite nonzero measure; every element of C has norm at most T^10; C contains u y for every u in Ω and every y in G₁ of norm at most T; and for every y in G₁, the u in 𝖴⁰ with u y in C have measure at most three times that of Ω.",
   "statement_compared": {
     "by": "Borges",
