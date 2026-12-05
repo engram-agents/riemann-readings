@@ -1,0 +1,33 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "34255a56b5c119fb2106911f20387b42423c9766cbadaba60c7893a7f1f673a2",
+  "steps": [
+    "1cb93dea11c0122a3d0281f0f5ee331967bc287fe2974bebc3e1509596edf81f",
+    "4f40b4c2066ae32558769153ba02aac6c677c19880012c893c6a5ceeeac301ff",
+    "bc239eb1525a1cc499de6e29ff4882cfd23612c9c7c48555cdc60b56e4c2cc64",
+    "7fdf197ae2eefac0b5c4fdf9e9a0d5f546377cdff5b9387d07a890b35553d94d"
+  ],
+  "uses": [
+    "c1bb625b6e607e0066cd0d967be9ba0e5c0e122d8305414be1f126483c7c0a5c",
+    "e42ab27b392cf49f781c7f3073004f07559881905f8f9079aaa4e639c5dbbe71",
+    "ecfab425338db9a1ed4b9faf2ec4d85f290fe3722014785417d61ab6c5dcb72c",
+    "f5ed0ed96d34c6e157cac9dd2ac028cf90cb2eb7ff94384c3f35b469ef9d6856",
+    "8caa3662a52398c69ef8d57a2e1500260df1d2f6ed33414d16607fd0cbf5645f",
+    "ec5f1a7f068c4a6a5ab5b6b20178b6f74eca9a9244732626947f194ae6657036",
+    "cfb002ebfbfd3dd20738ad2074e8983921c9f677c19ca5a640df261cb9c1c789",
+    "42f6388439f77824731e9652c77d1d71b1523af7d86878d23b66ec673609b59b"
+  ],
+  "not_opened": [
+    "02a0ef39507fbfe814bf1aaa008458394ebae25fe9a2729429b3159cc727a7ff",
+    "02ad09a1e0b22bd6f7b8e73d5af80c88c239976de912d689230945d2620ed9b7"
+  ],
+  "about": "cba69eceed38325b9e36a7a2ed1e70bb4db43a9e3ec84e10dff4d3e677e6cc8a",
+  "statement": "For parameters `P`, a level `s` with field `E`, infinite places `Φ`, let `V` be maps between standard hermitian `E`-spaces of ranks `n`, `n′`, and `f = Σ_ξ r_ξ ℋ_f(ξ) Θ₀` a finite sum of finite Heisenberg translates of its integral vacuum with `Σ_ξ ‖τ(r_ξ)‖ ≤ B` for all `τ ∈ Aut ℂ`. Let `χ`, `χ′` be weighted automorphic characters of `E`, `g`, `h` finite unitary points of ranks `n`, `n′`, `σ ∈ Aut ℂ`, `c ∈ ℂ`, `0 ≤ A`, `‖σ c‖²/Ω ≤ T` with real `Ω = bigOmega`, `L ∈ ℕ`, `w ∈ ℝ`, `Q ∈ ℂ[Φ × n′ × n]` with `‖σ Q(z)‖ ≤ A exp(w + L R)` when `Σ_i ‖σ z_i‖² ≤ T (2L + 2) R`. Then the `σ`-conjugate of the jet along `Q` of the Taylor series at scale `c · jetScale` of the theta function of `f` moved by `(g, h)` under the `χ`, `χ′`-twisted Weil representation has norm at most `jetSizeBound B L w · A`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "9c16add32d94eee1b82b2294d2852fd90145c6d044c2d309509768871cac96f4"
+  }
+}
