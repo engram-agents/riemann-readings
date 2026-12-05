@@ -8,10 +8,11 @@
     "c9674a81695aabd789ad662e1256220ee25488dce2f798eb7746e09196f97d9e"
   ],
   "uses": [
-    "3fd6d82d6a49995739434177309660ca2baa69acc7c64a869a68b62d18655e5e",
+    "1a4cf3960c2985dc992cac8c88f7ea8b3981e7d22b3588a90ac30f6b5b4638d6",
+    "3d082fc6cee7ac2b093afff3a4376db8bc5896be208490a4d9ffab6bd2ce23f5",
     "7a1cb76e502ba3550cd1a3d5ab05fca0ed619b335da8b69d978de07d87fd5468",
     "226985fc034298a830e2b90e71d1840d02452b4fe44d92ce4838f1022cc52332",
-    "3260bf3d0000272629fcd5bd9517c64a6d285954bdbfe305493a712866eac4fd",
+    "1c926769e229f9ac94f467791fcbe059144a33cf8bc70312d04432fa898f8e31",
     "28a21876485bd36d4c315059d015ba2e1e5167e81c7e25f63b0ba0922ad0a110",
     "fddab47e6f8e5ff5a334dcc04f9bd56cab4ee097d1d1b0e9933e18dd58f6d2e9",
     "455537fc50fe8e3ae285122e0e7cfe2526b625acd994250b0bc1fd002cf004f7",
@@ -21,13 +22,14 @@
   ],
   "not_opened": [
     "840c5cb7d97411478a3024305c2d44aae1919055a1148709ea204023a407d3f5",
-    "3981015fd8257ff6b8cc8407ee0e5b51133565942604094ce0ba628360d1e150"
+    "3981015fd8257ff6b8cc8407ee0e5b51133565942604094ce0ba628360d1e150",
+    "22e5d5f64f0a5660d84b3c455ab7f487431a6b780135ac76c9c01b3ee8d5c42a"
   ],
-  "about": "90437f3c09b15d23da0cfd00ccd25e1b079c8da2aa636e05773a84370af367e8",
-  "statement": "Let 𝔑 be prime, E a CM field with Weil data, P one place per conjugate pair above 𝔑, unramified of degree one, 𝔑 = ππ̄, π a finite idele uniformising P, a unit elsewhere, and ϰ row factors in {1, δ} with denominators bounded by 𝔟, 𝔟̄ (δδ̄ = 1, 𝔟 integral; δ = 1, 𝔟 a unit above 𝔑). Let D be a double lift V → V′ → V″, V, V′ graded on X₊ = X ⊕ Unit, X′₊, with grade zero of −V ⊕ V″ = X₊⁻ ⊕ X″₊ ⊕ planes, where V′'s point spans the lattice of the graded basis for 𝔞, π, u′ and every neighbour vector lifts with u, ϰ into the lattice of −V ⊕ V″. Then along D's splitting the finite constant term of the vacuum of Hom(V′, −V ⊕ V″) is a nonzero multiple of the sum over 𝔯 ∈ P-residues × AwayLatticeQuotient of the finite Heisenberg translates by neighbourCosetRep 𝔯 of the vacuum of Hom(X′₊, X₊⁻ ⊕ X″₊).",
+  "about": "0db06b1425e964bf34657a4c2320c142f37b96952af54a19de1faadbb61cb499",
+  "statement": "Let 𝔑 be prime, E a CM field with Weil data, P one place per conjugate pair above 𝔑, unramified of degree one, 𝔑 = ππ̄, π a finite idele uniformising P, a unit elsewhere, and ϰ row factors in {1, δ} with denominators bounded by 𝔟, 𝔟̄ (δδ̄ = 1, 𝔟 integral; δ = 1, 𝔟 a unit above 𝔑). Let D be a double lift V → V′ → V″, 𝔑-graded on X₊ = X ⊕ Unit, X′₊, μ, with grade zero of −V ⊕ V″ = X₊⁻ ⊕ X″₊ ⊕ planes, where V′'s point spans the lattice of the graded basis for 𝔞, π, u′ and every neighbour vector lifts with u, ϰ into the lattice of −V ⊕ V″. Then along D's splitting the finite constant term of the vacuum of Hom(V′, −V ⊕ V″) is a nonzero multiple of the sum over 𝔯 ∈ residues × AwayLatticeQuotient of the finite Heisenberg translates by neighbourCosetRep 𝔯 of the vacuum of Hom(X′₊, X₊⁻ ⊕ X″₊).",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-05",
-    "sha256": "3a0b75ea4af3fd9d44191f1df369c568dd8ad21dfd6dbe9c8f267e93a6b3c792"
+    "sha256": "c65701fc74da48b1a0c5de9e9722ce075b00396e18f008e3377deb34c6e74d93"
   }
 }
