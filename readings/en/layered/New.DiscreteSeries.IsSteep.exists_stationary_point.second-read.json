@@ -2,27 +2,27 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-05",
-  "order": "cab03a28b3caa360e94c67e3374940a01945e19c275bf2da10cc843fd810bf84",
+  "order": "575433f27390267071cade3ee18259982529b6775b2f39b4944c133ea87ff1aa",
   "steps": [
     "36bffd0effc680569212d57790a630b6ffbb6b9e61613de82e53ee7f43140170",
     "67027a02bbdcfb106b36d344a9a7a336b438158b805b310093a3c01b0a86ae87",
     "c683aced838635692f998aeeceb310a2d888417432d68cb9a2de891a2ce77eb7",
     "198595c19888d6f517e1e30ad3f0289314e8343f68b4c3c6b87a67f5de8048d7",
-    "0f7bbccc33db2f87a532a389aa6295f4aa8d495655f0646cc8ccdafe51397d8c"
+    "d072c56bbd8782a61df23bb643a0b79c3f45d39351080fa0fe57bb0e0d09f7bd"
   ],
   "uses": [
     "1dd3a178fde16e4204b6b1b3b21801a8817c94483758a2e787cb594a38eac533",
     "972689c00cf77f9420b71f98037dd353266a1c21fb19aa632d53dcaf0c54e9d0",
     "0df19aa4a95946255ed83233975200e94dd95a116b0b353a06f890aba15f5863",
-    "4d44fe5a78a9bf6af461282160e2532e1ce0378d9b746ed990e90b1699d43f04",
-    "0de76f75292a8a56e44df7928756d2c19ae88a4cab0088873bcd66ad7d6b60f7",
+    "a00058fc6e0dda65397e4bd31b2e32e24d02f7bfbfff46b6ce3d1167e590336a",
+    "aabbd9aa59638a40cc989f721b2314e63956ebdb97823fe3f5be7f8c701f04ef",
     "f012a9bfbfc47ea61dd8f67afa52485fc009262c57eaf205883bf6eb51318268",
     "ea54ca0d972b5ef7da2c4f44d68c25bb38561d6a3f7e3e4b61caa14f44e056e4",
     "e53b63943351a744acae57d5769310fae6421639a03b0b504a22324a4b34c470",
     "da89bf046ffc0840fbcf85fe2d5664df1c0a04e64703f14781a24eaf17e1fef8",
-    "a789fa458ec9a51457895e7587b36c389c4b6977ae68b8f17cd7c350e95ac3fb",
+    "f51abeb13a4df8b6b43fe07a2f305a9702761f802ecb0d6e1d689a2af8585cb8",
     "db9c65e6360d62014a506e447983ceb844b3b59f951763e08053aff59d4a3c44",
-    "56973de192ce02bcdab1e20eb469cc83df27a5bf6ca0dbfe35140eb1ca597f6d",
+    "ed1ac305e15d6ff33d2d18c050eb71a84f3978adf4f46e165229ee1da039d1cd",
     "4f34e8e8aae293a6f18cc772d2edf94eab01b1a5db787cd458c6f48016622495",
     "37b4ae08ac66a2d95608be731e2a5f9d904649c04db6d20cf3fe4082255e76c4",
     "b4711f49cf61efc652cda9e7439c6759b0c16c68d5578061f3da5b7f538fd743",
@@ -32,11 +32,11 @@
     "906873bd32f20e51bc1c545a2fdcff110b6333ba5cc66f531cdeebdf88dce91f",
     "c86d7b0602d0c41ca0f11f2c6603dbe8adc6a6783dcc7891b5ca69825c837c39"
   ],
-  "about": "344b991c5219710ba00b06a5beccdf1ed3ba318665d807aea275fa533a850730",
-  "statement": "Let `𝔰` have `ϱ` hyperbolic planes, `X₀` of rank `k`, rank `r` and `n = ϱ + 1`, with signs `ε`, frame `p`, unitary group `G₁`, `H = U(X₀)`, and `R` its Bessel group with its measure. Split the coordinates of `G₁` as `X` plus `2n` (by `e`) and those of `H` as `X` plus one (by `τ`). Let `l` be steep for `e` and `B ≥ 1`, and let the lowest K-type of the parameter `u` of `H` be `a ≥ 0` at the last coordinate and `0` on `X`; let both have large gap `h` and entries of modulus at most `L`. If `3B + a ≤ b²`, `8nr ≤ b`, `β ≥ 10¹²`, `r + k + L ≤ β` and `10³⁰ ((r + k)² log β)³ ≤ h`, some `x` in `G₁` has `besselLength x ≤ b^(5n)` and the volume of `{s ∈ R : ‖x⁻¹ s x − 1‖ ≤ 1}` at most `β^(20 (r + k)²)` times the modulus of the period at `x`.",
+  "about": "7f50a968307e152eac4c26a38c5b40120e87bdf19591285f5fbe776d78cb9e3c",
+  "statement": "Let `𝔰` have `ϱ` hyperbolic planes, `X₀` of rank `k`, rank `r` and `n = ϱ + 1`, with signs `ε`, frame `p`, unitary group `G₁`, `H = U(X₀)`, and `R` its Bessel group with its measure. Split the coordinates of `G₁` as `X` plus `2n` (by `e`) and those of `H` as `X` plus one (by `τ`). Let `l` be steep for `e` and `B ≥ 1`, and let the lowest K-type of the parameter `u` of `H` be `a ≥ 0` at the last coordinate and `0` on `X`; let both have large gap `h` and entries of modulus at most `L`. For reals `b`, `β`: if `3B + a ≤ b²`, `8nr ≤ b`, `β ≥ 10¹²`, `r + k + L ≤ β` and `10³⁰ ((r + k)² log β)³ ≤ h`, some `x` in `G₁` has `besselLength x ≤ b^(5n)` and the volume of `{s ∈ R : ‖x⁻¹ s x − 1‖ ≤ 1}`, with `x⁻¹ s x` in the frame `p`, at most `β^(20 (r + k)²)` times the modulus of the period at `x`.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-05",
-    "sha256": "a9bcb934eb6aad0c002bb45a82d12b84e81e03658b519f870f69ffa5c27162f4"
+    "sha256": "2020810da53354293bea5965dc46625a008d37524d7bc82eccfb80e09277a916"
   }
 }
