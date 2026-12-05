@@ -1,0 +1,34 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "4c15d587cdbbe58937f716eec9d70601a0ba4f98cc8e12bc662eabe6d6588689",
+  "steps": [
+    "47f2e13db4e7d48c812f184f85dd3d44c40ffe94ccac814346287771a8fd5b00",
+    "5b8ed8f49c087fce97c220e1c683b7376639a8f562e61f6166a5e6d235b1285a",
+    "898f10d2f00d7929e7f1803f900bec4b10e2fcf457966e602bb84197fd9acf7e",
+    "e700d40a1afcf6a7d101d312aa336bd3381bd4fadd89f9603ba636155774fade"
+  ],
+  "uses": [
+    "bd95795a11561d0380db7422926bc2524263e87fd227f60e59a2c59a0d16be91",
+    "17b16217d401beedbe5d9516aabb452a3ea8555d51b2e6194b8f428113ed57e9",
+    "a28f221865fa4016e7ef0bac19d5b453606699ad2964c925464ecd5793657cea",
+    "bc165dd8a6adbe40183a48ff797b01e76806b0364a07f310e023dd7aaad4495f",
+    "f55c762f7ca35b8bb28adb45c68b9f1fbf03ab7a2fb2856511bc54379ec7e273",
+    "6a1ffdc120163f38d5c5236238572b5d4ba33db6233fc7d08c45195b2db9397e",
+    "c5570985dea7d3b58566432be6646b0aa5018d79c1a779ff06afc6a38d73c5df",
+    "995f2bca8e7bcf8a1603bbb1e5e5f87934987c17946031c63d7128ff4428ebc1",
+    "8b416eff53a33eb17dd72625f356aac1b27bd728e985b09f055d6801f094e982"
+  ],
+  "not_opened": [
+    "9efde6d74290b91d2e09b96ba802e403fb35748c48e1712477dc31bbd2fe2f7f",
+    "ab1bd402b903f04acc597bd37c3eff1e25e24c47b6690051e25ab0a9924bacde"
+  ],
+  "about": "636dc938344333ce17bb23e66df8675d1439a9538f064ef0760dfb2615b14458",
+  "statement": "Let `S` be admissible filling data for a unitary group over a CM field `E` with a CM type and Weil data, size parameter `b`, and `ρ` a unitary representation of its finite group `Ḡ` on a finite-dimensional complex inner product space `V`. Let `P` be a linear map to `V` from the source, of dimension `D_X`, whose blocks `P* ρ(s) P` are the conjugates of sums of amplitudes, over rational elements of reduction `s`, divided by the unipotent covolume. Let `e₀ = g₀ ⊗ g₁`, each `g_i` a central idempotent of the group algebra of factor `i` of `Ḡ`, the coefficient of `1 − g_i` at `1` having real part at most `b⁻⁸/2`. Then the squared Hilbert–Schmidt norm of `(1 − ρ(e₀)) P` is at most `4 b⁻⁴ D_X`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "fb6af4a06bcaba96e20c972bcb23ad71dec10937fa599504a2d2144d3f79c180"
+  }
+}
