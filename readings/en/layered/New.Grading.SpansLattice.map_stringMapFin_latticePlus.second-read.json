@@ -1,18 +1,20 @@
 {
   "by": "Borges",
   "second_read_by": "Halley",
-  "date": "2026-12-04",
-  "order": "6c4b21fb464f3f96dc6c217420d514ea31972d5d21e1aa61df193ee0f09149eb",
+  "date": "2026-12-05",
+  "order": "1668db4c0f5f1a6b7b3db815c303fb42eb58a9dd2bc40eafe2dfd8fb71fb847e",
   "steps": [
     "b3ee96c559199c9a42064800a1a0a5f72440c214fc395b32015ff7a6d0976b38",
     "a70dee1cd8203490756b6b1b50b42973969f037b39beed00a11e57705e344484",
     "75acd261bbc68703c5e614a9dfa8cf44cca48a7b8af421b4bc1ea0d97964c9f1",
-    "012f4f9d19a22e44377ef0f7e721cb91880e9e4a799a220e2c8d5b7ca66a6d9a"
+    "594c1975f514b7fa454823864843b2dd248d60de5959b7ef0b9b4f11635182d7",
+    "e691edfa12a610d870a113d398ccef32d48ae4e627be974e2e63b7a1b4f18aba"
   ],
   "uses": [
     "4c86912d8b5a0161feb3d602d30f728e68263c631c5b7017bad2f1aa57ae1011",
     "f4b1b939cc922b7d6844e9d66c78936685b85ae0315436b997d75b85e6b1cc67",
     "349c4158c7bc78964ae9f5042354a185ef1d4ab5afc36e37baf2fc62ab06999a",
+    "7209df4b42e8bec218083370f9e8816459869b1c326cc5e97913423de6fe1c10",
     "d61ba60c394702ed55d67119b1bae01727b5ff24240ee762164b18c01acf78b9",
     "c2f278a921b2273fd300db4c9960d21ea7e17c5c3921684864d939cfdb2e4450",
     "7ed74a9e656669408535bd1408d4672dda3bee496b529ce22ac9c62a3b8b982a",
@@ -25,11 +27,11 @@
     "2a6ed99400177e87b687b6c3195079a19dbd368c52d282882f31f96d51fe7033",
     "f998393711797463457440670df3d876b08e01fb38a1f85a6629d3062dacb3b0"
   ],
-  "about": "f0bffc6e6b04ef3a2c0e701d65778b3f29f896260172da209189469c065e042f",
-  "statement": "Let `Y` grade a hermitian space `V` over a CM field `E`, over `N` and with constant `c`, by a part `X ⊕ Unit` and a string of `s` vectors, and let `Y′` grade `V′` over the same `N`, with the same constant, by `X′ ⊕ Unit` and a string of `s − 1` vectors (`0` if `s = 0`). Let `𝔞`, `π` be finite ideles with `N = π π̄`, `π` a uniformiser at the places of a finite set `P` and a unit elsewhere, no place of `P` with its conjugate in `P`; let `c` have the valuations of `𝔞 𝔞̄` at every finite place; and let the lattices `Λ`, `Λ′` of `1` have the graded bases for `𝔞`, `π` at the scales `(𝔞/𝔞̄)^⌊(s + 2)/2⌋` and `(𝔞/𝔞̄)^⌊(s − 1 + 2)/2⌋`. Then the finite string map takes `Λ⁺`, the projection of `Λ` to the span of the string, onto `𝔞 Λ′⁻`, `Λ′⁻` the intersection of `Λ′` with the span of its string.",
+  "about": "e05dfd1fbd50e7b0478af6a26ab100ad2a79a6f75cd164dbb1c301c379b14248",
+  "statement": "Let `Y` grade a hermitian space `V` over a CM field `E`, over `N ∈ E`, with constant `c`, by a part `X ⊕ Unit` and a string of `s` vectors, and let `Y′` grade a hermitian space `V′` over `E`, over the same `N` and constant, by `X′ ⊕ Unit` and a string of `s − 1` vectors (`0` if `s = 0`). Let `𝔞`, `π` be finite ideles with `N = π π̄`, `π` a uniformiser at the places of a finite set `P` and a unit elsewhere, no place of `P` with its conjugate in `P`; let `c` have the valuations of `𝔞 𝔞̄`; and let the lattices `Λ`, `Λ′` of `1` have, up to `GL(Ô)`, the graded bases for `𝔞`, `π` at the scales `(𝔞/𝔞̄)^⌊(s + 2)/2⌋` and `(𝔞/𝔞̄)^⌊(s − 1 + 2)/2⌋`. Then the finite string map takes `Λ⁺`, the projection of `Λ` to the span of the string, onto `𝔞 Λ′⁻`, `Λ′⁻` the part of `Λ′` in the span of its string.",
   "statement_compared": {
     "by": "Halley",
-    "date": "2026-12-04",
-    "sha256": "de147cc656f983d520d0fcb4b1b58667016cbc57c9ffab12481554c0ec2acedf"
+    "date": "2026-12-05",
+    "sha256": "51c1bb62f9654918a9b9cf4608dcd802568f111a6613de1015d2fb8928dad83f"
   }
 }
