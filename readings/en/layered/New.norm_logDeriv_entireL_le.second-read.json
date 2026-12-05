@@ -13,20 +13,20 @@
   ],
   "uses": [
     "85239c0f82cb134bad4c099f2e17fa1fb766020b2fef146b0fc1272f591180e4",
-    "10a6890e73e266fb7fe4f3eb81ed3d598e6b7b79af76b1717baac65b1264dc44",
-    "b3cc00d3e4893009ac1df53302476b1f1395b09459257b86edcc739c83b92341",
+    "7fc71681cfb7d59422c5439cfeb79e3798af4180399acaa2e536368e41163868",
+    "5611f3af5704dd223527169fa7db3136c437dba95cf8599d210d0fc3fe66a475",
     "da28b6fe62cc93e0ae43352c740a6b8657b2fc810737af34bbed60ee675bf677",
     "256fc129b17cffd7653fa0a9e2d460c932b8f5dd4d250047cf0e35adf22adfeb"
   ],
   "not_opened": [
     "7863a313746898637b295c06f55f3ce10c6baa1591aec813e3d328f5861bf7c4",
-    "8bbb9c7120e0ca0b0191574639325dcddbc7c965dd63d9261d7c256423591301"
+    "c2f26811bcb291a551c1fe96843b4230b6f105265b15705e3e83fe449d11e5fb"
   ],
-  "about": "6d9c236327654dfb275786ba61ac1263069ce25fdd146bd936ee4c71ffc12d4a",
-  "statement": "Let N ≥ 1, χ a Dirichlet character mod N, l ≥ 10¹⁰ a real number with N ≤ e^l, and s a complex number with re s ≥ 1 − l⁻²⁵ and |s| ≤ e^l. Let entireL χ be L(s, χ) if χ is not principal and the continuation of (s − 1) L(s, χ) if it is, and let 𝖿_χ be entireL χ, divided by s if χ is principal (so L(s, χ), times (s − 1)/s). If χ² is principal, assume |𝖿_χ(z)| ≥ 1/l whenever |z − 1| ≤ 1/l. Then entireL χ does not vanish at s, and its logarithmic derivative there has norm at most 2 l²⁵.",
+  "about": "9ec5eb3d04b72d497d8970f1918ec6b7738b398d3ddfa4c941b9693a8c6effe8",
+  "statement": "Let N ≥ 1, χ a Dirichlet character mod N, l ≥ 10¹⁰ a real number with N ≤ e^l, and s a complex number with re s ≥ 1 − l⁻²⁵ and |s| ≤ e^l. Let entireL χ be the function z ↦ L(z, χ) if χ is not principal and the continuation of (z − 1) L(z, χ) if it is, and let 𝖿_χ be entireL χ, divided by z if χ is principal (so L(z, χ), times (z − 1)/z, away from z = 1). If χ² is principal, assume |𝖿_χ(z)| ≥ 1/l whenever |z − 1| ≤ 1/l. Then entireL χ does not vanish at s, and its logarithmic derivative there has norm at most 2 l²⁵.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-05",
-    "sha256": "7791ef4b7ba73c529bb700185c626e7891b3a8ba3f47cba8c3158aa0c324ad41"
+    "sha256": "c7c8a0ed0da95bda6c0b202b091e072536a9067f33f254fb210f3add8436f56a"
   }
 }
