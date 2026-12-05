@@ -9,11 +9,11 @@
     "2c6aac1d6c54ce733d97f4115bc858f6200c43bbcd54c1e63e1d38906c8b6120"
   ],
   "uses": [
-    "8d2c10584fb365b746167a9323afbb1377c23f0482bedf08db3a38de13ff5d93",
+    "4d5f8a6e0a50d6019bc170178e675db2b57e8fc6a6af2cb3ebcfc9a0eb06aa73",
     "f25db9e9d4c940299d966e29dc1e95b9b6d9d6c19396f09b77e80b562e0479aa",
     "f398c54be62c2049f085c89dce4fda8b3f6aa5fcdc45c26c17f6b6fa7d9285be",
-    "e84b1ae76b584eb530590c35645d6b68c1c60d65f5edc8c5bd907bce352602e0",
-    "5e0d65dc83aaa0c4def11f2d15cda1ce5714a23c5400ae405dd96290ae25c48d",
+    "5b560a8493aeb32cee58eeb4b4b8b6e619f33d94da475b09ecc6df1b0bfe07d4",
+    "cf76a29c56c6987c5a07c43319be2374c1fbde853c5917a457e1f4e8d03c7a40",
     "b23624555403d9172ba4b1eb1f62ec6464c9019cf585b68cc22edfdf79320349"
   ],
   "not_opened": [
@@ -21,10 +21,10 @@
     "0de202c2290412f8b27da37cd82e2c90da5017bc7b9a86494604f0a322aa0828"
   ],
   "about": "0a03efcf3b5c02f0445e2441d217514ea6b1aa8e9200d0daab2f6b5b90aef398",
-  "statement": "Let `D` be admissible data, `j` a lift index with hermitian space `W_j`, and `ϑ` a twist. For a good form `y` on `W_j` and a tuple `ζ` of forms on the definite space `V°`, one copy `ζ_i` for each choice `i`: `c′_ϑ ⟨ζ, glue_ϑ* Θ_ϑ y⟩ = Σ_i c°_i ∫ y(g) F_i(g) ⟨ζ_i, θ°(g, ·)⟩ dg`. Here `Θ_ϑ` is the theta lift at `ϑ` of good forms on `W_j` to forms on the space `V_j` of lift `j`, `glue_ϑ*` the adjoint of the gluing map, `c′_ϑ` the twist factor, `c°_i` the number and `F_i` the twist-free function of the choice `i`, `θ°` the theta kernel of `(W_j, V°)`, and the integral is over `U(W_j)` modulo its rational points.",
+  "statement": "Let `D` be admissible data, `j` a lift index with hermitian space `W_j`, and `ϑ` a twist. For a good form `y` on `W_j` and a tuple `ζ` of forms on the definite space `V°`, one copy `ζ_i` for each choice `i`: `c′_ϑ ⟨ζ, glue_ϑ* Θ_ϑ y⟩ = Σ_i c°_i ∫ y(g) F_i(g) ⟨ζ_i, θ°(g, ·)⟩ dg`. Here `Θ_ϑ` is the theta lift at `ϑ` of good forms on `W_j` to forms on the space `V_j` of lift `j`, `glue_ϑ*` the adjoint of the gluing map, `c′_ϑ` the twist factor, `c°_i` the number `glueFactor` and `F_i` the twist-free function `choiceFn` of the choice `i`, `θ°` the theta kernel of `(W_j, V°)`, and the integral is over `U(W_j)` modulo its rational points.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-05",
-    "sha256": "c48f94b8118ca9926f2d88bfff688157fddb5a607c0437318124e29ee3bba937"
+    "sha256": "173bb26be89e818e05bdca0aaf79e02b6f7896a4dd80735d91dae09804487b47"
   }
 }
