@@ -25,7 +25,7 @@
     "81154004f21ae9116dfbd16d0e338a5aaf782ea5677a966b21522115a2a129d2",
     "2348da59427d3c97b6420fd86cf19f75086df1197243d913824c2033300738c2"
   ],
-  "about": "6c30f1d81e9cb5a32e205a9767cd8930a52736656c54450ab6d007fd398ad72a",
+  "about": "694835926135a19c2b3acd624df56f55cabebe498af9b8fb450a2913b9c52d1d",
   "statement": "Let D be the data, with CM field E, prime N and π the integer of E with π π̄ = N; ϑ a tame character with places Q; φ a ramified source form (at each prime w dividing π, its translates by z_w^i, 0 ≤ i < N − 1, sum to 0, for the chosen scaling z_w at w) with a linear form λ on its values; (ξ_i, y_i) points of U(Y_i); and j with 2j + 2 ≤ 2ϱ + 1. Let 𝒲_{2j+2} be the function on U(Y_{2j+2}) that the first 2j + 2 unfolding steps leave, where Y_{2j+2} is graded as a definite part X plus a string. Let w be a prime of E dividing π and g_f a finite point whose lattice Λ′ splits along X at w: there the projection of Λ′ to the span of the string lies in Λ′. Then 𝒲_{2j+2}(γ (g_∞, g_f)) = 0 for every γ in the Bessel group of the grading and every archimedean point g_∞.",
   "statement_compared": {
     "by": "Halley",

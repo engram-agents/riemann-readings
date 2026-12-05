@@ -17,7 +17,7 @@
 4. By 3.3.94 and steps 1 and 2, the conjugate by `g_f` of the scaling by `z_w` lies in `maxCompactAt w`, so in `levelY` by step 3. Then 3.3.363 gives `𝒲_{2j+2}(γ (g_∞, g_f)) = 0`. {lean lines 1090-1091}
 
 ## About this proof
-This is the vanishing of an unfolding stage (3.3.366) at points whose lattice splits at a prime `w` above `N`. A ramified source form is one whose translates by `z_w^i`, `0 ≤ i < N − 1`, sum to zero, and 3.3.363 turns that into vanishing whenever the conjugated scaling lies in the level. A split lattice is what lets the scaling of `X` by `z_w` map the lattice of `g_f` into itself, and since the level places avoid `w` and `w̄`, the level puts no condition there. Its user is 3.3.367, which bounds the lattices at which `𝒲` does not vanish.
+This is the vanishing of an unfolding stage (3.3.366) at points whose lattice splits at a prime `w` dividing `π`. A ramified source form is one whose translates by `z_w^i`, `0 ≤ i < N − 1`, sum to zero at each prime `w` dividing `π`, and 3.3.363 turns that into vanishing whenever the conjugated scaling lies in the level. A split lattice is what lets the scaling of `X` by `z_w` map the lattice of `g_f` into itself, and since the level places avoid `w` and `w̄`, the level puts no condition there. Its user is 3.3.367, which bounds the lattices at which `𝒲` does not vanish.
 
 ## Not opened
 - The proofs of 3.3.363, 3.3.94, 3.5.28 and 3.3.365.
