@@ -13,14 +13,14 @@
   ],
   "uses": [
     "ceb9316875b3d24b77c0a5ac7de351ae98e3aa86d4814ad96a3cb4ccae7c86da",
-    "06900bcf46e991aecb1c97287a7fb7b8373f36af0b656afbcf2a421c52a52356",
+    "02bb53fe15c4f6637133063f268ab0e73af7a09cf4f3104cf7258186f270089f",
     "4cb423f61460bfec1a57b0f371b59786ace8bf775cf3c932b1c423497731da4f",
     "3a2a1a7aee5b97c4d6c59bd1f694b4670a1eef69c146ea219f4f39a4db1487c2",
     "85e7b37c6714716a7d6f2f5066f5417088c64e54fff27dd25b25118d80afc626",
     "009c8af57daff96aa87f4b3df688c9ee78828f6d494eb036173003a695794abf",
     "fce5a11ed6fb91750c70a9a5aff211c6e65ffa33411e31d45af436f10572a4cc",
     "b9ea54af4589b412265377cfeb5e0fbd42a56ff32ccf1e86fb1b1c19141cf0b9",
-    "7ebaa9ff8ceae29840570ef35dc01178454262906f8b121f5b8ab93b0fd3db59",
+    "d37c5a15804cee40fb4f5abf3af2e6a7cb8e459ae821317b82a92f9d91b1adad",
     "77d4deadaa42766651cf60335230ce082a5f4dd3a44721e091d07e98f8cbbbaa",
     "691806a5ed5c857287c34377300b7342b24bfec8336dab0f58eb0db744412aab",
     "8aaa2b69a4e2301eb9064fdfa1bdff0c4775c87ecd505de0828d77bcec799159",
@@ -34,10 +34,10 @@
     "d88e52fc7abf2fc29ec9d26e4bd3ea4ec6791862500f68236d0d4ae43465c59e"
   ],
   "about": "68e44fe215097ed04779801b1265916afe305fed28986e073188c5425e4edf1c",
-  "statement": "Let D be admissible data over a CM field E, with a chain of m theta lifts X_0 → ⋯ → X_m and a subspace Y_m of X_m, ϑ a twist and Ψ a chain datum for ϑ: coefficients on tuples of adelic translations, with glued tensor fixed by the levels of X_0, …, X_(m−1). Then there is a weak chain datum Ψ′ for ϑ, coefficients on such tuples, with denominators above N allowed and a larger size, whose sum of translates with m single factors is jointly invariant, such that for every source form φ (a form on X_0 of level D.levelX 0), the composite lift of φ by Ψ, the chain of double lifts of φ with the glued tensor of Ψ as data, restricted to Y_m, equals the restricted chain of φ by Ψ′, the combination by Ψ′ of the chains of m single lifts with translates of the integral vacuum as data, restricted to Y_m.",
+  "statement": "Let D be admissible data over a CM field E, with a chain of m theta lifts X_0 → ⋯ → X_m and a subspace Y_m of X_m, ϑ a twist and Ψ a chain datum for ϑ: coefficients on tuples of adelic translations, with glued tensor fixed by the levels of X_0, …, X_(m−1). Then there is a weak chain datum Ψ′ for ϑ, coefficients on such tuples, which may now have denominators above N, whose sum of translates with m single factors is jointly invariant, such that for every source form φ (a form on X_0 of level D.levelX 0), the composite lift of φ by Ψ, the chain of double lifts of φ with the glued tensor of Ψ as data, restricted to Y_m, equals the restricted chain of φ by Ψ′, the combination by Ψ′ of the chains of m single lifts with translates of the integral vacuum as data, restricted to Y_m.",
   "statement_compared": {
     "by": "Halley",
     "date": "2026-12-05",
-    "sha256": "bb7e0a71f3e8732f5addff4a5077eae946a3a71bd6a66e31d29018220b860cdb"
+    "sha256": "f17fe9a4c74efb5f311aaf679912ddaea1d419fc4933867c478eee4b5db73d4f"
   }
 }
