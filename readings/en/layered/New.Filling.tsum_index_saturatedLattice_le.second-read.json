@@ -1,0 +1,32 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "837df512ab899829d16cc66251a7e9ea25f4dbb290ee518febaf6973005bdcfb",
+  "steps": [
+    "876f2105deaa26f781fd4d1be3eae591ce053a9c02fbd05a4f04e883f18ffd62",
+    "ba3789b3e05a88b6bed52e7abfbac92f341b72529cc3763cc5dc4e77a335982c",
+    "dd4ceb11718527030a7bdb877817e691fba676249480c3b6ff1683a67ae02990",
+    "194ea1dbcb8f05b805d830be2fdb71a7b9bb707eef8778ba79aeca1868366edc"
+  ],
+  "uses": [
+    "64bd136ee799ba76334e7dad0aa90c3bf69306434c0c195963beee2a79f1ad06",
+    "585a05833f80e32b6a0b28ed7d7bea78e4103aa9fe1b9190dc64974a429c6c17",
+    "c135f67311421caa0898ebf13d7ee3d875bed0a63617d1e1729a64b9f77c23de",
+    "6d7f9b1f467e0d3f33edf659f860843f97ef4b730eb48385757c637fed340bac",
+    "0a026d8c98a2393537b79265596f00261d9b6c548886edbb1cee7b64399b0f4b",
+    "347ed594009cbf930b69fbd40e04a5f3840e406660663153272f6dffb73f0bff",
+    "a1bd7ab1b9656020d1d7005abf0e73dc8cad98efaab28aa796ff9aeeb38fdb84"
+  ],
+  "not_opened": [
+    "1ebd2ada93d372a3583a905c7a908fa988e5a2e86ce20ad0bf1ae1c8a3818403",
+    "aa090f156a88052f180cf26890aaf063a3032333166a5cadd63c39fa2afc82c2"
+  ],
+  "about": "2589607fe946087eb57059cf5974aff80d7b94bbebfbd6d94faee0f2208ddab6",
+  "statement": "Let S be filling data of shape 𝔰 over the CM field E, with ϱ hyperbolic planes; let I be the index set of the shape, k = #I, u a point of the finite adelic unitary group of I, and V a subspace of E^I. Let Λ_V be the saturated lattice of V: the Ô-span of a chosen basis of adelic points of V in u Ô^I, where Ô is the ring of finite adeles of E that are integral at every finite place. Then the sum of [Λ_V : L′]^(−dim V − 2ϱ − 4) over the sublattices L′ of finite index in Λ_V is at most 2^k.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "694f939b5473b97968577a3790b236cff7933bf16a6102206a864d34db392330"
+  }
+}
