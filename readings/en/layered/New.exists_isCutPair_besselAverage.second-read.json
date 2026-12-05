@@ -1,0 +1,48 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "464262f4858a2b0b38a4b91ee75ae28a1f21829f968fedda3886b837f9ab8e41",
+  "steps": [
+    "de1a0fa3b6c2c3d981326394312c844f6fa21b69bd138fad956fabf6eceef8ee",
+    "d2199f152ed6f405f7b62c1ed4340db25f1bf8d8ee28f45ff6b577e44dadd269",
+    "c2721b7c56fd1831ee74515cc4a0f658be41abdecf4fb24a8a1c7b64f5a25131",
+    "b9a2cc302ff42ce8be8fe7802d65415730e3b5fdd621aadc3e076983d426711d",
+    "3fa556160db3b3dd5f3f6c381fc7496fb473bbe205f8da171d241f474d7b5db7",
+    "6f5a146d3e762e9bcc427f5b28e3a80e4afddd6d94a5702e4728bf0f0370876a",
+    "0b0bff86c8dd70dd4ecf32172e176f165afaefe94ca58df1bd2722e0d8b40fe5",
+    "242ba30bc722dc68b756395d52b8d8453240f619cbb7515fb7ba56458131f4b4",
+    "25fbe38c1e021760cb1cfad91169a1ca5421db34c491f3a66526afa3eb595f7f",
+    "c34526acf67abb622484ad14bfaf960a61346956499fa95e714861fe06e70eba",
+    "2eecfbaba0d130a33f1b3dba9f3733718c9d6653ab364d33f2b1beb9a9a299bd"
+  ],
+  "uses": [
+    "5bf8830836e5e6336393520de1b3c7f2ea40844fe644fde63108af9b59ca6eea",
+    "9c0ac62977c3c2174c9678d9e4200c61209f8ebf51ee55373b0b96a0eaf94594",
+    "c1066b01113c979454be098319e341149802749cf4c53caf9a204127bbfac51d",
+    "3d272acf0dc65591b52a9776eafac562d773e887568bc4ae47557d37146bcad4",
+    "b635891571b2735763eaf923b35ec652451f23afe8b9c0edd2fb0bf3cf267a42",
+    "3405adecdb73be56353ad1d93424fa7410ef4ae375a89b8e2f802a576039b947",
+    "a09165e60bcbdf519e12b018b692789d97cf4c4f8a10f602519f95d6d2757d97",
+    "0b12e217219102b7c1d2e0e8f3f828fee5b82ea9701b83205a58d59b7de37018",
+    "09029554c4943f36fdae3544ec749bbbb5c478c982d7c0a55d92dad378f2f845",
+    "d1f0b445afb8ccbcb61fcfd030c237fd9e6f8384f6b0214dafdaaa92ef92563c",
+    "bdaa9fb24409e74c8ab93f06c411b1ab95effa081a73055a5dc522552d2af9bc",
+    "983b744566d4ff783b199b73e728c20bf99c1f78fcee0f948ef9022f26f19d1d",
+    "e28c0d617a7a7bb4cbc7390757409b551985e60a31b1e3531199d5d9619d1b01",
+    "d97d88297cd7dc38047c56365c65433fde9e12622d32e410d683f138e955e480",
+    "fde999b594f3063eea0a78f90808140fb153b8adb9bccac7a2c9546dbb0e217b",
+    "b357f662adb0aae3c4a857f3c8a17bf8d6b46a7af008f73dbaab359c937d4669"
+  ],
+  "not_opened": [
+    "7d5f539171a68111696c2826d17693d2e9f2a47a69104da2f836ec5944e088e8",
+    "846a0eb118ff4a39b5e0f8e52a30ba4180cac8d7b14c10d6faaa098b59ab4bdd"
+  ],
+  "about": "3b9fe57147884c66e0034ba4b756cb7a0f2759fe67cab57ace24c2f14c6c7197",
+  "statement": "Let 𝔰 be a shape with signs ε and a unitary frame taking the form of G₁ to the diagonal form with signs ε, r the size of the matrices of G₁ and n = ϱ + 1. Let l = 2λ be a parameter for ε of gap 500 r³ + A with entries of absolute value at most L, c_l its coefficient in the frame and deg its formal degree. Let rep be a continuous unitary representation of U(X₀) on ℂ^I, ζ a unit vector, and W = besselAverage l rep g₀ ζ at a point g₀ with besselLength g₀ ≤ b^(5n). Suppose that the ball volume at g₀ is at most b^m deg ‖W‖₂², that b ≥ 2000, r ≥ 100, m + 99 r² ≤ 400 r², r + L + 1 ≤ b⁴, and 3 r³ f ≤ A, for natural numbers m and f ≠ 0. Then a real multiple F = c W is fixed by convolution with deg · c_l, and F and its cut besselCut b F form a cut pair for b, f and rep.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "ed8cd7d8059f0020c1c314391f6770fa493b56382eb07681d3260c8ade34c596"
+  }
+}
