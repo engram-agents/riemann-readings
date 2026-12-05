@@ -17,25 +17,25 @@
   ],
   "uses": [
     "30c2c4e90d014b261be8f7ac0cb7fd1c07c119e0b90a090322bf7c6ae54e5eac",
-    "046fb84964b3c4d78f815c3c61ef2f94a8dee27d98b56ca7a0fd4b33086e02f8",
+    "42e98ddbde366daa470d4f529da7746fe14a4c2835009d44aebc9b441af1fc03",
     "24cbee446a26868c9c11110c963f13ab6b0bd939b7d4478a55c3f415f34ce350",
     "87ecffd87ddb7223e837eeb282aa57e35ac6df69557ffd6348b49e674d9e7aa5",
-    "40ae881046b34b2881876367a573e37f5bfb54055bcef3f160211b54662511fb",
-    "e6cd4bd0bce783413e2b8e5392f101fe3961e95e26398fb6c100c09933b3f71a",
+    "a606d5fe4d5f12b6cec9c74587c190bf71ea6ecf5264b551e851b9a8b8be8c9a",
+    "ddb50625e3853f811f3b8e4688b04257fbdb9ddd339cd59e6d8daeb1d3d40ae9",
     "ee41452da1e1704ad4f9836a2ac23bfd3c21d85e64237c35ba6027320f7fd10d",
-    "1ea3ac79885462d8ca66e7743c5cd51a8ae8b8efdc835bc398f0b5f1cdf77c9a",
+    "dd1cc2a02ebf59dd8dbc615aef29cf33e4f6bf8c944686e10e9fe91c3a013a62",
     "9baecdbaa7787d8e6b2a4d465bcd7b539abd8b44fa2038dad205ce0f75dc11f4",
     "8913baf1e9a4e5beaa16895787d1689a01e5db740ad9efe56bea3d80c88f547f",
     "ce0b9346ee0e17d637bcb02fcdb9135e2e9848e2f278d23a727abeabfc750251",
     "2855dfb6ef1a1e5e60279214a2d2180deaf7e53f6b686c5c5daea2529212f7f4",
     "419c8d30ebaf005d0c4e00d336df4abde3aad39c8cccd735254bbf532568ca67",
-    "9428de65e855c5d61e59619a3771a75c8f18e110d0aa3b133320dc444608fa14"
+    "22956f4b66ec48ba8f682acc810327dfc7e854ed2c29d1b1489720db91855264"
   ],
   "not_opened": [
     "fd3e517b4e5af343b2af26a774910c3e1d8d048b8ea92ff31661137f634ea79c",
     "307755b27949a5af0be860816c3f98039c012dccd1fd14d284c111f995f94657"
   ],
-  "about": "9f88aacae4ccd12e4408d5aadb537bc983a110af8d866e1d59dc5f3de0bd835b",
+  "about": "537c2e803d18b363d605276660287fe93fa9eeb5fed7c58c722583d704d10b61",
   "statement": "Let R and C be nonempty finite index sets with signs ε and ε′, ι a finite set of variables with signs η, and T dual pair data with variables ι, rows R and columns C. Let π of U(ε) and π′ of U(ε′) be an oscillator pair for T: commuting representations on the Fock space of ι, acting on the rows and on the columns. Let Φ be a joint harmonic of T for doubled parameters l and l′: l and l′ match, and Φ ≠ 0 is termwise harmonic for T and its swap and highest of the weights of the two lowest K-types. Then for every polynomial P in the variables ι there is a bump α, a smooth compactly supported function on U(ε′), with π(dsKernel l) v_P = π′(g ↦ α(g⁻¹)) π(dsKernel l) v_Φ. Here v_P is the Fock vector of P, dsKernel l the discrete-series kernel of l, and π(F) = ∫ F(g) π(g) dg.",
   "statement_compared": {
     "by": "Borges",
