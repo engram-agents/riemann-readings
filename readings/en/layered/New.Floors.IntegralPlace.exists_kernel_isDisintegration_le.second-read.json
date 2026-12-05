@@ -28,7 +28,7 @@
     "dd01ccf4fbab5dd81448099fd460d4865fce8a57c3b00881048625591f982b58",
     "587b9f2d06b2dccdc9e6f33fcdc7c202260ba77f0f1c4a1f771bccc637ea2c12"
   ],
-  "about": "b54e4acd753fedfa9f5ffb1afbfc76bd20971392793d6d67b7974db8c0b462ac",
+  "about": "f8e09cba779c3fb45b4efe1056d007f1f2f23d46c99cdf3d752b81833564639f",
   "statement": "Let `A` be a finite place with involution `c ↦ c̄`, ring of integers `R` and additive character `ψ` with `ψ(c + c̄) = 1` for every `c`, and let `ζ_R(μ) = Σ [R : I]^(−μ)`, over the ideals `I` of `R` of finite index, be at most `2`. Let `Q` be a finite set of `s + 1` elements with `2μ + 1 ≤ s`. Then the volume of `A^Q` disintegrates along the standard form `v ↦ v* v` into an s-finite kernel `l` over the skew elements `ε`, and for every skew `ε` and unit `u` of `A`, `l_ε` gives the points `y` with every `u y_i` in `R` mass at most `ζ_R(μ) |u|^(−s)`, where `|u|` is the factor by which multiplication by `u` scales the volume of `A`.",
   "statement_compared": {
     "by": "Halley",
