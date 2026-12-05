@@ -1,0 +1,34 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "1229e0433a659db99cc1345d5e3b7a3e4e7b8524e145cdd5807305c1beebc3de",
+  "steps": [
+    "52d4f87a5525287adac5088bff3c9dce0f59bad165b77c61dae4484455284733",
+    "9ae2e0b5e8bc21a858397d1c2735804d9f9441925eda870e8fb1b3acafe9dd7b",
+    "e5b105757a3dce970051deea52c683488ca53e8d09e0697b48482a5a76ebd4cf"
+  ],
+  "uses": [
+    "94dec66ed11eacdc81c98e399eea300c81321579c872a2fcedc8a714f4157454",
+    "ff7123b294d5efed8cc53ff1f5096ccf78b3c71d06b8c5114d80feeef8155982",
+    "fb523e0a55e24d4367e8ae271fb5354c8755a4b64e37a47a70287aa9385a2d7d",
+    "3bbcdf224136c2390e6a42ea2ec39627e7a7aecf4c07e53c2820f9ca2741c44b",
+    "14aee8bc06b315e3e956cc2ba5d2df816ca88147f4b30c2c2feab3931ccd4789",
+    "022bf93fd693aaed2149678c5ce0c5f7b1fd9b0259da6c43e8c25d4ad761f327",
+    "550fb398e95e44ad88c13c02a5c44f6a85b814a988346a6aaca1d98dfa322961",
+    "9fda1d69d03cf8371eb6ce95c11e640c7ffc2f4db2246bb53b69c91b9d8907cd",
+    "dd880965cb10740cb24de51e10855d50cc66d2fc045eed602a98ec9b683107f3",
+    "66f98ce3c47d50d6ecf6addf3ab352a22d3832b8767a42709e0aa16b4ef66966"
+  ],
+  "not_opened": [
+    "a8951da462eef9cc4ebaaabd4c8b4d1445aebd2cca57c76f22353012ef5b7b3c",
+    "d686ccf64417bbd6b88029ac3da72edcc644d12488207b625e48aa4e4cf7ead0"
+  ],
+  "about": "da8866e2e1cb1fbed1970fcc7a8acee4160485d5c337c863a2c01d6b004c4ddb",
+  "statement": "Let `E` be a CM field with Weil data and infinite places `Φ`, `n` a finite index set, `V` a standard space over `E` of rank `n`, `ϑ` the theta function of its vacuum, and `𝔞₀ⁿ` the vectors of `Eⁿ` with finite image in `Ôⁿ`. Let `δ ∈ E` be integral at the finite places with `δ δ̄ = Q`, a nonzero natural, and `F` a theta function for `δ̄ 𝔞₀ⁿ`: entire on `ℂ^(Φ × n)` with `S_γ F = F` for `γ ∈ δ̄ 𝔞₀ⁿ`. Let the `y_i` represent `δ⁻¹ 𝔞₀ⁿ` modulo `𝔞₀ⁿ`, and the `γ_j` represent `𝔞₀ⁿ` modulo `δ̄ 𝔞₀ⁿ`. Then there are `c_i ∈ ℂ` with `c_i ϑ = Σ_j S_(−γ_j) T_(y_i) F` for every `i`, and `Σ_i c_i T_(−y_i) ϑ = Q^(|Φ| |n|) F`, with `T` and `S` the translations and signed translations.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "90987c6d80106527ee14df991c5fcb0a9a66b52001f71125d1cdceb4997e0420"
+  }
+}
