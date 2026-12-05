@@ -1,0 +1,34 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "48ce2bbbd74fab29ae636d39998632386f086dc5f1e4f7e6192ca4e76048d69d",
+  "steps": [
+    "773bf559b3aa4514044bf328a15956135a3d0e7748d6c6022059b216a86fa754",
+    "dfe0521f42cf431ea78cbf906d3328c6db689fc0b25e2942e84e1d32d0a7491f",
+    "d0b1ebdfbbd8b79527f894360a92d7de2468357f5d13ab94920bbc68213e6ec0"
+  ],
+  "uses": [
+    "075cc17e0344b63c6f7d9a5d32b1e9df7c156d3053cb9e2a05965ec89d1fa957",
+    "395ccb25387a39f439ed7489f77a1e8641c7c4c86987b9a364756e8529d5895b",
+    "0d064aec80c3ab9423c4349155bef25913b35c66aa0aa7183488c37c7e03c200",
+    "60a435bf0a33863fe6b95f9d63dfa7432cb28d68dda7dcf4cf0e21b83c081104",
+    "67d8ff9b3fe564300b62e357808b968ea153abf8f8eb0ee155da8cf5a868b006",
+    "147945b143d99f3963d0ecf3d47da77a0b861be08a31f6314d3d16778398dabf",
+    "abb3fcd6edd39241688f066a3198256b25e48e9ef6d4368b2f0d6b4f00662ad3",
+    "9ad47351b2688168856a4d051ecb39e90e4c9fdbe28b41027fb4854e73da2bae",
+    "ca3aaeaea76a69eae676601831683c46477b7af3d04c95db546bcdcf73b00b9e",
+    "98b01b3d7830aff8ba173f2c04c3803178af03be107c99ab98ac5ab92cbe1dbe"
+  ],
+  "not_opened": [
+    "13073d288297ee72dade02409f111b2fb06033df3d291cc6e5058536794ad224",
+    "c736d8edde05d765f6e4dde100fe47d825e59b1e67a40d49359dd7eb7b2d8e09"
+  ],
+  "about": "e6b97c604dc5d16e393aaacc73f28874d268eb214d34e36a65c5404474787b92",
+  "statement": "Let D be admissible data of rank r over the CM field E with m lifts and principal level M, j a lift, i a choice of rows, Y a matrix over E on the indices of W♭, φ a ring map ℂ → ℂ, and z values for the variables in the columns of W^add at each infinite place. Take the product of the determinants of the constant rows of j, i and Y stacked over rows of variables, as a polynomial in the first r + j − m columns. Specialise the other columns by z and apply φ. The result is the polynomial of a vector of weight μ⁺, the diagram with colsPlus τ h columns of height h at τ, and, if φ of each conjugate of an entry of Y and of each value of z has norm at most M⁴, its squared norm is at most M⁹ to the power (12m + 1) times the number of all determinants.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "7cb19b0744b16deebdbbdf1249a217c4db6256edb09e8bd6887d69eede6f8c0f"
+  }
+}
