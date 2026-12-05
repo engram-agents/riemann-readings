@@ -1,0 +1,45 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "4fd005c52a20adb79a6ea9c813261a6e6375c30b0761c159b7831a03923d32ff",
+  "steps": [
+    "298a44fe304492906aa42ef648322032e771f0cc3c95c195b186bd2fe5e3dcef",
+    "50b7537733e5d6b5e103adacaf67083f42979fb77bd679f45aec7238b7970ae2",
+    "83252493934ef1b17b5c6fd4de32ab1e5df4f4b212b4e8e989a41dcf9f97e97d",
+    "8a69babe56f1e61d46aba17da18ebf78bab2d20fb1f7f8caeb9a0a6f1391498a",
+    "6be13972aec4ee6161e4beadc1ca1f0a4119a3debfc8d70bd1d1e88ca2ad4c51",
+    "01a88d855f20533a96ed55e066ef4c7ccea998d2a6c3b6bdb0437351972aac8d",
+    "5b1f399198b1470317a8e8322b4875eec0153e68e27b14f381a1516b8f467ead",
+    "a166c419a3ea2133bea647e34c14a33d84ed6d73750df9ec55601fdb099509de",
+    "5064dcb16b278990520679f675af95398e236488bd3908c1ae434862c3833391",
+    "59fdad1e06f768e25c560b05e4ce9384c3a4589fb330751c37d7afe4c776c0e9"
+  ],
+  "uses": [
+    "30c2c4e90d014b261be8f7ac0cb7fd1c07c119e0b90a090322bf7c6ae54e5eac",
+    "42e98ddbde366daa470d4f529da7746fe14a4c2835009d44aebc9b441af1fc03",
+    "24cbee446a26868c9c11110c963f13ab6b0bd939b7d4478a55c3f415f34ce350",
+    "87ecffd87ddb7223e837eeb282aa57e35ac6df69557ffd6348b49e674d9e7aa5",
+    "b2d1df974fbc2001f001da286244ba3e4aa8028c98143dd7084a20a408b78ef8",
+    "724a44060bb4a1b72ca5a745b740db87d00b25d41b3f6a6132aec79cbcc91737",
+    "ee41452da1e1704ad4f9836a2ac23bfd3c21d85e64237c35ba6027320f7fd10d",
+    "82571e8c75a358445d9c0e8da03f6eaa3d97891e864bbaacb269b05e4401af09",
+    "9baecdbaa7787d8e6b2a4d465bcd7b539abd8b44fa2038dad205ce0f75dc11f4",
+    "8913baf1e9a4e5beaa16895787d1689a01e5db740ad9efe56bea3d80c88f547f",
+    "ce0b9346ee0e17d637bcb02fcdb9135e2e9848e2f278d23a727abeabfc750251",
+    "2855dfb6ef1a1e5e60279214a2d2180deaf7e53f6b686c5c5daea2529212f7f4",
+    "419c8d30ebaf005d0c4e00d336df4abde3aad39c8cccd735254bbf532568ca67",
+    "22956f4b66ec48ba8f682acc810327dfc7e854ed2c29d1b1489720db91855264"
+  ],
+  "not_opened": [
+    "fd3e517b4e5af343b2af26a774910c3e1d8d048b8ea92ff31661137f634ea79c",
+    "c6478b420285ea38b0b7466b87383577d743ef6f68bfb2de469ebc0ca788f410"
+  ],
+  "about": "537c2e803d18b363d605276660287fe93fa9eeb5fed7c58c722583d704d10b61",
+  "statement": "Let R and C be nonempty finite index sets with signs ε and ε′, ι a finite set of variables with signs η, and T dual pair data with variables ι, rows R and columns C. Let π of U(ε) and π′ of U(ε′) be an oscillator pair for T: commuting representations on the Fock space of ι, acting on the rows and on the columns. Let Φ be a joint harmonic of T for doubled parameters l and l′: l and l′ match, and Φ ≠ 0 is termwise harmonic for T and its swap and highest of the weights of the two lowest K-types. Then for every polynomial P in the variables ι there is a bump α, a smooth compactly supported function on U(ε′), with π(dsKernel l) v_P = π′(g ↦ α(g⁻¹)) π(dsKernel l) v_Φ. Here v_P is the Fock vector of P, dsKernel l the discrete-series kernel of l, and π(F) = ∫ F(g) π(g) dg.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "5f603b0d267577757ec4104638af10e448d9509ac8a93959366b28c9b79bb14b"
+  }
+}
