@@ -20,10 +20,10 @@
     "42e98ddbde366daa470d4f529da7746fe14a4c2835009d44aebc9b441af1fc03",
     "24cbee446a26868c9c11110c963f13ab6b0bd939b7d4478a55c3f415f34ce350",
     "87ecffd87ddb7223e837eeb282aa57e35ac6df69557ffd6348b49e674d9e7aa5",
-    "a606d5fe4d5f12b6cec9c74587c190bf71ea6ecf5264b551e851b9a8b8be8c9a",
-    "ddb50625e3853f811f3b8e4688b04257fbdb9ddd339cd59e6d8daeb1d3d40ae9",
+    "b2d1df974fbc2001f001da286244ba3e4aa8028c98143dd7084a20a408b78ef8",
+    "724a44060bb4a1b72ca5a745b740db87d00b25d41b3f6a6132aec79cbcc91737",
     "ee41452da1e1704ad4f9836a2ac23bfd3c21d85e64237c35ba6027320f7fd10d",
-    "dd1cc2a02ebf59dd8dbc615aef29cf33e4f6bf8c944686e10e9fe91c3a013a62",
+    "82571e8c75a358445d9c0e8da03f6eaa3d97891e864bbaacb269b05e4401af09",
     "9baecdbaa7787d8e6b2a4d465bcd7b539abd8b44fa2038dad205ce0f75dc11f4",
     "8913baf1e9a4e5beaa16895787d1689a01e5db740ad9efe56bea3d80c88f547f",
     "ce0b9346ee0e17d637bcb02fcdb9135e2e9848e2f278d23a727abeabfc750251",
@@ -33,7 +33,7 @@
   ],
   "not_opened": [
     "fd3e517b4e5af343b2af26a774910c3e1d8d048b8ea92ff31661137f634ea79c",
-    "307755b27949a5af0be860816c3f98039c012dccd1fd14d284c111f995f94657"
+    "c6478b420285ea38b0b7466b87383577d743ef6f68bfb2de469ebc0ca788f410"
   ],
   "about": "537c2e803d18b363d605276660287fe93fa9eeb5fed7c58c722583d704d10b61",
   "statement": "Let R and C be nonempty finite index sets with signs ε and ε′, ι a finite set of variables with signs η, and T dual pair data with variables ι, rows R and columns C. Let π of U(ε) and π′ of U(ε′) be an oscillator pair for T: commuting representations on the Fock space of ι, acting on the rows and on the columns. Let Φ be a joint harmonic of T for doubled parameters l and l′: l and l′ match, and Φ ≠ 0 is termwise harmonic for T and its swap and highest of the weights of the two lowest K-types. Then for every polynomial P in the variables ι there is a bump α, a smooth compactly supported function on U(ε′), with π(dsKernel l) v_P = π′(g ↦ α(g⁻¹)) π(dsKernel l) v_Φ. Here v_P is the Fock vector of P, dsKernel l the discrete-series kernel of l, and π(F) = ∫ F(g) π(g) dg.",
