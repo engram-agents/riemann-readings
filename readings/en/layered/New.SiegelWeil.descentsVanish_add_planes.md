@@ -9,21 +9,22 @@
 - Projections: for a set `T` of finite places, `P^T` is the mean of the finite Heisenberg operators above `T` and its conjugates; it commutes with the Fock vector, and fixes `Ψ ⊗ vac` when `T` is off `A` and `Ā`. {lean New.Space.projOn} {lean New.Space.projOn_integrated} {lean New.Space.projOn_schrodingerOp_vacElem}
 - No planes (6.3.110): if `W′` is `W` plus no planes and the descents of `Y` to `W` vanish, so do those to `W′`. {lean New.SiegelWeil.DescentsVanish.of_isEmpty}
 - Splitting off one plane: an adapted splitting of `W′` over `W` with `l` planes gives an adapted splitting of `W′` with one plane over `W` plus `l − 1` planes, the latter split over `W` tautologically. {lean New.Exchange.exists_isBaseAdapted_comp_removePlanes} {lean New.Exchange.removePlanes}
-- Bounded descents (6.3.106): if `W′` is `W` plus one plane, adapted, and the descents of `Y` to `W`, twisted by `ω`, vanish for the data that are the vacuum off `A` and `Ā`, then the descent of `Y` to `W′`, twisted by `ω υ`, by a datum `v_P ⊗ Ψ ⊗ vac` is bounded. {lean New.SiegelWeil.DescentsVanish.bddAbove_lift}
+- Bounded descents (6.3.106): if `W′` is `W` plus one plane, adapted, and the descents of `Y` to `W`, twisted by a character `ξ`, vanish for the data that are the vacuum off `A` and `Ā`, then the descent of `Y` to `W′`, twisted by `ξ υ`, by a datum `v_P ⊗ Ψ ⊗ vac` is bounded. {lean New.SiegelWeil.DescentsVanish.bddAbove_lift}
 - Hecke vanishing (6.3.109): let `Y` be spherical at `w` and killed by the Hecke polynomial at `X`, the base change of a character `χ` unramified at `w̄`, a datum vacuum at `w̄`, and `d` the rank of `W′`. {lean New.SiegelWeil.lift_eq_zero_of_heckePolyOp_eq_zero}
-- Hecke vanishing, the conclusion: if `√q^(2n−d) |X| ≤ 1` and `√q^(n+d+2) |X| ≤ 1`, and the descent of `Y` to `W′`, twisted by `χ`, by the datum is bounded, then it is zero. {lean New.SiegelWeil.lift_eq_zero_of_heckePolyOp_eq_zero}
+- Hecke vanishing, the conclusion (its doc-string's `k` is `n − d`): if `√q^(2n−d) |X| ≤ 1` and `√q^(n+d+2) |X| ≤ 1`, and the descent of `Y` to `W′`, twisted by `χ`, by the datum is bounded, then it is zero. {lean New.SiegelWeil.lift_eq_zero_of_heckePolyOp_eq_zero}
 
 ## Proof
 1. Induct on `l`; for `l = 0`, `W′` is `W` plus no planes, and the conclusion is no planes (6.3.110). {lean lines 446-448}
 2. For `l ≥ 1`, assume the claim for `l − 1` planes; by special data it is enough that the descent of `Y` to `W′`, twisted by `χ = ω υ^l`, by a datum `φ = v_P ⊗ Ψ ⊗ vac` is zero. {lean lines 449-453}
 3. The hypotheses of Hecke vanishing other than the sizes. {lean lines 454-466}
-   1. Split off one plane, so `W′` is `W″` plus one plane, `W″` being `W` plus `l − 1` planes; the induction hypothesis gives vanishing descents to `W″`, twisted by `ω υ^(l−1)`, and bounded descents (6.3.106) then bound the descent by `φ`. {lean lines 454-461}
-   2. The base change of `χ` is unramified at `w̄`, as those of `ω` and `υ` are; and `φ` is fixed by `P^T` for `T = {w̄}`, off `A` and `Ā`, so it is the vacuum at `w̄`; `W′` has rank `d = r + 2l`. {lean lines 462-466}
+   1. Split off one plane: `W′` is `W″` plus one plane, with an adapted splitting, `W″` being `W` plus `l − 1` planes. {lean lines 454-457}
+   2. The induction hypothesis (its rank condition follows from the one for `l`; the tautological splitting of `W″` is adapted) gives vanishing descents to `W″`, twisted by `ξ = ω υ^(l−1)`. So bounded descents (6.3.106) bound the descent by `φ`, twisted by `ξ υ = χ`. {lean lines 458-461}
+   3. The base change of `χ` is unramified at `w̄`, as those of `ω` and `υ` are; and `φ` is fixed by `P^T` for `T = {w̄}`, off `A` and `Ā`, so it is the vacuum at `w̄`; `W′` has rank `d = r + 2l`. {lean lines 462-466}
 4. Here `|X|⁻¹ = √q^(2n−r−2)` and `√q ≥ 1`, so `√q^j |X| ≤ 1` whenever `j ≤ 2n − r − 2`; this holds for `j = 2n − d` as `l ≥ 1`, and for `j = n + d + 2` as `2r + 2l + 3 < n`. {lean lines 467-474}
 5. So Hecke vanishing (6.3.109) gives that the descent by `φ` is zero. {lean lines 475-477}
 
 ## About this proof
-This adds the hyperbolic planes one at a time, each new plane multiplying the twist by `υ`. For one more plane, the vanishing below makes the descent one plane up bounded (6.3.106), and the Hecke polynomial at `w`, with a root `X` that small, forces a bounded descent to be zero (6.3.109). The rank condition `2r + 2l + 3 < n` is exactly the second size condition at the top plane. Its user, the vanishing of the descents of the conjugate coefficient to `W ⊕ ℍ^K` (6.3.113), applies it at a split place `w` with `#K` planes.
+This adds the hyperbolic planes one at a time, each new plane multiplying the twist by `υ`. For one more plane, the vanishing below makes the descent one plane up bounded (6.3.106), and the Hecke polynomial at `w`, at a point `X` that small, forces a bounded descent to be zero (6.3.109). The rank condition `2r + 2l + 3 < n` is exactly the second size condition at the top plane. Its user, the vanishing of the descents of the conjugate coefficient to `W ⊕ ℍ^K` (6.3.113), applies it at a split place `w` with `#K` planes.
 
 ## Not opened
 - The proofs of 6.3.106, 6.3.109, 6.3.110, special data and the splitting of one plane.
