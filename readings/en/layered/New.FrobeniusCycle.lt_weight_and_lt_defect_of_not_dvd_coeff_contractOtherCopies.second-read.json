@@ -1,0 +1,31 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "52c555b9ae69a1ab98936ccacd44691f1b9c9170a1a8384ad16a9f3b0404e69b",
+  "steps": [
+    "e5d9282af9ed2cce4783f8e1a844fb9aa0d1ca2eb3e189f4b63a29ad5eb7950a",
+    "55211ec45a55adedc76277ec71182f2596fa24e8cf036fcfb61b27f1313ddff7",
+    "f5998408b8336876c82541ba299a3fbe1f2fefe45c62c995c767de901ac47364"
+  ],
+  "uses": [
+    "c88212a96ec5352e15c3f00906c8ee0f60a42da04caf60896ac41fa55aed3645",
+    "1f90cc895efec6833c312c8c77aa1686c89fca9c1fcc6bdd138af96b68a04141",
+    "8a8d7022e05d09e923111f98b25ff40fe00f04a4b6257a0e83b6d8df642fe0fb",
+    "a371b90a74641be6cc08b4709ceb8be3af39abe156e8531cafe292584cbe66b4",
+    "773e9d0a2f77122d90e866e51db4c3611132deb3d8e974ed0f3344a244f35031",
+    "41b592a5da1e5d1f67a64d70b9ef8eea2d775a9bbf2816e16d680a966d94315f",
+    "f0a25477588ae04a0c4763dfa4a008e308a550ef2ec032e7593bb52549813aa0"
+  ],
+  "not_opened": [
+    "7347cbce09a07bf750bf7ce9d18236d8339608ef0205c41ca1eae1f91e519852",
+    "2af5a98ceb28a75a0544722b6be148bd1dec649d0b5a3478e15607d5809d9126"
+  ],
+  "about": "8cc202c8bfb08fb4fd19aa146f4e5a03855f6f102db0a1792904b1e77ad514a3",
+  "statement": "Let `T` be a Frobenius cycle with `L` letters over a local ring `W`, prime `p = w²` and residue field of `P^L` elements, mapping to a domain `O` of characteristic `0` in which `p` is not a unit, and let forms have `K` variables and degree `θ` in each letter. Let `1 ≤ λ < K`, `L θ K (ℓ + 2) ≤ P^ℓ`, `ℓ ≤ L`, the forms `l_i` be invariant, and `c* = 3 K c` for a natural `c`. If `w^c` does not divide the coefficient of `α` in the contraction `C_j(γ)`, then a defect of `γ` at the letter `j + ℓ` above `3 c*` makes the row weight of `α` above `2 c* P^ℓ`, and a row weight above `2 c* P^ℓ` makes that defect above `c*`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "58239b4dd0914bf445de458819c76c0820fa3cf53b8c6ed95ec222faa69af08d"
+  }
+}
