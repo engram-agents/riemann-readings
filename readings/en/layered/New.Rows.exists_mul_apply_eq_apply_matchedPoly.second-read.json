@@ -2,18 +2,18 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-05",
-  "order": "011fa0f2bb14f33d278a9114acc5685a99bb270d93aedd472997b618a25c1485",
+  "order": "fc229e2a032ca615ad15fbf72134e63de1bf3dead0cbe1baf3261856fc1d8ce2",
   "steps": [
     "f2378892cc385fb30057b2ed19db69f735446c0bb935953a114b3e48289cb5b2",
     "5f7dbdea94008e93c3ff6b7e32e6c84efceedc67281c16dba620fd7581dbc81b",
     "01a02055a3342123db0437e22ef5f603679f5d71f5e97134a6b14440c878b731",
     "03ce7448a6c6dbb9d9df9960b88d022348ed31152f465953ce9b70606e2ef0c7",
     "3f29ad90ea42b735630ed7c7ab5d9d02ac2956d1d2344cca87229914c26a96dc",
-    "9676455f23489f9cd7bb86233401cea04dc6467898775c965586cff061411b55",
+    "d819e70b20a0a9307eda038db01ea46cab437a469cca65769f70c250de33282c",
     "6b2085671f15b060c5d4ba54df3b55aac9c25e113f34f621bf8e0de0e4c270b4"
   ],
   "uses": [
-    "2d435ae44df98634d628e887c2d0ba3879be36a45127378c199a34ab456140a5",
+    "88b2272e6116ea91025fc163e4e90757921cc2756b8b05a24622220898f8e37f",
     "df3513374c82f8353da43e2cee375aaede68d6c55168ddd785dcfeb7cdb98994",
     "264c9ad31ae674c185cfee1b9d5b12d03fd524cc70d88d60734216510d5c1efd",
     "504110fbf907919bebf24af1d209f5920750263c2f35b3386527b2ccef3e427f",
@@ -22,19 +22,19 @@
     "c26058dc4697748a8f8c31599db91efbd1e8496bff662d7cb6724eb78df0a48a",
     "1133e6a55f2285c48f9912e9b2558aaa80f567cac49a0850482cd2dc30d97753",
     "65ead6d6f7c1280ed43a28a1be995f38a4f198a299ecf2447cab54d343b61c6f",
-    "3ce34b4257c7257198605b520522d6a58e41caf7b0bc8ce65a4df197a1eeb231",
     "5c510923d0a649ccb51dfc49e2b28d5aeb7faacdac6c937e2a82298dc0ec9b6a",
+    "3ce34b4257c7257198605b520522d6a58e41caf7b0bc8ce65a4df197a1eeb231",
     "58ff3fb2c468c2752a87850573cafa0539f8e4bb3ff545597c55f2c98a0a287b"
   ],
   "not_opened": [
     "6839aed5cb7e279b43ec58f26fb149c7b3ad6fa51330106fefff72e4098e2142",
     "1dd1b6cac0ad69e04cd88b64509e702a0352c59787b9ad901918645d251cd087"
   ],
-  "about": "0ad86631e014e662e14f92c2f85ce9a4a28c4209bf954fe3e2cc88c398d4c19b",
-  "statement": "Let a be nonempty, f : p ⊕ l ≃ b, j : m ⊕ l ≃ n and e : p ⊕ a ≃ m, with the signs of j and f equal to +1 on m, p and −1 on l, and γ(τ) = l − #ι(τ). Then there is a polynomial Q₀ such that each Fock vector v of the pair G(j) × G(a) has a number c′ with the following property. For continuous functionals ℓ_y, y ∈ G(j), and a linear form ℓ′ on polynomials with (a) ℓ_y(Ω_γ(x₁, x₂) w) = ℓ_{y x₁}(w) for all x₁ ∈ G(j), x₂ ∈ G(a) and w, and (b) ℓ_x(v) = ℓ′(Q) whenever Ω_γ(1, x), for the pair G(f) × G(j), carries the Fock vector of Q₀ to that of Q, c′ ℓ_1 at the Fock vector of the stacked determinants of η is ℓ′ of the matched polynomial of η, for every family η of p × m matrices η_{τ,i}, i ∈ ι(τ), at each infinite place τ.",
+  "about": "f36befda174ee13a63887e8aba22fb52d5fcb503c7be790eeffee3b8ce486c14",
+  "statement": "Let E be a number field with a finite set ι(τ) at each infinite place τ, a nonempty, f : p ⊕ l ≃ b, j : m ⊕ l ≃ n and e : p ⊕ a ≃ m, with the signs of j and f equal to +1 on m, p and −1 on l, and γ(τ) = l − #ι(τ). Then there is a polynomial Q₀ such that each Fock vector v of the pair G(j) × G(a) has a number c′ with the following property. For continuous functionals ℓ_y, y ∈ G(j), and a linear form ℓ′ on polynomials with (a) ℓ_y(Ω_γ(x₁, x₂) w) = ℓ_{y x₁}(w) for all x₁ ∈ G(j), x₂ ∈ G(a) and w, and (b) ℓ_y(v) = ℓ′(Q) whenever Ω_γ(1, y), for the pair G(f) × G(j), carries the Fock vector of Q₀ to that of Q, c′ ℓ_1 at the Fock vector of the stacked determinants of η is ℓ′ of the matched polynomial of η, for every family η of p × m matrices η_{τ,i}, i ∈ ι(τ).",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-05",
-    "sha256": "c6cc689e57fa163b8a92e415cdcd48bdb34a90ec74b2aeb15ea6a0637f7a074b"
+    "sha256": "142b8531082c4e7e59fe20bb97f81144cbb4b7e0159dcad0bb2ebad50b194754"
   }
 }
