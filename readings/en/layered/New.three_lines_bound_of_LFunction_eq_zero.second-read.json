@@ -1,0 +1,39 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "5533996a5fb95030407076b7457884939c47b819f20526a9663111763245a412",
+  "steps": [
+    "bfad30968bd6dd57cb1ebce33db5304b3a6a1bdd4da35994f737c7a13a12ff82",
+    "e303dc5f99a27845dfb690db8a358792beac8c1c2e1da87dcdc18d12ffa6c492",
+    "ffcd3e95c683f7e5ec65e3553e3e468c7795449f31385375a81ef6f949c496b6",
+    "4468c69c606fd5219cc161c2f0a211b0aa6554a57a274ace933dcaa1a7c9fb98",
+    "ecc9e8a8fa946a219e7fac8534f24c51e9da28dad96d88b4e930344ca5820278",
+    "0cb42bac588819d457bca39aa6bdf4e4126e5f1929c200cf47bbb4d2567ca5de",
+    "297dbb5e9ed064ae7e28acf8277041de8d2a80278bde50ce4738c443199eabdc",
+    "08d7556d57b57aac8e6c83c1f4ec00d87b31178a1a5a8b2d2b4d8479fcdb5530"
+  ],
+  "uses": [
+    "3c7824a52daab0b4c6770fb76cad5ebf3aa98b2530dce0964d1130781519174e",
+    "be83441ac8c5e1d04b4fb1d697b196d0e616c2938abc562864776f6ca119f5d6",
+    "c80a0d20c945f753fdbabc30c28878a1036ebf406cbee92a20d97f861ec1311d",
+    "b280a9924936630e7a111faf2f17781089e25b822c3f521bff73f08c03caa3c6",
+    "b998f9cbb123259e44cea52038021919652c9a3f29a4a0214fff1269408456e6",
+    "e6d195c037ef45c4ac32e30c3b171f197f44b2fbb6ffe037a9f9c7b42386695a",
+    "24592cae6ea2dde701d41a6b33844bc84610c38d86f9f42d452cf7258b6a5e68",
+    "c60f4cd8dbae6cc31c7eb09c81599516e3e5c16d3b368c30d680738648cdf2de",
+    "5cc66f80989b810ede909506dc813867bce348bca951219f187346962101071c",
+    "c0df685fc28756647f607e6b2e45c4459ea39f9ce083c01206116fb050ff5d54"
+  ],
+  "not_opened": [
+    "7cf67bd1835bd303f626a569af66563eabf4e03eea3cf9cb2c96a6c3d9f97b98",
+    "7a1d435ab05c7efa97e14e52426a603ad16a6a66634503dd14077b30b02c33f1"
+  ],
+  "about": "dce7cc69b24188ee6cd6b6cf50c41fda13063ce24455db512201dae4ab08f392",
+  "statement": "For each parity `j ∈ {0, 1}` there is a constant `C` with the following property. Let `δ > 0` and `T > 0`, and let `χ ≠ 1` be a primitive Dirichlet character of conductor `q ≤ T²` with `χ(−1) = (−1)^j`. Suppose `J(χ, T) ≤ T^(2δ)`, where `J(χ, T) = ∫_{1/T}^∞ (|θ_χ(u)| + |θ_{μχ}(u)|) du / u`, with `θ_c(u) = u^(1/2) ∑_{ℓ ≥ 1} c(ℓ) ℓ^j u^j e^(−π ℓ² u²)`, and `μχ` has the coefficients `μ(ℓ) χ(ℓ)`, `μ` the Möbius function. Then every zero `s` of `L(s, χ)` with `1/2 + 9δ ≤ re s ≤ 1` has `|Γ_j(s)|² ≤ C T^(−2δ)`, where `Γ_j(s) = ∫_0^∞ z^j e^(−π z²) z^s dz / z`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "1a70617895e6f0f1eb47c601a0dec66f2b2d2b663f3c8fb4433a7baaafc9f381"
+  }
+}
