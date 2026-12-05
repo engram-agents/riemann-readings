@@ -11,7 +11,7 @@
   ],
   "uses": [
     "64bd136ee799ba76334e7dad0aa90c3bf69306434c0c195963beee2a79f1ad06",
-    "585a05833f80e32b6a0b28ed7d7bea78e4103aa9fe1b9190dc64974a429c6c17",
+    "63000e17dae7047db10c18c199ecc9e3b61474537c50f655a2817f09cbccbc46",
     "c135f67311421caa0898ebf13d7ee3d875bed0a63617d1e1729a64b9f77c23de",
     "6d7f9b1f467e0d3f33edf659f860843f97ef4b730eb48385757c637fed340bac",
     "0a026d8c98a2393537b79265596f00261d9b6c548886edbb1cee7b64399b0f4b",
@@ -23,10 +23,10 @@
     "aa090f156a88052f180cf26890aaf063a3032333166a5cadd63c39fa2afc82c2"
   ],
   "about": "2589607fe946087eb57059cf5974aff80d7b94bbebfbd6d94faee0f2208ddab6",
-  "statement": "Let S be filling data of shape 𝔰 over the CM field E, with ϱ hyperbolic planes; let I be the index set of the shape, k = #I, u a point of the finite adelic unitary group of I, and V a subspace of E^I. Let Λ_V be the saturated lattice of V: the Ô-span of a chosen basis of adelic points of V in u Ô^I, where Ô is the ring of finite adeles of E that are integral at every finite place. Then the sum of [Λ_V : L′]^(−dim V − 2ϱ − 4) over the sublattices L′ of finite index in Λ_V is at most 2^k.",
+  "statement": "Let S be filling data of shape 𝔰 over the CM field E, with ϱ hyperbolic planes; let I be the index set of the shape, k = #I, u a point of the finite adelic unitary group of I, and V a subspace of E^I. Let Λ_V be the saturated lattice of V: the Ô-span of a chosen basis of adelic points of V in u Ô^I that is primitive there (after u⁻¹ it is integral with an integral left inverse), where Ô is the ring of finite adeles of E that are integral at every finite place. Then the sum of [Λ_V : L′]^(−dim V − 2ϱ − 4) over the sublattices L′ of finite index in Λ_V is at most 2^k.",
   "statement_compared": {
     "by": "Halley",
     "date": "2026-12-05",
-    "sha256": "694f939b5473b97968577a3790b236cff7933bf16a6102206a864d34db392330"
+    "sha256": "cc1400b173a71aee1a8ec341b3a1d3ba2678972d34758cb6db83165842d482c8"
   }
 }

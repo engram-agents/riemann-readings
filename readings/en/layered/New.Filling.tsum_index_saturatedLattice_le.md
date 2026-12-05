@@ -1,6 +1,6 @@
 ## What this proof uses
 - Standing assumptions: filling data `S` of shape `𝔰` over the CM field `E`, with `ϱ` hyperbolic planes; `I`, the index set of the shape, and `k = #I`; `u` in the finite adelic unitary group of `I`; and a subspace `V` of `E^I`. {lean New.Filling.tsum_index_saturatedLattice_le} {lean New.Filling} {lean New.Shape} {lean New.Shape.k}
-- Saturated lattices (4.5.252, 4.5.254): `Λ_V` is the `Ô`-span of a chosen basis of adelic points of `V` in `u Ô^I`, and it is a lattice of rank `dim V`. Here `Ô` is the ring of finite adeles of `E` that are integral at every finite place. {lean New.Filling.saturatedLattice} {lean New.Filling.isLatticeOfRank_saturatedLattice} {lean New.Ô}
+- Saturated lattices (4.5.252, 4.5.254): `Λ_V` is the `Ô`-span of a chosen basis of adelic points of `V` in `u Ô^I` that is primitive there (after `u⁻¹` it is integral with an integral left inverse), and it is a lattice of rank `dim V`. Here `Ô` is the ring of finite adeles of `E` that are integral at every finite place. {lean New.Filling.saturatedLattice} {lean New.Filling.isLatticeOfRank_saturatedLattice} {lean New.Ô}
 - Indices: `[Λ_V : L′]` is the index of a sublattice `L′` in `Λ_V`, and `0` if it is infinite. {lean New.submoduleIndex}
 - The ideal zeta sum: `ζ(s)` is the sum of `[Ô : J]^(−s)` over the ideals `J` of finite index in `Ô`, a number in `[0, ∞]`. {lean New.idealZeta}
 - The degree of `E` (4.4.1): the filling data include the size condition `(ϱ + 1) [E : ℚ] ≤ 2^(2ϱ)`. {lean New.Filling}
