@@ -1,0 +1,33 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-04",
+  "order": "219161208a4247d18c58401eca2ef58b4e9e8a8bac75fadae0740f3c956f4684",
+  "steps": [
+    "47837d03adada7b3d7c573b5f30ad5025d74621cbd3291d1fbd494f691a71f61",
+    "36438408d1623dfe3c10dbb2f0ee19b13adc9a7f1eb11a22a87c4c8a191fcc46",
+    "59a971132af247c6bd2e402ecacb557ebdc44f460b1fcc1c5c0d7a6d2cd66209",
+    "9876d8c17855ab50ac10e1ca859f40c5582c57e7764795aef71eb2c6a48c35df",
+    "3f5a7eb1f4c749cf1927de17f5c1d81521e3a6b0c2d13ba78e21cd8750047437"
+  ],
+  "uses": [
+    "b19f3e789c1adfb9441e52b3c16cfa6758a9aaf17df8486a44bc84f11bef1554",
+    "ecd91eaeb97774df3b430a1dc6197a6d54cd1f6e8d974ec2e5a42ef35723e258",
+    "2ff445cbe89f25159145fdc074646558902a5aec9b712a55968c59741b0570ab",
+    "f218eb78588ef0f91e3f6cb26c3586cbf3197298d024fe5762b9dc9362d330b3",
+    "ffc9f2b2dc243521c23839b743024ed4cf6a654ffe741fbdd77e34560389dc16",
+    "f77f0c4f55cb3e06cfd50b6bb8202f5694bda869ca49a3a04625f754131d75fa",
+    "ad4fa65a9b6c1526473ced8b6d2b2ca52edd68446cfe459e1ebe2206078434e7"
+  ],
+  "not_opened": [
+    "f4402b874f4138581e336b277ac559fd2ad7115f6866977af571dcd6e9b1b9f6",
+    "9bfc0b2b41951a8bdbf3044e3765afb7541be36f0136286fd3179acd81cb6c3a"
+  ],
+  "about": "3d37d49ce664dac0bdbb6f65634aa1b56485db463c1e89028e010d63717a791d",
+  "statement": "Let `n` be a finite index set with signs `ε_i = ±1`, let `K_ℂ` be the invertible complex `n × n` matrices whose entries vanish at indices of different sign, and `K` its unitary matrices, with the Haar measure `dk` of mass one. Let `l : n → ℤ` be injective, and `(2ρ_c)_i = #{j : ε_j = ε_i, l_j < l_i} − #{j : ε_j = ε_i, l_i < l_j}`. Let `F`, from complex `n × n` matrices to `ℂ`, be continuous on `K_ℂ`, with `F(y b) = |∏_i b_ii^(−(2ρ_c)_i)|² F(y)` for `y` and `b` in `K_ℂ` with `b_ij = 0` whenever `l_i < l_j`. Then `∫_K F(x k) dk = ∫_K F(k) dk` for every `x ∈ K_ℂ`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-04",
+    "sha256": "282851fa35621727915518c138604043f1b338c9761794c019090d228b8dce4e"
+  }
+}
