@@ -1,0 +1,31 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "568194013c898d5f2e0ffafc8cbace813a88d9bb8179442afdcbdb30b7e9dce7",
+  "steps": [
+    "85b6651543a5af95e50f23eab2c7399e3e1818947e86550113fdff81e2e021ab",
+    "f436c212fbe7262780e67bd42542fe03b8e38d4f8ec44a58703744747183b0e3"
+  ],
+  "uses": [
+    "aac2149d8b93cde5735ff3dbb8b517677937a23c36facf43dc3fce350bfcd300",
+    "3859f571ee33d25463e9b3da7266fd6bb93dc3cac8602b68130ad96eb603fc77",
+    "f9ec428dc589565ed2f559142e5f7781cbed3e086133dbcd21567ddc7c32e583",
+    "7f0e138916407c050d4a27194dd2baaff65b07a70f82d927da88a36799573246",
+    "8d9117d0d50acdc6fffee62d1837a013e93d8dec62cca8acabee0d067dee0341",
+    "76623f46562459ca5b5e759aacc98f074ff434062c4436da821d01162c4dc897",
+    "dafd3bae77d7cd42cfb0f113196020f8586b50e0c5bc98531b14e721c8cfd0ee",
+    "9ecced58c501ef6715ced65f01c83245f96ce97ab1fd0d48da754836bf69d4c8"
+  ],
+  "not_opened": [
+    "c20fadce0a505f00e7cd3f25e58b2ef5195503c070a553d49ba08c623b301daa",
+    "a21e94c73cb613a3f4f6c43f6fb0a8eec045a6bd7c3194f43d2885fdd6ed1c9a"
+  ],
+  "about": "b1894eab2442b5c9852902f0ab93495bf386af80c56bf824fc8d5684f9eba9fd",
+  "statement": "Let E be a CM field with a primitive 5040th root of unity, Ω the algebraic closure of ℚ, and n ≥ 1. Then there are a continuous ℚ/ℤ-valued character χ of Gal(Ω/E) and a natural number D ≡ 3 mod 4 such that, with U the kernel of g ↦ χ(g) + χ(gᶜ) (gᶜ the conjugate of g by complex conjugation) and E′ the fixed field of U, E′ contains ℚ(√−D) and: (a) E′, with the idele character of χ, is a step over E; (b) for some m, every subgroup containing the inertia groups over the places of E prime to n of norm at most m meets every coset of U ∩ ker χ; (c) every place of E′ dividing n lies over a split place of ℚ(√−D) prime to D; (d) at a place of Ω over a place w of E dividing n, the decomposition group lies in U and the inertia group in U ∩ ker χ, as does the decomposition group if w is split.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "61490ca588830f37142bad416d0fbd5edea58a0b73e3e6d68224429860cb7592"
+  }
+}
