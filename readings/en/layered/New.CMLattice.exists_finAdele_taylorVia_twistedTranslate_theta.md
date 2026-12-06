@@ -1,0 +1,24 @@
+## What this proof uses
+- Setting: `d` is a prime `≡ 7 mod 8`, `K = ℚ(√−d)` with integers `𝓞_K`, `𝔸_f` the finite adeles of `K` and `Ô ⊆ 𝔸_f` those integral at every finite place. {lean New.CMLattice.exists_finAdele_taylorVia_twistedTranslate_theta} {lean New.PrimeSevenModEight} {lean New.QuadField} {lean New.𝔸f} {lean New.Ô}
+- CM lattices: a CM lattice `C` is a lattice `Λ` stable under `𝓞_K` (the image `quadInt` of `𝓞_K` in `ℂ`), with a point of order two, scaled so that `℘''` there is `2`, a square root `a₁` of `12 ℘` there, and a theta function `θ_C`; neither `ω` nor `ω̄` times the point lies in `Λ`, `ω = (1 + √−d)/2`; `Λ` as a module over `𝓞_K` is `latticeModule`. {lean New.CMLattice} {lean New.CMLattice.Λ} {lean New.CMLattice.θ} {lean New.CMLattice.latticeModule} {lean New.quadInt}
+- Twisted translates and Taylor series: for `y ∈ ℂ`, `T_y g(z) = exp(−π(z ȳ + |y|²/2)/A) g(z + y)`, `A` the area of `Λ`. `taylorAtZero g` is the Taylor series of `g` at `0`, and `taylorVia σ g` applies `σ` to its coefficients. {lean New.CMLattice.twistedTranslate} {lean New.taylorAtZero} {lean New.taylorVia}
+- The conjugate (`galConjugate_a₁`): for an automorphism `σ` of `ℂ` over `K`, `C^σ` is a chosen CM lattice whose `a₁` is `σ(a₁)`. {lean New.CMLattice.galConjugate} {lean New.CMLattice.galConjugate_a₁}
+- Scaled ideals (`mem_scaledIdeal`): `(u, 𝔞) ↦ u 𝔞` sends a nonzero complex number and a nonzero fractional ideal of `K` to a module over `𝓞_K`, and `z ∈ u 𝔞` exactly when `z = u w` for some `w ∈ 𝔞`. {lean New.QuadField.scaledIdeal} {lean New.QuadField.mem_scaledIdeal}
+- Conjugating theta (`exists_taylorVia_twistedTranslate_theta`): for CM lattices `C`, `D` with `a₁(D) = σ(a₁(C))` and lattice of `C` equal to `Ω₀ 𝓞_K`, every finite `S ⊆ K` has a period `v` of `D` with `taylorVia σ (T_{ξΩ₀} θ_C) = taylorAtZero (T_{ξv} θ_D)` for all `ξ ∈ S`. {lean New.CMLattice.exists_taylorVia_twistedTranslate_theta}
+- Moving the point (`twistedTranslate_theta_eq_of_isIntegral`): for nonzero natural numbers `e₁`, `j` and `η, η′ ∈ K`, if `Ω e₁` and `j η Ω` are periods of `D` and `(η′ − η)/(2 j e₁)` is integral, then `T_{η′Ω} θ_D = T_{ηΩ} θ_D`. {lean New.CMLattice.twistedTranslate_theta_eq_of_isIntegral}
+- Integral adeles (`algebraMap_mem_Ô`, `coe_mem_Ô`, `isCompact_Ô`): an element of a number field lies in `Ô` exactly when it is an algebraic integer, so its integers map into `Ô`, and `Ô` is compact. {lean New.algebraMap_mem_Ô} {lean New.coe_mem_Ô} {lean New.isCompact_Ô}
+- Clearing denominators (`exists_forall_mul_mem_Ô`): finitely many finite adeles are carried into `Ô` by one nonzero natural number. {lean New.exists_forall_mul_mem_Ô}
+- Small neighbourhoods (`exists_mem_nhds_isIntegral_sub_div`): for a natural number `c ≠ 0`, every finite adele has a neighbourhood `U` such that `(η − η′)/c` is integral for any two elements `η`, `η′` of the number field whose images lie in `U`. {lean New.exists_mem_nhds_isIntegral_sub_div}
+
+## Proof
+1. With `D = C^σ`, for a finite `S ⊆ K` conjugating theta (with `a₁(D) = σ(a₁(C))`, and the lattice `Ω₀ 𝓞_K` of `C`) gives a period `v` of `D` matching the translates by `ξΩ₀`, `ξ ∈ S`. As `v = Ω γ/e₁` with `γ ∈ 𝓞_K`, `v = Ω b_S` with `b_S = γ/e₁` in `e₁⁻¹ Ô`. {lean lines 288-302}
+2. The `b_S` lie in the compact set `e₁⁻¹ Ô`, so, as `S` grows through the finite subsets of `K`, they have a cluster point `α` in `𝔸_f`. Fix `ξ ∈ K`; it remains to find `U`. {lean lines 303-307}
+3. Some natural number `j ≠ 0` makes `j ξ` an algebraic integer. Take a neighbourhood `U` of `α ξ` such that `(η − η′)/(2 j e₁)` is integral for `η, η′ ∈ K` with images in `U`, and let `ξ′ ∈ K` have image in `U`. {lean lines 308-314}
+4. As `α` is a cluster point, some finite `S ∋ ξ` has `b_S ξ` in `U`. Then `j (b_S ξ) Ω = j ξ · Ω b_S` is a period of `D`, so moving the point gives `T_{ξ′Ω} θ_D = T_{b_S ξ Ω} θ_D = T_{ξ (Ω b_S)} θ_D`, which step 1 matches. {lean lines 315-327}
+
+## About this proof
+For each finite set `S` of points, conjugating theta gives one period `Ω b_S` of `C^σ` that matches the translates by all of `S`. The adele `α` is a cluster point of the `b_S`, which exists because they all lie in the compact set `e₁⁻¹ Ô`. When `j η Ω` is a period of `C^σ`, the translate of `θ` by `η Ω` does not change as `η` moves by integral multiples of `2 j e₁`, so any `ξ′` near `α ξ` gives the same series as some `b_S ξ`. Its user, `New.CMLattice.complex_multiplication_theta`, writes the lattice of `C^σ` as a multiple of `𝔠²` for an ideal `𝔠` and applies it with `e₁` the norm of `𝔠`; the adele it gets goes into the complex multiplication data.
+
+## Not opened
+- The proofs of conjugating theta, moving the point, and the facts about `Ô` and its neighbourhoods.
+- The definitions of CM lattices, the theta function, the conjugate and the finite adeles, beyond the words above.

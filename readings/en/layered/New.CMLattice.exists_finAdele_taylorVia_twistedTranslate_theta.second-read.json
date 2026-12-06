@@ -1,0 +1,35 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-06",
+  "order": "fb0a0b7826402333581457274131746f3e36d8ab778aa9793e6a38718c94b3ac",
+  "steps": [
+    "a4852d8012c437716e13451c24ee5f03d50ed0ca0d50adacf39c771c5a96560c",
+    "ce430fc5888b2b8bb7682191669f31a94f2374238181ff93066c3af66013e2ea",
+    "f000bf3f1a804c4c7770ea25adb37bec35f6a2e2fa12b6fabec8ccef3d7c3611",
+    "8484375379dc78594dd732be93ae151daa81ac5cfccf793790b2ebc7b34d878b"
+  ],
+  "uses": [
+    "c29ceb82bb3b447e65e616a25332ec8f95128c44971d19a48862a5eb5ac148c6",
+    "4cdf8a32b35b0169bec91ed02f78127710540a2623c3e661142c87cdcc9f5379",
+    "e21baf4b0a6b22f2d898b4adde7c51025af303eafade0b4f0c0ba3f6adfa0d07",
+    "3ce174c2a686fe690aa69eb19af6324b3024d7a725513d52afe0416219fe5cdd",
+    "c92d99012ae5c381239c943cc0e0691349e159ef89051c104204cef02885e71e",
+    "1d4241edca1eeaf25adab7b1ae0a3544a4029aae9ec0d6b420045375426d8396",
+    "c05768f5d6482ba03449fa1e58b002c02d625899efe920fa5ad64087e06df72f",
+    "529f3bbcd29b4c9dc9f2dec8d6b4636a521789e64330208d822b8e86dbdb45a2",
+    "f90f64dc838dc24e72d799d9fdd99efd5d14523be77f89db319b4c8bdd9ed070",
+    "26f494ee80c6f255afaa843ea9dcb0ca53c7d4eac2fdb761779ac5a5665480fa"
+  ],
+  "not_opened": [
+    "0f69e7dc14013b71429f761a48178bd16e5c291c0c22e137c19cde64f375803e",
+    "a7ced3cfaaff0e52c35d146859a893874da7f7531a653716ca0074a2f0dfbfa0"
+  ],
+  "about": "e269787b88c381a9c77346300f45aabe4e296ad06e79362a1edb06e93e2f308f",
+  "statement": "Let d be a prime ≡ 7 mod 8, K = ℚ(√−d) with integers 𝓞_K, and C a CM lattice whose lattice is Ω₀ 𝓞_K, Ω₀ ≠ 0. Let σ be an automorphism of ℂ over K and C^σ the conjugate CM lattice. Let e₁ ≠ 0 be a natural number and Ω ∈ ℂ such that Ω e₁ is a period of C^σ and every period of C^σ lies in Ω e₁⁻¹ 𝓞_K. For a CM lattice with theta function θ and y ∈ ℂ, let T_y θ be z ↦ exp(−π(z ȳ + |y|²/2)/A) θ(z + y), A the area of its lattice. Then there is a finite adele α of K such that every ξ ∈ K has a neighbourhood U of α ξ in the finite adeles with: for every ξ′ ∈ K whose image lies in U, applying σ to the Taylor coefficients at 0 of T_{ξΩ₀} θ for C gives the Taylor series at 0 of T_{ξ′Ω} θ for C^σ.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-06",
+    "sha256": "7754b2a02cf8a13f7e9dbfd26a07ee7a54f1a40955ba58a7e865f9b728b42287"
+  }
+}
