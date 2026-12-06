@@ -1,0 +1,39 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-06",
+  "order": "3e54fe8973c22c0143848283e93d797a632897d62e5988ab773c89ae8ed22e01",
+  "steps": [
+    "51d352bea25934ba0993b92a221b6ba5627e4fc91d4042b9f682d62ec33f03d8",
+    "1c05cea93182fbb962710a3b7e50a6061b43cc82de921c908862d75e6b368ea2",
+    "905897e98f674de7782bb3aeb2e878a19207920d8b148233f1d30c208a88de18",
+    "72f6b0e1590d4b003e9379a561546af386bfa598a12da255ed6a3e61b18fa97b",
+    "d70f71596ae4d28c6d4ba5ef9b26095eececc35a4313787da821c9259bddb0f5",
+    "92887e84b33dcc0da20e6f538041be9dfb663d89a318e9716ec27c066106b3ba"
+  ],
+  "uses": [
+    "54e46cc0ae258c2e677aa6b0e581de7909f4a2fdd4970d393aeb0da62aaa72e6",
+    "a773a3be42294b6b49ac8042336cff6e2323acaff0adf70a82ea4e9e29ffb2fc",
+    "30fbff4de838cbe0c2ef66c047a4c7488596df1939549dc135bbabcee74942d1",
+    "daef8dedff9001d4d23a776398bbb4656985db7a6bce61b51252cb1c8e7e3587",
+    "d48b67465a642960f9b9085727e6ce902babc996162cfee6792730cbd8360135",
+    "854294235f68b62dba505caefc82d83dfe57e48218813ac27c736b7ce522136c",
+    "1d622fbef75f3b3c4efd8eb775776ba1988fac05d3d788086628846c1493d229",
+    "c8d683bce3587e9bae0e2d46e5062689bad5706341463062cf8cb4711ceb83ef",
+    "259320b38c8c621769aeac0f835b39b3c536e12864060c022b497f1888bbb337",
+    "7e32b9d956fb044adc6eae53a250796931259bb235965041c35de3fd1992185c",
+    "0203e890d6dfc9e745f0de97918e3c006dc72e619732241dae84ae47146c9061",
+    "cecce2c2c8b4f6c4232880cc09b5231aa74f7410621123adcda17ab4a3079f9e"
+  ],
+  "not_opened": [
+    "e5e298cd6324bb59b951e1d7674926f6d568d44369e9b20170caa1cb83591cb5",
+    "8637e6219a9a353a3016c5d3fb15eb7dc72167f3414251d116febbbcfdf555fc"
+  ],
+  "about": "7127f174a58f3a9b2e8cb515320a9cffa07313ad9b1c7cbf88a410d327cfa8a7",
+  "statement": "Let k be a field of characteristic zero embedded in Q̄_p for a prime p, F a field containing k, and Y a scheme over Spec R, with k an R-algebra, embedded in projective space by a line bundle L whose coordinate sections are indexed by a finite set ι. Let ξ be an F-point of Y with coordinates g : ι → F, some g_i nonzero, and let linear forms Λ_0, …, Λ_D over k be a Noether normalisation of g. Let O ⊆ Γ be subfunctors of A ↦ Y(A) × ℙ^D(A) on k-algebras A such that O holds (z, [Λ(v)]) whenever v is a coordinate vector of z with a unit entry, solves every homogeneous equation over k that g solves, and has Λ(v) unimodular. Then for every n, pull-back along O → ℙ^D is injective on H^n over p-adic tests, with both functors taken at S[1/p] for a test with ring S and with coefficients S ↦ S[1/p].",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-06",
+    "sha256": "142561c2b2d63691adb09cd6b1a4b9ea56038e3b62e170a0125767979a9515ab"
+  }
+}
