@@ -92,8 +92,11 @@ CONTRACT (cases, prefix RK-; the cases were written before the code and are run 
  RK-CHECKCITES `check-cites DRAFT --src DIR` checks the cites of a draft against the source. MARKER: the module constants MARK_OPEN and
               MARK_CLOSE, by default `«` and `»`; a draft marks the words of a cite with them, and nothing else is a word.
               (C6') A cite is FORM A, the regex `(?<![\\w/.-])([\\w][\\w./-]*\\.lean):(\\d+)(?:-(\\d+))?`, or FORM B, `Stem N` or `Stem N-M`: a token
-              of `[\\w.]+` not preceded by a word, `/`, `.` or `-` character, one space, then digits (optionally `-digits`), where Stem is the name of a
-              file `Stem.lean` found by walking --src at any depth (files only; a symlinked directory is not followed; the stem is matched
+              of `[\\w.]+` not preceded by a word, `/`, `.` or `-` character, one space, then digits (optionally `-digits`) not followed by a word
+              character, nor by `.` or `-` and a digit (FORM B is stricter than FORM A at the digits boundary: `Foo 2024-05-01`, `Foo 12abc`,
+              `Foo 1.5` and `Foo 12_3` are prose; `Foo 12.`, `Foo 12,`, `Foo 12)` and `Foo 12-14.` are cites), where Stem is the name of a
+              file `Stem.lean` found by walking --src at any depth (files only; a symlinked directory is not followed and a directory whose name
+              starts with `.`, such as `.lake` or `.git`, is not entered; the stem is matched
               whole and case-sensitive, so `Algebra.IsUnramifiedAt 80` needs `Algebra.IsUnramifiedAt.lean`, and a namespace word that is no file
               stem is no cite). FORM B is a cite ONLY when exactly one `Stem.lean` exists under --src; with two or more it is a cite that FAILs
               `ambiguous stem (K files)` (K the count; the block header is the cite as written); with none it is NOT a cite, so `Lemma 5`, `at 80`,
@@ -123,7 +126,7 @@ CONTRACT (cases, prefix RK-; the cases were written before the code and are run 
               Cases: RK-CC-PARSE (C6'), RK-CC-WORDS (C7'), RK-CC-BLOCK (C8'), RK-CC-FAIL (C9), RK-CC-NEAREST (C9), RK-CC-SPANS (C9), RK-CC-LINES (C7' C9),
               RK-CC-FINAL (C10'), RK-CC-ERR (C10'), RK-CC-READONLY (C11),
               RK-CC-BIGNUM (C9, a long line number), RK-CC-SYMLINK (C9, path outside --src), RK-CC-EMPTYSPAN (C7'), RK-CC-NEARRANGE (C9),
-              RK-CC-STEM (C6', FORM B), RK-CC-OVERLAP (C6', FORM A wins on overlap), RK-CC-AMBIG (C6', two files with one stem), RK-CC-MARK (C7', C8'), RK-CC-ZERO (C10'),
+              RK-CC-STEM (C6', FORM B), RK-CC-OVERLAP (C6', FORM A wins on overlap), RK-CC-BOUNDARY (C6', the digits boundary of FORM B), RK-CC-DOTDIR (C6', dot-directories), RK-CC-AMBIG (C6', two files with one stem), RK-CC-MARK (C7', C8'), RK-CC-ZERO (C10'),
               RK-CC-UNCLOSED (C7'), RK-CC-DOCFACTS (C6' C9 C10', the facts stated above).
 LIMIT (check-cites). Text inside a marker is not masked from cite detection: words that look like a cite are read as one.
 LIMIT. A reading of the skeleton is the reader's: every line of it must be rewritten. The tool does not know whether a Lean name or a line
@@ -2330,6 +2333,42 @@ def _t_cc_overlap(tmp):
     _eq((code, out.rstrip("\n").split("\n")[-1]), (0, "2 cites, 0 failed, 1 unchecked"), "one cite is counted per line")
 
 
+@_case("RK-CC-BOUNDARY")
+def _t_cc_boundary(tmp):
+    src = _stem_world(tmp)
+    code, out, err, bl = _cc(tmp, ["Foo 123 " + _mk("text"),            # 1 N is 123, beyond the end
+                                   "Foo 12-14 " + _mk("text"),         # 2 a range
+                                   "see Foo 12-14.",                   # 3 a full stop after a range
+                                   "see Foo 12.",                      # 4 a full stop after the number
+                                   "see Foo 12,",                      # 5
+                                   "(see Foo 12)",                     # 6
+                                   "Foo 12 " + _mk("text"),            # 7
+                                   "Foo 2024-05-01 is a date",         # 8 prose
+                                   "Foo 12abc",                        # 9 prose
+                                   "Foo 1.5",                          # 10 prose
+                                   "Foo 12_3"], src)                   # 11 prose
+    _eq([(b[0], b[1]) for b in bl], [(1, "deep/er/Foo.lean:123"), (2, "deep/er/Foo.lean:12-14"), (3, "deep/er/Foo.lean:12-14"),
+                                     (4, "deep/er/Foo.lean:12"), (5, "deep/er/Foo.lean:12"), (6, "deep/er/Foo.lean:12"), (7, "deep/er/Foo.lean:12")],
+        "N and M are the whole digit runs; a date, `12abc`, `1.5` and `12_3` are prose")
+    _eq([b[2][-1] for b in bl], ["  FAIL line 123 beyond end (file has 14 lines)", "  ok"] + ["  unchecked (no marker)"] * 4 + ["  ok"], "the verdicts")
+    _eq((code, out.rstrip("\n").split("\n")[-1]), (1, "7 cites, 1 failed, 4 unchecked"), "K counts only the real cites")
+
+
+@_case("RK-CC-DOTDIR")
+def _t_cc_dotdir(tmp):
+    src = _cite_world(tmp)
+    body = "\n".join(_numbered(6, {2: "  zeta"})) + "\n"
+    for rel in ("sub/Foo.lean", ".lake/pk/Foo.lean", ".hidden/Foo.lean", "a/.lake/Foo.lean", ".git/Only.lean", ".lake/pk/Bar.lean"):
+        _write(os.path.join(src, rel), body)
+    code, out, err, bl = _cc(tmp, ["Foo 2 " + _mk("zeta"),                    # 1 sub/Foo.lean only: the dot-directories are not in the index
+                                   "Only 2 " + _mk("zeta"),                   # 2 a file only under a dot-directory: no stem
+                                   "Bar 2 " + _mk("zeta"),                    # 3 the same, under .lake
+                                   "a/.lake/Foo.lean:2 " + _mk("zeta")], src) # 4 the path form into a dot-directory checks normally
+    _eq([(b[0], b[1], b[2][-1]) for b in bl], [(1, "sub/Foo.lean:2", "  ok"), (4, "a/.lake/Foo.lean:2", "  ok")],
+        "`Foo 2` is one file, not ambiguous; `Only 2` and `Bar 2` are prose; a path form still checks")
+    _eq((code, out.rstrip("\n").split("\n")[-1]), (0, "2 cites, 0 failed, 0 unchecked"), "the counts")
+
+
 @_case("RK-CC-AMBIG")
 def _t_cc_ambig(tmp):
     src = _cite_world(tmp)
@@ -2369,9 +2408,11 @@ def _t_cc_mark(tmp):
                                    "A.lean:2 then " + _mk("intro h"),                              # 9 not directly after
                                    "A.lean:2  " + _mk("intro h"),                                  # 10 two spaces are not directly after
                                    "A.lean:2" + _mk("intro h"),                                    # 11 no space is directly after
-                                   "A.lean:2 " + _mk("intro h") + " then " + _mk("zzz")])          # 12 the second marker is not in the row
+                                   "A.lean:2 " + _mk("intro h") + " then " + _mk("zzz"),           # 12 the second marker is not in the row
+                                   "A.lean:2, " + _mk("intro h"),                                  # 13 a comma is between
+                                   "(A.lean:2) " + _mk("intro h")])                                # 14 a parenthesis is between
     st = [b[2][-1] for b in bl]
-    _eq(len(bl), 13, "thirteen cites")
+    _eq(len(bl), 15, "fifteen cites")
     _eq(st[0], "  ok", "the words in a marker")
     _true(st[1].startswith("  FAIL words not on line 5; found on line 2"), "marker words off the line: the nearest line (%s)" % st[1])
     _true(st[2].startswith("  FAIL words not on line 3; found on line 5") and "rfl" in st[2], "two markers after one cite, one off the line, fail the cite (%s)" % st[2])
@@ -2379,9 +2420,10 @@ def _t_cc_mark(tmp):
     _eq([ln for ln in bl[3][2] if "words:" in ln], ["  words: exact a.b x", "  words: exact   a.b x"], "one words line per marker")
     _eq(st[4:8], ["  unchecked (no marker)", "  ok", "  ok", "  unchecked (no marker)"], "a marker belongs only to the cite it directly follows")
     _eq(st[8:12], ["  unchecked (no marker)"] * 3 + ["  ok"], "a marker not directly after a cite has no effect; no space at all is directly after")
+    _eq(st[13:], ["  unchecked (no marker)"] * 2, "a comma or a parenthesis between the cite and the marker: no marker")
     _eq(st[12], "  ok", "the second marker, after other words, is no part of the row")
     _eq([ln for ln in bl[12][2] if "words:" in ln], ["  words: intro h"], "only the marker in the row is its words")
-    _eq(out.rstrip("\n").split("\n")[-1], "13 cites, 2 failed, 5 unchecked", "the counts")
+    _eq(out.rstrip("\n").split("\n")[-1], "15 cites, 2 failed, 7 unchecked", "the counts")
     _eq(code, 1, "exit 1")
 
 
