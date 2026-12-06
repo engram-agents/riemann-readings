@@ -2,35 +2,35 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-06",
-  "order": "bfe0d3e11f5d6fe2a1856b8ecbae45830edd2bd9a988ae73b87eec35ffb9ebdd",
+  "order": "6a68b2bf14e5ce51fec1cad06ab4d984ac62d4a2de97cb5f632e0a0d2fef5b5a",
   "steps": [
     "2974766f25f4028d6266ea14ded1c43a4c3bc72c8e1a7fcd9f3a1576e97ec772",
     "3245d4cf0ff1f84091cd90f749743e3a3dc347d183ce002253dd863a315de9e0",
-    "87a523689e847026ec30e1d864e516eca49cab7eb6010da3c23f849e57e63205",
-    "3a95ae61c4a155667f705eb6d90b87bb6a98519feb4ef210d46b4ce998f9c788",
+    "f57beb1047014919052698ee8c54661f0e51d13fa4762728d098388fccb0d1f8",
+    "c51a750fe8f2cc7ed6ee7c00aa08f8678c90ff2ef5a4a101233adc948d847a29",
     "7b452f191d0a97a70a28ea70fd51eb67f4110000be4a93e04efffef08d93f03a",
     "c4d7226a2394ad3b2657457a6258b57217b1afc9c4f30abf7b18092ac8b091e5",
-    "d4a9c1acba8b690840091f424b5866024ae946c0663144ef2d1d17294c20ebdb"
+    "85d551f802459d5efff082de93359268c05793c09331c9db3a841abda4431886"
   ],
   "uses": [
     "75448beaf457e713f90c672aa2fd6ff8c725aa3d59f25f9abaf78827b4c0d80c",
-    "5125d977c3d6152a3a73de1b2b6d31ecf4147e90b8b749029992caee76a831ea",
+    "53b78e1db7dc9a710bdd7165f18fa61e4471f7a3ba207e278659e9f348c83b0f",
     "f398c54be62c2049f085c89dce4fda8b3f6aa5fcdc45c26c17f6b6fa7d9285be",
     "b0e7341358e70e6160df8882cf18879da069d8cfc30bd6695ee4972cb7161e3d",
     "e1c175389714baec3e166f50880480aff86b71a659dd485921fa86ea823960b7",
     "22092d64efaa79b17ed514446f9afbaf6282fdb984247d4b4a5ec3720cee92d5",
     "e29f02efde38c9db93337bc749cc8d07b28f1378ddfffec79b593a3f56292e8b",
-    "ea4e862b86828af79683f3f8a5fdb478b588502c37feff38be2fe81ec0f69857"
+    "bc9e2aeb04e76bd3538685c6a6bf9539f97ceda9bd9f100ca89300320cbf858d"
   ],
   "not_opened": [
     "ed5b7df61c5c8be5b1e5c79ffbb2771d035c7ad113b6dc237f937d3c02df5c6a",
     "aaeba9ed3bc4a7a465dff047282db37700a92f9f632534a4c8ec21b7ed3e1860"
   ],
-  "about": "399bd2107c1f7e2fce0c1776a2fe4b01a941f2f25a161c0fbb6b77f580efecec",
-  "statement": "For admissible data `D`, a lift index `j` with hermitian space `W_j` and a twist `ϑ`, let `glue_ϑ*` be the adjoint of the gluing map from tuples of forms on the space `V°`, one per choice `i`, to forms on the space `V_j` of `j`. Let `w` be a finite place, `w̄ ≠ w`, off the level of the pair `(j, ϑ)`, and `φ` a false lift at `w`: a form in the image of `e₀` (the sum of the idempotents of the good tuple families), killed by the Hecke polynomial operator at `w` at the lift's Hecke root, and orthogonal to the theta lifts `Θ_ϑ y` of good forms `y` on `W_j`. Then for all `i`, `g ∈ U(W_j)`, `u = (glue_ϑ* φ)(i, ·)` has pairing `⟨u, θ°(g, ·)⟩ = 0` with the theta kernel of `(W_j, V°)` (6.2.294): a sum over the classes `c` of `U(V°)` of kernel values at `g` and `c` built from the conjugate of `u(c)`.",
+  "about": "c96faf22cef22779a0894d65a8eabe4fa8c207352830c9d4004c9038a8cd58fa",
+  "statement": "For admissible data `D`, a lift index `j` with hermitian space `W_j`, a twist `ϑ`, let `glue_ϑ*` be the adjoint of the gluing map from tuples of forms on the space `V°`, one per choice `i`, to forms on the space `V_j` of `j`. Let `w` be a finite place with conjugate `w̄ ≠ w`, off the level of the pair `(j, ϑ)`, and `φ` a false lift at `w`: a form in the image of `e₀` (the sum of the good tuple families' idempotents), killed by the Hecke polynomial operator at `w` at the lift's Hecke root, and orthogonal to the theta lifts at `ϑ` of good forms on `W_j`. Then for any `i`, `g ∈ U(W_j)`, `u = (glue_ϑ* φ)(i, ·)` has pairing `⟨u, θ°(g, ·)⟩ = 0` with the theta kernel of `(W_j, V°)` (6.2.294): a sum over the classes `c` of `U(V°)` of kernel values at `g` and `c` built from the conjugate of `u(c)`.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-06",
-    "sha256": "1ffdf52c2c7e9cf5bc873989926bfa78bd1b2f9dec741914a2b2512cefa9376f"
+    "sha256": "176cc2bee1af25065a205f211a29f9e099a8897ff7e85fdeb58ae6ac423e2ca6"
   }
 }
