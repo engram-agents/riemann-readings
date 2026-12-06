@@ -1,0 +1,33 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-06",
+  "order": "928ebed1414d88bba1f6426c5d70999cda5866752328ffea7d097d1a767ff145",
+  "steps": [
+    "059d5e9c9316814ba0bf1a5f7d0fe6c31cead46418c5c91d2283b9777f936144",
+    "430b2dd9e7b7cbf066d2ae5a1abc68e0b41897dae179b7ca18f7266e50acb36c",
+    "65009bb27af6c2c55a153690ad0db02f41e2ca614ef7b632c574eafc630b4f3f",
+    "5ee2b80e4840d7309e1d66d6246a018af8c605cb8ccd8246742cd6f44ceb7a68"
+  ],
+  "uses": [
+    "7890bf0c47ece362ac63f530e3055e144e060cfcb9d3fef6b8da232d78b93792",
+    "b7775ef7849309d0abd1db13ebd0d5c6fd4cfaa7d0306b302a18bcb7e2633055",
+    "525a545e94812e6bfd46df503cedfe99c96f10aba91de07806d38a3c1490e567",
+    "90a300d2d314b574362dfe0ec581032fc78e8c315d66eb37e774070c4c928c3e",
+    "2d275b1b2a57797540cd3497321a1197d72a31ee692d85d70e7011ad4a95ba11",
+    "fca514ddaf110f366db31afe1b568cf0ca4a139ea472e6b6860991a6fc2721e0",
+    "be2da6d475421a7318e23d096be38dc30df4bc5d99f47c4c4009dc220bd23381",
+    "15f7a8647a7da4807f268890659b2116527e7602aee515d34a1997559b347e5a"
+  ],
+  "not_opened": [
+    "5bb300617589ac51043f6ef0261fbf66d3e5cafcb310986e2d4450195a6760a1",
+    "b1107b8209d7314d911ad1b217a222aebb7522a41fae7d22bb550f08a9a09772"
+  ],
+  "about": "5a470652f16faea703b2e07453b3dd73af435c1b8c15cfa0ff33d367e384f719",
+  "statement": "Let `E` be a field with a CM type and Weil data, `W` a space over `E` of rank `0`, and `W′` a space over `E` whose signs `s′` take each of `1` and `−1` once. Let `A` be a base-adapted splitting of `W′` over `W` along a line, `m_w ∈ ℕ` weights at the infinite places `w` of `E`, `β` a side of Poisson's formula on the line and `z` real. Then for every `k` in the maximal compact subgroup of the adelic unitary group of `W′` and every archimedean idele `a`, the cone integrand of side `β` and exponent `z`, for `A` on both sides and the weights `m`, of the test vector of `W′` at `(k, a)` is `e^(−Σ_w |a_w|²) |a|^z ∏_w |a_w|^(2m_w)` times the vacuum, where `|a| = ∏_w |a_w|²`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-06",
+    "sha256": "45c3a0e9d4b2d29192cdf0d8e36499d6b597dedc5a8237b9fd4ca3f2e1a39960"
+  }
+}
