@@ -16,7 +16,7 @@
 8. With `u^(−2) ≤ T²`, this is at most `C₃ n^(−1 − δ/2) n′^(−1 − δ/2) T² u^(−2δ)`, so at most `K(n, n′) T² u^(−2δ)`. {lean lines 523-526}
 
 ## About this proof
-This bounds one term of the expanded square in `sum_sq_thetaSeries_jacobiSym_le`, the term of the pair `(n, n′)`. When `(n n′)°` is a square, that is `n n′` is a square or twice a square, the proof uses no cancellation among the Jacobi symbols and bounds their sum by `T²`; the weight's decay leaves `(n n′)^(−1/2 − δ)`, and the sparseness of these pairs makes it summable over them for every `δ > 0`. Otherwise Pólya–Vinogradov bounds the sum by a power of `n n′` with no `T` in it; a stronger use of the weight's decay leaves `(n n′)^(−1 − δ/2)`, summable over all pairs, and the spare factor `u^(−2)`, at most `T²`, supplies the `T²`.
+This bounds one term of the expanded square in `sum_sq_thetaSeries_jacobiSym_le`, the term of the pair `(n, n′)`. When `(n n′)°` is a square, that is `n n′` is a square or twice a square, the proof uses no cancellation among the Jacobi symbols and bounds their sum by `T²`; the weight's decay leaves `(n n′)^(−1/2 − δ)`, and these pairs are sparse enough (square pairs, whose proof is not opened here) that it is summable over them for every `δ > 0`. Otherwise Pólya–Vinogradov bounds the sum by a power of `n n′` with no `T` in it; a stronger use of the weight's decay leaves `(n n′)^(−1 − δ/2)`, summable over all pairs, and the spare factor `u^(−2)`, at most `T²`, supplies the `T²`.
 
 ## Not opened
 - The proofs of the weight bound, square pairs and Pólya–Vinogradov form.

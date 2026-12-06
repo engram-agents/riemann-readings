@@ -24,7 +24,7 @@
     "1e6e61558e966475256f79854ad145cfaaddea9be4b72df39fce6230a3f2e9b8",
     "fb701a8375fb48113352df5f2d2612804c5f3bdce878f325b83bccf14283a4da"
   ],
-  "about": "17ef5be4ae7963c6b291a46ff52fac66e07efc0f8604b946d643f452585d8d69",
+  "about": "57b8a5d3aa391bbee50cbabf28f50527aa6191a969afd1ade1e8e66ad50ee210",
   "statement": "Let j ∈ {0, 1}, w(z) = z^j e^(−π z²) and δ > 0 a real; for a whole number q ≥ 1 let q° be its odd part, and let (−v/q°) be the Jacobi symbol. Then there is a summable real function K on the pairs (n, n′) of whole numbers n, n′ ≥ 1 such that, for every real T > 0, every real u ≥ 1/T and all such n, n′, u |w(n u)| |w(n′ u)| |Σ_v (−v/(n n′)°)| ≤ K(n, n′) T² u^(−2δ), where v runs over the whole numbers with 0 < v ≤ T².",
   "statement_compared": {
     "by": "Halley",
