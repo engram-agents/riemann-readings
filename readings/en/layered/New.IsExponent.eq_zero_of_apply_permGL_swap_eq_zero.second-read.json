@@ -2,7 +2,7 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-06",
-  "order": "c412852aba8baaa23254d5855d94d86fd5ba48377d17b79690dff082c8c83609",
+  "order": "b65e25ce73ead59ac6e9ff9030540e45dd50eb401e19296c88ea23b4a5fc7d06",
   "steps": [
     "7768b8476412390f59ef2ae955dc11de42f3d62df04a1e40d222bdb92e88504c",
     "a1104a8c4fbe3774544f9ad117328eb79e08e7ab95a05e7f6540cbbc388ea69e",
@@ -11,29 +11,29 @@
     "f9476c419bb155404d3eafcfbd339e73c809e99e37e860508f7c138fe7a48ac4",
     "deae7da93409df02138dbba29251eebb0517b3cc73270cb8dd559355878fc578",
     "245bcc5cc6ef0c537ef74d8eb785a4b8bfeee0dc3ec2637638711517b1f3a991",
-    "4e0191425371c22446e4760b224eeb0741e091e1ceea82e9e3f2957f898325fb",
+    "67b7291a7956bb7a9873fc5cd5b16fa712e6216c09bce5171c46fd72bafb6947",
     "c772cb1859bd506d685b96c2f777fbbda94eb126d4512197966a47596d3a3d28",
     "a5c696eb28386d6810fd81934c3944c241332bbe8b4a9563cffd7390509e4842",
-    "3ca5de32a8e7ad52a9a8237bc7d5782c6c66606c6a32d95dd893c14e17694f18",
+    "71647a25525625d74e5da6f590a7e7e868daa3be6b6b5a859816545b096f26f7",
     "9d2ef8282949f99c92765aab94cab766f6634fdd48059d4862675a21104d4803",
     "8e7cb4a52b922b84d6fb2a69f8d8dda8f54f9794af1abeac560d3ba9960d31e2"
   ],
   "uses": [
     "49615d20e74851a10f0a2596c84083e2b1dfd7f31c66ae4d5ea9ff153addaac5",
     "2177f059494a9cf2e25c2f7f152fdcb97f8f29bef7f37c940aa8b0bdf8f86b2d",
-    "d67ea4d37bc25c1d86b6fc98900833897cec0aa95d0cbd292f807be759ef99cc",
+    "73df6012f4e7b0edee931dd03f2c7e63983a105429e7ef9869be675b7fd48dff",
     "be636d24a6b44acf808b2b36e32953044fd9b3084dcdd3c2033614ea2c2c5f23",
-    "222fa707ae2d91b711f33ae55cb528f578d73fb91f614a47ce051f5381d8ba2b",
+    "f15ca33aab5d4f5bfb182e6eedd6dd36d449de7ddce62eb2ef4c148292dc6d10",
     "972066051993a5e9ef9f70d591ae47c8017f4dc6b4f1d8db71331f2bb4f7d367",
     "367a4f81b27f746be86f837122328808d95c6af3dec4f9113f4e85dba4567375",
     "ce13aeb21672c96bb702e4122c0e5b1fd4d8e4b9560d22ec601d774ba56d619d",
-    "48d18ba3f2c83d0298c3d1bbc7af73dcdd59d92068a13c591d0c8ff9da23381e"
+    "2e6abf432b0aff6c41bbd5dadfce5e794475c9a5b80e8862734acb0efcef0cee"
   ],
   "not_opened": [
     "37696831e98fe4f0fb37686be1344af2f87bc62af2502e0f0a1be37e2c5db45d",
     "259231a88d8469497336fe1ff8456b129c06c07158b35aff6238f8d91a765dce"
   ],
-  "about": "245bfe14a6e4c689f06e397fb7e152e6a3152264f3b639b7945960e6628318e5",
+  "about": "a26113cd35fe273fa9dc01edeaa6cef500c45aea0ee3817b43ec2a1ffaa625d2",
   "statement": "Let `F` be a field with a discrete valuation and compact ring of integers `𝒪` with maximal ideal `𝔭`; let `ϖ` be a uniformiser, `ρ` a smooth complex representation of `GL_𝔫(F)` for some `𝔫`, and `l` a linear form on `ρ`, an exponent for the torus character of characters `θ_i` of `Fˣ`, with complex norm `‖θ_i(ϖ)‖` non-increasing in `i`. Let `l` be invariant under the Iwahori group, the `g ∈ GL_𝔫(𝒪)` with `g_{iu} ∈ 𝔭` when `u < i`. Let `𝔪 < 𝔫` and `l` vanish on the means over `P = blockParahoric(min 𝔪)`, the `g ∈ GL_𝔫(𝒪)` with `g_{iu} ∈ 𝔭` when `u < i` and `u < 𝔪`. Let `j ≤ 𝔫`, and `w` a vector fixed by every `p ∈ P` whose column `𝔪` lies in `𝔭` off the diagonal. If `l(s_i w) = 0` for every `i` with `j ≤ i < 𝔫`, `s_i` the permutation matrix swapping `e_𝔪` and `e_i`, then `l(w) = 0`.",
   "statement_compared": {
     "by": "Borges",
