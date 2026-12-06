@@ -1,0 +1,31 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-06",
+  "order": "3e248637cf83f6843edbe4421971f0d79198e8edfefa83641c45dbaf897e4ad4",
+  "steps": [
+    "15b543ee466fd08740c2d4f8751872f9b0169ca6b28e777b2d15c7aaddc269fc",
+    "720743c872a997e16ae35c10fb5eda09e5e6ccbe598d6a9f7493edd0d0f825f4",
+    "33676f39eb966a2c0ef5cceb3c0701471dc33767cb1e54e88b80748a36ed7133",
+    "21278d90e65165e6b2045d823a5aa3eece892ab220b48e652a360a5c29781414",
+    "028e65f4af36bd0551083b92605d0592d9924ac966084004115513736e13d2b9"
+  ],
+  "uses": [
+    "7cbb4677cc801ae4c49b82c8f9c3d505009ae393a9a103ffed827e847478dd27",
+    "cacd4b786d15980524debd9f8a6da28e89881da4bf5173519283620fd629cd6d",
+    "00619ba24c54626e0621c3bd4d0acd99a9aebc3239997420110a47e204f228a3",
+    "1640c4fa7645d73a9f4593ea80712d3b78f87b058d5c12eaa739335c5245fe0f",
+    "17d55ba447c169336fe6cb0bce96818d89d0b80a46f770376e6bad11e3cd18a8"
+  ],
+  "not_opened": [
+    "8df64ac5daa6960cfada02b1dfc1ba5defd26e6a68a9cacc21a680266c1370ad",
+    "11cd7240624eff185fda0b4ca70268e49b75ecf6b53c644aea5fc559d05f0dfa"
+  ],
+  "about": "bd155171ad47cf2499534b3a2289df05e0ccfc075df4d6bfb71fb20f3f052d38",
+  "statement": "Let χ be a Dirichlet character mod q ≥ 1, and let 𝖿_χ be L(s, χ), times (s − 1)/s if χ is principal (continued across s = 1). Let l ≥ 10¹⁰ with q ≤ e^l, and suppose that if χ² is principal then |𝖿_χ(z)| ≥ 1/l whenever |z − 1| ≤ 1/l. Then for every complex s with re s ≥ 1 − l⁻²⁵ and |s| ≤ e^l, 𝖿_χ(s) ≠ 0 and |𝖿_χ′(s)/𝖿_χ(s)| ≤ l²⁵.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-06",
+    "sha256": "2b8b096b7b43b367f6f1327ba7e034c8cd250e8bb5eb0d96874953bf6a942354"
+  }
+}
