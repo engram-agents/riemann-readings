@@ -1,0 +1,28 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "729c2333b2e902c125017178ad524aae31040602b9dfe273b75f0e6423f0d361",
+  "steps": [
+    "99f77bbe1c70f4884cfd3a115d2e589fca7fca5d9164f8174c41b1dad3237c40"
+  ],
+  "uses": [
+    "794b3e42a67ff462d97d698af761400caf64d704bd43f7b455d1faeda380ebc9",
+    "f9ec5e759a951a6e22b6dbbb63c80ecfe8e5a93735164dc9e087769d76542560",
+    "592bf5c88211eb53c444e41ba2c21267a7ac1db6b737bca531a253de092a8948",
+    "9e5aa291270794b2e584eb8863488c2713044829e9cd0a76ba11c5e3e0113cbd",
+    "b06d6de7ff8c2ec7c65f310ccbf3c9a4c9b185563ea4d49a74622c0bee24f101",
+    "8318f91b9c4ede7fce408972aad557e7ca1488251202bcd9d59bb6054c97e2e7"
+  ],
+  "not_opened": [
+    "087c032195eb2839f1017fc847b47f2e4c0e682a81ab3d1c93a78ada709d729e",
+    "e1660e5796c1e48912a0e43fa3ed1e1c690fdc0ef5fc5176311d8ebb8f127ff7"
+  ],
+  "about": "b1b0ca85b3aa19f10dfa1b958ff18d7dc521fec640cc0dc33d424d2718a3e27d",
+  "statement": "Let T be a Frobenius cycle with N ≥ 1 letters s ∈ ℤ/N, alternately even and odd, and P = T.P > 1, with q = P^N, and let k ≥ 1 be a natural number. For real vectors u indexed by pairs (j, s) of j < k and a letter s, let C₀ be the set of u whose defect, the linear form given by the defect weights of T, is at most 0 along every simple root (j, j + 1) at every letter, and for D : ℤ/N → ℝ let Σ(D) be the set of u with nonnegative entries whose degree Σ_j u(j, s) lies in [D(s) − 1, D(s)] for every letter s. Then for every D, ∏_{l<k} (q^(l+1) − 1)/(q − 1) times the Lebesgue volume of C₀ ∩ Σ(D) equals the volume of Σ(D).",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "64e2bfb3ed8b0789675e39fca7da428ef3722bc14c0eb716eaf617d9e369f29a"
+  }
+}
