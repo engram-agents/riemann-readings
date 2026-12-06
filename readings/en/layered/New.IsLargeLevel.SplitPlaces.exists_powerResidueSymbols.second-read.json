@@ -1,0 +1,41 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-06",
+  "order": "a8a1e10fd74235d7cda0779d4ef5ef8b938078d70a597fb9df9a387acfcc2f76",
+  "steps": [
+    "b6ef7b6935f89143558df12e4ad65647bc6d31338c3bfe229bffc6e83a371e01",
+    "89b639bda7838a96ceb6dcb016903f97f1fb4def5b8a144ae46c2f15429d2618",
+    "024f091c863cd1e6059cdbbc3aa5098658121dcbd322c21cf98ac73c774a857d",
+    "b77bfe98cd4e9e577330452d0f756e6b86357261d8e25d4ec9a3587369d8ee4b",
+    "f8cf5fdff33b5d49adce54893ef7bcc9561712f75b1fb8b9012ac9ce7ae42be8",
+    "ec88a5e8f58404ac031bf96c1a08483a2f32fd9406f3eed049d4ab05db66d8ca"
+  ],
+  "uses": [
+    "c1eeb035661c8f9d3fd9355881fe42b19144b538b10c988b7ea86923fb4fa2ad",
+    "9cace978e7e3a413b2a33bc62bc8f0bac78a64cc8094cbfd0fd371ea5c2232bb",
+    "90c9a7d8ced8ae13d52a534adfbe76f7991af2166b41b1c699989d7c85c197ca",
+    "80dfda98b4f6f64a7adbe4be38e52db5bfa1666ce2a2222918c5a5814a0de8a8",
+    "d1bd363366c07a2866b65273094d816fcac87bc998ac8d116ef3a6e3266a9139",
+    "392e7811a4ec315a66238350ad95743cbcdd3f09263ca13c6cf295bef33378e2",
+    "8cbcd12d1daa3cc6c0870ea0909b20699ab6d48074967d312f7d5c08e49b5cc1",
+    "cb8c6e1a7cce9e1ada4da58a6fbcaf7a9fb8a58631adb107acc4b459e78ca848",
+    "7ee89b76da7effc845c183121fe5cc596278755d9910c6e0a474291c3f9df498",
+    "86b272aa20cab5ca19dc0bb1e4058f03d3a4b85a66c7d9d80920ed82148e4c9a",
+    "39967e69c3cc0f707d36ddd87b785cada91ebdef63ce25a1eba260243435018d",
+    "313aa9b89d8405fd71cd561272212e265d6111db217debf37e0f1b09d9e67888",
+    "73f626a60af908b89c479504b8893330b4d6f32b137dd18b1f1a717756c1db09",
+    "8b55ccad14cdfeae6d8955405ab1784c22cef483df29c45110cadb1d5c60d384"
+  ],
+  "not_opened": [
+    "e012babbbdaa6baa530f99bd1815b41c1074598a074d06dcdcb79299a68318c1",
+    "a8eb8d5d4991ec8d923cfda36bf10d2ca81a2440d0734de66c39591c35d8f258"
+  ],
+  "about": "bc646861c78566f13a7190c9abc55aa1c71c6018be4282009d8578d5f9d5679f",
+  "statement": "Take split places `s` for open normal `U ⊆ G = Gal(Ω/K)`, `K` a number field, at levels `ν, q ≥ 1` and primes `v_i` (`ι` finite), Frobenii `φ_i ∈ U`; `I` the inertia over other primes ∤ `q`; `γ_i` tame inertia generators over `v_i` for fixed `ζ` of order `ν`; `V` a discrete `G`-module over a commutative ring and `ℤ/ν`-module fixed by `U`. Some additive `λ : Y → (ℤ/ν)^ι`, `Y` the `q`-units of `Ω^U`, has: (i) `ζ^{λ(y)_i} = φ_i(w)/w` for `w^ν = y`; for continuous `z : G → V` zero on `I` with `g F(p) = F(g p) + z(g)` for an `F` on places over `q, ∞`: (ii) all `z(γ_i) = 0` ⇒ `z|_U = 0`; (iii) `Σ_{i,g∈G/U} λ(g y)_i g⁻¹z(γ_i) = 0` (`y ∈ Y`); (iv) for totally complex `Ω^U`, each `c : ι × G/U → ℤ/ν` with all `Σ_{i,g} λ(g y)_i c(i,g) = 0` gives per `ξ ∈ V` such a `z` with `z(γ_i) = Σ_g g(c(i,g) ξ)`.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-06",
+    "sha256": "bc16a8553df84c8cb1d093ac4fbb94c18ea6194031930c189df2bf07d5a2c722"
+  }
+}
