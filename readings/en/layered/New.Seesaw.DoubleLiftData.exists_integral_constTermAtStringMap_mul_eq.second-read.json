@@ -1,0 +1,46 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-06",
+  "order": "93a899c9ef688edff48b3096d7e262ba67b63855a1e5e182e0d7007082131625",
+  "steps": [
+    "f68b8696926c938959dcb07ca0c3892d92e74d418b8ddcf19e52fc687ee8bc49",
+    "ffe7c435e4e4649e752831ce11cad75e69235dda454b4ce9d71e2b99e5aa7213",
+    "b8d370a38275a20e729bd8d44c9182a37a2fe3d934177da3b53ca527715e0292",
+    "4ecf5c0a9e580c512d9a35d93c58edc9062362ae284c55ccf3bcc5ec11113141",
+    "0ea3ac807c65e84787cfee459bd0fbee03b93b745035919893974b9d35478c4b",
+    "be32d8a82f7a13938a12a3c791b546b9fbcfb269aca19d0b7b09dfe481eba29a",
+    "720c2a890e472d8a6100f74611fdae4651729fce9a8e779ff8b7e201de16360d",
+    "0bf2e70a671dde95efc9f37382d4c9623207176c24c8e434f8abea7cc52361ba",
+    "ae3f24fa0832da812d13126b2f96356458a4d5d934d3d1725340b5a770e5c646",
+    "37eb109fc7b8db2a59a3650016ca2bf5bfe5c0d024edc0698e43c5101b4026b1",
+    "751d1cb0f43b12cb5b9813c52dfe8b4dec15ada37c1fae758cb802338fb090eb"
+  ],
+  "uses": [
+    "f251984a36ba46bca58a0a1943bc8a10128d2d5a995c7f552d9934a81d109bab",
+    "5c40d86801818c7ccfed799c5ffab0359fb69424c7a0bdc4981f89af851dc87c",
+    "f795b7bb180652d81ba2a2ab3219d8b2eade3d927be04371e811473b7d05e8af",
+    "73da020b7ffaed8d3dfc7ae6541046ee99602e12ed50a593770f9574da7229f9",
+    "8f274ab20ca3de62552b5ca2fa95a1a4e78c5b526a2ddc1d936dc470d9cb748c",
+    "439708df5faf1ad056ff3117133246e8da729f08c7beaa705bb8f2bc5be22f26",
+    "0d8446a6bf69ea61078f4c1ba81f344fa77b357295b97fa668151c94dda842d2",
+    "84bac64c587d97fcaa9e1da8d86fe91e966f79230c1290dc60b0331ea17d7e5d",
+    "90cb02859dd770417662f375b8217f78e00b53b2152f40cfecef7f5e97c45f7d",
+    "5f25143f82a7075a6cfceff04be3f7638778fc0c8bc025c438fc97371080bc09",
+    "c11a278e9992fb83b0f6dc302ef8789c213df79730c8774b8d5bc12bd05376fc",
+    "df8f003ea8d7420e257608724156053f1df279b24daf2a2c36a8f920acf0dd92",
+    "aceb16d56ec76ab4328e72c9a962bd2ff7c290838e0f13546369a113272de783",
+    "96d9f6d1643c5d8361fc8721fc7dbbf7b6b372cc4c56c8ff9b22f0bf9eca9e83"
+  ],
+  "not_opened": [
+    "1209ce6faace5d3ee8d24890e200ec18da4f910bfbda6befcfd75ea5256c4175",
+    "2d6584033111ad79a0cb0c8fbca50e88ee942a4b80c49c35929e619bf0176db7"
+  ],
+  "about": "e43a88612d4076047389d5245edb0eaacc6c77b7752559ea7580b6ef5bbc5bc8",
+  "statement": "Let `V`, `V′`, `V″` be hermitian spaces over a CM field `E` with gradings `Y`, `Y′`, `Y″` of definite parts `X`, `X′`, `X₀` and Bessel groups `R`, `R′`, with `ι`, `ι″` embedding `U(X)`, `U(X₀)` in `R`, `U(V″)`, and `D` lift data for `Y → Y′ → Y″` (`D_X : U(X₀) → U(X″)`, `X″` definite). Then there is `C ∈ ℂ` such that, for characters `χ₁`, `χ₂` of `[U(1)]`, `φ ∈ 𝒮(Hom(V, V′))`, `φ′ ∈ 𝒮(Hom(V′, V″))`, `h₀ ∈ U(X₀)` and every equivariant `W` on `R`, with `F(g, g′) = W(g) c(g, g′) c′(g′, ι″(h₀))`: `∫_{R′} ∫_R F(g, g′) = ∫_{U(X)} W(ι(h)) C ∫_{U(X′)} θ(ω₃(h, h′, D_X(h₀)) Ψ)`. Here `c`, `c′` are the string-map constant terms of `φ`, `φ′`, `ω₃` the joint Weil action, `Ψ` the zero term along `D` of the join of `φ`, `φ′` translated by the stacked string map, and integrals are modulo rational points.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-06",
+    "sha256": "0b020be7a274ce9c660b2383f08178622132fe90766b49d3236b8fd8cad09e53"
+  }
+}
