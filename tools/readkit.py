@@ -2082,6 +2082,121 @@ def _t_cc_readonly(tmp):
     _eq(_tree_hash(tmp), before, "the draft, --src and the tree are byte-identical after check-cites")
 
 
+def _cc_cli(draft, src):
+    """check-cites as a real process (the exit status and stderr a user sees): (code, stdout, stderr)."""
+    import subprocess
+    p = subprocess.run([sys.executable, os.path.abspath(__file__), "check-cites", draft, "--src", src], capture_output=True, text=True)
+    return p.returncode, p.stdout, p.stderr
+
+
+@_case("RK-CC-BIGNUM")
+def _t_cc_bignum(tmp):
+    src = _cite_world(tmp)
+    big5000, big19, big18 = "9" * 5000, "1" + "0" * 18, "9" * 18
+    d = os.path.join(tmp, "draft.md")
+    _write(d, "\n".join(["\"x\" at A.lean:" + big5000,                        # 1
+                         "\"x\" at A.lean:" + big19,                          # 2
+                         "\"x\" at A.lean:" + big18,                          # 3 the old way
+                         "\"x\" at A.lean:3-" + big19,                        # 4 a range whose M is long
+                         "\"x\" at A.lean:3-" + big5000,                      # 5
+                         "\"x\" at A.lean:" + big19 + "-3",                   # 6 a range whose N is long
+                         "\"x\" at A.lean:" + big19 + "-" + big5000,          # 7
+                         "\"zzz\" at A.lean:3-4"]) + "\n")                    # 8 an ordinary cite is still checked
+    code, out, err = _cc_cli(d, src)
+    _eq((code, err), (1, ""), "a long line number is a clean FAIL: exit 1, empty stderr, no traceback")
+    bl = _blocks(out)
+    st = {b[0]: b[2][-1] for b in bl}
+    _eq(len(bl), 8, "every cite gets its block")
+    _eq(st[1], "  FAIL line %s beyond end (file has 10 lines)" % big5000, "5000 digits: beyond end, the digits as written")
+    _eq(st[2], "  FAIL line %s beyond end (file has 10 lines)" % big19, "19 digits: beyond end, the digits as written")
+    _eq(st[3], "  FAIL line %s beyond end (file has 10 lines)" % big18, "18 digits: the old way, beyond end")
+    _eq(st[4], "  FAIL line %s beyond end (file has 10 lines)" % big19, "a range whose M has 19 digits: the end that is beyond")
+    _eq(st[5], "  FAIL line %s beyond end (file has 10 lines)" % big5000, "a range whose M has 5000 digits")
+    _eq(st[6], "  FAIL line %s beyond end (file has 10 lines)" % big19, "a range whose N is long: N is beyond the end, not `bad range`")
+    _eq(st[7], "  FAIL line %s beyond end (file has 10 lines)" % big19, "both ends long: the first end that is beyond")
+    _eq(st[8], "  FAIL words not on line 3-4; not found in file (words: zzz)", "the cites after a long one are still checked")
+    _true(out.rstrip("\n").endswith("8 cites, 8 failed, 0 unchecked"), "all eight counted (%r)" % out[-60:])
+    for b in bl[:7]:
+        _true(not [ln for ln in b[2] if ln.startswith("  source:")], "no source line for a cite beyond the end")
+
+
+@_case("RK-CC-SYMLINK")
+def _t_cc_symlink(tmp):
+    src = _cite_world(tmp)
+    _write(os.path.join(tmp, "outside", "x.lean"), "secret words\n")
+    try:
+        os.symlink(os.path.join(tmp, "outside", "x.lean"), os.path.join(src, "linkfile.lean"))
+        os.symlink(os.path.join(tmp, "outside"), os.path.join(src, "linkdir"), target_is_directory=True)
+        os.symlink("A.lean", os.path.join(src, "inlink.lean"))
+        os.symlink(os.path.join(src, "sub"), os.path.join(src, "inlinkdir"), target_is_directory=True)
+    except (OSError, NotImplementedError, AttributeError) as e:
+        print("note: RK-CC-SYMLINK skipped, os.symlink is not supported here (%s)" % type(e).__name__)
+        return
+    code, out, err, bl = _cc(tmp, ["\"secret words\" at linkfile.lean:1",      # 1 a symlinked file pointing outside --src
+                                   "\"secret words\" at linkdir/x.lean:1",     # 2 a symlinked directory pointing outside --src
+                                   "\"intro h\" at inlink.lean:2",             # 3 a symlink to a file inside --src
+                                   "\"def two\" at inlinkdir/B.lean:2"], src)  # 4 a symlinked directory to a directory inside --src
+    st = {b[0]: b[2][-1] for b in bl}
+    _eq(st[1], "  FAIL path outside --src", "a symlinked file pointing outside --src is refused")
+    _eq(st[2], "  FAIL path outside --src", "a path through a symlinked directory pointing outside --src is refused")
+    _eq(st[3], "  ok", "a symlink to a file inside --src is read")
+    _eq(st[4], "  ok", "a path through a symlinked directory inside --src is read")
+    _true(not [ln for b in bl if b[0] in (1, 2) for ln in b[2] if ln.startswith("  source:")], "the outside file was not read")
+
+
+@_case("RK-CC-EMPTYSPAN")
+def _t_cc_emptyspan(tmp):
+    code, out, err, bl = _cc(tmp, ["see `` and `  ` at A.lean:2",                   # 1 only empty or blank spans
+                                   "see \"\" and \"   \" and `` at A.lean:2",     # 2 the same, double quotes too
+                                   "see `` and `intro h` at A.lean:2",            # 3 an empty span and a real one
+                                   "see `  ` and \"zzz\" at A.lean:2",            # 4 a blank span and a failing real one
+                                   "see `` at A.lean:2-3"])                       # 5 a range
+    st = [b[2][-1] for b in bl]
+    _eq(st[0], "  unchecked (no quoted words on the draft line)", "empty and blank backtick spans are not words")
+    _eq(st[1], "  unchecked (no quoted words on the draft line)", "empty and blank double-quoted spans are not words")
+    _eq(st[2], "  ok", "an empty span plus a real span: the real one is checked")
+    _eq([ln for ln in bl[2][2] if ln.startswith("  words:")], ["  words: intro h"], "an empty span is not listed")
+    _true(st[3].startswith("  FAIL words not on line 2; not found in file") and "zzz" in st[3], "the real span fails the cite (%s)" % st[3])
+    _eq([ln for ln in bl[3][2] if ln.startswith("  words:")], ["  words: zzz"], "a blank span is not listed")
+    _eq(st[4], "  unchecked (no quoted words on the draft line)", "a range with only an empty span")
+    _true(out.rstrip("\n").endswith("5 cites, 1 failed, 3 unchecked"), "the counts (%r)" % out[-60:])
+
+
+@_case("RK-CC-NEARRANGE")
+def _t_cc_nearrange(tmp):
+    src = _cite_world(tmp)
+    _write(os.path.join(src, "E.lean"), "\n".join(["zed bee", "tie", "p3", "p4", "p5", "bee", "zed tie", "p8", "p9"]) + "\n")
+    code, out, err, bl = _cc(tmp, ["\"zed\" at E.lean:4-5",        # 1 line 1 is 3 away, line 7 is 2 away
+                                   "\"tie\" at E.lean:4-5",        # 2 lines 2 and 7 are both 2 away: the lower
+                                   "\"bee\" at E.lean:3-5",        # 3 line 1 is 2 away from N, line 6 is 1 away from M
+                                   "\"zed\" at E.lean:6-7",        # 4 inside the range: distance 0
+                                   "\"p3\" at E.lean:4-5",         # 5 one line away from the range
+                                   "\"zed\" at E.lean:4"], src)    # 6 a single line: lines 1 and 7 are both 3 away, the lower
+    st = [b[2][-1] for b in bl]
+    _true(st[0].startswith("  FAIL words not on line 4-5; found on line 7"), "the nearest to the RANGE, not to N (%s)" % st[0])
+    _true(st[1].startswith("  FAIL words not on line 4-5; found on line 2"), "a tie goes to the lower line (%s)" % st[1])
+    _true(st[2].startswith("  FAIL words not on line 3-5; found on line 6"), "the distance is to the nearer edge of the range (%s)" % st[2])
+    _eq(st[3], "  ok", "words inside the range")
+    _true(st[4].startswith("  FAIL words not on line 4-5; found on line 3"), "a line next to the range (%s)" % st[4])
+    _true(st[5].startswith("  FAIL words not on line 4; found on line 1"), "a single line: a tie goes to the lower (%s)" % st[5])
+
+
+@_case("RK-CC-DOCFACTS")
+def _t_cc_docfacts(tmp):
+    code, out, err, bl = _cc(tmp, ["`intro h` at A.lean:5-3",                    # 1 M < N
+                                   "`intro h` at A.lean:0",                      # 2 line 0
+                                   "`intro h` at A.lean:0-2",                    # 3 line 0 as the start of a range
+                                   "```", "`intro h` at A.lean:2", "```"])       # 5 a cite inside a fenced code block counts
+    st = {b[0]: b[2][-1] for b in bl}
+    _eq(st[1], "  FAIL bad range 5-3", "M < N is `bad range N-M`")
+    _eq(st[2], "  FAIL line 0 beyond end (file has 10 lines)", "line 0 is `line 0 beyond end`")
+    _eq(st[3], "  FAIL line 0 beyond end (file has 10 lines)", "a range starting at 0")
+    _eq(st[5], "  ok", "a cite inside a fenced code block counts like any other")
+    _true(out.rstrip("\n").endswith("4 cites, 3 failed, 0 unchecked"), "the fence lines are no cites (%r)" % out[-60:])
+    code, out, err, bl = _cc(tmp, ["`intro h` at A.lean:2"])
+    _eq(out.rstrip("\n").split("\n")[-1], "1 cites, 0 failed, 0 unchecked", "one cite reads `1 cites`, not pluralised")
+
+
 def selftest():
     failed = 0
     for cid, fn in _CASES:
