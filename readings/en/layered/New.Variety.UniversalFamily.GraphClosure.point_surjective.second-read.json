@@ -1,0 +1,45 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-06",
+  "order": "57f6b6f7a80f96e868e0ed5f18ec017f1c6d3e6d76a55ecf4685af283390a9db",
+  "steps": [
+    "fc74a73dda275594492ba199755cbb96f0d535d54053a6f8fa007bc80472fb32",
+    "dcbe018e4473a0d1ea54c7bc65cecd72699afdafa5428b24fd0900936f4f3de5",
+    "433dc0f87f8f17e53f63f13f0a99cced56fcf59ebc4a5a0f051583c02f378ad5",
+    "95b140a1962903a546bf02c1e7de1d6dda45709eaec9e789b548224cc5004d59",
+    "a9ef0b3062d6f5ae82fc74bc914f2e39090802b878965212bfc389bd716716e7",
+    "a0d6d9c84d55419f4779163ff42a9a345013bf56849187b0c445d09963dcbebf",
+    "bff7e372954e2365572b0a8f3e027386c7a3f39265fe4424f72040276ae201d3",
+    "48dc7d22018e5d111a85e1e0b68ea5e0ec7b51f8d6ab619633584a4476d2f464",
+    "16ef0399da05e11148d051ba1c60f1f4e813c424277011239b1a544044fde405"
+  ],
+  "uses": [
+    "0fb7901389e2febeb44b35fb9fa4a7443300381715bb492b86299256ee4d1483",
+    "f8e73ec4b16050748028dacfd6b4cc83277bd5d352850094e7f0958dfde20bdf",
+    "02350b72c80ced7bb7841276946a79d5c88d78891ae60fc0e757820097984eea",
+    "442641e255c7a7c81e5bdde9725520bf209023820909e6921cf98ef7b49cf313",
+    "dcd20b746ec8813da93649afc8d4bfdb65d7dcc16e84cbda5c11a51eeeb825c8",
+    "1a5a05e36cd3b1a710008a067042e993faaed1df7cbe5faa19009963193bda69",
+    "f39ef80f1071f4e636a03a3a9741604491085c3ab8c1c8ae6aa1e846d2dc15fe",
+    "1f247412b77f223a21276f913ae3d1270588671af23927cb1b941be6fd705fce",
+    "b36eaddbd4dad013b5be2a1c1d11ced16955c46368f84a376b092dcbcab82d8d",
+    "d5a4a2176c80f543d47a2fcabbe5a33fa4c3f101dc04af5bd38eb558e4501b76",
+    "92ca74eac1e407fcf9fcac28d87e0169b6a26facdef382edffe88c96117117b0",
+    "1eebf42346fbf1b71e2a97f70f386068f3ccca03c4430062a5b6778b2efd6148",
+    "0068a3ce951e4e4595702327fd28a126d9e0c1daf97c91a77d4575d20b4e0b6d",
+    "6852911e7f82f7ee9e5552b6f919e29e1a88ae67283f6a28fd0718e16522cac6",
+    "ef2037f0af8a8a08f09e15c1c3a0d5213ba0ded275df8072f99f9ea1b4b2149a"
+  ],
+  "not_opened": [
+    "1db16ee1c9ad037d90f2b3b99ae40343bffdafa376dc8ee2f844d42245a5fbe2",
+    "87ebe4104a1acafece82b5f9c5cca0f30bcccfbd900aa7e2e394f6f378f879b7"
+  ],
+  "about": "fe6ffdf40f6233ac0b0f9385759790dc0d688af31ae480aa16418da00db0898d",
+  "statement": "Let E be a CM field with a base infinite place v₀, R a subring of E containing its integers, D PEL data, U a universal family for D over R, ν ≠ 0, and C the graph closure for finitely many pairs (𝔪_j, g_j), 𝔪_j a nonzero integer of E and g_j ∈ GU⁺: the reduced closure, in a product of fibre powers of U's abelian scheme, of complex points C(P), one for each moduli point P (a frame, a reflection for which the frame is a signed frame, and ν marked vectors), whose factor j is U(P·g_j) at 𝔪_j, the point of P·g_j with its 𝔪_j-torsion. Suppose a map c over R from C to the fibre power of U's abelian scheme with one factor for each marked vector sends each C(P) to U(P) at 1. Then every complex point of C over R, with R in ℂ through v₀, is C(P) for some P.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-06",
+    "sha256": "eb678d7ccee3b3c8ad11a3780bf142f6a7388eae38b950e1a954a11a92c4636f"
+  }
+}
