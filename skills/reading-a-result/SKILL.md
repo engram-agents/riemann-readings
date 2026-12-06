@@ -68,6 +68,10 @@ For one declaration you need five things. Get them all before writing a word.
   Lean name, writes an empty reading in the exact format, and checks a finished
   reading: `readkit.py kit NAME --pub DIR --src DIR`, `readkit.py check FILE.md
   --pub DIR`, `readkit.py doc NAME [NAME ...] --pub DIR`. See `docs/tools.md`.
+  `readkit.py cite FILE PATTERN --src DIR` prints `FILE:LINE: TEXT` for each
+  match, and `readkit.py check-cites DRAFT --src DIR` checks each `path.lean:N`
+  cite of a draft against the source. Paste a cite into a message or a reading
+  from `cite` output; never type it.
   Check the statement/proof split it prints against the source's `:= by` line:
   the records it reads ended some statements early until they were rebuilt.
 - Without these, open the file at the pinned commit and search for the name; the

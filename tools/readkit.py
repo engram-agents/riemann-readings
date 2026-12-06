@@ -20,6 +20,10 @@ usage: readkit.py kit NAME --pub DIR --src DIR [--out DIR] [--repo DIR]
                                                              DIR/NAME.md (default DIR: drafts) as a skeleton: every free text is TODO
        readkit.py check FILE.md --pub DIR [--repo DIR]       the repository checker on one reading, then refuse any TODO left
        readkit.py doc NAME [NAME ...] --pub DIR              display name, file:first-last and the whole doc-string of each star
+       readkit.py cite FILE PATTERN [--src DIR] [--regex]    print `FILE:LINE: TEXT` for every line of FILE holding PATTERN (a literal
+                                                             substring; a Python regex with --regex), then `N matches`; exit 1 on none
+       readkit.py check-cites DRAFT --src DIR                check every `File.lean:N` or `File.lean:N-M` cite of a draft: the line exists
+                                                             and holds the words quoted on the draft line (see RK-CHECKCITES)
        readkit.py --selftest
        readkit.py --help
 NAME is a Lean full name, the public name of a `_private` declaration, or a star index (digits). Exit 0 done; 1 a refusal (an
@@ -79,6 +83,34 @@ CONTRACT (cases, prefix RK-; the cases were written before the code and are run 
               opened on an earlier line are not modelled; a bare `by`/`do` after `:=` with no indented lines counts as a one-line term.
               A `:=` followed only by a block comment `/- ... -/` (or `--` comment) is empty; a `:=` or `--` inside a string is not one (the
               escape `\\"` is honoured); a block comment that starts before the `:=`, or spans lines, is not modelled.
+ RK-CITE      `cite FILE PATTERN [--src DIR] [--regex]` makes a cite copy-pasteable. (C1) FILE is read (a relative FILE is taken under --src when
+              given); PATTERN is a LITERAL substring, a Python regex searched per line only with --regex. (C2) Per matching line it prints exactly
+              `FILE:LINE: TEXT` (FILE as typed, LINE 1-based, TEXT with trailing whitespace removed and the indent kept), then `N matches`
+              (`1 match`); exit 0. (C3) No match: `0 matches`, exit 1, never silent, never 0. (C4) A missing, unreadable, non-UTF-8 or directory
+              FILE, a bad --regex, a missing PATTERN: one stderr line starting `readkit: `, exit 2, no traceback, nothing on stdout. (C5) Read-only.
+              Cases: RK-CITE-MATCH (C1 C2), RK-CITE-LITERAL (C1), RK-CITE-ZERO (C3), RK-CITE-ERR (C4), RK-CITE-READONLY (C5).
+ RK-CHECKCITES `check-cites DRAFT --src DIR` checks the `File.lean:NNN` cites of a draft against the source. (C6) A cite is the regex
+              `(?<![\\w/.-])([\\w][\\w./-]*\\.lean):(\\d+)(?:-(\\d+))?`; a bare `line N` is not one; cites are taken per draft line, in order.
+              (C7) QUOTED WORDS of a cite: every backtick span and every double-quoted span on the same draft line, except a span that contains
+              the cite itself; both sides whitespace-collapsed, case-sensitive substring; for N-M the words may be on any line N..M. (C8) Per cite a
+              block `DRAFTLINE: PATH:N` (or `PATH:N-M`), `  source: <line N collapsed>` (a range: lines joined by ` | `), one `  words: <span>` per
+              span, then `  ok`, `  FAIL <reason>` or `  unchecked (no quoted words on the draft line)`. (C9) FAIL reasons, first words exact:
+              `no such file`; `line N beyond end (file has L lines)` (line 0 is `line 0 beyond end`; a line number of more than 18 digits is
+              beyond the end of any file and is printed as written); `bad range N-M` (M < N); `path outside --src` (the path resolved through
+              symlinks escapes --src, a symlink that stays inside is read; checked BEFORE reading); `unreadable` (non-UTF-8, a directory);
+              `words not on line N; found on line X` (X the nearest line in the whole file holding the words, ties to the lower, both numbers
+              named; for a range N-M the distance is 0 inside it, else to the nearer edge); `words not on line N; not found in file`; with
+              several spans any one off the cited line(s) fails the cite and the reason names it. An empty or whitespace-only span is not a
+              quoted word: a cite whose only spans are such is `unchecked`. A cite inside a fenced code block counts like any other.
+              (C10) Last line `K cites, F failed, U unchecked` (`1 cites` for one, not pluralised), or exactly `0 cites` for K = 0 (never a
+              pass); exit 0 when F = 0, 1 when F >= 1,
+              2 for an unreadable or missing DRAFT, a missing or non-directory --src or a missing argument (one `readkit: ` stderr line, nothing on
+              stdout). (C11) Read-only.
+              Cases: RK-CC-PARSE (C6), RK-CC-WORDS (C7), RK-CC-BLOCK (C8), RK-CC-FAIL (C9), RK-CC-NEAREST (C9), RK-CC-SPANS (C9), RK-CC-LINES (C7 C9),
+              RK-CC-FINAL (C10), RK-CC-ERR (C10), RK-CC-READONLY (C11),
+              RK-CC-BIGNUM (C9, a long line number), RK-CC-SYMLINK (C9, path outside --src), RK-CC-EMPTYSPAN (C7), RK-CC-NEARRANGE (C9),
+              RK-CC-DOCFACTS (C9 C10, the facts stated above).
+LIMIT (check-cites). Every span on a draft line belongs to every cite on that line, so a draft line that quotes words should hold one cite.
 LIMIT. A reading of the skeleton is the reader's: every line of it must be rewritten. The tool does not know whether a Lean name or a line
 range of a reading is right beyond the checks above; the host build decides names, and a human reads the mathematics.
 """
@@ -107,6 +139,8 @@ BLOCK_STARS = 300          # records per lean/NNN.json
 USAGE = ("usage: readkit.py kit NAME --pub DIR --src DIR [--out DIR] [--repo DIR]\n"
          "       readkit.py check FILE.md --pub DIR [--repo DIR]\n"
          "       readkit.py doc NAME [NAME ...] --pub DIR\n"
+         "       readkit.py cite FILE PATTERN [--src DIR] [--regex]\n"
+         "       readkit.py check-cites DRAFT --src DIR\n"
          "       readkit.py --selftest")
 
 
@@ -749,10 +783,184 @@ def cmd_doc(names, pub):
     return status
 
 
+# ---------------------------------------------------------------- cite and check-cites
+
+CITE_RE = re.compile(r"(?<![\w/.-])([\w][\w./-]*\.lean):(\d+)(?:-(\d+))?")
+_SPAN_RES = (re.compile(r"`([^`]*)`"), re.compile(r'"([^"]*)"'))
+
+
+def _cite_parse(argv, valued, flags):
+    """(positionals, options) or an error string. `--` ends the options; a token `--` + a letter that is no known option is refused,
+    any other token starting with dashes (a Lean comment such as `-- Alpha`) is a positional."""
+    pos, opts, k = [], {}, 0
+    while k < len(argv):
+        x = argv[k]
+        if x == "--":
+            pos += argv[k + 1:]
+            break
+        if x in valued:
+            if k + 1 >= len(argv):
+                return "option %s needs a value" % x
+            opts[x] = argv[k + 1]
+            k += 2
+        elif x in flags:
+            opts[x] = True
+            k += 1
+        elif re.match(r"--[A-Za-z]", x):
+            return "unknown option %s" % x
+        else:
+            pos.append(x)
+            k += 1
+    return pos, opts
+
+
+def _file_lines(path):
+    """The lines of a UTF-8 file (no line ends); raises OSError or UnicodeDecodeError."""
+    with open(path, "rb") as f:
+        text = f.read().decode("utf-8")
+    lines = text.split("\n")
+    if lines and lines[-1] == "":
+        lines.pop()
+    return [ln[:-1] if ln.endswith("\r") else ln for ln in lines]
+
+
+def _collapse(s):
+    return " ".join(s.split())
+
+
+def _cite_refuse(msg):
+    _err("readkit: " + msg.replace("\n", " "))
+    return 2
+
+
+def cmd_cite(file, pattern, src, regex):
+    path = os.path.join(src, file) if src is not None and not os.path.isabs(file) else file
+    rx = None
+    if regex:
+        try:
+            rx = re.compile(pattern)
+        except re.error as e:
+            return _cite_refuse("bad regular expression %r: %s" % (pattern, e))
+    try:
+        lines = _file_lines(path)
+    except (OSError, UnicodeDecodeError) as e:
+        return _cite_refuse("cannot read %s: %s" % (file, e.strerror if isinstance(e, OSError) and e.strerror else type(e).__name__))
+    hits = [(k, ln) for k, ln in enumerate(lines, 1) if (rx.search(ln) if rx else pattern in ln)]
+    for k, ln in hits:
+        print("%s:%d: %s" % (file, k, ln.rstrip()))
+    print("%d match%s" % (len(hits), "" if len(hits) == 1 else "es"))
+    return 0 if hits else 1
+
+
+def _spans_of(line, cite_start, cite_end):
+    """The quoted words of one draft line for the cite at [cite_start, cite_end): backtick and double-quoted spans, in order of
+    position, without a span that contains the cite and without an empty span."""
+    found = []
+    for rx in _SPAN_RES:
+        for m in rx.finditer(line):
+            if m.start() <= cite_start and cite_end <= m.end():
+                continue
+            if _collapse(m.group(1)):
+                found.append((m.start(), m.group(1)))
+    return [text for _pos, text in sorted(found)]
+
+
+def _line_no(digits):
+    """The int of a cite's digit string, or None when it has more than 18 digits (beyond any file; `int` of thousands of digits raises)."""
+    return int(digits) if len(digits) <= 18 else None
+
+
+def _check_cite(src, path, n_text, m_text, spans, cache):
+    """(source text or None, status line) for one cite; the line numbers come as the digit strings written in the draft."""
+    full = os.path.join(src, path)
+    if not _inside(full, src):
+        return None, "FAIL path outside --src"
+    if not os.path.exists(full):
+        return None, "FAIL no such file"
+    if full not in cache:
+        try:
+            cache[full] = [_collapse(ln) for ln in _file_lines(full)]
+        except (OSError, UnicodeDecodeError):
+            cache[full] = None
+    lines = cache[full]
+    if lines is None:
+        return None, "FAIL unreadable"
+    total = len(lines)
+    n, m = _line_no(n_text), (None if m_text is None else _line_no(m_text))
+    if n is None:
+        return None, "FAIL line %s beyond end (file has %d lines)" % (n_text, total)
+    if m_text is not None and m is None:
+        if n < 1 or n > total:
+            return None, "FAIL line %d beyond end (file has %d lines)" % (n, total)
+        return None, "FAIL line %s beyond end (file has %d lines)" % (m_text, total)
+    hi = n if m is None else m
+    if hi < n:
+        return None, "FAIL bad range %d-%d" % (n, hi)
+    for end in (n, hi):
+        if end < 1 or end > total:
+            return None, "FAIL line %d beyond end (file has %d lines)" % (end, total)
+    source = " | ".join(lines[n - 1:hi])
+    if not spans:
+        return source, "unchecked (no quoted words on the draft line)"
+    label = str(n) if m is None else "%d-%d" % (n, m)
+    for sp in spans:
+        w = _collapse(sp)
+        if any(w in lines[k - 1] for k in range(n, hi + 1)):
+            continue
+        near = sorted((0 if n <= k <= hi else min(abs(k - n), abs(k - hi)), k) for k in range(1, total + 1) if w in lines[k - 1])
+        if near:
+            return source, "FAIL words not on line %s; found on line %d (words: %s)" % (label, near[0][1], sp)
+        return source, "FAIL words not on line %s; not found in file (words: %s)" % (label, sp)
+    return source, "ok"
+
+
+def cmd_check_cites(draft, src):
+    try:
+        dlines = _file_lines(draft)
+    except (OSError, UnicodeDecodeError) as e:
+        return _cite_refuse("cannot read %s: %s" % (draft, e.strerror if isinstance(e, OSError) and e.strerror else type(e).__name__))
+    cache, out, k_cites, failed, unchecked = {}, [], 0, 0, 0
+    for dl, line in enumerate(dlines, 1):
+        for cm in CITE_RE.finditer(line):
+            k_cites += 1
+            path, n, m = cm.group(1), cm.group(2), cm.group(3)
+            spans = _spans_of(line, cm.start(), cm.end())
+            source, status = _check_cite(src, path, n, m, spans, cache)
+            out.append("%d: %s" % (dl, cm.group(0)))
+            if source is not None:
+                out.append("  source: " + source)
+            out += ["  words: " + sp for sp in spans]
+            out.append("  " + status)
+            failed += status.startswith("FAIL")
+            unchecked += status.startswith("unchecked")
+    out.append("%d cites, %d failed, %d unchecked" % (k_cites, failed, unchecked) if k_cites else "0 cites")
+    print("\n".join(out))
+    return 1 if failed else 0
+
+
+def _main_cite(argv):
+    cmd = argv[0]
+    parsed = _cite_parse(argv[1:], ("--src",), ("--regex",) if cmd == "cite" else ())
+    if isinstance(parsed, str):
+        return _cite_refuse(parsed)
+    pos, opts = parsed
+    if cmd == "cite":
+        if len(pos) != 2 or not pos[1]:
+            return _cite_refuse("usage: readkit.py cite FILE PATTERN [--src DIR] [--regex] (FILE and a non-empty PATTERN)")
+        return cmd_cite(pos[0], pos[1], opts.get("--src"), "--regex" in opts)
+    if len(pos) != 1 or "--src" not in opts:
+        return _cite_refuse("usage: readkit.py check-cites DRAFT --src DIR")
+    if not os.path.isdir(opts["--src"]):
+        return _cite_refuse("--src is not a directory: %s" % opts["--src"])
+    return cmd_check_cites(pos[0], opts["--src"])
+
+
 def main(argv):
     if argv in (["--help"], ["-h"]):
         print(USAGE)
         return 0
+    if argv and argv[0] in ("cite", "check-cites"):
+        return _main_cite(argv)
     if not argv or argv[0] not in ("kit", "check", "doc"):
         _err(USAGE)
         return 2
@@ -1573,6 +1781,440 @@ def _t_floor(tmp):
     body = src.split('"""', 2)[2].lstrip("\n")
     _true(body.startswith('import sys\nif sys.version_info[:2] < (3, 12):\n    raise SystemExit("readkit.py: needs Python 3.12'),
           "the guard is the first statement after the docstring")
+
+
+_A_LEAN = ["theorem foo (x : Nat) : x = x := by",       # 1
+           "  intro h   ",                               # 2 (trailing spaces)
+           "  exact a.b  x",                             # 3
+           "  exact axb x",                              # 4
+           "  rfl",                                      # 5
+           "-- Alpha   Beta",                            # 6
+           "lemma foo2 : True := trivial",               # 7
+           "  simp",                                     # 8
+           "  exact foo",                                # 9
+           "end"]                                        # 10
+
+
+def _cite_world(tmp):
+    """A tiny --src folder written by the case: A.lean (10 lines above), sub/B.lean (3), C.lean (8, `needle` on lines 2 and 6), bad.lean
+    (not UTF-8), dir.lean (a directory); and tmp/out.lean outside the folder."""
+    src = os.path.join(tmp, "src")
+    _write(os.path.join(src, "A.lean"), "\n".join(_A_LEAN) + "\n")
+    _write(os.path.join(src, "sub", "B.lean"), "def one := 1\ndef two := 2\ndef three := 3\n")
+    _write(os.path.join(src, "C.lean"), "\n".join(["c1", "needle", "c3", "c4", "c5", "needle here", "c7", "c8"]) + "\n")
+    _write(os.path.join(src, "bad.lean"), b"\xff\xfe bad\n")
+    os.makedirs(os.path.join(src, "dir.lean"), exist_ok=True)
+    _write(os.path.join(tmp, "out.lean"), "x\n")
+    return src
+
+
+def _one_err(res, what):
+    code, out, err = res
+    _eq(code, 2, what + ": exit 2")
+    _eq(out, "", what + ": nothing on stdout")
+    _true(err.startswith("readkit: ") and err.count("\n") == 1 and err.endswith("\n"), what + ": one `readkit: ` stderr line (%r)" % err)
+    _true("Traceback" not in err, what + ": no traceback")
+
+
+@_case("RK-CITE-MATCH")
+def _t_cite_match(tmp):
+    src = _cite_world(tmp)
+    code, out, err = _run(["cite", "A.lean", "exact", "--src", src])
+    _eq(out, "A.lean:3:   exact a.b  x\nA.lean:4:   exact axb x\nA.lean:9:   exact foo\n3 matches\n", "FILE:LINE: TEXT, indent kept, then N matches")
+    _eq((code, err), (0, ""), "exit 0, nothing on stderr")
+    code, out, _e = _run(["cite", "A.lean", "intro", "--src", src])
+    _eq(out, "A.lean:2:   intro h\n1 match\n", "trailing whitespace removed; `1 match`")
+    _eq(code, 0, "exit 0")
+    code, out, _e = _run(["cite", "sub/B.lean", "two", "--src", src])
+    _eq((code, out), (0, "sub/B.lean:2: def two := 2\n1 match\n"), "FILE as typed, relative to --src")
+    absf = os.path.join(src, "sub", "B.lean")
+    code, out, _e = _run(["cite", absf, "three"])
+    _eq((code, out), (0, "%s:3: def three := 3\n1 match\n" % absf), "an absolute FILE without --src, as typed")
+    code, out, _e = _run(["cite", absf, "three", "--src", os.path.join(src, "sub")])
+    _eq((code, out), (0, "%s:3: def three := 3\n1 match\n" % absf), "an absolute FILE is not put under --src")
+    here = os.getcwd()
+    os.chdir(os.path.join(src, "sub"))
+    try:
+        code, out, _e = _run(["cite", "B.lean", "one"])
+    finally:
+        os.chdir(here)
+    _eq((code, out), (0, "B.lean:1: def one := 1\n1 match\n"), "a relative FILE without --src is relative to the cwd")
+    code, out, _e = _run(["--src", src, "cite", "A.lean", "end"])
+    _true(code == 2, "the command comes first")
+
+
+@_case("RK-CITE-LITERAL")
+def _t_cite_literal(tmp):
+    src = _cite_world(tmp)
+    code, out, _e = _run(["cite", "A.lean", "a.b", "--src", src])
+    _eq((code, out), (0, "A.lean:3:   exact a.b  x\n1 match\n"), "a literal `a.b` does not match `axb`")
+    code, out, _e = _run(["cite", "A.lean", "a.b", "--src", src, "--regex"])
+    _eq((code, out), (0, "A.lean:3:   exact a.b  x\nA.lean:4:   exact axb x\n2 matches\n"), "--regex: `a.b` matches both")
+    code, out, _e = _run(["cite", "A.lean", "^ +rfl$", "--regex", "--src", src])
+    _eq((code, out), (0, "A.lean:5:   rfl\n1 match\n"), "--regex is a search per line, anchors apply to the line")
+    code, out, _e = _run(["cite", "A.lean", "^ +rfl$", "--src", src])
+    _eq((code, out), (1, "0 matches\n"), "the same text without --regex is literal and matches nothing")
+    code, out, _e = _run(["cite", "A.lean", "(x : Nat)", "--src", src])
+    _eq((code, out), (0, "A.lean:1: theorem foo (x : Nat) : x = x := by\n1 match\n"), "regex metacharacters are literal")
+    code, out, _e = _run(["cite", "A.lean", "alpha", "--src", src])
+    _eq((code, out), (1, "0 matches\n"), "a literal match is case-sensitive")
+    code, out, _e = _run(["cite", "A.lean", "-- Alpha", "--src", src])
+    _eq((code, out), (0, "A.lean:6: -- Alpha   Beta\n1 match\n"), "a pattern may start with dashes (a Lean comment)")
+
+
+@_case("RK-CITE-ZERO")
+def _t_cite_zero(tmp):
+    src = _cite_world(tmp)
+    for argv in (["cite", "A.lean", "nonexistent", "--src", src], ["cite", "A.lean", "zz+", "--src", src, "--regex"]):
+        code, out, err = _run(argv)
+        _eq((code, out, err), (1, "0 matches\n", ""), "zero matches: `0 matches`, exit 1, never silent (%s)" % argv[2])
+
+
+@_case("RK-CITE-ERR")
+def _t_cite_err(tmp):
+    src = _cite_world(tmp)
+    _one_err(_run(["cite", "nofile.lean", "x", "--src", src]), "a missing file")
+    _one_err(_run(["cite", "nofile.lean", "x"]), "a missing file, no --src")
+    _one_err(_run(["cite", "dir.lean", "x", "--src", src]), "a directory")
+    _one_err(_run(["cite", "bad.lean", "bad", "--src", src]), "a non-UTF-8 file")
+    _one_err(_run(["cite", "A.lean", "(", "--src", src, "--regex"]), "a bad regex")
+    _one_err(_run(["cite", "A.lean", "--src", src]), "a missing PATTERN")
+    _one_err(_run(["cite", "--src", src]), "a missing FILE")
+    _one_err(_run(["cite"]), "no argument")
+    _one_err(_run(["cite", "A.lean", "x", "--src"]), "--src without a value")
+
+
+@_case("RK-CITE-READONLY")
+def _t_cite_readonly(tmp):
+    src = _cite_world(tmp)
+    before = _tree_hash(tmp)
+    codes = [_run(argv)[0] for argv in (["cite", "A.lean", "exact", "--src", src], ["cite", "A.lean", "a.b", "--src", src, "--regex"],
+                                        ["cite", "A.lean", "nothing", "--src", src], ["cite", "nofile.lean", "x", "--src", src],
+                                        ["cite", "bad.lean", "x", "--src", src])]
+    _eq(codes, [0, 0, 1, 2, 2], "the commands ran (so the hash below says something)")
+    _eq(_tree_hash(tmp), before, "the tree is byte-identical after every cite run")
+
+
+def _blocks(out):
+    """[[draft line, 'PATH:N', [indented lines]]] from check-cites stdout, in order."""
+    blocks, cur = [], None
+    for ln in out.split("\n"):
+        m = re.match(r"^(\d+): (\S+)$", ln)
+        if m:
+            cur = [int(m.group(1)), m.group(2), []]
+            blocks.append(cur)
+        elif ln.startswith("  ") and cur is not None:
+            cur[2].append(ln)
+        else:
+            cur = None
+    return blocks
+
+
+def _cc(tmp, draft_lines, src=None):
+    """Write a draft (a list of lines) and run check-cites on it against the cite world: (code, out, err, blocks)."""
+    src = src or _cite_world(tmp)
+    d = os.path.join(tmp, "draft.md")
+    _write(d, "\n".join(draft_lines) + "\n")
+    code, out, err = _run(["check-cites", d, "--src", src])
+    return code, out, err, _blocks(out)
+
+
+@_case("RK-CC-PARSE")
+def _t_cc_parse(tmp):
+    code, out, err, bl = _cc(tmp, ["x A.lean:3 and sub/B.lean:1-2 end",
+                                   "bare line 4 and \"A.lean\" and A.lean: 5 and A.leanx:3 and /A.lean:3 and ../A.lean:3 and .A.lean:3",
+                                   "tail A.lean:3, then A.lean:5.",
+                                   "",
+                                   "xA.lean:3"])
+    _eq([(b[0], b[1]) for b in bl], [(1, "A.lean:3"), (1, "sub/B.lean:1-2"), (3, "A.lean:3"), (3, "A.lean:5"), (5, "xA.lean:3")],
+        "cites in order, per draft line; bare `line N`, a space after the colon, an absolute or `..` start are not cites")
+    _true(out.rstrip("\n").endswith("5 cites, 1 failed, 4 unchecked"), "five cites, xA.lean does not exist (%r)" % out)
+    code, out, err, bl = _cc(tmp, ["Only prose, line 3 of the file, and \"exact\" at line 4.", "A.lean without a number."])
+    _eq((code, out), (0, "0 cites\n"), "no cite: exactly `0 cites`")
+
+
+@_case("RK-CC-WORDS")
+def _t_cc_words(tmp):
+    code, out, err, bl = _cc(tmp, ["`exact   a.b x` is at A.lean:3",                 # 1 whitespace collapsed both sides
+                                   "\"  intro h \" at A.lean:2",                      # 2 trimmed
+                                   "\"ALPHA BETA\" at A.lean:6",                      # 3 case-sensitive
+                                   "\"Alpha Beta\" at A.lean:6",                      # 4 collapsed source
+                                   "`A.lean:2` shows \"intro h\"",                    # 5 the span holding the cite is not words
+                                   "see `A.lean:2` only",                             # 6 nothing else: unchecked
+                                   "\"exact axb x\" at A.lean:3-4",                   # 7 range: any line N..M
+                                   "\"rfl\" at A.lean:3-4",                           # 8 range: not on lines 3-4
+                                   "\"intro h\" at A.lean:2 and `exact foo` at A.lean:9"])  # 9 two cites share the spans of the line
+    st = {b[0]: b[2][-1] for b in bl}
+    _eq(st[1], "  ok", "whitespace runs collapse on both sides")
+    _eq(st[2], "  ok", "a span is trimmed")
+    _true(st[3].startswith("  FAIL "), "comparison is case-sensitive (%s)" % st[3])
+    _eq(st[4], "  ok", "the source's whitespace runs collapse")
+    _eq(st[5], "  ok", "a span that contains the cite is not words, the other is")
+    _eq([ln for ln in bl[4][2] if "words:" in ln], ["  words: intro h"], "the span holding the cite is not listed")
+    _eq(st[6], "  unchecked (no quoted words on the draft line)", "only the span holding the cite: unchecked")
+    _eq(st[7], "  ok", "range: words on the second line of N-M")
+    _true(st[8].startswith("  FAIL words not on line 3-4"), "range: words on neither line (%s)" % st[8])
+    nine = [b for b in bl if b[0] == 9]
+    _eq(len(nine), 2, "two cites on one draft line")
+    _true(nine[0][2][-1].startswith("  FAIL ") and nine[1][2][-1].startswith("  FAIL "), "the words of a line belong to each cite on it, so each fails on the other's words")
+
+
+@_case("RK-CC-BLOCK")
+def _t_cc_block(tmp):
+    code, out, err, bl = _cc(tmp, ["The step \"intro h\" is at A.lean:2.",
+                                   "Both `exact a.b x` and \"exact axb x\" at A.lean:3-4.",
+                                   "Nothing quoted at sub/B.lean:2."])
+    _eq(out, "1: A.lean:2\n  source: intro h\n  words: intro h\n  ok\n"
+             "2: A.lean:3-4\n  source: exact a.b x | exact axb x\n  words: exact a.b x\n  words: exact axb x\n  ok\n"
+             "3: sub/B.lean:2\n  source: def two := 2\n  unchecked (no quoted words on the draft line)\n"
+             "3 cites, 0 failed, 1 unchecked\n", "the block format, cite by cite, then the summary")
+    _eq((code, err), (0, ""), "exit 0 with an unchecked cite")
+
+
+@_case("RK-CC-FAIL")
+def _t_cc_fail(tmp):
+    src = _cite_world(tmp)
+    code, out, err, bl = _cc(tmp, ["\"x\" at nofile.lean:1",                  # 1
+                                   "\"x\" at A.lean:11",                      # 2
+                                   "\"x\" at A.lean:9-12",                    # 3
+                                   "\"x\" at A.lean:11-12",                   # 4
+                                   "\"x\" at sub/../../out.lean:1",           # 5 outside, exists
+                                   "\"x\" at sub/../../nope.lean:1",          # 6 outside, absent
+                                   "\"x\" at bad.lean:1",                     # 7
+                                   "\"x\" at dir.lean:1",                     # 8
+                                   "\"Alpha Beta\" at A.lean:5",              # 9
+                                   "\"zzz\" at A.lean:5",                     # 10
+                                   "\"x\" at sub/../../out.lean:5"], src)     # 11 outside, line beyond end
+    st = {b[0]: b[2][-1] for b in bl}
+    _eq(len(bl), 11, "eleven cites")
+    _eq(st[1], "  FAIL no such file", "no such file")
+    _eq(st[2], "  FAIL line 11 beyond end (file has 10 lines)", "line beyond the end")
+    _eq(st[3], "  FAIL line 12 beyond end (file has 10 lines)", "range: the end that is beyond")
+    _eq(st[4], "  FAIL line 11 beyond end (file has 10 lines)", "range: the first end that is beyond")
+    _eq(st[5], "  FAIL path outside --src", "an existing file outside --src is not read")
+    _eq(st[6], "  FAIL path outside --src", "outside is decided before reading, not `no such file`")
+    _eq(st[7], "  FAIL unreadable", "non-UTF-8")
+    _eq(st[8], "  FAIL unreadable", "a directory")
+    _true(st[9].startswith("  FAIL words not on line 5; found on line 6"), "found elsewhere (%s)" % st[9])
+    _true(st[10].startswith("  FAIL words not on line 5; not found in file"), "not found in the file (%s)" % st[10])
+    _eq(st[11], "  FAIL path outside --src", "outside is decided before the line count")
+    _true(not [ln for b in bl if b[0] in (5, 6, 11) for ln in b[2] if ln.startswith("  source:")], "no source line for a file that was not read")
+    _eq(out.rstrip("\n").split("\n")[-1], "11 cites, 11 failed, 0 unchecked", "every failure is counted, none is skipped")
+    _eq(code, 1, "exit 1")
+
+
+@_case("RK-CC-NEAREST")
+def _t_cc_nearest(tmp):
+    code, out, err, bl = _cc(tmp, ["\"needle\" at C.lean:4",      # 2 and 6 are both 2 away: the lower
+                                   "\"needle\" at C.lean:5",      # 6 is nearest
+                                   "\"needle\" at C.lean:7",      # 6 is nearest (the first match in the file is 2)
+                                   "\"needle\" at C.lean:8",
+                                   "\"needle\" at C.lean:1",
+                                   "\"c4\" at C.lean:2",
+                                   "\"needle\" at C.lean:2"])
+    st = [b[2][-1] for b in bl]
+    _true(st[0].startswith("  FAIL words not on line 4; found on line 2"), "a tie goes to the lower line, both numbers named (%s)" % st[0])
+    _true(st[1].startswith("  FAIL words not on line 5; found on line 6"), "nearest, not first (%s)" % st[1])
+    _true(st[2].startswith("  FAIL words not on line 7; found on line 6"), "nearest below the first match (%s)" % st[2])
+    _true(st[3].startswith("  FAIL words not on line 8; found on line 6"), "nearest (%s)" % st[3])
+    _true(st[4].startswith("  FAIL words not on line 1; found on line 2"), "nearest above (%s)" % st[4])
+    _true(st[5].startswith("  FAIL words not on line 2; found on line 4"), "words found on one line only (%s)" % st[5])
+    _eq(st[6], "  ok", "on the cited line")
+
+
+@_case("RK-CC-SPANS")
+def _t_cc_spans(tmp):
+    code, out, err, bl = _cc(tmp, ["\"intro h\" and \"zzz\" at A.lean:2",
+                                   "\"zzz\" and \"intro h\" at A.lean:2",
+                                   "`intro h`, \"zzz\" and `qqq` at A.lean:2"])
+    st = [b[2][-1] for b in bl]
+    for k in (0, 1, 2):
+        _true(st[k].startswith("  FAIL words not on line 2; not found in file") and "zzz" in st[k] and "intro h" not in st[k],
+              "any span off the line fails the cite and the reason names that span (%s)" % st[k])
+    _true("qqq" not in st[2], "the first failing span is named")
+    _eq([ln for ln in bl[0][2] if ln.startswith("  words:")], ["  words: intro h", "  words: zzz"], "every span is listed, in order")
+    _eq(code, 1, "exit 1")
+
+
+@_case("RK-CC-LINES")
+def _t_cc_lines(tmp):
+    code, out, err, bl = _cc(tmp, ["`exact a.b x` at A.lean:3",
+                                   "`exact a.b x` at A.lean:2",
+                                   "`exact a.b x` at A.lean:4",
+                                   "`exact a.b x` at A.lean:1",
+                                   "`exact a.b x` at A.lean:5",
+                                   "`exact a.b x` at A.lean:2-3",
+                                   "`exact a.b x` at A.lean:3-3",
+                                   "`end` at A.lean:10",
+                                   "`theorem foo` at A.lean:1"])
+    st = [b[2][-1] for b in bl]
+    _eq(st[0], "  ok", "line 3 is line 3 (1-based)")
+    for k, n in ((1, 2), (2, 4), (3, 1), (4, 5)):
+        _true(st[k].startswith("  FAIL words not on line %d; found on line 3" % n), "line %d is not line 3, no tolerance (%s)" % (n, st[k]))
+    _eq(st[5], "  ok", "range 2-3 holds line 3")
+    _eq(st[6], "  ok", "range 3-3")
+    _eq(st[7], "  ok", "the last line of the file exists")
+    _eq(st[8], "  ok", "the first line of the file is line 1")
+    _eq(bl[0][2][0], "  source: exact a.b x", "source is line 3, whitespace-collapsed")
+    _eq(bl[8][2][0], "  source: theorem foo (x : Nat) : x = x := by", "source is line 1")
+
+
+@_case("RK-CC-FINAL")
+def _t_cc_final(tmp):
+    code, out, err, bl = _cc(tmp, [])
+    _eq((code, out, err), (0, "0 cites\n", ""), "an empty draft: `0 cites`, not a pass line")
+    code, out, err, bl = _cc(tmp, ["no cites here"])
+    _eq((code, out), (0, "0 cites\n"), "a draft with no cites")
+    code, out, err, bl = _cc(tmp, ["a A.lean:2", "\"intro h\" A.lean:2"])
+    _eq((code, out.split("\n")[-2]), (0, "2 cites, 0 failed, 1 unchecked"), "unchecked cites are counted and do not fail")
+    code, out, err, bl = _cc(tmp, ["\"intro h\" A.lean:2", "\"intro h\" A.lean:3", "a A.lean:2"])
+    _eq((code, out.split("\n")[-2]), (1, "3 cites, 1 failed, 1 unchecked"), "one failure: exit 1, the three counts")
+    code, out, err, bl = _cc(tmp, ["\"intro h\" A.lean:2"])
+    _eq((code, out.split("\n")[-2]), (0, "1 cites, 0 failed, 0 unchecked"), "all ok: exit 0")
+
+
+@_case("RK-CC-ERR")
+def _t_cc_err(tmp):
+    src = _cite_world(tmp)
+    d = os.path.join(tmp, "draft.md")
+    _write(d, "A.lean:1\n")
+    nonutf = os.path.join(tmp, "nonutf.md")
+    _write(nonutf, b"\xff\xfe A.lean:1\n")
+    _one_err(_run(["check-cites", os.path.join(tmp, "nodraft.md"), "--src", src]), "a missing draft")
+    _one_err(_run(["check-cites", tmp, "--src", src]), "a draft that is a directory")
+    _one_err(_run(["check-cites", nonutf, "--src", src]), "a non-UTF-8 draft")
+    _one_err(_run(["check-cites", d]), "a missing --src")
+    _one_err(_run(["check-cites", d, "--src", os.path.join(tmp, "nosrc")]), "a --src that does not exist")
+    _one_err(_run(["check-cites", d, "--src", os.path.join(src, "A.lean")]), "a --src that is a file")
+    _one_err(_run(["check-cites", "--src", src]), "a missing DRAFT")
+    _one_err(_run(["check-cites"]), "no argument")
+    _one_err(_run(["check-cites", d, "--src"]), "--src without a value")
+
+
+@_case("RK-CC-READONLY")
+def _t_cc_readonly(tmp):
+    src = _cite_world(tmp)
+    d = os.path.join(tmp, "draft.md")
+    _write(d, "\"intro h\" A.lean:2\n\"x\" sub/../../out.lean:1\n\"x\" nofile.lean:3\n")
+    before = _tree_hash(tmp)
+    _eq([_run(["check-cites", d, "--src", src])[0], _run(["check-cites", d, "--src", os.path.join(tmp, "nosrc")])[0]], [1, 2],
+        "the commands ran (so the hash below says something)")
+    _eq(_tree_hash(tmp), before, "the draft, --src and the tree are byte-identical after check-cites")
+
+
+def _cc_cli(draft, src):
+    """check-cites as a real process (the exit status and stderr a user sees): (code, stdout, stderr)."""
+    import subprocess
+    p = subprocess.run([sys.executable, os.path.abspath(__file__), "check-cites", draft, "--src", src], capture_output=True, text=True)
+    return p.returncode, p.stdout, p.stderr
+
+
+@_case("RK-CC-BIGNUM")
+def _t_cc_bignum(tmp):
+    src = _cite_world(tmp)
+    big5000, big19, big18 = "9" * 5000, "1" + "0" * 18, "9" * 18
+    d = os.path.join(tmp, "draft.md")
+    _write(d, "\n".join(["\"x\" at A.lean:" + big5000,                        # 1
+                         "\"x\" at A.lean:" + big19,                          # 2
+                         "\"x\" at A.lean:" + big18,                          # 3 the old way
+                         "\"x\" at A.lean:3-" + big19,                        # 4 a range whose M is long
+                         "\"x\" at A.lean:3-" + big5000,                      # 5
+                         "\"x\" at A.lean:" + big19 + "-3",                   # 6 a range whose N is long
+                         "\"x\" at A.lean:" + big19 + "-" + big5000,          # 7
+                         "\"zzz\" at A.lean:3-4"]) + "\n")                    # 8 an ordinary cite is still checked
+    code, out, err = _cc_cli(d, src)
+    _eq((code, err), (1, ""), "a long line number is a clean FAIL: exit 1, empty stderr, no traceback")
+    bl = _blocks(out)
+    st = {b[0]: b[2][-1] for b in bl}
+    _eq(len(bl), 8, "every cite gets its block")
+    _eq(st[1], "  FAIL line %s beyond end (file has 10 lines)" % big5000, "5000 digits: beyond end, the digits as written")
+    _eq(st[2], "  FAIL line %s beyond end (file has 10 lines)" % big19, "19 digits: beyond end, the digits as written")
+    _eq(st[3], "  FAIL line %s beyond end (file has 10 lines)" % big18, "18 digits: the old way, beyond end")
+    _eq(st[4], "  FAIL line %s beyond end (file has 10 lines)" % big19, "a range whose M has 19 digits: the end that is beyond")
+    _eq(st[5], "  FAIL line %s beyond end (file has 10 lines)" % big5000, "a range whose M has 5000 digits")
+    _eq(st[6], "  FAIL line %s beyond end (file has 10 lines)" % big19, "a range whose N is long: N is beyond the end, not `bad range`")
+    _eq(st[7], "  FAIL line %s beyond end (file has 10 lines)" % big19, "both ends long: the first end that is beyond")
+    _eq(st[8], "  FAIL words not on line 3-4; not found in file (words: zzz)", "the cites after a long one are still checked")
+    _true(out.rstrip("\n").endswith("8 cites, 8 failed, 0 unchecked"), "all eight counted (%r)" % out[-60:])
+    for b in bl[:7]:
+        _true(not [ln for ln in b[2] if ln.startswith("  source:")], "no source line for a cite beyond the end")
+
+
+@_case("RK-CC-SYMLINK")
+def _t_cc_symlink(tmp):
+    src = _cite_world(tmp)
+    _write(os.path.join(tmp, "outside", "x.lean"), "secret words\n")
+    try:
+        os.symlink(os.path.join(tmp, "outside", "x.lean"), os.path.join(src, "linkfile.lean"))
+        os.symlink(os.path.join(tmp, "outside"), os.path.join(src, "linkdir"), target_is_directory=True)
+        os.symlink("A.lean", os.path.join(src, "inlink.lean"))
+        os.symlink(os.path.join(src, "sub"), os.path.join(src, "inlinkdir"), target_is_directory=True)
+    except (OSError, NotImplementedError, AttributeError) as e:
+        print("note: RK-CC-SYMLINK skipped, os.symlink is not supported here (%s)" % type(e).__name__)
+        return
+    code, out, err, bl = _cc(tmp, ["\"secret words\" at linkfile.lean:1",      # 1 a symlinked file pointing outside --src
+                                   "\"secret words\" at linkdir/x.lean:1",     # 2 a symlinked directory pointing outside --src
+                                   "\"intro h\" at inlink.lean:2",             # 3 a symlink to a file inside --src
+                                   "\"def two\" at inlinkdir/B.lean:2"], src)  # 4 a symlinked directory to a directory inside --src
+    st = {b[0]: b[2][-1] for b in bl}
+    _eq(st[1], "  FAIL path outside --src", "a symlinked file pointing outside --src is refused")
+    _eq(st[2], "  FAIL path outside --src", "a path through a symlinked directory pointing outside --src is refused")
+    _eq(st[3], "  ok", "a symlink to a file inside --src is read")
+    _eq(st[4], "  ok", "a path through a symlinked directory inside --src is read")
+    _true(not [ln for b in bl if b[0] in (1, 2) for ln in b[2] if ln.startswith("  source:")], "the outside file was not read")
+
+
+@_case("RK-CC-EMPTYSPAN")
+def _t_cc_emptyspan(tmp):
+    code, out, err, bl = _cc(tmp, ["see `` and `  ` at A.lean:2",                   # 1 only empty or blank spans
+                                   "see \"\" and \"   \" and `` at A.lean:2",     # 2 the same, double quotes too
+                                   "see `` and `intro h` at A.lean:2",            # 3 an empty span and a real one
+                                   "see `  ` and \"zzz\" at A.lean:2",            # 4 a blank span and a failing real one
+                                   "see `` at A.lean:2-3"])                       # 5 a range
+    st = [b[2][-1] for b in bl]
+    _eq(st[0], "  unchecked (no quoted words on the draft line)", "empty and blank backtick spans are not words")
+    _eq(st[1], "  unchecked (no quoted words on the draft line)", "empty and blank double-quoted spans are not words")
+    _eq(st[2], "  ok", "an empty span plus a real span: the real one is checked")
+    _eq([ln for ln in bl[2][2] if ln.startswith("  words:")], ["  words: intro h"], "an empty span is not listed")
+    _true(st[3].startswith("  FAIL words not on line 2; not found in file") and "zzz" in st[3], "the real span fails the cite (%s)" % st[3])
+    _eq([ln for ln in bl[3][2] if ln.startswith("  words:")], ["  words: zzz"], "a blank span is not listed")
+    _eq(st[4], "  unchecked (no quoted words on the draft line)", "a range with only an empty span")
+    _true(out.rstrip("\n").endswith("5 cites, 1 failed, 3 unchecked"), "the counts (%r)" % out[-60:])
+
+
+@_case("RK-CC-NEARRANGE")
+def _t_cc_nearrange(tmp):
+    src = _cite_world(tmp)
+    _write(os.path.join(src, "E.lean"), "\n".join(["zed bee", "tie", "p3", "p4", "p5", "bee", "zed tie", "p8", "p9"]) + "\n")
+    code, out, err, bl = _cc(tmp, ["\"zed\" at E.lean:4-5",        # 1 line 1 is 3 away, line 7 is 2 away
+                                   "\"tie\" at E.lean:4-5",        # 2 lines 2 and 7 are both 2 away: the lower
+                                   "\"bee\" at E.lean:3-5",        # 3 line 1 is 2 away from N, line 6 is 1 away from M
+                                   "\"zed\" at E.lean:6-7",        # 4 inside the range: distance 0
+                                   "\"p3\" at E.lean:4-5",         # 5 one line away from the range
+                                   "\"zed\" at E.lean:4"], src)    # 6 a single line: lines 1 and 7 are both 3 away, the lower
+    st = [b[2][-1] for b in bl]
+    _true(st[0].startswith("  FAIL words not on line 4-5; found on line 7"), "the nearest to the RANGE, not to N (%s)" % st[0])
+    _true(st[1].startswith("  FAIL words not on line 4-5; found on line 2"), "a tie goes to the lower line (%s)" % st[1])
+    _true(st[2].startswith("  FAIL words not on line 3-5; found on line 6"), "the distance is to the nearer edge of the range (%s)" % st[2])
+    _eq(st[3], "  ok", "words inside the range")
+    _true(st[4].startswith("  FAIL words not on line 4-5; found on line 3"), "a line next to the range (%s)" % st[4])
+    _true(st[5].startswith("  FAIL words not on line 4; found on line 1"), "a single line: a tie goes to the lower (%s)" % st[5])
+
+
+@_case("RK-CC-DOCFACTS")
+def _t_cc_docfacts(tmp):
+    code, out, err, bl = _cc(tmp, ["`intro h` at A.lean:5-3",                    # 1 M < N
+                                   "`intro h` at A.lean:0",                      # 2 line 0
+                                   "`intro h` at A.lean:0-2",                    # 3 line 0 as the start of a range
+                                   "```", "`intro h` at A.lean:2", "```"])       # 5 a cite inside a fenced code block counts
+    st = {b[0]: b[2][-1] for b in bl}
+    _eq(st[1], "  FAIL bad range 5-3", "M < N is `bad range N-M`")
+    _eq(st[2], "  FAIL line 0 beyond end (file has 10 lines)", "line 0 is `line 0 beyond end`")
+    _eq(st[3], "  FAIL line 0 beyond end (file has 10 lines)", "a range starting at 0")
+    _eq(st[5], "  ok", "a cite inside a fenced code block counts like any other")
+    _true(out.rstrip("\n").endswith("4 cites, 3 failed, 0 unchecked"), "the fence lines are no cites (%r)" % out[-60:])
+    code, out, err, bl = _cc(tmp, ["`intro h` at A.lean:2"])
+    _eq(out.rstrip("\n").split("\n")[-1], "1 cites, 0 failed, 0 unchecked", "one cite reads `1 cites`, not pluralised")
 
 
 def selftest():
