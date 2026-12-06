@@ -1,0 +1,34 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "a78a65d48590f533e8815c44cfd9ec187d6596687b593146101229dc5ab7e074",
+  "steps": [
+    "a9251fea3585782678016260588cd489348c8580a611968590229f541b8ce3a9",
+    "b16c5123b89210ac227120f3a62d5c1346b71c7501f70deb338a0b9917f1eddf",
+    "50b2da7f45c4bac6036b4988bb344c41e8d35ba9d71e8a2b94c3787e6b57413e",
+    "1487bf3de5f399ea46ef7138e792c3cf7389ca0774d34a1c8e60ee06236e98a8",
+    "a5729292d0745c13ed7fe9d5cc24b8a7db5cbe1507493cb3c56b725fbf8e401c"
+  ],
+  "uses": [
+    "c5030bfe7e4d9adf22c26bb164d330de782eb26bf133916909dcb01da670e662",
+    "8ff6252d765cbd6c5e94cd808de3646d115476877734db0859071ebb0e1e335b",
+    "3743a9e1695a6333ccc2f8420a2ee81cc66206642f80b4f99e5a6bf567b588f1",
+    "9d6669e4f5dccc9152e68cc797431fbfbc7685784a2556c211040351c78a35b4",
+    "89702ba295ea993e3d988a4cfae555dafa29ce7c8afce583ef288f239547261b",
+    "74cd9128603c70774091dc326932f33d431179baff6dd230770ec65b471fd25b",
+    "3cc6517fef4eca7b7723a88a90da68c4fcf7039de61f4f4730c8cd23c0b28c18",
+    "1dc92202a285ffd9d25fb637026b6868f325cce2aa946b6610d08aeb6043fa33"
+  ],
+  "not_opened": [
+    "017a0eab873d015582cb76fd70578590bf9169bfb2b5db504eb85e4b5b8d8da7",
+    "d14e92abba433380d711e9d740d9bd31a01c2896c9e5fcaa86a899e2b9f237b8"
+  ],
+  "about": "5d0980c85f0055f05cd5eafa06877dd7f34b0447955b6b3f08853d6aad3504b1",
+  "statement": "Let D be data over parameters with the prime d ≡ 7 mod 8, f infinite places τ, weights κ(τ) and numbers k, b, x, log b, and let p ≤ k be a prime. Let l be a degree, with total |l| = Σ_τ l_τ, with κ(τ) ≤ l_τ ≤ κ(τ) + x^42 at every τ, and let ε, ι assign natural numbers to the places such that every near pair (τ, s′) has s′ = ε(τ) and ι(τ) = ⌊l_τ / p^{s′}⌋. Then γ_p |l| − Σ_τ ι(τ) + 3f(log b + 2) ≤ S_p + Σ_τ v_p(B(l_τ)). Here a near pair has s′ odd if p is inert in ℚ(√−d), s′ ≥ 1 if p = d (none if p splits), s′ < l₀/2 for a fixed l₀, and τ and its partner −p^{s′} τ b-places; γ_p = gammaPrime d p is 0, p/(p² − 1) or 1/(2p − 2) as p splits, is inert or is d; S_p is the predicted valuation at p; and B(y) is the loss product of y.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "755a20fb2c01a73ccc7711fba62305b02d6c21ca801feb573c8a3e54629ff949"
+  }
+}
