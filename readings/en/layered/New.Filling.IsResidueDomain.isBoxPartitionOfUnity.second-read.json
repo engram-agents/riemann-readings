@@ -1,0 +1,38 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-06",
+  "order": "3c6273ba05ed2155d868d1687883914a87777b71a68fb6e20c990d8786446713",
+  "steps": [
+    "551430e155d5072fe5891391b9fd63892eff43cbe5235da2ce3ed4a93d1df109",
+    "2ce1f156cc44bee1eae19c5b2dc9df1848d78c939cc4c71669b3bd6162c53a21",
+    "70f72fe410ea62b514becdd46e51073b10507af852076a0f9ed645651386d525",
+    "f45b9025fbe4daa6cc5cd633c526fc7df567d8abc814a6d1f42c3c4fdd69a8ce",
+    "9b62fc78a6b27824c2fbce2a1d1ec81c987ad1979165c84e1d6a6ef7a0d3a1c5",
+    "440d2babe0088e05907f023642aa8e0cd6b996c708bb3c508289ae79f4b1ad1b"
+  ],
+  "uses": [
+    "f207c560190132c2cd7082767c37b3b86b919c5e2d63a5685d4c6c4c5c1945f9",
+    "5c34f6e916cfe0423441ea9bbe8c1f04dea29228c021b025e3d6e3c89d2d4f75",
+    "4fa3357c3262fefd54d375106f414afa6ca04589fecb6565509f638238067332",
+    "dffaee3cd2b069cf5e4a98b93124d6880fdf1257e032fbe075831d6c7f889d5c",
+    "1f67fd7b2129e8f90b0bb3356516f50e2bbf89c9c4a893169d1e60c66ca50f23",
+    "f8212ee0b6adcd19fbe783711073af76730c0f50203310b316b0580102abbf0d",
+    "c1626971cb0349b9b73b6db13717c5bf6ab021fee41fd28422363bd8b0ecf4f9",
+    "a13487b01498b5f8815c0a37074026541f24876d1f341d36169fce6d7068a29b",
+    "95d105ad2fa7276163c5cc2101c499433b7b6ce4d09ecdb82893cd72be13c0fa",
+    "7093b1fb22f08b16cca1b65d98f716be18023eda138b56ccd7c8e54506bde256",
+    "2cf911f14829cb4364584ea14ced7a2bc6a5173189bc255d38a291568c64f4a0"
+  ],
+  "not_opened": [
+    "6becdb531772cb01d43a3de7e51857794ebffafe1740e485cc35762cd0317088",
+    "2ebc1425236baffbf884b9790184080a30e6fcd79579ee6be0e40f4795f805b6"
+  ],
+  "about": "ede7fd6aa0a977dc60ac0e08f1372c28ea0ea67109e471d3c3f7ede10bdd6dfe",
+  "statement": "Let E be a CM field with a primitive 5040th root of unity and a chosen complex embedding per infinite place, S admissible filling data over E (level M, size b), and D a residue domain: a measurable set of complex tuples over infinite places, of modulus ≤ b^26 everywhere, with exactly one translate of each tuple by M times an integer of E. For any class c, the indicator ω of the y whose rational triangular matrix has its above-diagonal entries in D is a partition of unity in boxes: ω is measurable, ≤ 1, left invariant under the frame's fixer, for every y, ω(y) = 0 unless each y_v has frame vectors of norm ≤ b^27 times its Bessel length, and Σ w(γ) ω(γ y) = 1 over γ ∈ 𝖴_c(M), acting by rescaled images at infinity, for each weight w ≥ 0 on 𝖴_c(M) with sum one on each right coset of 𝖴⁰_c(M).",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-06",
+    "sha256": "5018ddb3362385c3ddd41b7aaf5ce03bdb0c044d671715f2e214a478fa490634"
+  }
+}
