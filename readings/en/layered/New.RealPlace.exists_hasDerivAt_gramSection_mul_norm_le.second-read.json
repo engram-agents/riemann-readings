@@ -2,13 +2,13 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-06",
-  "order": "d9a9d07fceb53c2ceffee8f40ee7c1906795b93fbb2e1ccbbc860de4163be6d3",
+  "order": "3aa26793a4b52685753c3213e024887cf563c200c7bc5207234a9a8002bf23ea",
   "steps": [
     "b32576f8461b23df85b62e961328b3ba2a5a3da8dc339e671442d96ae16a3c72",
     "851335ab737ec1c1c345773abf6a28eeef37e4a616a5a30ba098f6822b1b43e8",
     "b385dbf2ea78cfe082b05b888113caae083513d610578c22223e189ddb73d05c",
     "79b75970b98e93cafa3aec033b45c41f5a9944d4175bd0a60aaced2762ba7068",
-    "c3b71d1763ec2168ea1064218a2a023ddfa7aaefe0d8981aa2c2ed0131094990",
+    "e05f2d38228a184f00ae742a42dd385d99a30d2cebdeb81b34882ff403e8567e",
     "385b58ecdeb011f9ce2b311edadb654d18335fb7cdac7e12a6b22e9fa76bad38"
   ],
   "uses": [
@@ -18,13 +18,13 @@
     "5b7abae678b2e7dcbcfdebac03b71f80a35687287e17df429eab9598f57796a0",
     "bc18c3e03b7be3d0ccbb9696d378ab228be727f2e6b82f8f03e9b1221ca117f2",
     "1f324cb8463c8180bf11bab4de6766668fa085e8f49d17c3c7209bc2fa11bc8c",
-    "2624bbc55cb2cb67856eeca955996ae45ea2a72927db417db67f497cf7154b4e"
+    "0a929dc2a05ed8494b8fad9efce67cc5665bd54c0f0e7bfbb194b57034b08b70"
   ],
   "not_opened": [
-    "022ed261c8f7779f47b6e27a99da49cfa1b3adf534e738ae640acc28ec2f624a",
+    "e0f6804fee940ae5d0955d070fd73ceec8b1b469461501f18bb5f6dd5a22fb2c",
     "29a13f3c8b7d33163960467b4328d45d6c055034adb5ab98b86d796cc513b0d8"
   ],
-  "about": "a7dcd02f0ae028f62581b80ef5f74039084162b94ab27dadcd4b90417b0c652f",
+  "about": "9dd3ffe084c5573ea0f471f27f47b4dd2b107a3dd18884e0b47e8a930a6b1f67",
   "statement": "Let 𝔰 be a shape with ϱ hyperbolic planes and G₁ = U(J₁) its group. Matrix norms are operator norms. Let 8 ≤ P, and let p be a curve of complex square matrices of size ϱ + 1 with derivative p′ at σ with 4 ‖p′‖ ≤ P². Let Y = p(σ) be invertible with |ξ| < 1, ξ the last diagonal entry of Y⁻¹, and with ‖Y‖, ‖Y⁻¹‖ and (1 − |ξ|²)^(−1/2) at most P. Let h ∈ G₁ with ‖h‖ ≤ P^20. Then there is a complex matrix A with ‖A‖ ≤ P^85 such that τ ↦ γ_{p(τ)} h, as a matrix, has derivative γ_{p(σ)} h · A at σ, where γ_Y = gramSection Y.",
   "statement_compared": {
     "by": "Borges",
