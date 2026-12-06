@@ -95,14 +95,22 @@ CONTRACT (cases, prefix RK-; the cases were written before the code and are run 
               the cite itself; both sides whitespace-collapsed, case-sensitive substring; for N-M the words may be on any line N..M. (C8) Per cite a
               block `DRAFTLINE: PATH:N` (or `PATH:N-M`), `  source: <line N collapsed>` (a range: lines joined by ` | `), one `  words: <span>` per
               span, then `  ok`, `  FAIL <reason>` or `  unchecked (no quoted words on the draft line)`. (C9) FAIL reasons, first words exact:
-              `no such file`; `line N beyond end (file has L lines)`; `path outside --src` (checked BEFORE reading); `unreadable` (non-UTF-8, a
-              directory); `words not on line N; found on line X` (X the nearest line to N in the whole file, ties to the lower, both numbers named);
-              `words not on line N; not found in file`; with several spans any one off the cited line(s) fails the cite and the reason names it.
-              (C10) Last line `K cites, F failed, U unchecked`, or exactly `0 cites` for K = 0 (never a pass); exit 0 when F = 0, 1 when F >= 1,
+              `no such file`; `line N beyond end (file has L lines)` (line 0 is `line 0 beyond end`; a line number of more than 18 digits is
+              beyond the end of any file and is printed as written); `bad range N-M` (M < N); `path outside --src` (the path resolved through
+              symlinks escapes --src, a symlink that stays inside is read; checked BEFORE reading); `unreadable` (non-UTF-8, a directory);
+              `words not on line N; found on line X` (X the nearest line in the whole file holding the words, ties to the lower, both numbers
+              named; for a range N-M the distance is 0 inside it, else to the nearer edge); `words not on line N; not found in file`; with
+              several spans any one off the cited line(s) fails the cite and the reason names it. An empty or whitespace-only span is not a
+              quoted word: a cite whose only spans are such is `unchecked`. A cite inside a fenced code block counts like any other.
+              (C10) Last line `K cites, F failed, U unchecked` (`1 cites` for one, not pluralised), or exactly `0 cites` for K = 0 (never a
+              pass); exit 0 when F = 0, 1 when F >= 1,
               2 for an unreadable or missing DRAFT, a missing or non-directory --src or a missing argument (one `readkit: ` stderr line, nothing on
               stdout). (C11) Read-only.
               Cases: RK-CC-PARSE (C6), RK-CC-WORDS (C7), RK-CC-BLOCK (C8), RK-CC-FAIL (C9), RK-CC-NEAREST (C9), RK-CC-SPANS (C9), RK-CC-LINES (C7 C9),
-              RK-CC-FINAL (C10), RK-CC-ERR (C10), RK-CC-READONLY (C11).
+              RK-CC-FINAL (C10), RK-CC-ERR (C10), RK-CC-READONLY (C11),
+              RK-CC-BIGNUM (C9, a long line number), RK-CC-SYMLINK (C9, path outside --src), RK-CC-EMPTYSPAN (C7), RK-CC-NEARRANGE (C9),
+              RK-CC-DOCFACTS (C9 C10, the facts stated above).
+LIMIT (check-cites). Every span on a draft line belongs to every cite on that line, so a draft line that quotes words should hold one cite.
 LIMIT. A reading of the skeleton is the reader's: every line of it must be rewritten. The tool does not know whether a Lean name or a line
 range of a reading is right beyond the checks above; the host build decides names, and a human reads the mathematics.
 """
@@ -857,8 +865,13 @@ def _spans_of(line, cite_start, cite_end):
     return [text for _pos, text in sorted(found)]
 
 
-def _check_cite(src, path, n, m, spans, cache):
-    """(source text or None, status line) for one cite."""
+def _line_no(digits):
+    """The int of a cite's digit string, or None when it has more than 18 digits (beyond any file; `int` of thousands of digits raises)."""
+    return int(digits) if len(digits) <= 18 else None
+
+
+def _check_cite(src, path, n_text, m_text, spans, cache):
+    """(source text or None, status line) for one cite; the line numbers come as the digit strings written in the draft."""
     full = os.path.join(src, path)
     if not _inside(full, src):
         return None, "FAIL path outside --src"
@@ -872,8 +885,15 @@ def _check_cite(src, path, n, m, spans, cache):
     lines = cache[full]
     if lines is None:
         return None, "FAIL unreadable"
-    hi = n if m is None else m
     total = len(lines)
+    n, m = _line_no(n_text), (None if m_text is None else _line_no(m_text))
+    if n is None:
+        return None, "FAIL line %s beyond end (file has %d lines)" % (n_text, total)
+    if m_text is not None and m is None:
+        if n < 1 or n > total:
+            return None, "FAIL line %d beyond end (file has %d lines)" % (n, total)
+        return None, "FAIL line %s beyond end (file has %d lines)" % (m_text, total)
+    hi = n if m is None else m
     if hi < n:
         return None, "FAIL bad range %d-%d" % (n, hi)
     for end in (n, hi):
@@ -903,7 +923,7 @@ def cmd_check_cites(draft, src):
     for dl, line in enumerate(dlines, 1):
         for cm in CITE_RE.finditer(line):
             k_cites += 1
-            path, n, m = cm.group(1), int(cm.group(2)), (int(cm.group(3)) if cm.group(3) else None)
+            path, n, m = cm.group(1), cm.group(2), cm.group(3)
             spans = _spans_of(line, cm.start(), cm.end())
             source, status = _check_cite(src, path, n, m, spans, cache)
             out.append("%d: %s" % (dl, cm.group(0)))
