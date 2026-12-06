@@ -2,42 +2,42 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-06",
-  "order": "6937179696727c73be3f08668e87d0a6c5036c63c487b4bbb04ae3508fd0d362",
+  "order": "5dfd8292fc08614fa89ec8775d231a56a3232b1a0df6e04390b596fbfa9285da",
   "steps": [
     "d9f018f41addd3b8a7aee7c7a056b1cc20fefe5ee65a9a98768a2f90a80a5f12",
-    "69e9bce9dc980813e48ce7abf90ecc8ed8f422e76956e0338a04ae610b446f68",
+    "6263c5d5f5a1341e9541fe0949cd8f5cb4d5e6e310938bccaf08da0626464dfa",
     "da84ded653af83d85ab54c306d217695d70421819034d01f9c275f4c28746d78",
-    "6c31bfe059b6c4f8b66fbeafa09820ad3b05922a5fd591d04d9ae4f33c6dfa4f",
-    "427ff878d60ff3f563d373dedd763a3e3359dd610ed72f871e8faa43845e5bd9"
+    "2e4c2e7807ed636de4a11daf04154d29d2bddca76e2c32e30ae9717d970596eb",
+    "5a0368a6c04892518eb1a6d1f91c246a51e028318e69bc0a2279d9fb3f852be9"
   ],
   "uses": [
     "61dd36516ab14d9fe8d9cbe6f9fadb58cc207958b99de3a4c69c2cfb0f423f21",
-    "24e0b0e617567f304f74e62d1bcb54351be71471d827ac8b4e7496a96ec17667",
-    "e28400e25f57fa751b3e9ea5c175dcbf87c262624cb8bd0cd01b0f8bdadf8029",
-    "02e591567aef1254510b44cee2b908f208c80aed281891c94f7b2d23a464ab32",
-    "bc1e52cfc42a4ea51f7511fd2e9c2a4420024c130348b53f6964bd55b9c4304d",
-    "a17495b2d9365ba6070e1431536290b943c871a05ba6b2cc9414539ddc4f590a",
+    "b51f2d8d8306ee7e7639d00f070f230edc99a0104046f75732988e152d820ef1",
+    "a131564e4be4057ad6edaa9f061286a4fd7aaa5222542c9732f98ced117422b2",
+    "5601a3f53d8acce6dd518c12f7e55fc979df3d1337c87b6eb063307dc1819a1f",
+    "b126d650a302026d8656f044d026cb52643ea53c9d60a6d94da604e9ed94233b",
+    "cf1f5e837fce33991576c55d864c96058b81e071aa44c1ef04b4251229a124c7",
     "97b4f29c8127d508611802174869a48b3987ee09223efb9deb3ad855d77b7db2",
     "934babc3b759cbddba9bcc6bb1d7b98b3e67fa524f934d015211e5256cbdfae3",
     "3e16a2b5c297c79da60bb0136f89852a11d5e927817ff5ba0418ee1002ba78a7",
     "ddbfbd83ee6605a85e88a391e961e82efcb9f568c7f3c39554ca2c71d79f17ee",
-    "626f942247522c0ac206c65167d77bf6ee951e04d9737ce4318af39d65106f36",
-    "40abe8fc584b66464b6326c0767bf6c017aa69c79c042c5ef57222a7174f438c",
+    "8fbfeeb4e2a9e599e510200766c5474c9e2eb21f7e97578babf84234952d5954",
+    "8e41ed8204d2af9d17cbfb7ccfb00cc937eefe1955a16c0776b96a1230c10c9d",
     "9a3e98aedc19b8331aaa198b31aadb45a71407273203ab6089b90b38419be514",
     "1a34b17b88f664dbdf41476fca7d81bc80e1d86706e19885fd7c37e366e362f7",
     "24f8d9e369858ae47bdb58b9c0d50728bc488cdab06f80416ec5c6cf406ac3cc",
-    "3f3183289aad27bad1a8146568066dcc3392a21f119564edb51443a651ece9c6",
+    "2899284d7fa1b5e21c827e426326364bfe965687e49240bf909e3ea2c42685ff",
     "c4e4c192fb766495aff4036d220f694c3c1f6ef804e994863165273143666d57"
   ],
   "not_opened": [
     "1177dc786358bff5307420f9900f010bc5be1e6aad7c488d159c9a007b2cfe32",
     "f708c7036f60d2afcf266cf41873256f7e1aebffb4c5a649f6dff070e26e657a"
   ],
-  "about": "d2eff04643b0b405cb8fb95d0fe804c79281362542a24b919f9b5c3cc57366a7",
-  "statement": "Let ℓ be prime, R the integers of a finite extension of ℚ_ℓ, and Γ a group with 𝒥 : Γ → Gal(Q̄_ℓ/ℚ_ℓ) a homomorphism and open embedding, Γ acting on Q̄_ℓ through 𝒥, and χ the cyclotomic character. Let L, L′ be potentially crystalline lattices (finite free R-modules with R-linear Γ-actions), b : L′ ≅ Hom(L, ℤ_ℓ) with b(g u′, g u) = χ(g) b(u′, u). Let q : L → V be ℤ_ℓ-linear, equivariant and onto a finite discrete Γ-module, with kernel ℓ^m L, and r : L′ → V^∨ = Hom(V, Q̄_ℓ^×) additive and onto, with kernel ℓ^m L′ and r(u′)(q u) = ζ^b(u′, u), ζ the chosen primitive ℓ^m-th root of unity. For a group Y of continuous cocycles Γ → V^∨, with Y^⊥ the cocycles Γ → V whose cup product with each element of Y is 0 in H², #Y^⊥ · #Y divides ((ℓ^m)^δ)^(2 + ι), δ the ℤ_ℓ-rank of L and ι the index of 𝒥(Γ).",
+  "about": "6b555dfffeab267474fe922ff0b2eb17010e8bb0fc9d00cd9f538c9f0ad8bce2",
+  "statement": "Let ℓ be prime, R the integers of a finite extension of ℚ_ℓ, Γ a group, 𝒥 : Γ → Gal(Q̄_ℓ/ℚ_ℓ) a homomorphism and open embedding by which Γ acts on Q̄_ℓ, χ the cyclotomic character. Let L, L′ be potentially crystalline lattices (finite free over R, R-linear Γ-action), b : L′ ≅ Hom(L, ℤ_ℓ) ℤ_ℓ-linear with b(g u′, g u) = χ(g) b(u′, u). Let m ∈ ℕ, q : L → V ℤ_ℓ-linear, equivariant and onto a finite discrete Γ-module with kernel ℓ^m L, and r : L′ → V^∨ = Hom(V, Q̄_ℓ^×) (gψ = g∘ψ∘g⁻¹), additive and onto with kernel ℓ^m L′ and r(u′)(q u) = ζ^b(u′, u), ζ the fixed primitive ℓ^m-th root of 1. For a group Y of continuous cocycles Γ → V^∨ and Y^⊥ the cocycles Γ → V with evaluation cup product 0 in H²(Γ, Q̄_ℓ^×) against all of Y, #Y^⊥ · #Y divides ((ℓ^m)^δ)^(2 + ι), δ = rank_ℤ_ℓ L, ι = index of 𝒥(Γ).",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-06",
-    "sha256": "ae080e48df658929047b7aeeb3e1bbd5274c71a6a2c6fec865695a6902a55559"
+    "sha256": "8c45a93253e9a23683b031cb267c08deb7988c2fec49db1a52bfb1d450e615dd"
   }
 }
