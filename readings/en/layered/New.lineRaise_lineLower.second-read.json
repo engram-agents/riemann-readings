@@ -1,0 +1,37 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "080e680af4546578fbbb2ab76fdb348f32ff7950e0ad5712e21d00c79f1ec96e",
+  "steps": [
+    "0289a8d3940ed785408cc927503ae6c7c9eb51a3bbc14d851a3e52bc4c2154c7",
+    "789b8155a30157f8904ba2603f4637ae713173ca37aed1b1ef3ed34f2f8682eb",
+    "dbb8ed5d604e05336113b668e581db6672cfcec695360d7fc0ff3b1d325d3571",
+    "e26826ea3ea993e10c9e93dcdeb25fadd378872a9c7c23afdd1bf04dd8f30fa7"
+  ],
+  "uses": [
+    "bfe08edb9473fd6f8966e36b3750072903f1a787854d2e5c7f4dfa28ef9b1876",
+    "eacd62951c64d86634b8e7a151f9565807673d0d786c123d60517ef91a465c90",
+    "6644c828dd44f885c5ff7d78a5fccd583e19817336b0999e05f1e9dd28d9c07d",
+    "3dbc3c38af7189262f560faec29f290e1f60e2f936863773d626e784481322f7",
+    "8a074cf5b20de54260bbdd1416b04355e87beda0f7d323220eea79f92b0adeff",
+    "97871988103c01ac5089ffda9ad5a33ff3fce5d48384c405a041c25d7e6ef462",
+    "97a96d6a0218c7514cc141209c96f7d807f6772fc79ebc359b41009ad6771301",
+    "a9e5f4004a59ed0f4d643e4cccbd4239ae63876ab541ebccba6833778749f825",
+    "5de42d95af7f0b2d4af52e2a59f367d1db8e6f03b7c4d99cc581e2ca1281e243",
+    "cd866fabeb5c44231e1ad253393ba26a1a608141520d8b9198361ee05068f1f6",
+    "72f617852c787713e12da18e55c66fe6fe53e01da55d5ef026a4cbd5999626a9",
+    "4d96fc64d979749077fd3382c1956c948c8c78587cba2e68012862153478bf38"
+  ],
+  "not_opened": [
+    "fc3a49535068a7a4192354d8a9361601d9b9fdf502343a4e9ec166ba0f9520bf",
+    "be845fbd06bc65852c1329e3386dc8373763bea629cc720b15ee11bbf726dbc3"
+  ],
+  "about": "c88a94e8aa84237682574c845506c1d0f55de7e5d2aa51e61c8b8b24db21ef72",
+  "statement": "Let E be a number field, w a finite place of E whose residue field has q elements, n the size of a finite index set with an index i, ρ a complex representation of GL_n(E_w) on a complex vector space W, and y in W fixed by J_line, the stabiliser in GL_n(𝒪_w) of the line of e_i modulo w. Let T⁺ and T⁻ be the sums of ρ over chosen representatives of the cosets in J_line ϖ_i J_line / J_line and J_line ϖ_i⁻¹ J_line / J_line, where ϖ_i = diag(ϖ, 1, …, 1) has the chosen uniformiser ϖ of w at the index i, and let e_sph be the action of the mean of chosen lifts to GL_n(𝒪_w) of all elements of GL_n over the residue field. Then T⁺ T⁻ y = q^(n−2) (y + (qⁿ − 1) e_sph y), with n − 2 an integer exponent.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "c4acbc8e45469863620dd4dc7cf3928d75674dd4fb1cfef30fcb33db5b006714"
+  }
+}
