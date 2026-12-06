@@ -2,31 +2,32 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-06",
-  "order": "0f15b37fb1411fb40e4177aab172a11d11a2c54646cecd1250e3bfdc23fc6650",
+  "order": "008b1db376673ecd63f6ae6698b694239af68f2c4065b961b348000af60e4ca4",
   "steps": [
-    "1a8cf4e82550ce73ce695e1a44b9f2857328a3e0a325a3f9fa64c403486c4259",
+    "227847deaebbd39373f0958fd9c9d49b9b0eb8f012f196bdb1b0725469673245",
     "e7ed5f8f3ce8acc793f7c34f6f92ae968c308f174d250ab2a3fbb725c8948c5e",
     "2e950ac420e194e70c2d151892b2d813f30529c31feb5ac3c27bc7046a8a4ac5",
-    "d8201207288b06b095347a1d79d463522eed2f17ad5b529374d60c9fb3a86bcc",
+    "b58182db308bb3148f4624a50c0ecc0cac3ae80bee669c961c1cd64da598ab11",
     "12cadae649430004c75bc0d4e5765ce2320c9939ad5398568041f550fa48fff8"
   ],
   "uses": [
     "e2b3c4d9c79b905ac8b3d5f40d7f5ed99c9418bdd27704d72df67c57f64e59e9",
     "dca787e095fa72414793e2dfbdd70213b31d48dfe1a00fb95c66973908ad73d7",
     "d02b269d8f2e0889241a6a797a8251202f5e16d1eef72b3d5109671adf9c767e",
-    "3b2ca132e7e35b2f8fcd43a1881ec0a43755dca733aad827b5853a8ac3feef23",
-    "352b33022643c4faea52143b8e170ef6606b1519ed6d53c0a804d3a157b81feb",
-    "6ca77b0fdef444004d84df7b10b773a4a17646f4d0ff9f055e49c27bb2aaece9"
+    "e2d140f6f48146fa1bdf0d08cd997928a0ace7b6961d30999396ed5c849bd160",
+    "2a19f878c727ab89738b8925ea368d302e4f3cc000fb12bc4a92a5f00622cf51",
+    "b4a2eb60da869bb53a8da9a72d424f10bc518f84f0892bb2ad72bc3ec8c6e908",
+    "16eb762f96240678c3e4c437971441da87563710cc84b4d2545b7346160e3b28"
   ],
   "not_opened": [
     "b689c191f5627724846d714f48fbd5596ca39712baab361edb395c00759d06d3",
     "65290e2304d299d3423bdc67a2061fad418deb62ece3fafbfa445188b0f8373a"
   ],
-  "about": "ab861d32a1a76b08356495f0ab376e955a04df0159d804f2c903ef2283d4893f",
-  "statement": "Let E be a CM field with Weil data, S, T hermitian spaces over E with index sets I, I′, χ₁, χ₂ automorphic characters, ω(g, h) the pair representation on the data space 𝒮 of Hom(S, T), P a set of finite places disjoint from its conjugate, Ψ Schwartz–Bruhat above P, φ₀ in the finite part of 𝒮, p, q finite index sets, 𝔑, A natural numbers and Y, Z reals. There is a real C such that for every Fock vector v with finite moment ‖v‖_(𝔑+A), all g, h in the adelic unitary groups of S and T, every continuous linear ℓ : 𝒮 → ℂ and all reals ρ ≥ 1, H > 0: if ‖ℓ(ω(g, h) φ)‖ ≤ Y ‖φ‖ (ρ H)^A for every φ, and for H > 2 some rational D (I′ × p), c (I × q) form a short pair for g, h, ℓ, Ψ with bound Z ρ (2/H), then ‖ℓ(ω(g, h)(v ⊗ Ψ ⊗ φ₀))‖ H^𝔑 ≤ C ‖v‖_(𝔑+A) ρ^(𝔑+2A).",
+  "about": "b1b79b53221871be7b15ceed95ef3c556fab7caa7a7512a3c64beee58cc98c34",
+  "statement": "Let E be a CM field with Weil data, S, T hermitian spaces over E with index sets I, I′, χ₁, χ₂ automorphic characters, ω(g, h) the pair representation on the data space 𝒮 of Hom(S, T), P a set of finite places disjoint from its conjugate, Ψ Schwartz–Bruhat above P, φ₀ in the finite part of 𝒮, p, q finite index sets, 𝔑, A natural numbers and Y, Z reals. There is a real C such that for every Fock vector v of Hom(S, T) with finite moment ‖v‖_(𝔑+A), all g, h in the adelic unitary groups of S and T, every continuous linear ℓ : 𝒮 → ℂ and all reals ρ ≥ 1, H > 0: if ‖ℓ(ω(g, h) φ)‖ ≤ Y ‖φ‖ (ρ H)^A for every φ, and for H > 2 some rational D (I′ × p), c (I × q) form a short pair for g, h, ℓ, Ψ with bound Z ρ (2/H), then ‖ℓ(ω(g, h)(v ⊗ Ψ ⊗ φ₀))‖ H^𝔑 ≤ C ‖v‖_(𝔑+A) ρ^(𝔑+2A).",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-06",
-    "sha256": "0ee414951238128486430e6056c24a8477b6e2e5c5a953c91e64ee64cc4fdda6"
+    "sha256": "ea58bdf7265e23f5f99aceca22f18228e174ee2f3eea0318f8c81d06ff5297b6"
   }
 }
