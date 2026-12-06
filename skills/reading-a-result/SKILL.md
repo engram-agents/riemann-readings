@@ -69,8 +69,11 @@ For one declaration you need five things. Get them all before writing a word.
   reading: `readkit.py kit NAME --pub DIR --src DIR`, `readkit.py check FILE.md
   --pub DIR`, `readkit.py doc NAME [NAME ...] --pub DIR`. See `docs/tools.md`.
   `readkit.py cite FILE PATTERN --src DIR` prints `FILE:LINE: TEXT` for each
-  match, and `readkit.py check-cites DRAFT --src DIR` checks each `path.lean:N`
-  cite of a draft against the source. Paste a cite into a message or a reading
+  match, and `readkit.py check-cites DRAFT --src DIR` checks each cite of a draft
+  (`path.lean:N`, or `Stem N` when one file `Stem.lean` exists) against the
+  source. Put the words of a cite in a marker right after it, as
+  `Stem 684 «chart_over»`; a cite with no marker is `unchecked (no marker)`,
+  and a draft with no cite prints `0 cites` and exits 3. Paste a cite into a message or a reading
   from `cite` output; never type it.
   Check the statement/proof split it prints against the source's `:= by` line:
   the records it reads ended some statements early until they were rebuilt.
