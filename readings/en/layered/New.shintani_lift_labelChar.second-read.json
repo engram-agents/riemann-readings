@@ -17,14 +17,14 @@
     "b5be7119a00ffaac0f8364bbf6d1053066e0d1a3c7c973acba392639942648eb",
     "8cbad0c5e92f28ac6d8dcfc3c674a9bfd1922de4dc61e3b99440448a2655596f",
     "cb78ef11634a182c5cfcb0dd3962e33e89e92c4007e092cc8b218e63b35ea0b0",
-    "66992d5d21c1eaf60611adabd01f4ddb78162bb612933b122b060153f6d2a860",
+    "7e5c0e65afe7c762086266c21d9ef9c2df570c1f5fb4344bab65460ac8379656",
     "16704886187a1d46462770b65d442e6cd7d8f47b438b68dcd10cf619ccf19101",
     "7cf00016f3fd5fc2a5d2a6ab2bb5fbbf14927334a0d1d53f01e578c2b28aed36"
   ],
   "not_opened": [
     "6fe49d6d0c0ca721c82e37bcb61a22ade2786ed0afa27577d10ab6bce7302e7e",
     "45d9799a8620dd3c44180bb84f83da05f3045a1b8ad5f0ab268f1a7a091d5292",
-    "8292a819f39a5d3eda3e0ef28dbb726101056ffd1d5282120150cf172e106a32"
+    "0d43f32fca478bc52dcf6f60049ab6c5cd06389cbc67730175ec9efdb16aa0bc"
   ],
   "about": "a6e506e94621698a7cbecf115363df47981d4b245e42f57cdc545389bfcad975",
   "statement": "Let 𝔽 ⊆ 𝔽′ be finite fields with [𝔽′ : 𝔽] prime, K an algebraically closed field over 𝔽′, with the two maps from 𝔽 to K compatible, and T : K → ℂ an injective multiplicative character. Let c ∈ 𝔽[X] be a label of degree ϱ: monic, squarefree, of degree ϱ, with c(0) ≠ 0. Then Green's character Ξ_c, formed with T over 𝔽, lifts by characters to Ξ_c formed over 𝔽′ (c read in 𝔽′[X]): for every j, some ℕ-combination of characters of GL_j(𝔽′) ⋊ Gal(𝔽′/𝔽) descends both to Ξ_c over 𝔽 and to Ξ_c over 𝔽′.",

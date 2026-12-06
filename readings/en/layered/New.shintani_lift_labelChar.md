@@ -7,7 +7,7 @@
 - Rank parts: if one combination descends to `A` and `A′` on `GL_j`, then the rank-`j` parts of `A` and `A′` form a lift. {lean New.Lift.rankPart_of_hasCommonLift}
 - Determinants: for characters `χ` of `𝔽` and `χ′` of `𝔽′` whose names under `T` agree, that is, the name of `χ′` is the image in `𝔽′` of the name of `χ`, `χ ∘ det` lifts to `χ′ ∘ det`; the trivial characters are such a pair. {lean New.lift_detChar}
 - Rank one (the case of the trivial character): `Ξ_{X − 1}` is the trivial character `1 ∘ det` on rank `1` and zero in other ranks. {lean New.labelChar_X_sub_C}
-- Green's τ: for `P` monic irreducible, `Ξ_P = τ_P`; if also `P(0) ≠ 0`, `τ_P` is `(−1)^δ` times the rank-`δ` part of Green's cuspidal function `greenCuspidal 𝔽 θ_α` (with `Q = |𝔽|^δ`), `δ = deg P`, for any root `α` of `P` in `K`. {lean New.labelChar_eq_greenTau} {lean New.greenTau_eq}
+- Green's τ: for `P` monic irreducible, `Ξ_P = τ_P`; if also `P(0) ≠ 0`, `τ_P` is `(−1)^δ` times the rank-`δ` part of Green's cuspidal function `greenCuspidal 𝔽 θ_α`, where `δ = deg P` and `θ_α` is formed with `Q = |𝔽|^δ`, for any root `α` of `P` in `K`. {lean New.labelChar_eq_greenTau} {lean New.greenTau_eq}
 - A character for `P`: for `P` irreducible, a label of degree `δ`, with a root `α` in `K`, and a finite field `L ⊇ 𝔽` of degree `δ` (such as `𝔽(α)`), some character `J` of `GL_δ(𝔽′) ⋊ Gal(𝔽′/𝔽)` descends to `greenCuspidal 𝔽 θ_α` times `μ` over `𝔽` and to `(−1)^δ Ξ_P μ`, with `Ξ_P` formed over `𝔽′`. {lean New.exists_isChar_descendsTo_labelChar}
 - The case `P(1) ≠ 0`: let `P` be a label of degree `δ ≥ 1` with `P(1) ≠ 0` and `Ξ_P = (−1)^δ` times the rank-`δ` part of `greenCuspidal 𝔽 θ` for a character `θ` of `K`, and let a character `J` of `GL_δ(𝔽′) ⋊ Gal(𝔽′/𝔽)` descend to `greenCuspidal 𝔽 θ` times `μ` over `𝔽` and to `(−1)^δ Ξ_P μ` over `𝔽′`. Then `Ξ_P` over `𝔽` lifts by characters to `Ξ_P` over `𝔽′`. {lean New.lift_labelChar_of_not_isRoot_one}
 
@@ -22,4 +22,4 @@ This is Shintani lifting for Green's characters of `GL_ϱ` over a finite field: 
 ## Not opened
 - The proofs of the cited lemmas: induction on labels, products, rank parts, determinants, rank one, Green's τ, a character for `P` and the case `P(1) ≠ 0`.
 - The definitions of descent, rank parts, the parabolic-induction product, `τ_P`, Green's cuspidal function, `θ_α`, `μ` and the names of characters, beyond the words above.
-- Two small facts used in step 2: `Ξ_1 = 1` lifts (by `simp`), and a monic irreducible `P` with `P(1) = 0` is `X − 1` (Mathlib).
+- Three small facts used in step 2: `Ξ_1 = 1` lifts (by `simp`); the name of a trivial character is `1` (by `simp`); and a monic irreducible `P` with `P(1) = 0` is `X − 1` (Mathlib).
