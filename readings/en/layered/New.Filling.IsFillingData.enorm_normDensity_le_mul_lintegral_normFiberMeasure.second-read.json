@@ -1,0 +1,38 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-06",
+  "order": "bf66d787fdd768bb5044a4182271b2883dce7ebf3b9dc122535d0f2984795cd2",
+  "steps": [
+    "66d92a4ae925a939b0070a0c761941167a2baed9728e71a8c730ca28dae01d0f",
+    "f88eead91bb808fb4ccc7e0ffa8a5572b61c2da44ab1ff2b7974b1bf1ae59070",
+    "57f3f818c17cdfb87227ad73ed010a4f8c9dc6b32b4e966e7f14078a32df23f1",
+    "a226d25a6f324d132ca0254ddb8555a6ca6587bbbb250a41d8c5628d1b2d4474",
+    "05c76cc952a5ad60c82e2a1f23aa8aa30594cbd9e23275e55f0ef0cebdd332e9",
+    "c98daf2d3540486961d7bf8e7b3a29880127ca549ad69a5dd51e43961f1804f0",
+    "2b34186dda546e61b4edc028bd4c9ebeed4f7430b13f0122a055cbdc3adbc250",
+    "a99b62f67d3947eb40295ea470b9bd31a6a7a8d4b857fb3994d0049df10a2ce6"
+  ],
+  "uses": [
+    "8fa997c5eee760c64f7649159c97cbf7f52d59d016bee9327b781c5d48228877",
+    "9479cef51f2b338d5238623b52ec2246deec1f36b03db1269659021c5c23d4c1",
+    "5790545794a9fd888c9c2e2cec3ad8a15b597fd785615e1f87c9259e52c282f0",
+    "1ebd8bb1b5616a957a4636fe0ed3e2e66ec627d780d2680d7075197dc0838e5b",
+    "81e79296370b93be1faee0f6525c0dc643cbb212aff2720c16bf5abfda1de3b8",
+    "24b7e57a60b2e575c3534ca517f70ac159dad8140fe59f4d054c00e02e6337c5",
+    "d8e31858a941f53f5f55059a4e9e9c65a486ae73679190696588bdd88d7d0470",
+    "6df7bc0963b99d7d591b88c8bb6ddd4572f009127853bd129f221e4cdf4a6df7",
+    "6334d31825308382140c22df647da620a5d8b08bf75b3ae737f68e3194e7909a"
+  ],
+  "not_opened": [
+    "cb09a9dc9ef1f6d5ba2ff07b55ed098243fda614e66b4dc666575439f5a06fa7",
+    "ff7e75671319b22bdb861c752dde3847813bebb548ab2304f8ea62f478f07351"
+  ],
+  "about": "c8b06bfdfe8d5069e7a7916b5f351b818d434060401b627df27456d0ede4d08a",
+  "statement": "Let E be a CM field with Weil data, S a filling of shape 𝔰 over E with size parameter b and rank k, and T a conjugation-stable finite set of finite places of E, with an integral place structure on the product of the completions at T, whose skew unit is δ. Let F be a filling datum for S at T. Let Ψ ≥ 0 be continuous and compactly supported on the vectors of rank k at T, let β be a hermitian finite adele, and let δβ be skew at T with δ⁻¹ δβ the value of β at T. Let f be Ψ at T times the indicator of the vectors integral off T. Then the density of f at β, ∫_z ∫_x f(x) ψ_f(z (x* x − β)/2), has modulus at most (1 + b⁻⁶) volÔ^k times the integral of Ψ over the sphere y* y = β at T for the fiber measure with index δβ, where volÔ is the volume of the standard lattice.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-06",
+    "sha256": "cf23dc412ec4b7126508c7d83de8ddbe34db81013928370be1d03ae3f320a336"
+  }
+}
