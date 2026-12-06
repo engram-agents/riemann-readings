@@ -1,0 +1,34 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-06",
+  "order": "841dc65e422b44b70388dd04fd6ebb856a9fa544a59a9a89c6a765b56b31201b",
+  "steps": [
+    "a9fb1aee89fad7710eee28d25ea52656849fb2122c5e5f1e9f34127945de6a8b",
+    "666aec3bd4e26b435dfabcc070bfbda4fa961939d237a0105cf2e8b0c0ecb83a",
+    "e77f2d79f6add1a33dacec25eca8f5d2283aac7a8bf0e8c0d70d644cd39e43b7",
+    "62bff0d871a8761a42a4eeafb505b43d59ecc4d3525905a55e2e95544a10367e",
+    "cbbb59ccfc5dcb970ed85a262c257d48e1a4626888b87eece42f290bc9616a24",
+    "01a4786d6528157ea7c82ad43721a3007164d16a0d2a6848bdb01b4ba772c461"
+  ],
+  "uses": [
+    "1179377da4769226bebb68f6ee883278724bfe05e53b24dbb1557ddd85be807b",
+    "8b32c89dba68540cf097a303c5909285f6fe50784c4071d292a3531dde307c9a",
+    "eedb570b98d8ebcce658e750a310fa15a5a9d87966e6bef21e83675bf0a7d47f",
+    "b4f4f9db62b5017868d7c6b16538593faaeb402a0871ad36169fed67b28f2184",
+    "2c33cf781c2425fe437ee145a0c619b4e5c6a03ca78d7f89e0a0f6b4970b41fe",
+    "e99418506642c2863c95766fe877be0fa2f6cdbfbe596af2a59ca4d91f7d0dbc",
+    "48caf4f9304a354502c13f43ac4b846250bc8b233401f91916616dd7a835d739"
+  ],
+  "not_opened": [
+    "c8fe26fff32151b092804690b0286a6b782538bda8cbd7d4f7a7a4f187d73651",
+    "0b4d4237a13ff15eb22744780a15dcaa3321e8f58edae5a9ffaa9ba5084ebd44"
+  ],
+  "about": "62829f492de1c5836dc917737f32dff31239b195c3d2d74b947276c125b358ac",
+  "statement": "Let `S` be a filling of shape `𝔰` over a CM field `E`, with `ϱ` hyperbolic planes and a definite summand `X₀` of rank `k`, level primes `p₀`, `p₁` and level `M = p₀ p₁`, and let `f` be the number of infinite places of `E`. Then the reduction `Ū` at the chosen places of the integral points of the Bessel unipotent group has `M^(f ϱ (2k + 2ϱ + 1))` elements.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-06",
+    "sha256": "13f8dd86ae1f0d7f717442ea1308e199a6e33ba45aba872807e283a353d76771"
+  }
+}
