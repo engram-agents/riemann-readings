@@ -2,22 +2,23 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-06",
-  "order": "d78af4d6481f280fa6967e54f71377d50a76ef1aff2e210b66c0403bb134f5ee",
+  "order": "b4168b6ebe635c1e4cd72936ea1c0c8e99c6b512acb9fd037118e2bd7dbc89f8",
   "steps": [
     "55a96c59b0ae964d0d7914e2539ee2c469dcf7b0602b51c879d91ccaf96bb4cd",
     "bdf6cd24ad0e100b2a7b08f77e0effc445a30a8dab214d5c37375e51c9226065",
     "10a102a6cc0f4df11e558bc51b8583bccc2831282032176262f1d2cf1fb36dde",
-    "6891e64f7a1cf2fec3e8dc233b3342316ce5a64344978d2127bea285cf34fc83",
-    "72f7ff2e9beb2da8a8fe68c96f8c92ec8ee45239e67060eaa2f8544d6f6b8760"
+    "e7c8ff6582ae3c774b23adc28d21d5e5a7af15b06fc1a6ab7f3e15ca0a729102",
+    "6b1dd6721082ed35b850c4bf1afa4a680cfbeb042078b79212d1a3389653c6b4"
   ],
   "uses": [
-    "43c5036b1ca089a319a973616264b26af24baefa865d94956e8cce0cbc376f13",
-    "2e56eed112f2e7fe45441ba15ce7db27fc76b1cc71945ddddb81af197695e0b2",
+    "6cd1cd0f4253c2a18b82357825b170d6696f0b68bf757a16fab5a46dbc9078d2",
+    "715ad247c425664c4a43769486eb459452119e0a692aaae4bc3a0cad5125e882",
+    "0ed784818a9e63a23476ac610cc7b0e89bf82f73f82a2709dc4d770a431e7fec",
     "41b144342da3224ba32c96a2c1948b99fa4399b14d21e73f7ce29411746e93c4",
     "fec73a8cdd3c6b221623d271ca5cd0ebf0ffd3f689ad3f954710140a3dc9d15d",
-    "7098f9cbb05bdb53f677c30fb0f253676b46d3c99f5ac6841c5821a3ba253c21",
+    "96addcf4246fb6c2271deace4fd038355d30497d3879be1a983424e1a7b6aa70",
     "424f964237aec3f10fff1f5a22e7cad49729648ea350e1b50b69a2409594c74a",
-    "765360a6c7a102918ec7e51d2379f7029d4d86aec43834efc422b71be10a6612",
+    "36099b35ce96c488be162aa6df48e3326bf0126b02fbdcafb23804d11c279007",
     "7306f6bb67d0b22916a6936308dc4082c257e3df1a18a1018c6c09e315d0e578",
     "dcf5c27929390377d0ac73ba14ceb773277d8ed475c37407114579e45e9d7ed5",
     "70c4c5ed5a1d09f6e9f46d7955019376c4022838627cc96fa357447d00ccb62c",
@@ -27,7 +28,7 @@
     "4be53eb8a3b52bc9bc61ef628bd7eabb893075e69052d376bd45b45d551c59b7",
     "2a8303e9d47485b58d6a54e859daebdff82eec7f7b53659e031a8344c84c778d"
   ],
-  "about": "6dc0ccc88e0c64d2864cfb2c61a4c4abf86dffcc9c18d00be9611dc7e9a76efe",
+  "about": "d85192373461d3065965151fa8144b9cefa7699bcd063acd31bd92a324f85062",
   "statement": "Let T be a Selmer datum over the integers O of a finite extension of ℚ_ℓ for a CM field E, a finite set S₀ of finite places and an element g₀, and i a datum index. Let Q be a set of tied primes for S₀, V, W, L with first prime P₀ and data ξ, V_i(g) meaning g acts trivially on T mod ℓ^μ, μ < L, and q ∣ ℓ^μ. Let y be in the dual Selmer group for places A_v of ℚ̄ over the finite places v of E and a finite set R of them, z in T's tied Selmer group for Q modulo q, where at every new auxiliary prime P for i with data l, z takes at its Frobenius element φ and φ^{-c} the values at its tame generator γ and γ^{-c} of a class with Q's ties that may also ramify at P and P̄. Then for all t ∈ O and h, h′ in Sah's group H, y(h′)(t z(h)) − y(h^c)(t z(h′^c)) = 0.",
   "statement_compared": {
     "by": "Borges",
