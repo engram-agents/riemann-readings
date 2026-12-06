@@ -14,8 +14,8 @@
 6. By step 4 the sum over `v` passes inside the integral, and by step 5 the integrand is at most `√C T² u^(−δ−1)`. Its integral over `u > 1/T` is `√C T² T^δ/δ = (√C/δ) T^(2+δ)`. {lean lines 599-610}
 
 ## About this proof
-The mean value estimate bounds the squares `|θ_v(u)|²`, summed over the `T²` values of `v`, by `T² u^(−2δ)`. Cauchy–Schwarz turns this into `T² u^(−δ)` for the sum of the absolute values, and the decay `u^(−δ)` makes the integral against `du/u` over `u > 1/T` converge, to `T^δ/δ`. Its user, `sum_thetaTailIntegral_le`, applies it to `α` and to `n ↦ α(n) μ(n)`, with `μ` the Möbius function, to bound the sum over `v` of the measures of cancellation.
+The mean value estimate bounds the squares `|θ_v(u)|²`, summed over the at most `T²` values of `v`, by `C T² u^(−2δ)`. Cauchy–Schwarz turns this into `√C T² u^(−δ)` for the sum of the absolute values, and the extra decay `u^(−δ)` is what makes the integral against `du/u` converge: the bound `u^(−δ−1)` integrates over `u > 1/T` to `T^δ/δ`. Its user, `sum_thetaTailIntegral_le`, applies it to `α` and to `n ↦ α(n) μ(n)`, with `μ` the Möbius function, to bound the sum over `v` of the measures of cancellation, each of which is one such integral for the coefficients `α(n) (−v/n°)` plus one for `α(n) μ(n) (−v/n°)`.
 
 ## Not opened
 - The proofs of the mean value estimate, of integrability and of the bound on twisted coefficients.
-- Cauchy–Schwarz for finite sums, `(Σ_{v ∈ V} a_v)² ≤ |V| Σ_{v ∈ V} a_v²`, and the integral of `u^(−δ−1)` over `u > ε`, which is `ε^(−δ)/δ`; both are from Mathlib.
+- Cauchy–Schwarz for finite sums, `(Σ_{v ∈ V} a_v)² ≤ |V| Σ_{v ∈ V} a_v²`, the integrability of `u^(−δ−1)` over `u > ε` and its integral there, `ε^(−δ)/δ`; all are from Mathlib.
