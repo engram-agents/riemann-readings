@@ -1,10 +1,11 @@
 ## What this proof uses
 - Standing assumptions: data `D` over parameters with the prime `d ≡ 7 mod 8`, `f` infinite places `τ`, weights `κ(τ)`, and the numbers `k`, `b`, `a`, `x`, `x₁`, `log b` of the data; a prime `p ≤ k`. {lean New.Data.gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add}
 - Near weights: a degree `l`, with total `|l| = Σ_τ l_τ`, is near the weights if `κ(τ) ≤ l_τ ≤ κ(τ) + x^42` at every place `τ`. {lean New.Data.IsNearWeights}
+- The hypotheses: `l` is near the weights, and `ε`, `ι` assign natural numbers to the places such that every near pair `(τ, s′)` has `s′ = ε(τ)` and `ι(τ) = ⌊l_τ / p^{s′}⌋`. {lean New.Data.gammaPrime_mul_degree_sub_le_localPrimeSumTotal_add}
 - Near pairs: `(τ, s)` is a near pair if `s ∈ I_p`, `s < l₀/2`, and `τ` and its partner `−p^s τ` are `b`-places; `I_p` is the odd numbers if `p` is inert in `ℚ(√−d)`, all `s ≥ 1` if `p = d`, and empty if `p` splits; `l₀` is the least power of `3` above `27` times the tower exponent. {lean New.Data.IsNearPair}
 - The numbers `γ_p` and `v(π_p)`: `γ_p = gammaPrime d p` and `v(π_p)` (`1/2` if `p = d`, else `1`) are at most `1`. {lean New.gammaPrime} {lean New.gammaPrime_le_one} {lean New.piPrimeValuation_le_one}
 - The predicted valuation and its identity: `S_p` is the sum over `τ` of `v(π_p) Σ_{s ∈ I_p} (κ(τ)/p^s − κ(−p^s τ))₊`; with `R_τ` the sum of `min(κ(τ)/p^s, κ(−p^s τ))` over `s ∈ I_p`, which is at least `0`, `γ_p Σ_τ κ(τ) − S_p = v(π_p) Σ_τ R_τ`. {lean New.Data.localPrimeSumTotal} {lean New.Data.partnerMinSum} {lean New.Data.partnerMinSum_nonneg} {lean New.Data.mul_sum_weight_sub_localPrimeSumTotal}
-- The bound on `R_τ`: for `c ≥ 0` and a number `s₀`, if every near pair `(τ, s)` has `s = s₀` and `κ(τ)/p^s ≤ c + 1`, then `R_τ ≤ c + 1 + l₀ a/x₁ + 2b/(k p)`. {lean New.Data.partnerMinSum_le}
+- The bound on `R_τ`: for `c ≥ 0` and a natural number `s₀`, if every near pair `(τ, s)` has `s = s₀` and `κ(τ)/p^s ≤ c + 1`, then `R_τ ≤ c + 1 + l₀ a/x₁ + 2b/(k p)`. {lean New.Data.partnerMinSum_le}
 - The loss product: `B(y) = (y⁻ + 1) ⋯ (y⁻ + q)`, the product of the `q = ⌈6b/k⌉` integers after `y⁻ = (y − q)₊`; for every natural number `y`, `3(log b + 2) + x^42 + 1 + l₀ a/x₁ + 2b/(k p) ≤ v_p(B(y))`. {lean New.Data.lossProduct} {lean New.Data.lossFactorCount} {lean New.Data.error_le_padicValNat_lossProduct}
 
 ## Proof
