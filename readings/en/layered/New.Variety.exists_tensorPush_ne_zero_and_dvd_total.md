@@ -12,11 +12,11 @@
 ## Proof
 1. Take `ψ : a → B` keeping `z` nonzero, with maximal relation. If `z` stays nonzero along `i ∘ ψ`, `i : B → E` with `E` perfect, the relation of `i ∘ ψ` contains that of `ψ` (`i` keeps divisibility), so by maximality `i(ψ f) ∣ i(ψ g)` forces `ψ f ∣ ψ g`; fix `f`, `g` in `a`. {lean lines 679-685}
 2. Take the blow-up charts `i₁`, `i₂`, `j` of `(ψ f, ψ g)`, as `p = 0` in `S`: so `i₁(ψ g) ∣ i₁(ψ f)` and `i₂(ψ f) ∣ i₂(ψ g)`. Let `k = (i₁, i₂) : B → B₁ × B₂`. {lean lines 686-690}
-3. For every perfect `D`, `k` stays injective on `D ⊗ N ⊗ 𝔪`. Tensoring the charts' sequence with `D` and the flat `𝔪` keeps it exact and injective on the left, with last term `𝔪 ⊗ (B₀ ⊗ D)` flat (perfect, so reduced, so torsion-free); so tensoring with `N` keeps it injective. {lean lines 691-717}
+3. For every perfect `D`, `k` stays injective on `D ⊗ N ⊗ 𝔪`. Tensored with `D` and the flat `𝔪`, the charts' sequence stays exact and injective on the left, its last term torsion-free (`B₀ ⊗ D` is perfect, so reduced), so flat over `O^♭`; so tensoring with `N` keeps it injective. {lean lines 691-717}
 4. If `z` died along both `i₁ ∘ ψ` and `i₂ ∘ ψ`, it would die along `k ∘ ψ`, their sum into `B₁ × B₂`, and so along `ψ` by step 3, injectivity on classes and `H^m_φ(B₀) = 0` for `m < n`. So it lives along one chart, where step 1 gives `ψ g ∣ ψ f` or `ψ f ∣ ψ g`. {lean lines 718-728}
 
 ## About this proof
-A Zorn's-lemma argument: a divisibility relation that keeps the class alive and is maximal is already total. Blowing up a pair `(f, g)` gives two charts, with `g ∣ f` on one and `f ∣ g` on the other, and the class cannot die on both, because vanishing below degree `n` makes pushing into the pair of charts injective. Its user is the proof that a map onto on points is a cover.
+Zorn's lemma, inside the maximal relation, supplies a divisibility relation that keeps the class alive and is maximal; such a relation is already total. Blowing up a pair `(f, g)` gives two charts, with `g ∣ f` on one and `f ∣ g` on the other, and the class cannot die on both, because vanishing below degree `n` makes pushing into the pair of charts injective. Its one user is v-descent for these coefficients: when `p^♭` kills `N`, a map of perfect `O^♭`-algebras onto on points in tilts of tests is a cover.
 
 ## Not opened
 - The proofs of the maximal relation, the blow-up charts and injectivity on classes.
