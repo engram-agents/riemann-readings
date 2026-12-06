@@ -2,7 +2,7 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-06",
-  "order": "b65e25ce73ead59ac6e9ff9030540e45dd50eb401e19296c88ea23b4a5fc7d06",
+  "order": "4230fc256a48fef5f3d9702fa3a3d53b917845c1d213ca8a987b77e388ad72af",
   "steps": [
     "7768b8476412390f59ef2ae955dc11de42f3d62df04a1e40d222bdb92e88504c",
     "a1104a8c4fbe3774544f9ad117328eb79e08e7ab95a05e7f6540cbbc388ea69e",
@@ -12,7 +12,7 @@
     "deae7da93409df02138dbba29251eebb0517b3cc73270cb8dd559355878fc578",
     "245bcc5cc6ef0c537ef74d8eb785a4b8bfeee0dc3ec2637638711517b1f3a991",
     "67b7291a7956bb7a9873fc5cd5b16fa712e6216c09bce5171c46fd72bafb6947",
-    "c772cb1859bd506d685b96c2f777fbbda94eb126d4512197966a47596d3a3d28",
+    "d2dba808ab57931c90672aefb545506faf375a6bb36be6d82925e07e6058516b",
     "a5c696eb28386d6810fd81934c3944c241332bbe8b4a9563cffd7390509e4842",
     "71647a25525625d74e5da6f590a7e7e868daa3be6b6b5a859816545b096f26f7",
     "9d2ef8282949f99c92765aab94cab766f6634fdd48059d4862675a21104d4803",
@@ -23,7 +23,7 @@
     "2177f059494a9cf2e25c2f7f152fdcb97f8f29bef7f37c940aa8b0bdf8f86b2d",
     "73df6012f4e7b0edee931dd03f2c7e63983a105429e7ef9869be675b7fd48dff",
     "be636d24a6b44acf808b2b36e32953044fd9b3084dcdd3c2033614ea2c2c5f23",
-    "e9fd0552dd339a4e39ad3abb0d721ca34e4a61026a85dc56e311c09a29f8123d",
+    "b34ea70462570b5edf9f9775c38043074486fdb7372cba0a34290a1a4557869e",
     "972066051993a5e9ef9f70d591ae47c8017f4dc6b4f1d8db71331f2bb4f7d367",
     "367a4f81b27f746be86f837122328808d95c6af3dec4f9113f4e85dba4567375",
     "ce13aeb21672c96bb702e4122c0e5b1fd4d8e4b9560d22ec601d774ba56d619d",
@@ -34,10 +34,10 @@
     "259231a88d8469497336fe1ff8456b129c06c07158b35aff6238f8d91a765dce"
   ],
   "about": "006f57b3788ebbc4ba6679b5809cd1e776cfcaaa9f055213438be2338752f917",
-  "statement": "Let `F` be a field with a discrete valuation and compact ring of integers `𝒪` with maximal ideal `𝔭`; let `ϖ` be a uniformiser, `ρ` a smooth complex representation of `GL_𝔫(F)` for some `𝔫`, and `l` a linear form on `ρ`, an exponent for the torus character of characters `θ_i` of `Fˣ`, with complex norm `‖θ_i(ϖ)‖` non-increasing in `i`. Let `l` be invariant under the Iwahori group, the `g ∈ GL_𝔫(𝒪)` with `g_{iu} ∈ 𝔭` when `u < i`. Let `𝔪 < 𝔫` and `l` vanish on the means over `P = blockParahoric(min 𝔪)`, the `g ∈ GL_𝔫(𝒪)` with `g_{iu} ∈ 𝔭` when `u < i` and `u < 𝔪`. Let `j ≤ 𝔫`, and `w` a vector fixed by every `p ∈ P` whose column `𝔪` lies in `𝔭` off the diagonal. If `l(s_i w) = 0` for every `i` with `j ≤ i < 𝔫`, `s_i` the permutation matrix swapping `e_𝔪` and `e_i`, then `l(w) = 0`.",
+  "statement": "Let `F` be a field with a discrete valuation `v` and compact ring of integers `𝒪` with maximal ideal `𝔭`; let `ϖ` be a uniformiser with `v(ϖ) = exp(−1)`, `ρ` a smooth complex representation of `GL_𝔫(F)` for some `𝔫`, and `l` a linear form on `ρ`, an exponent for the torus character of characters `θ_i` of `Fˣ`, with complex norm `‖θ_i(ϖ)‖` non-increasing in `i`. Let `l` be invariant under the Iwahori group, the `g ∈ GL_𝔫(𝒪)` with `g_{iu} ∈ 𝔭` when `u < i`. Let `𝔪 < 𝔫` and `l` vanish on the means over `P = blockParahoric(min 𝔪)`, the `g ∈ GL_𝔫(𝒪)` with `g_{iu} ∈ 𝔭` when `u < i` and `u < 𝔪`. Let `j ≤ 𝔫`, and `w` a vector fixed by every `p ∈ P` whose column `𝔪` is in `𝔭` off the diagonal. If `l(s_i w) = 0` for `j ≤ i < 𝔫`, `s_i` the permutation matrix swapping `e_𝔪` and `e_i`, then `l(w) = 0`.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-06",
-    "sha256": "fd81503efc80c20c0e2a250398352ee115ead3b6db535abbbcf7127c56612c73"
+    "sha256": "4681af974176dcd4ba67c9bcb584e4a88a1fa7bd2c3557754e323df7cb84b7e0"
   }
 }
