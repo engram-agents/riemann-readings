@@ -13,7 +13,7 @@
     "802f7829789300fca7dae7eee98db772daf6f76a40ad860ea03e21ce9042860f",
     "a77f84c2d2f19e299abbdc348cf25482c0ca2d576a5a0d41cde52fca75a39926",
     "595d064043c6513900362f90fdd7ee0813a64fa9f9d5793a12f377c151693349",
-    "43519c5ce7811040cbb483e705654911daa130d0e090bd40b02e0a7ade9386ee",
+    "b4b862533768211ba2ac0a891fa978b397d7334bc18c503c27b1753d8c08a041",
     "c593ac331e258d8c515057a1e83ec4cdd6dad6234337ae52a2434823528e9b0c",
     "c3b134a840632e3de5d21e6afea976e1bc5d1fb4427e67e27af9e30ba1a97321"
   ],
@@ -21,11 +21,11 @@
     "42504c01234963445eb805cce40d0a23ccf44ff91f331dd928ad286ccc9ed5ee",
     "29a25bc7636a55c344b39d5fb82d1d4569d879513186a69e74daba1961534c3f"
   ],
-  "about": "ce8849e6340f06573e96acc21e688f8ce07667d13f066962c0d30040b53b945c",
-  "statement": "Let D be admissible data, j a lift index with hermitian space W_j, and ϑ a twist. Let Θ_ϑ be the theta lift at the twist ϑ from the good forms on W_j to forms on the space V_j of lift j; glue_ϑ the gluing map from tuples of forms on the definite space V° (one copy per choice i) to forms on V_j; and glue_ϑ* its adjoint. For a good form y on W_j, its period lift is Θ° y = c′_1 glue_1*(Θ_1 y), with c′_1 a number, the twist factor at the trivial twist. Then glue_ϑ(Θ° y) is orthogonal to the false lifts: at each split place w off the level of the descent pair of ϑ and j, to the forms on V_j in the image of e₀ (the sum of the idempotents of the good tuple families) that are killed by the Hecke polynomial operator at w, taken at the lift's Hecke root at w, and are orthogonal to the range of Θ_ϑ.",
+  "about": "1112ef66a62d4515072768ec9de071bf65130c24feac406dec8cc8b0527f4d22",
+  "statement": "Let D be admissible data, j a lift index with hermitian space W_j, and ϑ a twist. Let Θ_ϑ be the theta lift at ϑ from the good forms on W_j to forms on the space V_j of lift j; glue_ϑ the gluing map from tuples of forms on the definite space V° (one copy per choice i) to forms on V_j; and glue_ϑ* its adjoint. For a good form y on W_j, its period lift is Θ° y = c′_1 glue_1*(Θ_1 y), 1 being the trivial twist and c′_1 a number, the twist factor there. Then glue_ϑ(Θ° y) is orthogonal to the false lifts: at each split place w off the level of the descent pair of ϑ and j, to the forms on V_j in the image of e₀ (the sum of the idempotents of the good tuple families) that are killed by the Hecke polynomial operator at w, taken at the lift's Hecke root at w, and are orthogonal to the range of Θ_ϑ.",
   "statement_compared": {
     "by": "Halley",
     "date": "2026-12-06",
-    "sha256": "306e5af3b2a001864e5d39108273a9244b9ef516c56430b83bbeddddb1d8c3c9"
+    "sha256": "9b990df8827e6d42fedb9be0bb45d97e34197ce07f45d965bf48234b8f8cfd0c"
   }
 }
