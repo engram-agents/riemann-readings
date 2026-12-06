@@ -15,9 +15,9 @@
 
 ## Proof
 1. `s = k − 7ν − 3n − 13` with `ν < 9n` and `ℓ + 10⁸ n⁴ ≤ k` gives `9·10⁷ n⁴ + ℓ ≤ s`. {lean lines 282-286}
-2. Let `φ(y) ≠ 0`. Then `Φ(y) ≠ 0`, so `y` is a position (4.7.526), and it lies in the shell of its ideal of denominators `J` (4.7.530), so in `S_i` for `2^i` the least power of `2` at least `[R : J]`. {lean lines 287-294}
+2. Let `φ(y) ≠ 0`. Then `Φ(y) ≠ 0` as `φ ≤ Φ`, so `y` is a position (4.7.526), and it lies in the shell of its ideal of denominators `J` (4.7.530), so in `S_i` for `2^i` the least power of `2` at least `[R : J]`. {lean lines 287-294}
 3. Let `V = 2^(1287 n)`, so `V ≥ 1`. 4.7.180 for the gauge of scale `1`, whose constant is `2`, bounds the mass of floor `j` by `V`, as in this gauge the vectors of size 11 are the integral ones, of volume `1`. {lean lines 295-299}
-4. If `ε < 1`, at each position `φ(y)² ≤ (ε^s)² P(y) ≤ (V ε^s)² P(y)`, as `V ≥ 1`. {lean lines 300-303}
+4. If `ε < 1`, at each position `φ(y)² ≤ (ε^s)² P(y)` by hypothesis, and this is `≤ (V ε^s)² P(y)`, as `V ≥ 1`. {lean lines 300-303}
 5. `Ω` is the unipotent mass times the squared pairing norm of `W`, as the kernel bound is `1` and the floor moduli multiply to the unipotent mass; 4.7.514 bounds that by `Z.massRatio`. {lean lines 304-305}
 6. 4.7.316, with the shells of 4.7.536, `W` cut by 4.7.505, step 2 for the cover and steps 1, 3 and 4, gives `H ∫φ ≤ V min(1, ε)^ℓ Λ^(4·10⁸ n⁴) Ω`. {lean lines 306-310}
 7. By step 5 and `V ≤ Λ^(1287 n)` (as `Λ ≥ 2`), this is at most `min(1, ε)^ℓ Z.massRatio Λ^(1287 n + 4·10⁸ n⁴)`. As `Λ ≥ 1`, `n ≥ 1` and `1287 n + 4·10⁸ n⁴ ≤ 10⁹ n⁴`, that is at most the bound claimed. {lean lines 311-317}
