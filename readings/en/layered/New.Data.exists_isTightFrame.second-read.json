@@ -2,31 +2,31 @@
   "by": "Borges",
   "second_read_by": "Halley",
   "date": "2026-12-05",
-  "order": "b9a2ee44b577ba972794303fbadad9acc3b4bb61654f280a275882ffaf84ce2e",
+  "order": "db19929bc99e5f069f6d6ade2f4a8fa4aaf8b14ff40c7c05bf6d7d963b024e23",
   "steps": [
     "503e77d371785d4b306d1645c49fd3f4ddb452d8160a1d161a44534a57480a75",
-    "ececa58bcb18e8642fb2c8f5387f867a44ade6a796039af3ee330ae3883c47a3",
+    "a244afbc7e4c4e1232fd09a8810156729c222079572e6d8e184f9e4cec2508e0",
     "28c10e11438d6d4ba556e64baabef59e1e981878c44b25fe50f71194a88d0545",
-    "58f996405a6347f502cac016d5d6b8370e899dd3834786e3507716bb86e454be"
+    "f0ff1d998dede1dc0e5a03c81fbd7c87c106dae17cae4ecc4c6d790755ee060a"
   ],
   "uses": [
-    "b2c45a2222559e78b58eea8d03bd46630fcbc4666c4e90e37356cf769d732f38",
-    "e7c01d2c3116393f4b707fda68734f6dd34c53d9035e8dbc6197dac48ec642ce",
+    "ee780584e964a98f260fbfee6532b7d111695c9733a4b677655bf205869bdc09",
+    "1ecea30c3be6405f36f661f51e5242608d58b36b4c5c4002549a7c5d0fb8b7b8",
     "f8aa1b591fe84bb4937e68a0098ddc284c98d162f0bd230b4fca3aaf5d2bb9e1",
     "c6a52b48537bd1846b44104155f880469bb3922358ec4b698df85e811f102d61",
     "dc43b419c0cbf3ab39c803f019d6965bd824f8ffedf98218287450efdfed75b8",
     "ebb8fe4e01f92918ff5ad35e56f649689d374f464c3454371aeeaee402164a39",
-    "3474224b8e3a5c871d91432c7d6db31d88ad0cfde27f452c6bd876f07b86f8e3"
+    "2524e676aa4cba61aabf1c572b80a1c6646d24dd52868c76a0b7e8a5008291c3"
   ],
   "not_opened": [
-    "13039ac85129aa6b7a3f5e4f25edb3b772a60b2153f658c9f5dd2a3e84c36389",
+    "673cb24b532717b5d52618d81e19f261c18b2ba8ac748f3ee5e4f41857c7a0d0",
     "09c3f4d7308f0cf9248d76da4f7f943841a68138d0f3a3f03c989aefcc30f7ba"
   ],
   "about": "d2762e0432ff5246c7d7616f2c35623342dd8f815072372d810ed45999bb3437",
-  "statement": "Let D be data for parameters P, with field E = K(ζ), where ζ is a primitive root of unity of order q₁, weight b, f the number of infinite places of E, and principal level M = p₀ p₁, the product of the two level primes of D. Then there are a family w of elements of E, indexed by a finite set, and natural numbers c_i ≥ 6 f b such that each w_i lies in the lattice E ∩ αÔ, with α the idele of the Weil data, and Σ_i c_i σ(w_i) conj(τ(w_i)) is M if σ = τ and 0 otherwise, for all infinite places σ, τ of E read through the CM type; and for every prime p and every embedding ιₚ : ℂ → ℂ_p, some w_i makes periodFactor · conj(τ(w_i)) of absolute value 1 at ιₚ for every infinite place τ of E.",
+  "statement": "Let D be data for parameters P, with field E = K(ζ) over K = ℚ(√−d), where ζ is a primitive root of unity of order q₁, weight b, f the number of infinite places of E, and principal level M = p₀ p₁, the product of the two level primes of D. Then there are a family w of elements of E, indexed by a finite set, and natural numbers c_i ≥ 6 f b such that each w_i lies in the lattice E ∩ αÔ, with α the idele of the Weil data, and Σ_i c_i σ(w_i) conj(τ(w_i)) is M if σ = τ and 0 otherwise, for all infinite places σ, τ of E read through the CM type; and for every prime p and every embedding ιₚ : ℂ → ℂ_p, some w_i makes periodFactor · conj(τ(w_i)) of absolute value 1 at ιₚ for every infinite place τ of E.",
   "statement_compared": {
     "by": "Halley",
     "date": "2026-12-05",
-    "sha256": "646732e8b5b6b51acf682acb79e7061eace5510ca99f4ebf282eb38f0428a7c7"
+    "sha256": "2dd341b57efe5daa7ec73bad9788e55c3b9e03a69ae635e396a5c3fed011eb78"
   }
 }
