@@ -20,7 +20,7 @@
 5. As `y(g)` is additive, `Ψ` is additive in the parameter, so `Ψ_t(h, h′) = Ψ_{ζ_*² s}(h, h′) − Ψ_s(h, h′)`, which is `0` by steps 3 and 4. {lean lines 573-577}
 
 ## About this proof
-The proof combines antisymmetry (7.4.112) with the rescaling of the parameter by `ζ_*` when one argument is conjugated by `γ_*` (7.4.113, 7.4.114). Subtracting two antisymmetry relations leaves `Ψ` with parameter multiplied by `ζ_*² − 1`, a unit, so `Ψ` itself vanishes. Its user, 7.4.116, turns the vanishing into a linear map on `(O/q)^n`.
+The proof combines antisymmetry (7.4.112) with the rescaling of the parameter by `ζ_*` when one argument is conjugated by `γ_*` (7.4.113, 7.4.114). As `ζ_*² − 1` is a unit, every `t` is `(ζ_*² − 1) s`, and subtracting two antisymmetry relations gives `Ψ_t = 0`. Its user, 7.4.116, turns the vanishing, when `z(H)` spans `(O/q)^n`, into a linear map on `(O/q)^n`.
 
 ## Not opened
 - The proofs of 7.4.99, 7.4.112, 7.4.113 and 7.4.114.

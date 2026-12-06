@@ -28,7 +28,7 @@
     "4be53eb8a3b52bc9bc61ef628bd7eabb893075e69052d376bd45b45d551c59b7",
     "2a8303e9d47485b58d6a54e859daebdff82eec7f7b53659e031a8344c84c778d"
   ],
-  "about": "d85192373461d3065965151fa8144b9cefa7699bcd063acd31bd92a324f85062",
+  "about": "a6e3c9c13a2db1d1550a7259996fa5ab295812aaa9da1963bec61e1a80181a23",
   "statement": "Let T be a Selmer datum over the integers O of a finite extension of ℚ_ℓ for a CM field E, a finite set S₀ of finite places and an element g₀, and i a datum index. Let Q be a set of tied primes for S₀, V, W, L with first prime P₀ and data ξ, V_i(g) meaning g acts trivially on T mod ℓ^μ, μ < L, and q ∣ ℓ^μ. Let y be in the dual Selmer group for places A_v of ℚ̄ over the finite places v of E and a finite set R of them, z in T's tied Selmer group for Q modulo q, where at every new auxiliary prime P for i with data l, z takes at its Frobenius element φ and φ^{-c} the values at its tame generator γ and γ^{-c} of a class with Q's ties that may also ramify at P and P̄. Then for all t ∈ O and h, h′ in Sah's group H, y(h′)(t z(h)) − y(h^c)(t z(h′^c)) = 0.",
   "statement_compared": {
     "by": "Borges",
