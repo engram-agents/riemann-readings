@@ -1,0 +1,30 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-06",
+  "order": "ec0cdfa95eeaebb57e746ab6d3c56c630d86e116e48b4227e854e838559f734d",
+  "steps": [
+    "2764a64f874dc212b139305211a8ceedc8e7780cfff62bba5a1cdc1756a40339",
+    "adbee2eaeff09683ce3cee43b0a2d905cad7180af3270ec4452f21ea21e24794",
+    "df9c854f551d544af83e9babaf531d8742d8da61732a3f85a5503cbc54b27065",
+    "adb06bab6edadd28af69f5dc72f260d538c8d15e040107999530b7017e99a179"
+  ],
+  "uses": [
+    "6d4ae4aed0120107d2095f7299d312488e41befd27831191e49ba457def55144",
+    "a132a873db76a6e94aed132172baf2a6fef4816e04ec84039aba083ea7b26a25",
+    "cd72ea08e9ee604a7be86e5d6cdb0e55bd70c9c12fbddb6431676666b4128ace",
+    "f76d1296ebe4eb726592575921361ee0a3da92546b7b45b3434c332f7ae417ec",
+    "37865c12496a4581760f19dd9c188fba68b2d15c6e2619820115180e40a3b2f5"
+  ],
+  "not_opened": [
+    "a1fe6e7d23494d2c1e6eed5235f31094ecc68b97a8a5282697047c0841aaf825",
+    "230dfcc50275fd162c96f4c41f7ea05f2586c3273f02a6251b1cf621bd97398f"
+  ],
+  "about": "9aca8b20026d721b463b180443311b1601261d8f86c9c609033525b2fd699ffe",
+  "statement": "Let G₁ be a shape's group, n = ϱ + 1 for its ϱ hyperbolic planes, finite types I, L, reals P, Λ, and V w : G₁ → ℂ^I (Euclidean norm) for words w over L, with HasDerivWords V Λ: along a curve γ in G₁ with γ′ = γ X and ‖X‖ ≤ C near any time τ, V w ∘ γ has a derivative at τ of norm at most Σ_l Λ C ‖V (l :: w)(γ(τ))‖. Matrix norms are operator norms. Let 8 ≤ P, Z a complex n × n matrix, and every Y at distance < P⁻⁶ from Z be invertible with |ξ| < 1, ξ = (Y⁻¹)ₙₙ, and with ‖Y‖, ‖Y⁻¹‖ and (1 − |ξ|²)^(−1/2) at most P. Let p : ℝ → ℂ^{n×n} have constant derivative p′, 4 ‖p′‖ ≤ P², s a time with p(s) that close to Z, and k ∈ G₁ with ‖k‖ ≤ P^20. Then for every word w, σ ↦ V w(γ_{p(σ)} k) has a derivative at s of norm at most Σ_l Λ P^85 ‖V (l :: w)(γ_{p(s)} k)‖, where γ_Y = gramSection Y.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-06",
+    "sha256": "d9ef3488c490d8ded12c0c0b2a4f23605fee3bc521e356fd2f3a1e0fc9481d69"
+  }
+}
