@@ -2,36 +2,36 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-06",
-  "order": "a3ab66ec38854d623ae2b2a3b1266383d308d7e9ff09acfb2eb58b10e9690182",
+  "order": "59f83d1d0b8167f875133de7d8e26c50e545947daf8e570b1a779ed8fa7bd18b",
   "steps": [
     "074e409b9821243c8dab163b5bae18d7364c25764d739015aca8d0cbbfc13b34",
-    "b76d2f98f8cd32563eaa81ea79c3c3703d0c6274712c2298819ef69b30cc74c0",
+    "7a82d3f6eb97e8370055a4a1d1d56ccb1d3583b91163341bdd603d5fa2f1f33e",
     "db60c417da2545ea36ee5a0f7025df805d1f497eaece17c69e58b655a499558f",
-    "08f13b95b9cd05bfa142b9f60feb54f85b7bc5c52c657c3da1c9e330afaff091"
+    "74448cf4b98e922e4121a53abaad8cf47b974327ef2f4f001a21b6a3443159ff"
   ],
   "uses": [
     "0f985162908bd92cd1d8991f441606dc4ce71ba177cb59d42788600876d69701",
     "456e979194f614e4dad3c82c38ce687c58090a0dc20cad467a090008dca29800",
-    "f113333a9deea7a7c4ee624d447e1a8caa5461bf98cf8a620f36ba1425f5dbd3",
+    "f7d5d901a3785e5c2cc230103637e6ff637ba742928459cde8ab4c9c72ada7ae",
     "c1c1547b8ba51991f425e4250f07bb996b6e989ae7fade93f08b65422a8be399",
     "035eac5c3837cee70eea64863fc3d40d8253721fe53954c97f5b545294250052",
     "198e0db38109a67899389c30df0d74fcb0762d0e33c66de20fc6b0a9ffa8e266",
-    "78d88649a40aba5540891524cd0ddc1b3082e90818900621b6a69f52e7ef26be",
-    "9d1b2c216b899dcfaa37caa79cb4c28aa4db1d668d558b3b01f04cff252486b6",
-    "b17c221e93c10b1dd4e85f36bb0d71c234debb0248eb545b667fe621fa56b9de",
+    "97c5e83e8b6c48af00121d83bb917399ef5f0bae34ba12a495fbabd7441d433d",
+    "3ab648e5be86adb00ce7ece60bf12259ad1e5645c32544748ca237328265b9f7",
+    "fa05c38f7ae9bcf005c7d481ea1657ea9e90dbe1a0e9934c29fbe7a2659472fc",
     "54013466a3ecce471b027b49e8945f1ab9496a0c6ef5e059a5d201a72acaf805",
-    "d31551b686ed4bddaceb5e0660e4224a024ddd1ab736750de3939d992d811b7b",
+    "a9c8812424394fc54402f9eea69f69ef9f067e8c50ce0ad95e83e5084671b9b1",
     "b41a1efa82bf0fd4c6d70515adc65f97e3ed1c2270ef1bd2c3e40580ea75a83d"
   ],
   "not_opened": [
-    "3289768d5d53ad4208d4ae1b42d7cddb4f4b55f6adb7f6ef6edd27227ae24763",
+    "b35178a599561eaec562edbbce2a9e6ce52966b373417147eb5db26fff96960a",
     "75a6b60414c6258367350f6d1a61a23c26d1bd1c39099a4294ffc78592e266c5"
   ],
-  "about": "2347c4c330d5da4191b6873d14fab0ae4ded6cc58ef2135f7578efa8b60e9b89",
-  "statement": "Let E be a CM field, s signs on a finite nonempty index set, and W a hermitian space over E with a point, with adelic unitary group G = G_∞ × G_f and group Γ of rational points. Let A be an adelic square matrix with Aᴴ J A = 0 for the standard form J and nonzero component at every infinite place, and 𝒰 the group of u ∈ G that fix the columns of A and satisfy vᴴ J u v′ = vᴴ J v′ for v, v′ orthogonal to them under J; suppose Γ ∩ 𝒰 has finite covolume in 𝒰. Let 𝔨 be a cusp kernel of order B on G_∞, F : G → ℂ continuous and bounded and fixed by right convolution with 𝔨, and g ∈ G with h ↦ F(g h) left invariant under Γ ∩ 𝒰. Then for every y ∈ G_∞ the integral of F(g v (y, 1)) over v ∈ (Γ ∩ 𝒰) \\ 𝒰, against the quotient Haar measure, is 0.",
+  "about": "286c7da56be018de60b22ee4e4c4b267666ff5eb3233a450dea34b14f523d2a0",
+  "statement": "Let E be a CM field, s signs on a finite nonempty index set, and W a hermitian space over E with a point, with adelic unitary group G = G_∞ × G_f and group Γ of rational points. Let A be an adelic square matrix with Aᴴ J A = 0 for the standard form J and nonzero component at every infinite place, and 𝒰 the group of u ∈ G that fix the columns of A and satisfy pᴴ J u p′ = pᴴ J p′ for adelic square matrices p, p′ orthogonal to them under J; suppose Γ ∩ 𝒰 has finite covolume in 𝒰. Let 𝔨 be a cusp kernel of order B on G_∞, F : G → ℂ continuous and bounded and fixed by right convolution with 𝔨, and g ∈ G with h ↦ F(g h) left invariant under Γ ∩ 𝒰. Then for every y ∈ G_∞ the integral of F(g v (y, 1)) over v ∈ (Γ ∩ 𝒰) \\ 𝒰, against the quotient Haar measure, is 0.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-06",
-    "sha256": "768193c142d6f15bff8cf907dc12be8093acf7efb50d8b9fa510da082a4e2ab3"
+    "sha256": "8a0003612f76e077fe03ddecd7d1f95e6832fa31f726a4ce44033919d11ab129"
   }
 }
