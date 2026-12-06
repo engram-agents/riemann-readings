@@ -1,0 +1,33 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "20ce6272ba6ee5bdefc8717266c9452394899c8989bd1306e242043d05c27fe5",
+  "steps": [
+    "4e26e1de55d86bd326a18e5e5ef88b0a788d5fb9f23f43cfe2cd814c1a7517d9",
+    "d6500fbe02be67373f8845ae52d78db495ebd467bd5b40b95ff2f7991e8b6fa0",
+    "17eb4de3a25f9b29dfd4c98eea8d66cc34f9326445c37f60b030a14ef0156f49",
+    "5872444bff637bb01e73d00e278051c34e5471007efd9817d4ce511d497c7fd0",
+    "02f0b4e2a8de56d6586f64f92e74efd2679172522a45f5be19a0ff9e4a30f9e1"
+  ],
+  "uses": [
+    "1262a6514e175adc3bdf6290f3c4c9f32f872157f6fbd22534c67fcb2bfa9dd1",
+    "8884809ba0fc84001298bac52e90ab785c5e31759795dbe658250c3336675f77",
+    "35478bbfb0c5186aee9dc9cd8596b94abe9ef98c32a6c78bc6a6849d899e4496",
+    "fdd8aa32a86070604100789526a3649881a5ad454357410d3d041d08f503f248",
+    "f16d69e8ebd398f30cdf6068f8c1d7d10b1eee6093a2514417aa621f5403c814",
+    "7dd12b4cc8ec6f8a33e692923a3f7653a8ad40987587d3b52a8d4222a18856a9",
+    "06a86ff3a6c258e9e13d96e7bcf596ee4838141cb0d1883c8510a00395fa7dc0"
+  ],
+  "not_opened": [
+    "21512522b86b66f9eedcf8fda10b2d1b88e3e4c6d7b93556bb47090dadd021ed",
+    "5d8f29f85aea700e462ef986923d6a647e9fb80f17591c1a172e792e03e7ed5c"
+  ],
+  "about": "4c73ec0ef0249ba65619b6e89065fa57fb1fb699e4057a303b49cee01b13d310",
+  "statement": "Let D be data with m = D.m lifts. For an m-fold twist ϑ let u = Θ ϑ be the chain map from the target forms (the good forms on the hermitian space Y₀ = D.spaceY 0) to forms on Y_m, τ_1(ϑ) = (D.descentPair ϑ 1).twistFactor the twist factor of the first lift, and T(ϑ) the product, in the order j = 1, …, m, of the series of Rallis' formula for the j-th lift at ϑ^j. Then there are a real C > 0, an integer g and complex numbers c(ϑ) such that for every m-fold twist ϑ, |c(ϑ)| = C s(ϑ) and u* u = c(ϑ) τ_1(ϑ)^m T(ϑ) on the target forms, where s(ϑ) = N(ϑ)^(g/2) ∏_{1 ≤ i < j ≤ m} R_{ij}(ϑ), N(ϑ) = ϑ.normQ is the norm of the modulus of ϑ and R_{ij}(ϑ) = D.quotientRatio i j ϑ, a product of t = D.t ratios of Hecke values of the quotient of the j-th and i-th untwisted lift characters at ϑ^(j−i).",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "0a2bdb9d60cb328deefccd1ca4aff5d9bb58e968fe93667b2800b83c1ca0fda4"
+  }
+}
