@@ -1,0 +1,46 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-06",
+  "order": "be94f9e3fdfd637dd40358f7d6a458ca3597d80acc7c34b604656132ce49d90f",
+  "steps": [
+    "f0bb9b6cfa8acd2d5e7e34720d37ee53ee838c0f99dd25e6151822a6f38931af",
+    "56eb59fae3b9d5503d430f863d4337d8247bde90ee9ec538405302b364648144",
+    "5206e3e61cc98f15b30df65a9b98202480ed0492415972d6765cb0926d54e4a1",
+    "fc478b1b3f1ae15ac5443fb38dcf46502045a091a35e35ca8c77ed0d8c37b472",
+    "3ed95a714c721cf7c811b278f006582af3e093cd9ae9a6c5901ac8ea783b494b",
+    "de45a3a7f74d4ba193e6b2256a9e9fcbe3054b96eead05374e9262fa918e6e9d",
+    "bf4653353c81b555fe7aa2ac50bab6afccfcf93f6b60304740b37b04783eb3ff",
+    "a83e55691417240be9459305503a364e2d4070f0d8b80d0069d7c48ab8b58f20",
+    "363ceb8e565342b882db79493a84b15fd06a5552701710c4d187dd05c068ce05",
+    "a57e6d3ae703ccdfe849616bbb7f4ef7b063473ab37a3217dde5f1c915747e31",
+    "b3f554f9e633e89f76efcc0b6858b54e8930ce3845a50dbe0fbfc4e47fcd35ee",
+    "431bb3da85da75225bb53c9c4f3ce66bbfd830513a337db03c5e6e617fbd8b10",
+    "80811a66203b6493cb11015abd558283ec8d26da05218d2f7bf5120b52c4bb01",
+    "bc02cbd0dd8af9376f319d559b543ef91aa0951814a24b2b055f3cbbfea69046"
+  ],
+  "uses": [
+    "f39cd333a8fb7d289fbd41d2cc52f5448483b57dfdb6cd040e719330585cdb2b",
+    "1a1ed3e21b23c14a9fd54743aa00fce5757dfb748ddf185d63087e8c334ec89a",
+    "b341e0790b1e068e3b3572e8d302938e8f36e0854b6bd28e258732c77ffbee0c",
+    "cb73197a21ba4f1cb36262eb4ff543a230ecc544738e9d6183b092dbc9617ba6",
+    "1cdf19a58fad9ca4df58096320e8c44be0dca7fb6d8d6ccfdf57275fafaeb53d",
+    "5b9a92365485db57f78db2e68823e947e9dc3a30a9ffadeb5cfb3d04562a64b4",
+    "e025e41d02b7a158b8583363b779c77d409f8b243adb15edfc277612fe98acb1",
+    "8d7024df9db32b64ccc24e314d9ef7173ac1bcf76df601f7915121b68d813141",
+    "b0d22d63f7d8b400d3351e9550c1147c78c0e1549e130cdb24e3da0424e63413",
+    "49d7c097ed20c813f47f417fd3f471f3fd6ccfdca329b28acabe64606ce9d0f5",
+    "549660ae0fb7371251b48fca4e1e804e6c73ae6a27e1f0ff67991035fb158328"
+  ],
+  "not_opened": [
+    "f940571abc2bbabc5a8886cc44194419ed68e221608ef7477cdd7be2f239a4e1",
+    "836fb4fb64ccbaa0a03c8d2c01e7a979164a708ecf030783e2eb3f9f0701282a"
+  ],
+  "about": "61d51b76ea12110fef872fb58d24a98bc84e2b41be2bab099f308ac401b6e988",
+  "statement": "Let `E` be a CM field with a primitive 5040th root of unity, `S` admissible filling data over `E` with level `M`, `ϱ` hyperbolic planes and `n = ϱ + 1`, `c` a class and `j ≤ ϱ + 1`. Let `B` be a frame set for `c`: near terms `p = (c′, γ_p)`, each over some block `(c, s, c′)`, of which two are equal when their frames agree after moves, the elements of `U⁰_c` (unipotent of level `M` for `c`, fixing the standard frame). Suppose all terms have cell rank `j`, the matrix of products `Z` and the same shared vectors, and for some moves `u_p ∈ U⁰_c` the frames of the `u_p γ_p` all have the same part in the anisotropic space `X₀`. Let the finite idele `μ′` be `M det(Y Yᴴ)`, `Y` the first `j` rows of `Z` completed by rows of `1`. Then `B` has at most `[μ′]^(n ϱ)` terms, `[·]` the generalised index.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-06",
+    "sha256": "3483a8a809e4a07a92691c5a529ca038800c52feac87fcec5e76d67ce4a324eb"
+  }
+}
