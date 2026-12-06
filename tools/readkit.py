@@ -802,7 +802,7 @@ def cmd_doc(names, pub):
 
 MARK_OPEN, MARK_CLOSE = "«", "»"     # the marker pair that holds the words of a cite (RK-CHECKCITES C7')
 CITE_RE = re.compile(r"(?<![\w/.-])([\w][\w./-]*\.lean):(\d+)(?:-(\d+))?")
-_SPAN_RES = (re.compile(r"`([^`]*)`"), re.compile(r'"([^"]*)"'))
+CITE_B_RE = re.compile(r"(?<![\w/.-])([\w.]+) (\d+)(?:-(\d+))?")        # FORM B: `Stem N[-M]`, a cite only when Stem.lean is one file under --src
 
 
 def _cite_parse(argv, valued, flags):
@@ -868,17 +868,51 @@ def cmd_cite(file, pattern, src, regex):
     return 0 if hits else 1
 
 
-def _spans_of(line, cite_start, cite_end):
-    """The quoted words of one draft line for the cite at [cite_start, cite_end): backtick and double-quoted spans, in order of
-    position, without a span that contains the cite and without an empty span."""
-    found = []
-    for rx in _SPAN_RES:
-        for m in rx.finditer(line):
-            if m.start() <= cite_start and cite_end <= m.end():
-                continue
-            if _collapse(m.group(1)):
-                found.append((m.start(), m.group(1)))
-    return [text for _pos, text in sorted(found)]
+def _stem_index(src):
+    """{stem: [path relative to src, ...]} of every `Stem.lean` file under src, at any depth, sorted; files only, a symlinked directory is
+    not entered. Names only: no file is opened."""
+    index = {}
+    for root, _dirs, files in os.walk(src):
+        for f in files:
+            if f.endswith(".lean") and len(f) > len(".lean"):
+                index.setdefault(f[:-len(".lean")], []).append(os.path.relpath(os.path.join(root, f), src).replace(os.sep, "/"))
+    for paths in index.values():
+        paths.sort()
+    return index
+
+
+def _line_cites(line, stems):
+    """[(start, end, header, path or None, N digits, M digits or None, ambiguous count or 0)] of one draft line, in order. `stems` is a
+    callable returning the stem index (built once per run, only when a FORM B candidate shows up)."""
+    found = [(m.start(), m.end(), m.group(0), m.group(1), m.group(2), m.group(3), 0) for m in CITE_RE.finditer(line)]
+    taken = [(c[0], c[1]) for c in found]
+    for m in CITE_B_RE.finditer(line):
+        if any(m.start() < e and s < m.end() for s, e in taken):
+            continue
+        paths = stems().get(m.group(1), [])
+        if not paths:
+            continue
+        if len(paths) > 1:
+            found.append((m.start(), m.end(), m.group(0), None, m.group(2), m.group(3), len(paths)))
+        else:
+            found.append((m.start(), m.end(), "%s:%s%s" % (paths[0], m.group(2), "" if m.group(3) is None else "-" + m.group(3)),
+                          paths[0], m.group(2), m.group(3), 0))
+    return sorted(found)
+
+
+def _markers_after(line, pos):
+    """([words of each non-empty marker directly after `pos`], unclosed): markers in a row, each with at most one space before it."""
+    words, k = [], pos
+    while True:
+        j = k + 1 if line[k:k + 1] == " " else k
+        if not line.startswith(MARK_OPEN, j):
+            return words, False
+        close = line.find(MARK_CLOSE, j + len(MARK_OPEN))
+        if close < 0:
+            return words, True
+        if _collapse(line[j + len(MARK_OPEN):close]):
+            words.append(line[j + len(MARK_OPEN):close])
+        k = close + len(MARK_CLOSE)
 
 
 def _line_no(digits):
@@ -886,7 +920,7 @@ def _line_no(digits):
     return int(digits) if len(digits) <= 18 else None
 
 
-def _check_cite(src, path, n_text, m_text, spans, cache):
+def _check_cite(src, path, n_text, m_text, spans, unclosed, cache):
     """(source text or None, status line) for one cite; the line numbers come as the digit strings written in the draft."""
     full = os.path.join(src, path)
     if not _inside(full, src):
@@ -916,8 +950,10 @@ def _check_cite(src, path, n_text, m_text, spans, cache):
         if end < 1 or end > total:
             return None, "FAIL line %d beyond end (file has %d lines)" % (end, total)
     source = " | ".join(lines[n - 1:hi])
+    if unclosed:
+        return source, "FAIL unclosed marker"
     if not spans:
-        return source, "unchecked (no quoted words on the draft line)"
+        return source, "unchecked (no marker)"
     label = str(n) if m is None else "%d-%d" % (n, m)
     for sp in spans:
         w = _collapse(sp)
@@ -935,21 +971,31 @@ def cmd_check_cites(draft, src):
         dlines = _file_lines(draft)
     except (OSError, UnicodeDecodeError) as e:
         return _cite_refuse("cannot read %s: %s" % (draft, e.strerror if isinstance(e, OSError) and e.strerror else type(e).__name__))
-    cache, out, k_cites, failed, unchecked = {}, [], 0, 0, 0
+    cache, out, k_cites, failed, unchecked, index = {}, [], 0, 0, 0, []
+
+    def stems():
+        if not index:
+            index.append(_stem_index(src))
+        return index[0]
     for dl, line in enumerate(dlines, 1):
-        for cm in CITE_RE.finditer(line):
+        for start, end, header, path, n, m, ambiguous in _line_cites(line, stems):
             k_cites += 1
-            path, n, m = cm.group(1), cm.group(2), cm.group(3)
-            spans = _spans_of(line, cm.start(), cm.end())
-            source, status = _check_cite(src, path, n, m, spans, cache)
-            out.append("%d: %s" % (dl, cm.group(0)))
+            spans, unclosed = _markers_after(line, end)
+            if ambiguous:
+                source, status = None, "FAIL ambiguous stem (%d files)" % ambiguous
+            else:
+                source, status = _check_cite(src, path, n, m, spans, unclosed, cache)
+            out.append("%d: %s" % (dl, header))
             if source is not None:
                 out.append("  source: " + source)
             out += ["  words: " + sp for sp in spans]
             out.append("  " + status)
             failed += status.startswith("FAIL")
             unchecked += status.startswith("unchecked")
-    out.append("%d cites, %d failed, %d unchecked" % (k_cites, failed, unchecked) if k_cites else "0 cites")
+    if not k_cites:
+        print("0 cites")
+        return 3
+    out.append("%d cites, %d failed, %d unchecked" % (k_cites, failed, unchecked))
     print("\n".join(out))
     return 1 if failed else 0
 
