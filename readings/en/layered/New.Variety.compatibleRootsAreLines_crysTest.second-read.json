@@ -12,12 +12,13 @@
   "uses": [
     "87c2959d1ba4ebf09f095812b56820a98ff2856edf9b7495cf843565b646f1c2",
     "256b34e9c554de13bb72adacb0387c8e80cbc23e9fb727421e28fe20aa7545d0",
-    "166645d863d75def9128e75f0b821898b19f794b56afc2eedf55c8481b4b1e34",
+    "346c283e936cd2ac3ea0b3fcb7e931abe307851c72716ca8191b1dc1cc9c1528",
+    "0143cda02bf6a8ccba14162b9e399cb644103ecd0ad0b119a889627876992123",
     "b3094d2f7be16d3d709e6be63627ffd12a49283d3cee85820d2bbe243ad884c8",
     "b47366b7b71a88c2926e91c527d21d9dad449f1e02607cd65c30259213cebadd",
     "e4697686867641572c23d144485ec2a12a88a6170cb9779fda7f9280eb6aa2c9",
-    "62bbc1bdb740bac73a8453fde9a24198c072b5466d24a6984f1688eb62c19e54",
-    "72ae4454d33f9d7493cab647d1d40c7e90800cc6d46ae1f5df464fb41aa198ea",
+    "f0fb50303451dc1f46a028232b2caef8643f6dcac1d674161b3aa2a7e5cf8b83",
+    "bb838edd6cb756aac0010502952c261a658391b95115afd16d390dfda9d14281",
     "4d7504d02e525250c5730ceef1a8aceebf5f59526bee155199a0cf9456f09904",
     "be5f793a302b8e2180fe96cfe275069d8598aeb10b3fe557fdd0b9b648041adc",
     "d1db6977a585868090913e8cd1d36bcc5a123f9bc5c0ed1e186d45983a285392",
@@ -29,10 +30,10 @@
     "7a3e7f051a765a88aab82f1698b21ef26a5cbdf9b3a2bf2a4c292033b190a049"
   ],
   "about": "55989bb2875de1838512ce115af7cb7c55f8e41d293527d11dc34494f2eb48fb",
-  "statement": "Let p be a prime, O_C the ring of integers of ℂ_p, and A_max carry the structure CrysPeriodAlgebra (an A_inf-algebra, p-torsion-free and p-complete, with B_max). Call a p-torsion-free p-complete A_max-algebra a test, and let 𝔡(D) be the ideal pdIdeal of a test D, so that D/𝔡(D) is an O_C-algebra through integersToPdQuotient. Let A be a test and y a unit of A/𝔡(A). On tests D, let Y(D) be the pairs of a map f : A → D and a character s : ℚ≥0 → D/𝔡(D) with s(1) the image of y under f, with the generator of ℕ multiplying s by c ↦ (ε^c)^♯. Then forgetting s induces, in every degree, a bijection from the cohomology of Hom(A, −) to that of Y on the product with Bℕ, both with coefficients D ↦ B_max ⊗_{A_max} D.",
+  "statement": "Let p be prime, O_C the integers of ℂ_p, and A_max, with its algebra B_max, carry CrysPeriodAlgebra. Let c ↦ ε^c be the chosen homomorphism (ℚ, +) → (O^♭, ·) whose untilt (ε^c)^♯ ∈ O_C is a primitive den(c)-th root of unity. Call p-torsion-free p-complete A_max-algebras tests, let 𝔡(D) be the ideal pdIdeal of a test D, with D/𝔡(D) an O_C-algebra through integersToPdQuotient. Let A be a test and y a unit of A/𝔡(A). On tests D, let Y(D) be the pairs of a map f : A → D and a monoid map s : (ℚ≥0, +) → D/𝔡(D) with s(1) the image of y under f, the generator of ℕ fixing f and multiplying s by c ↦ (ε^c)^♯. Then forgetting s induces, in every degree, a bijection from the cohomology of Hom(A, −) to that of Y on tests × Bℕ (the homotopy quotient by the twist), with coefficients D ↦ B_max ⊗_{A_max} D.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-06",
-    "sha256": "cb8a163bd278ea8e177c94a743d131ec88b617af4c412ff2da72d024d4800a46"
+    "sha256": "5654781b081a4ba9126070401c889c33066949435dc217d3caf152bd63d0d9bc"
   }
 }
