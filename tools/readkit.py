@@ -93,14 +93,17 @@ CONTRACT (cases, prefix RK-; the cases were written before the code and are run 
               MARK_CLOSE, by default `«` and `»`; a draft marks the words of a cite with them, and nothing else is a word.
               (C6') A cite is FORM A, the regex `(?<![\\w/.-])([\\w][\\w./-]*\\.lean):(\\d+)(?:-(\\d+))?`, or FORM B, `Stem N` or `Stem N-M`: a token
               of `[\\w.]+` not preceded by a word, `/`, `.` or `-` character, one space, then digits (optionally `-digits`) not followed by a word
-              character, nor by `.` or `-` and a digit (FORM B is stricter than FORM A at the digits boundary: `Foo 2024-05-01`, `Foo 12abc`,
-              `Foo 1.5` and `Foo 12_3` are prose; `Foo 12.`, `Foo 12,`, `Foo 12)` and `Foo 12-14.` are cites), where Stem is the name of a
+              character, nor by `.` or `-` and a digit (FORM B is stricter than FORM A at the digits boundary: `FooBar 2024-05-01`, `FooBar 12abc`,
+              `FooBar 1.5` and `FooBar 12_3` are prose; `FooBar 12.`, `FooBar 12,`, `FooBar 12)` and `FooBar 12-14.` are cites), where Stem is the name of a
               file `Stem.lean` found by walking --src at any depth (files only; a symlinked directory is not followed and a directory whose name
               starts with `.`, such as `.lake` or `.git`, is not entered; the stem is matched
               whole and case-sensitive, so `Algebra.IsUnramifiedAt 80` needs `Algebra.IsUnramifiedAt.lean`, and a namespace word that is no file
               stem is no cite). FORM B is a cite ONLY when exactly one `Stem.lean` exists under --src; with two or more it is a cite that FAILs
               `ambiguous stem (K files)` (K the count; the block header is the cite as written); with none it is NOT a cite, so `Lemma 5`, `at 80`,
-              `line 12`, `Theorem 3` are prose. A FORM B match that overlaps a FORM A cite is no cite of its own (FORM A wins, one cite is counted: `a 5.lean:7` is the one cite `5.lean:7` even when `a.lean` exists). The block header of a FORM B cite is the file's path relative to --src: `sub/Foo.lean:12`. A bare
+              `line 12`, `Theorem 3` are prose. FORM B applies only to a stem that is not a single plain word, PLAIN being `[A-Z]?[a-z]*` (an optional
+              initial capital, then lowercase letters only: `Sum`, `Theorem`, `Main`, `a`; `PELDataExistence`, `Foo2`, `My_File`, `NT` and a dotted
+              stem are not plain); a plain stem is never a FORM B cite, not even an ambiguous one (plainness is decided before the files are
+              counted), so `Main 2` is prose whatever files exist. A file with a plain stem is cited by its path form: `Sum.lean:577 «x»`. A FORM B match that overlaps a FORM A cite is no cite of its own (FORM A wins, one cite is counted: `X1 5.lean:7` is the one cite `5.lean:7` even when `X1.lean` exists). The block header of a FORM B cite is the file's path relative to --src: `sub/FooBar.lean:12`. A bare
               `line N` is never a cite; cites are taken per draft line, in order.
               (C7') WORDS of a cite are ONLY the text inside a marker pair that follows the cite directly, with at most one space between:
               `Stem 684 «chart_over»` or `a/B.lean:12 «x»`. Several markers in a row after one cite (each with at most one space before it) all
@@ -126,7 +129,7 @@ CONTRACT (cases, prefix RK-; the cases were written before the code and are run 
               Cases: RK-CC-PARSE (C6'), RK-CC-WORDS (C7'), RK-CC-BLOCK (C8'), RK-CC-FAIL (C9), RK-CC-NEAREST (C9), RK-CC-SPANS (C9), RK-CC-LINES (C7' C9),
               RK-CC-FINAL (C10'), RK-CC-ERR (C10'), RK-CC-READONLY (C11),
               RK-CC-BIGNUM (C9, a long line number), RK-CC-SYMLINK (C9, path outside --src), RK-CC-EMPTYSPAN (C7'), RK-CC-NEARRANGE (C9),
-              RK-CC-STEM (C6', FORM B), RK-CC-OVERLAP (C6', FORM A wins on overlap), RK-CC-BOUNDARY (C6', the digits boundary of FORM B), RK-CC-DOTDIR (C6', dot-directories), RK-CC-AMBIG (C6', two files with one stem), RK-CC-MARK (C7', C8'), RK-CC-ZERO (C10'),
+              RK-CC-STEM (C6', FORM B), RK-CC-OVERLAP (C6', FORM A wins on overlap), RK-CC-PLAIN (C6', plain-word stems), RK-CC-BOUNDARY (C6', the digits boundary of FORM B), RK-CC-DOTDIR (C6', dot-directories), RK-CC-AMBIG (C6', two files with one stem), RK-CC-MARK (C7', C8'), RK-CC-ZERO (C10'),
               RK-CC-UNCLOSED (C7'), RK-CC-DOCFACTS (C6' C9 C10', the facts stated above).
 LIMIT (check-cites). Text inside a marker is not masked from cite detection: words that look like a cite are read as one.
 LIMIT. A reading of the skeleton is the reader's: every line of it must be rewritten. The tool does not know whether a Lean name or a line
@@ -1996,9 +1999,9 @@ def _numbered(n, special):
 
 
 def _stem_world(tmp):
-    """The cite world plus deep/er/Foo.lean (14 lines: `text` on line 12, `more` on 13, `end Foo` on 14)."""
+    """The cite world plus deep/er/FooBar.lean (14 lines: `text` on line 12, `more` on 13, `end FooBar` on 14)."""
     src = _cite_world(tmp)
-    _write(os.path.join(src, "deep", "er", "Foo.lean"), "\n".join(_numbered(14, {12: "  text here", 13: "  more", 14: "end Foo"})) + "\n")
+    _write(os.path.join(src, "deep", "er", "FooBar.lean"), "\n".join(_numbered(14, {12: "  text here", 13: "  more", 14: "end FooBar"})) + "\n")
     return src
 
 
@@ -2292,42 +2295,45 @@ def _t_cc_nearrange(tmp):
 @_case("RK-CC-STEM")
 def _t_cc_stem(tmp):
     src = _stem_world(tmp)
-    code, out, err, bl = _cc(tmp, ["at Foo 12 " + _mk("text"),                           # 1 FORM B, one Foo.lean under a subdirectory
-                                   "Foo 12-14 " + _mk("more"),                           # 2 a range
+    os.makedirs(os.path.join(src, "DirX.lean"))
+    _write(os.path.join(src, "BadX.lean"), b"\xff\xfe bad\n")
+    code, out, err, bl = _cc(tmp, ["at FooBar 12 " + _mk("text"),                           # 1 FORM B, one FooBar.lean under a subdirectory
+                                   "FooBar 12-14 " + _mk("more"),                           # 2 a range
                                    "Lemma 5, at 80, line 7 and Theorem 3 are prose",     # 3 no such stem: not cites
-                                   "Foo 13"], src)                                       # 4 no marker
-    _eq([(b[0], b[1]) for b in bl], [(1, "deep/er/Foo.lean:12"), (2, "deep/er/Foo.lean:12-14"), (4, "deep/er/Foo.lean:13")],
+                                   "FooBar 13"], src)                                       # 4 no marker
+    _eq([(b[0], b[1]) for b in bl], [(1, "deep/er/FooBar.lean:12"), (2, "deep/er/FooBar.lean:12-14"), (4, "deep/er/FooBar.lean:13")],
         "a FORM B cite prints the file's path relative to --src; `Lemma 5`, `at 80`, `line 7`, `Theorem 3` make no block")
     _eq([b[2][-1] for b in bl], ["  ok", "  ok", "  unchecked (no marker)"], "FORM B cites are checked like any other")
-    _eq((code, out.rstrip("\n").split("\n")[-1]), (0, "3 cites, 0 failed, 1 unchecked"), "K counts only the Foo cites")
-    code, out, err, bl = _cc(tmp, ["foo 12 " + _mk("text"),                              # 1 case-sensitive stem
-                                   "Foo12 " + _mk("text"),                               # 2 no space
-                                   "Foo-12 " + _mk("text"),                              # 3 a hyphen is not the space
-                                   "Foo 14 " + _mk("end Foo"),                           # 4 a real cite
-                                   "dir 1 " + _mk("x"),                                  # 5 dir.lean is a directory: no stem
-                                   "bad 1 " + _mk("x")], src)                            # 6 the stem is found without reading the file
-    _eq([(b[0], b[1]) for b in bl], [(4, "deep/er/Foo.lean:14"), (6, "bad.lean:1")], "`foo 12`, `Foo12`, `Foo-12` and a directory `dir.lean` are prose")
+    _eq((code, out.rstrip("\n").split("\n")[-1]), (0, "3 cites, 0 failed, 1 unchecked"), "K counts only the FooBar cites")
+    code, out, err, bl = _cc(tmp, ["fooBar 12 " + _mk("text"),                              # 1 case-sensitive stem
+                                   "FooBar12 " + _mk("text"),                               # 2 no space
+                                   "FooBar-12 " + _mk("text"),                              # 3 a hyphen is not the space
+                                   "FooBar 14 " + _mk("end FooBar"),                           # 4 a real cite
+                                   "DirX 1 " + _mk("x"),                                 # 5 DirX.lean is a directory: no stem
+                                   "BadX 1 " + _mk("x")], src)                           # 6 the stem is found without reading the file
+    _eq([(b[0], b[1]) for b in bl], [(4, "deep/er/FooBar.lean:14"), (6, "BadX.lean:1")], "`fooBar 12`, `FooBar12`, `FooBar-12` and a directory `DirX.lean` are prose")
     _eq(bl[1][2][-1], "  FAIL unreadable", "a non-UTF-8 stem file is a cite that fails as unreadable, not a missing stem")
     _eq((code, out.rstrip("\n").split("\n")[-1]), (1, "2 cites, 1 failed, 0 unchecked"), "the counts")
     # the stem index does not follow a symlinked directory
-    _write(os.path.join(tmp, "outside", "Qux.lean"), "q\n")
+    _write(os.path.join(tmp, "outside", "QuxX.lean"), "q\n")
+    _write(os.path.join(src, "sub", "BX.lean"), "def one := 1\ndef two := 2\n")
     try:
         os.symlink(os.path.join(tmp, "outside"), os.path.join(src, "linkdir"), target_is_directory=True)
         os.symlink(os.path.join(src, "sub"), os.path.join(src, "inlinkdir"), target_is_directory=True)
     except (OSError, NotImplementedError, AttributeError) as e:
         print("note: RK-CC-STEM symlink part skipped, os.symlink is not supported here (%s)" % type(e).__name__)
         return
-    code, out, err, bl = _cc(tmp, ["B 2 " + _mk("def two"), "Qux 1 " + _mk("q")], src)
-    _eq([(b[0], b[1], b[2][-1]) for b in bl], [(1, "sub/B.lean:2", "  ok")],
-        "B.lean is one file though a symlinked directory shows it twice; a file behind a symlinked directory is no stem")
+    code, out, err, bl = _cc(tmp, ["BX 2 " + _mk("def two"), "QuxX 1 " + _mk("q")], src)
+    _eq([(b[0], b[1], b[2][-1]) for b in bl], [(1, "sub/BX.lean:2", "  ok")],
+        "BX.lean is one file though a symlinked directory shows it twice; a file behind a symlinked directory is no stem")
 
 
 @_case("RK-CC-OVERLAP")
 def _t_cc_overlap(tmp):
     src = _cite_world(tmp)
-    for stem in ("a", "5", "7"):
+    for stem in ("X1", "5", "7"):
         _write(os.path.join(src, stem + ".lean"), "\n".join(_numbered(7, {7: "  x here"})) + "\n")
-    code, out, err, bl = _cc(tmp, ["a 5.lean:7 " + _mk("x"),       # 1 FORM B would read `a 5` (a.lean exists), FORM A reads `5.lean:7`
+    code, out, err, bl = _cc(tmp, ["X1 5.lean:7 " + _mk("x"),      # 1 FORM B would read `X1 5` (X1.lean exists), FORM A reads `5.lean:7`
                                    "5.lean:7 3 " + _mk("x")], src)   # 2 FORM B would read `7 3` (7.lean exists) over the end of the FORM A cite
     _eq([(b[0], b[1], b[2][-1]) for b in bl], [(1, "5.lean:7", "  ok"), (2, "5.lean:7", "  unchecked (no marker)")],
         "a FORM B match overlapping a FORM A cite is no cite: one block per line, the FORM A one")
@@ -2337,19 +2343,19 @@ def _t_cc_overlap(tmp):
 @_case("RK-CC-BOUNDARY")
 def _t_cc_boundary(tmp):
     src = _stem_world(tmp)
-    code, out, err, bl = _cc(tmp, ["Foo 123 " + _mk("text"),            # 1 N is 123, beyond the end
-                                   "Foo 12-14 " + _mk("text"),         # 2 a range
-                                   "see Foo 12-14.",                   # 3 a full stop after a range
-                                   "see Foo 12.",                      # 4 a full stop after the number
-                                   "see Foo 12,",                      # 5
-                                   "(see Foo 12)",                     # 6
-                                   "Foo 12 " + _mk("text"),            # 7
-                                   "Foo 2024-05-01 is a date",         # 8 prose
-                                   "Foo 12abc",                        # 9 prose
-                                   "Foo 1.5",                          # 10 prose
-                                   "Foo 12_3"], src)                   # 11 prose
-    _eq([(b[0], b[1]) for b in bl], [(1, "deep/er/Foo.lean:123"), (2, "deep/er/Foo.lean:12-14"), (3, "deep/er/Foo.lean:12-14"),
-                                     (4, "deep/er/Foo.lean:12"), (5, "deep/er/Foo.lean:12"), (6, "deep/er/Foo.lean:12"), (7, "deep/er/Foo.lean:12")],
+    code, out, err, bl = _cc(tmp, ["FooBar 123 " + _mk("text"),            # 1 N is 123, beyond the end
+                                   "FooBar 12-14 " + _mk("text"),         # 2 a range
+                                   "see FooBar 12-14.",                   # 3 a full stop after a range
+                                   "see FooBar 12.",                      # 4 a full stop after the number
+                                   "see FooBar 12,",                      # 5
+                                   "(see FooBar 12)",                     # 6
+                                   "FooBar 12 " + _mk("text"),            # 7
+                                   "FooBar 2024-05-01 is a date",         # 8 prose
+                                   "FooBar 12abc",                        # 9 prose
+                                   "FooBar 1.5",                          # 10 prose
+                                   "FooBar 12_3"], src)                   # 11 prose
+    _eq([(b[0], b[1]) for b in bl], [(1, "deep/er/FooBar.lean:123"), (2, "deep/er/FooBar.lean:12-14"), (3, "deep/er/FooBar.lean:12-14"),
+                                     (4, "deep/er/FooBar.lean:12"), (5, "deep/er/FooBar.lean:12"), (6, "deep/er/FooBar.lean:12"), (7, "deep/er/FooBar.lean:12")],
         "N and M are the whole digit runs; a date, `12abc`, `1.5` and `12_3` are prose")
     _eq([b[2][-1] for b in bl], ["  FAIL line 123 beyond end (file has 14 lines)", "  ok"] + ["  unchecked (no marker)"] * 4 + ["  ok"], "the verdicts")
     _eq((code, out.rstrip("\n").split("\n")[-1]), (1, "7 cites, 1 failed, 4 unchecked"), "K counts only the real cites")
@@ -2359,37 +2365,69 @@ def _t_cc_boundary(tmp):
 def _t_cc_dotdir(tmp):
     src = _cite_world(tmp)
     body = "\n".join(_numbered(6, {2: "  zeta"})) + "\n"
-    for rel in ("sub/Foo.lean", ".lake/pk/Foo.lean", ".hidden/Foo.lean", "a/.lake/Foo.lean", ".git/Only.lean", ".lake/pk/Bar.lean"):
+    for rel in ("sub/FooBar.lean", ".lake/pk/FooBar.lean", ".hidden/FooBar.lean", "a/.lake/FooBar.lean", ".git/OnlyX.lean", ".lake/pk/BarX.lean"):
         _write(os.path.join(src, rel), body)
-    code, out, err, bl = _cc(tmp, ["Foo 2 " + _mk("zeta"),                    # 1 sub/Foo.lean only: the dot-directories are not in the index
-                                   "Only 2 " + _mk("zeta"),                   # 2 a file only under a dot-directory: no stem
-                                   "Bar 2 " + _mk("zeta"),                    # 3 the same, under .lake
-                                   "a/.lake/Foo.lean:2 " + _mk("zeta")], src) # 4 the path form into a dot-directory checks normally
-    _eq([(b[0], b[1], b[2][-1]) for b in bl], [(1, "sub/Foo.lean:2", "  ok"), (4, "a/.lake/Foo.lean:2", "  ok")],
-        "`Foo 2` is one file, not ambiguous; `Only 2` and `Bar 2` are prose; a path form still checks")
+    code, out, err, bl = _cc(tmp, ["FooBar 2 " + _mk("zeta"),                    # 1 sub/FooBar.lean only: the dot-directories are not in the index
+                                   "OnlyX 2 " + _mk("zeta"),                   # 2 a file only under a dot-directory: no stem
+                                   "BarX 2 " + _mk("zeta"),                    # 3 the same, under .lake
+                                   "a/.lake/FooBar.lean:2 " + _mk("zeta")], src) # 4 the path form into a dot-directory checks normally
+    _eq([(b[0], b[1], b[2][-1]) for b in bl], [(1, "sub/FooBar.lean:2", "  ok"), (4, "a/.lake/FooBar.lean:2", "  ok")],
+        "`FooBar 2` is one file, not ambiguous; `OnlyX 2` and `BarX 2` are prose; a path form still checks")
     _eq((code, out.rstrip("\n").split("\n")[-1]), (0, "2 cites, 0 failed, 0 unchecked"), "the counts")
+
+
+@_case("RK-CC-PLAIN")
+def _t_cc_plain(tmp):
+    src = _cite_world(tmp)
+    body = "\n".join(_numbered(340, {k: "  x here" for k in (2, 3, 4, 80, 330)})) + "\n"
+    for rel in ("Theorem.lean", "Sum.lean", "Line.lean", "a/Main.lean", "b/Main.lean", "lemma.lean", "NT.lean", "PELDataExistence.lean",
+                "Foo2.lean", "My_File.lean", "Algebra.IsUnramifiedAt.lean"):
+        _write(os.path.join(src, rel), body)
+    for draft in (["As Theorem 1 says, and by Theorem 3 of the paper."],          # 1 a plain stem with a file: prose
+                  ["The Main 2 claim and Line 5 of the table."],                   # 2 two Main.lean: prose, not `ambiguous stem`
+                  ["see lemma 7 and A 3 and Sum 2"]):                              # 3 a lowercase plain stem, a one-letter stem
+        code, out, err, bl = _cc(tmp, draft, src)
+        _eq((code, out, err), (3, "0 cites\n", ""), "a plain-word stem is no FORM B cite, whatever files exist: %r" % (draft,))
+    code, out, err, bl = _cc(tmp, ["Sum.lean:2 " + _mk("x"),                       # 1 the path form of a plain-word file checks
+                                   "Sum.lean:1 " + _mk("x"),                       # 2 and fails when the words are not on the line
+                                   "a/Main.lean:2 " + _mk("x"),                    # 3 the path form is not affected by a shared plain stem
+                                   "Theorem.lean:2 " + _mk("x")], src)             # 4
+    _eq([(b[0], b[1]) for b in bl], [(1, "Sum.lean:2"), (2, "Sum.lean:1"), (3, "a/Main.lean:2"), (4, "Theorem.lean:2")], "the path forms are cites")
+    st = [b[2][-1] for b in bl]
+    _true(st[1].startswith("  FAIL words not on line 1; found on line 2") and [st[0], st[2], st[3]] == ["  ok"] * 3, "the path forms are checked (%s)" % st)
+    _eq((code, out.rstrip("\n").split("\n")[-1]), (1, "4 cites, 1 failed, 0 unchecked"), "the counts")
+    code, out, err, bl = _cc(tmp, ["(PELDataExistence 328-339 " + _mk("x") + ")",      # 1 an inner capital: a cite, with a range
+                                   "Foo2 3 " + _mk("x"),                              # 2 a digit
+                                   "My_File 2 " + _mk("x"),                           # 3 an underscore
+                                   "Algebra.IsUnramifiedAt 80 " + _mk("x"),           # 4 a dot
+                                   "NT 4 " + _mk("x")], src)                          # 5 all capitals
+    _eq([(b[0], b[1], b[2][-1]) for b in bl], [(1, "PELDataExistence.lean:328-339", "  ok"), (2, "Foo2.lean:3", "  ok"), (3, "My_File.lean:2", "  ok"),
+                                               (4, "Algebra.IsUnramifiedAt.lean:80", "  ok"), (5, "NT.lean:4", "  ok")], "a stem that is not plain is a cite")
+    code, out, err, bl = _cc(tmp, ["Theorem 1 and PELDataExistence 330 " + _mk("x")], src)
+    _eq(([(b[0], b[1]) for b in bl], code, out.rstrip("\n").split("\n")[-1]), ([(1, "PELDataExistence.lean:330")], 0, "1 cites, 0 failed, 0 unchecked"),
+        "on a mixed line K counts only the cite whose stem is not plain")
 
 
 @_case("RK-CC-AMBIG")
 def _t_cc_ambig(tmp):
     src = _cite_world(tmp)
     body = "\n".join(_numbered(12, {12: "  x marks"})) + "\n"
-    _write(os.path.join(src, "a", "Foo.lean"), body)
-    _write(os.path.join(src, "b", "Foo.lean"), body)
-    _write(os.path.join(src, "c", "Bar.lean"), body)
-    draft = ["Foo 12 " + _mk("x"),                    # 1 two files with this stem
-             "a/Foo.lean:12 " + _mk("x"),            # 2 the same file by a path: checks normally
-             "b/Foo.lean:12 " + _mk("x marks"),      # 3
-             "Foo 12-13 " + _mk("x"),                # 4 a range: ambiguous before anything is read
-             "Bar 12 " + _mk("x")]                   # 5 one file: FORM B as usual
+    _write(os.path.join(src, "a", "FooBar.lean"), body)
+    _write(os.path.join(src, "b", "FooBar.lean"), body)
+    _write(os.path.join(src, "c", "BarX.lean"), body)
+    draft = ["FooBar 12 " + _mk("x"),                    # 1 two files with this stem
+             "a/FooBar.lean:12 " + _mk("x"),            # 2 the same file by a path: checks normally
+             "b/FooBar.lean:12 " + _mk("x marks"),      # 3
+             "FooBar 12-13 " + _mk("x"),                # 4 a range: ambiguous before anything is read
+             "BarX 12 " + _mk("x")]                   # 5 one file: FORM B as usual
     code, out, err, bl = _cc(tmp, draft, src)
-    _eq([(b[0], b[1]) for b in bl], [(1, "Foo 12"), (2, "a/Foo.lean:12"), (3, "b/Foo.lean:12"), (4, "Foo 12-13"), (5, "c/Bar.lean:12")],
+    _eq([(b[0], b[1]) for b in bl], [(1, "FooBar 12"), (2, "a/FooBar.lean:12"), (3, "b/FooBar.lean:12"), (4, "FooBar 12-13"), (5, "c/BarX.lean:12")],
         "an ambiguous FORM B cite is a block headed by the cite as written")
     _eq([b[2][-1] for b in bl], ["  FAIL ambiguous stem (2 files)", "  ok", "  ok", "  FAIL ambiguous stem (2 files)", "  ok"], "the verdicts")
     _true(not [ln for ln in bl[0][2] if ln.startswith("  source:")], "no source line for an ambiguous cite")
     _eq((code, out.rstrip("\n").split("\n")[-1]), (1, "5 cites, 2 failed, 0 unchecked"), "an ambiguous cite fails: exit 1")
-    _write(os.path.join(src, "c", "Foo.lean"), body)
-    code, out, err, bl = _cc(tmp, ["Foo 12 " + _mk("x")], src)
+    _write(os.path.join(src, "c", "FooBar.lean"), body)
+    code, out, err, bl = _cc(tmp, ["FooBar 12 " + _mk("x")], src)
     _eq(bl[0][2][-1], "  FAIL ambiguous stem (3 files)", "K is the count of files")
 
 
@@ -2443,13 +2481,13 @@ def _t_cc_zero(tmp):
 @_case("RK-CC-UNCLOSED")
 def _t_cc_unclosed(tmp):
     src = _stem_world(tmp)
-    code, out, err, bl = _cc(tmp, ["Foo 12 " + MARK_OPEN + "abc",                              # 1 never closed
+    code, out, err, bl = _cc(tmp, ["FooBar 12 " + MARK_OPEN + "abc",                              # 1 never closed
                                    "A.lean:2 " + _mk("intro h") + " " + MARK_OPEN + "abc",    # 2 a closed marker, then one never closed
                                    "A.lean:2 " + _mk("intro h"),                              # 3 ok
                                    MARK_OPEN + "abc",                                         # 4 no cite: no effect
                                    "A.lean:2 " + _mk("intro h"),                              # 5 the line before does not leak into this one
                                    "A.lean:2 " + MARK_CLOSE + "intro h" + MARK_OPEN], src)    # 6 a close with no open is no marker at all
-    _eq([(b[0], b[1]) for b in bl], [(1, "deep/er/Foo.lean:12"), (2, "A.lean:2"), (3, "A.lean:2"), (5, "A.lean:2"), (6, "A.lean:2")], "the cites")
+    _eq([(b[0], b[1]) for b in bl], [(1, "deep/er/FooBar.lean:12"), (2, "A.lean:2"), (3, "A.lean:2"), (5, "A.lean:2"), (6, "A.lean:2")], "the cites")
     _eq([b[2][-1] for b in bl], ["  FAIL unclosed marker", "  FAIL unclosed marker", "  ok", "  ok", "  unchecked (no marker)"],
         "an opened and never closed marker fails its cite")
     _eq((code, out.rstrip("\n").split("\n")[-1]), (1, "5 cites, 2 failed, 1 unchecked"), "exit 1 and the counts")
@@ -2475,9 +2513,9 @@ def _t_cc_docfacts(tmp):
     code, out, err, bl = _cc(tmp, ["Algebra.IsUnramifiedAt 2 " + _mk("unram"),        # 1 the whole dotted token is a file stem
                                    "Algebra 2 " + _mk("unram"),                       # 2 a namespace word that is no file stem
                                    "IsUnramifiedAt 2 " + _mk("unram"),                # 3 a tail of the token is not the stem
-                                   "Ns.Foo 12 " + _mk("text"),                        # 4 `Foo` alone is a stem, `Ns.Foo` is not
-                                   "see Foo 12 " + _mk("text")], src)                 # 5 a plain stem
-    _eq([(b[0], b[1], b[2][-1]) for b in bl], [(1, "Algebra.IsUnramifiedAt.lean:2", "  ok"), (5, "deep/er/Foo.lean:12", "  ok")],
+                                   "Ns.FooBar 12 " + _mk("text"),                        # 4 `FooBar` alone is a stem, `Ns.FooBar` is not
+                                   "see FooBar 12 " + _mk("text")], src)                 # 5 an ordinary stem
+    _eq([(b[0], b[1], b[2][-1]) for b in bl], [(1, "Algebra.IsUnramifiedAt.lean:2", "  ok"), (5, "deep/er/FooBar.lean:12", "  ok")],
         "the dotted stem matches the whole token; a word that is no file stem is no cite")
     # the marker pair stated in the docstring is the pair the code uses, and the exit status stated for K = 0 is the one it returns
     _true(MARK_OPEN in __doc__ and MARK_CLOSE in __doc__, "the docstring names the marker pair in use")
