@@ -874,6 +874,9 @@ def cmd_cite(file, pattern, src, regex):
     return 0 if hits else 1
 
 
+_PLAIN_STEM = re.compile(r"[A-Z]?[a-z]*")      # a stem that is a single plain word is never a FORM B cite (RK-CHECKCITES C6')
+
+
 def _stem_index(src):
     """{stem: [path relative to src, ...]} of every `Stem.lean` file under src, at any depth, sorted; files only, a symlinked directory is
     not entered, nor is a directory whose name starts with `.`. Names only: no file is opened."""
@@ -895,6 +898,8 @@ def _line_cites(line, stems):
     taken = [(c[0], c[1]) for c in found]
     for m in CITE_B_RE.finditer(line):
         if any(m.start() < e and s < m.end() for s, e in taken):
+            continue
+        if _PLAIN_STEM.fullmatch(m.group(1)):       # a single plain word is prose, decided before any file is counted
             continue
         paths = stems().get(m.group(1), [])
         if not paths:
