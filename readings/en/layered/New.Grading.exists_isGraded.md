@@ -14,11 +14,11 @@
 3. Let `C₀` be the part of degree `0` of `B⁻¹`. As taking parts of degree `0` is multiplicative on `B` and `B⁻¹`, `B₀ C₀ = 1`. {lean lines 291-294}
 4. Put `v = B ν C₀`. Then `vᴴ J v = C₀ᴴ B₀ᴴ J B₀ C₀ = J`. {lean lines 295-297}
 5. As `v − 1 = (B − B₀) C₀ + B (ν − 1) C₀`, it raises grades by at least `1`: `B − B₀` and `ν − 1` do, and `B`, `C₀` do not lower grades. {lean lines 298-307}
-6. So `γ = F⁻¹ v F` preserves `Fᴴ J F = 1`: it is a finite point, with matrix `v` in rational coordinates. {lean lines 308-311}
+6. So `γ = F⁻¹ v F` is a finite point, with matrix `v` in rational coordinates: as `J = (F⁻¹)ᴴ F⁻¹`, `γᴴ γ = Fᴴ (vᴴ J v) F = Fᴴ J F = 1`. {lean lines 308-311}
 7. The matrix of `(1, γ)` is `1` at the infinite places and `v` at the finite ones, so `(1, γ)` is in `Y.unipotent`. {lean lines 312-315}
 8. A vector `y` lies in `Λ(γ⁻¹ g)` if and only if `v y ∈ Λ(g)`, that is, `(F g)⁻¹ B ν (C₀ y)` is integral. As `(F g)⁻¹ B ν ∈ GL(Ô)`, this holds if and only if `C₀ y` is integral. {lean lines 316-319}
-9. Take `u = γ⁻¹`, so `(1, u)` is in `Y.unipotent`. It remains to show that for `y ∈ Λ(u g)` and each grade `j`, `C₀` sends the part of `y` of grade `j` to an integral vector. {lean lines 320-321}
-10. As `C₀` is a part of degree `0`, that image is the part of grade `j` of `C₀ y`, whose entries are entries of `C₀ y` or `0`, so it is integral. {lean lines 322-325}
+9. Take `u = γ⁻¹`, so `(1, u)` is in `Y.unipotent`. For `y ∈ Λ(u g)`, `C₀ y` is integral by step 8, and by step 8 again it remains to show that `C₀` sends the part of `y` of each grade `j` to an integral vector. {lean lines 320-321}
+10. As `C₀` is a part of degree `0`, that image is the part of grade `j` of the integral vector `C₀ y`, whose entries are entries of `C₀ y` or `0`, so it is integral. {lean lines 322-325}
 
 ## About this proof
 This is the Iwasawa decomposition for the flag of the grades, over the finite adeles: the unipotent group moves any finite point to one whose lattice is graded. A basis `B` of `Λ(g)` that does not lower grades is first corrected by `ν` to have the Gram matrix of its part `B₀` of degree `0`; then `v = B ν B₀⁻¹` is an isometry with `v − 1` raising grades, and `v⁻¹` carries `Λ(g)` onto the span of the columns of `B₀`, which is graded because `B₀` keeps each grade. The root of unity of order `5040` is used only by the Gram correction. The user is `HasBoundedOrbit.of_forall` (3.3.98), which reduces a bounded orbit to the bounds on graded translates.
