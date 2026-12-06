@@ -1,0 +1,42 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-06",
+  "order": "dec63251ca68af292188e9b45718f997af03d547e602a1d539ce31aed2bbae14",
+  "steps": [
+    "8f21b50eea56988b399758075e762957e303d60c48cd69d3d4d5a74af7c05ef6",
+    "8275ca9f0127c4f5ccf307e142ba4e31325378afa212fad676faa75774d44a42",
+    "bc8347dfde7314b68fcd646f1bb7b65a9cf1396840cdb3d9a48a4dae625e9f2d",
+    "c7b71a42aa107199318f7de45f091828f1e8c44f10394d7b090f17a580747f29",
+    "b57a01bc10a4bba823cc664de45137f4c4192d7b4b29927b8c32b7e1078df8aa",
+    "eb28f4c5dff4c740941d146c0f81d23141a9424c9e1123958eff73ffa6a1950c",
+    "686e32552a7843c67dd7b3fb163fa03b52d18d5aa63ad72a26e3da49f7d3f28b"
+  ],
+  "uses": [
+    "98a37c8bff612f3dca804c0f9955df87c0fb0b5d7d8cd793a26f6a78398ee3a0",
+    "311f5ef184026a926bfdec22e5d6a051118aef51fee6ca011e3845aa80007442",
+    "25af2a4360f277eb34e9c80635edd2b849873f406dc59d1171fce1d7a5d1f372",
+    "156874629c9a689210ea9f1ae1478a63f9d04e46f5b87dec5587932e26b53fb7",
+    "4d92598b4dfc9b0f1f933f2d2e1dbc19aa58db689801cc82c979de332e00d251",
+    "c20cf23849b71ddbf5fc97daf9f6fd45cace0471fa5badd05a8b6522731c6b4f",
+    "b6460a73dba922d6aa4ce8a2abfa4bd3093872d98e0ff03ca4765fb0ddd115af",
+    "10ca5bbb80d9b83530a7b8fba8aae2803cb55c2c76710cb936567d0914baf57b",
+    "be5bfeff2377a8d0fea961c43534c3b96cf295b4ae0b51a4f526b2e7db96bbf1",
+    "f069143143d7a7ff76af5d2f0662b4bf3b65e6d60ecd68d8d9423996b4b24b5c",
+    "6fc5bc36cdae9e0a0016ca5ebbd409e66c90001f2323bc0829d91d82f9a196b7",
+    "3d930975c5a965c79eee1db6cfc7033dce11d02afd129132380d2ecddf2386ec",
+    "32f2a7109f592d8e9c7af64386a3c68479807b8162f08ab7d9e0bb57d1f1a6fb",
+    "8872c6304ca7dc528b6ff9aea0a5fc37ad2cf9861447bc7fa8eba41e90d144ef"
+  ],
+  "not_opened": [
+    "f0b89de1d72eccf2d7c55673f0b3aa177452c2eefbe03f74709acafd4faa8deb",
+    "fa5028e7af4a7a28ca6986b2520e4b6064b94b7d9552f12ab6e04c19813be68c"
+  ],
+  "about": "ee4cfc8c64dc4423c3748b4eecf4a86f7eeefb94fe595c088144709b40897561",
+  "statement": "Let ℓ be a prime with a fixed isomorphism ιℓ : ℂ ≅ Q̄_ℓ, E a CM field inside Ω with a CM type, κ a weight of E, a ≥ 1 and h natural numbers. Let r : Gal(Ω/E) → GL_h(Q̄_ℓ) be continuous with image spanning the diagonal matrices, and P_w, for finite places w of E, polynomials over Q̄_ℓ such that for most Frobenius data (w, s), P_w is monic of degree a and kills r(s). Let ε : Ω → Q̄_ℓ be a ring map and A the place of Ω it induces, and suppose r is good at A and, for every local datum at A and every g ∈ Gal(Q̄_ℓ/ℚ_ℓ), every jump of κ at ιℓ⁻¹ ∘ g⁻¹ ∘ (its embedding on E) occurs among the Hodge–Tate jumps of r at A at g. If integers e_1, …, e_a are free and each is a jump of κ at ιℓ⁻¹ ∘ ε restricted to E, then h = a and P_w is the characteristic polynomial of r(s) for most Frobenius data (w, s).",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "a4777c8e1ca6c96e23e8a426c3d11592d1fcd9327f5d364cffb04d604f5da36b"
+  }
+}
