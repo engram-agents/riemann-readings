@@ -1,0 +1,40 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "0c88ce7fb65bbabf84ee672359a6f0e09583ee2a76e4e05652a38c0ad949ba0c",
+  "steps": [
+    "f6d6eab08adad9d051e9a9543248dd0c4d1b5ee001cc4d1067f17c9fd81c3a1e",
+    "bf7ec8491da93c3c245aac662a95eb423ffdee88dbeda4d033d87f79c0f5da66",
+    "27b6784c2f2f1989762c10c51abffe017893e0344168a02e6f070c734f24f500",
+    "cb690194b531771f2a0f263b8dc67032ab2cbae6a3a5a38285d39deb9e50fc5c",
+    "c39a7a2ae4384af38c99907cd3504a528c76c6d4e4b635841199019d33069841",
+    "d54fe77c932dda4e0bb34ff0d09807f592fe5a57f76df9d3c7320baf5e692ac1",
+    "fee82b63922d477ca615795d79bee3cc97fc4d7d00471b49b09a41bf98d0e0e3",
+    "74f0521544eb1c7afe173ffe8f8c68a04192d081d01b9144680471e06e62a09b"
+  ],
+  "uses": [
+    "887ed6058339b4af70b8f87ecce88d88e915c0ca591fc37a8446e049203b0dc7",
+    "6a3e1e08aa29638929e126ddc3de9602e3c380f0e3e8a34c2f63d5e8d3302b30",
+    "1abb87b4d910df0a8d6c8be74f22de6977e640f99950a01dd0c0677a69dbeefd",
+    "47add38c34c6112d7db17f9de1e9d6dba2cbc619b8ee8a22520d15a14d9b8c64",
+    "507caa2ad347509a01b51d9b5493cf06879ba93705fa402b4bbc381996f39e7f",
+    "8d25f30a5387e4a9172f9c905c973c4d7762957198f40188950e4ef2b3e4fc7f",
+    "d6005c47d8e70a0fb0e03a9acca2a21704537a87ffb57e7049219b87c4c78967",
+    "b3cf889317c9a68320d9c1ec94424269b2b251827837cf7ac40945b467162c1d",
+    "01d5ba215ec1347c5a3dc942bed9f4fd59db22949d72bcf9e12a73291d892ab8",
+    "58ae97ee057b1dd656c2c785602f8504e0f244d5175caa06a3adf20f058d3afb",
+    "95aa3e7cf7be54dec9eab3fbf8579b2ef3c413ec64ba7169680462fb554a6f3c"
+  ],
+  "not_opened": [
+    "dbb55e86e8a2975ba64ad28d581ec5e019727562d843668d7eeb8b4367d0dd38",
+    "74d362a4d76b6c88a6cc7bb084982ae6f57031ed71fcaedd5d96f0d680b0fd15"
+  ],
+  "about": "d79213fd2b4aebae83a438078e019b253d0dbc4a44b10a99cf3694893d8c9c8c",
+  "statement": "Let c ≥ 1 and j ≥ 1 be whole numbers. Then there is a whole number X with 1 ≤ X ≤ 2^((c + j + 3)^6) that is a Stickelberger bound for c and j: (i) for every prime p, some whole number b ≡ 1 mod c prime to p has (b^j − 1)(b^(j+1) − 1) dividing X; (ii) for every whole number b ≡ 1 mod c and every Dirichlet character ψ mod c with values in a domain O of characteristic 0 and ψ(−1) = −(−1)^j, there is w in O such that, for every whole number m ≥ 1 prime to b, (b^(j+1) − 1) X ≡ 2 w Σ ⌊b u/(c m)⌋ u^j ψ(u) mod m in O, the sum over 0 ≤ u < c m.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "f40ccb2978487ca2c57227ac31bc20d25449c3bae86c32c6de1b282e55357331"
+  }
+}
