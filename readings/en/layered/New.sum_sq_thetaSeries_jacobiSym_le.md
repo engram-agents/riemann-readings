@@ -10,7 +10,7 @@
 2. The constant claimed is the sum of `K` over all pairs: fix `T > 0`, `u ≥ 1/T` and `α` with every `|α(n)| ≤ 1`. {lean lines 542-542}
 3. Then `u > 0`. For `n ≥ 1` let `a_v(n) = u^(1/2) α(n) (−v/n°) w(n u)`; as the coefficients `α(n) (−v/n°)` have size at most `1`, the theta series bound makes `Σ_n a_v(n)` converge, to `θ_v(u)`. {lean lines 543-547}
 4. Multiplying two absolutely convergent series, `Σ_v θ_v(u) θ_v(u)‾` is the sum over pairs `(n, n′)` of `Σ_v a_v(n) a_v(n′)‾`. {lean lines 548-551}
-5. As `(n n′)° = n° n′°`, the Jacobi symbol is multiplicative in its lower entry and real, `a_v(n) a_v(n′)‾ = α(n) α(n′)‾ u w(n u) w(n′ u) (−v/(n n′)°)`. {lean lines 552-559}
+5. As `(n n′)° = n° n′°`, the Jacobi symbol is multiplicative in its lower entry and real, and `w` is real, `a_v(n) a_v(n′)‾ = α(n) α(n′)‾ u w(n u) w(n′ u) (−v/(n n′)°)`. {lean lines 552-559}
 6. So `Σ_v |θ_v(u)|²` is at most the sum over pairs of `|α(n)| |α(n′)| u |w(n u)| |w(n′ u)| |Σ_v (−v/(n n′)°)|`. By the pair bound and `|α| ≤ 1`, that is at most `(Σ K) T² u^(−2δ)`. {lean lines 560-571}
 
 ## About this proof
