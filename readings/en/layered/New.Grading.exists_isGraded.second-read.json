@@ -1,0 +1,39 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-06",
+  "order": "963f4ec69e2f33aeb3332b966bf27f57585541350fcf280c14e5935fa164648e",
+  "steps": [
+    "1937bed1efd06f35fd9b9cbb4262f4b9039f66ab0fe42f9c8ca42f8a90631fc4",
+    "1d5a9e9562eefe407990d122f70152ded4512eea20238b3f94ab32c15cf74397",
+    "14f121f0c21aa6b722d28cb58f3b39ae05ef690ca62e6f73ad3370a9da50d531",
+    "f4ee6089a4e18852a91c44911da22c9514050bc3572cf4b271f8d270c4c4f5dd",
+    "c98b80367b830c1b9658daa7194d66392d7879b3feac77266d16b1e9dcd938cc",
+    "8b2a0fd12737cab3975a19975c01e8b931f7762a413de5ee60c77b5a2a5ea0c8",
+    "cba07cd7bb7e10125ccd29769e73f5ce76ab673c74560fadfeda9c05f35769c0",
+    "9f470ce3bd1f3ecfa2e4ab15059b188239f2551be6c97fe8d019f4b94a5ffa08",
+    "ed276ca28e1514e7a78ed270dfd9a0aa68c30eb3fb9a14ee1ccae30e372d6f25",
+    "1566f6086369c391f47dd2a0062b3212eedb7f4924288a096ea7277bc8302618"
+  ],
+  "uses": [
+    "41ccb9a6c46ceb81410c57efd36d9c80e8b96352169908afe4868912bdd50a67",
+    "8beb48fd279c6fd30ef632ded730b59f562b968ccd6b0f6739a14007f9e97680",
+    "63cf97b476231cbb415c21ddac859386a831cf5555b5f1be721064f1f5b32b17",
+    "d69c2790eeb593da4a55a46b0da2b4486fd7c32ed085e78a35bf2453f16f7b79",
+    "c3f3c686d1d02424b024644296bd0e3f708f01088a2f8fc6bec6a29d418fd4be",
+    "a0091705ba3ebf9d5c72847269b0da528a52913178354e8f3dbb645ff21192ce",
+    "bcb090f78351138f99fe07fa51106e5385efc1dc7d0fdf311ee49d0b3822aa4c",
+    "8d76b51eebd75020a4387632974402cc21eb57cf3190d38b043add9abffca25b"
+  ],
+  "not_opened": [
+    "030ae4898d08df9a5c45cdae56ee551ef764e6563a0eac443d1139e723897fb4",
+    "ddde5e59e6bd96f696e2fbecd1021f92c54456f8188a62250a812537098c980e"
+  ],
+  "about": "265a51b0ef6bed8fdc6aa8d68af4ea060af267ad58a951f24bbcd0e33a1042de",
+  "statement": "Let `E` be a CM field containing a primitive root of unity of order `5040`, `V` a hermitian space over `E` with Gram matrix `J` and finite frame `F` (`Fᴴ J F = 1`), and `Y` a grading presenting `V` as a definite part plus a string, which gives each basis index a grade. Then for every point `g` of the finite adelic unitary group of `V` there is a point `u` of that group such that `(1, u)`, the adelic point that is `1` at the infinite places, lies in the unipotent group of `Y` (its matrix in rational coordinates, `F u F⁻¹` at the finite places, minus `1`, raises grades by at least `1`), and the lattice `Λ(u g)` is graded: it contains the part of each grade of each of its vectors. Here `Λ(g)` is the set of finite adelic vectors `y` with `(F g)⁻¹ y` integral.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-06",
+    "sha256": "8f2bf2b6f329850f169768c4445464672cb0decca575f32dec256ff171fbaea7"
+  }
+}
