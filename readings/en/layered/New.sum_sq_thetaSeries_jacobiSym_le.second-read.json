@@ -1,0 +1,32 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-06",
+  "order": "3e1fdc971613086358997f6f058a43094c941d93927d564b96933fe477fe782e",
+  "steps": [
+    "4c1d130f7c9b265d90ac74a5e66624bfa2e31018a8624b4c17382641707a1b21",
+    "3aad5d9220630620727913f4e738e4f1b94c001b6faf70f2d9a59d2e7daebd64",
+    "b45e09af78b6fc8d933a1ab3805f27f4d02cba2ba72c3def9538fb374691ee6d",
+    "93bffddbaedc964d99b575f0ad91ae1808f9d309aaa8cfce5d1aa8b72a270ce6",
+    "7e776d24ba4adc32857252c3dc455187ef6ee8422b9953a9e803044e37f3aabc",
+    "d45917f17fe0ce2c80bf48665bb1333a6d8fedce242877b647fe93263a93b5fa"
+  ],
+  "uses": [
+    "22c76c33d686c64899463530a4978c99150054e88f118ac6db56e08ba102cde9",
+    "1c0d5bbab5ab5b3376e30a3f282fc7449f13ad64f03d7a7bf48c4d95c7aed7be",
+    "d9443a9fbef1426296628595686d0ca398814f25d88e9d1adf34cc1d5f86a359",
+    "05fbe9e6fadbd9aeeddebc1af2b16e206f9a59c67fe1f606fd4e6b77c03f7bcb",
+    "35f9f9e32a3cffcef3e13d5c8af818ae4d80faddc2fe8c7e5d7403f33930e0cb"
+  ],
+  "not_opened": [
+    "6b66fbea4a20c67d6e04e957ddfa61897fd78b6d8c1696e7dcbc35c2aff6c05b",
+    "667fe5f89f5e51e3333afce6bff995d8e27e5aed6b2415b31d241bbfa6b3166e"
+  ],
+  "about": "4b5bc02b8be92082830897e502803252e025b319990c44e539d6ffccab8fe983",
+  "statement": "Let j ∈ {0, 1}, w(z) = z^j e^(−π z²) and δ > 0 a real. For coefficients α : ℕ → ℂ, a whole number v and a real u > 0, let θ_v(u) = u^(1/2) Σ_{n ≥ 1} α(n) (−v/n°) w(n u), where n° is the odd part of n and (−v/n°) is the Jacobi symbol. Then there is a real C such that, for every real T > 0, every real u ≥ 1/T and every α with |α(n)| ≤ 1 for all n, the sum over the whole numbers v with 0 < v ≤ T² of |θ_v(u)|² is at most C T² u^(−2δ).",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-06",
+    "sha256": "62fada79d75b50ea91678ab84f9a1f3745a16b2d957040fc833085023656419f"
+  }
+}
