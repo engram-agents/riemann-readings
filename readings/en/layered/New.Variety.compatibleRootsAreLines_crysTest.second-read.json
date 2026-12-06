@@ -12,8 +12,8 @@
   "uses": [
     "87c2959d1ba4ebf09f095812b56820a98ff2856edf9b7495cf843565b646f1c2",
     "256b34e9c554de13bb72adacb0387c8e80cbc23e9fb727421e28fe20aa7545d0",
-    "346c283e936cd2ac3ea0b3fcb7e931abe307851c72716ca8191b1dc1cc9c1528",
-    "0143cda02bf6a8ccba14162b9e399cb644103ecd0ad0b119a889627876992123",
+    "3d0944762ff314a9713c05f9bb4dbe01677a29f6e43763b1faab8257c720c67a",
+    "6069bbc97a74917cb5bd4d3aba906942cb002cb1adca3b9ca52c4ca5be600289",
     "b3094d2f7be16d3d709e6be63627ffd12a49283d3cee85820d2bbe243ad884c8",
     "b47366b7b71a88c2926e91c527d21d9dad449f1e02607cd65c30259213cebadd",
     "e4697686867641572c23d144485ec2a12a88a6170cb9779fda7f9280eb6aa2c9",
@@ -30,10 +30,10 @@
     "7a3e7f051a765a88aab82f1698b21ef26a5cbdf9b3a2bf2a4c292033b190a049"
   ],
   "about": "55989bb2875de1838512ce115af7cb7c55f8e41d293527d11dc34494f2eb48fb",
-  "statement": "Let p be prime, O_C the integers of ℂ_p, and A_max, with its algebra B_max, carry CrysPeriodAlgebra. Let c ↦ ε^c be the chosen homomorphism (ℚ, +) → (O^♭, ·) whose untilt (ε^c)^♯ ∈ O_C is a primitive den(c)-th root of unity. Call p-torsion-free p-complete A_max-algebras tests, let 𝔡(D) be the ideal pdIdeal of a test D, with D/𝔡(D) an O_C-algebra through integersToPdQuotient. Let A be a test and y a unit of A/𝔡(A). On tests D, let Y(D) be the pairs of a map f : A → D and a monoid map s : (ℚ≥0, +) → D/𝔡(D) with s(1) the image of y under f, the generator of ℕ fixing f and multiplying s by c ↦ (ε^c)^♯. Then forgetting s induces, in every degree, a bijection from the cohomology of Hom(A, −) to that of Y on tests × Bℕ (the homotopy quotient by the twist), with coefficients D ↦ B_max ⊗_{A_max} D.",
+  "statement": "Let p be prime, O_C the integers of ℂ_p, and A_max, with algebra B_max, carry CrysPeriodAlgebra. Let c ↦ ε^c be the chosen homomorphism (ℚ, +) → (O^♭, ·) whose untilt (ε^c)^♯ ∈ O_C is a primitive den(c)-th root of unity. Call p-torsion-free p-complete A_max-algebras tests, let 𝔡(D) be the ideal pdIdeal of a test D, with D/𝔡(D) an O_C-algebra through integersToPdQuotient. Let A be a test and y a unit of A/𝔡(A). On tests D, let Y(D) be pairs of a map f : A → D and a monoid map s : (ℚ≥0, +) → (D/𝔡(D), ·) with s(1) the image of y under f, the generator of ℕ fixing f and multiplying s by c ↦ (ε^c)^♯. Then forgetting s induces, in every degree, a bijection from the cohomology of Hom(A, −) to that of Y on tests × Bℕ (the homotopy quotient by the twist), with coefficients D ↦ B_max ⊗_{A_max} D.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-06",
-    "sha256": "5654781b081a4ba9126070401c889c33066949435dc217d3caf152bd63d0d9bc"
+    "sha256": "23d107568657eeeb853e4d099ec9b72683e896b9b72b690e39fe14d40fa1c0e9"
   }
 }
