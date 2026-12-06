@@ -1,0 +1,36 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-06",
+  "order": "6a5a421d0bba84018505f0ab7016233c4e1f78ebea85480c00012934faac770b",
+  "steps": [
+    "2974766f25f4028d6266ea14ded1c43a4c3bc72c8e1a7fcd9f3a1576e97ec772",
+    "0b135ab1053560d8889a7742101e9d29b30b896334dd403f1d3fd8a065eb6bdd",
+    "f320dc1f4207ffd3e5673645e61d36d28382a9433692b17e7b9b5a74c2db23d5",
+    "c51a750fe8f2cc7ed6ee7c00aa08f8678c90ff2ef5a4a101233adc948d847a29",
+    "7b452f191d0a97a70a28ea70fd51eb67f4110000be4a93e04efffef08d93f03a",
+    "85d2aa1188184d1fef7979c8f4fa5aae9639eeeb0e4b6239377e9284549d7f93",
+    "85d551f802459d5efff082de93359268c05793c09331c9db3a841abda4431886"
+  ],
+  "uses": [
+    "75448beaf457e713f90c672aa2fd6ff8c725aa3d59f25f9abaf78827b4c0d80c",
+    "53b78e1db7dc9a710bdd7165f18fa61e4471f7a3ba207e278659e9f348c83b0f",
+    "f398c54be62c2049f085c89dce4fda8b3f6aa5fcdc45c26c17f6b6fa7d9285be",
+    "b0e7341358e70e6160df8882cf18879da069d8cfc30bd6695ee4972cb7161e3d",
+    "e1c175389714baec3e166f50880480aff86b71a659dd485921fa86ea823960b7",
+    "22092d64efaa79b17ed514446f9afbaf6282fdb984247d4b4a5ec3720cee92d5",
+    "e29f02efde38c9db93337bc749cc8d07b28f1378ddfffec79b593a3f56292e8b",
+    "5fbbcbde7ceafa25e550c50835e3c3ae73ee32cbd9d252e9ff8bffb3bee09ea1"
+  ],
+  "not_opened": [
+    "ed5b7df61c5c8be5b1e5c79ffbb2771d035c7ad113b6dc237f937d3c02df5c6a",
+    "aaeba9ed3bc4a7a465dff047282db37700a92f9f632534a4c8ec21b7ed3e1860"
+  ],
+  "about": "c96faf22cef22779a0894d65a8eabe4fa8c207352830c9d4004c9038a8cd58fa",
+  "statement": "For admissible data `D`, a lift index `j` with hermitian space `W_j`, a twist `ϑ`, let `glue_ϑ*` be the adjoint of the gluing map from tuples of forms on the space `V°`, one per choice `i`, to forms on the space `V_j` of `j`. Let `w` be a finite place with conjugate `w̄ ≠ w`, off the level of the pair `(j, ϑ)`, and `φ` a false lift at `w`: a form in the image of `e₀` (the sum of the good tuple families' idempotents), killed by the Hecke polynomial operator at `w` at the lift's Hecke root, and orthogonal to the theta lifts at `ϑ` of good forms on `W_j`. Then for any `i`, `g ∈ U(W_j)`, `u = (glue_ϑ* φ)(i, ·)` has pairing `⟨u, θ°(g, ·)⟩ = 0` with the theta kernel of `(W_j, V°)` (6.2.294): a sum over the classes `c` of `U(V°)` of kernel values at `g` and `c` built from the conjugate of `u(c)`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-06",
+    "sha256": "176cc2bee1af25065a205f211a29f9e099a8897ff7e85fdeb58ae6ac423e2ca6"
+  }
+}
