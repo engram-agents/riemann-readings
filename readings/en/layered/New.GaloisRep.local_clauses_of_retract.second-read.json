@@ -10,14 +10,14 @@
     "64a6bddc62c3d12a10844570ddd2fba9a9416d9ef8eb763d6d46078c42623351",
     "8cb17bc37aab6da6e709f2a755a09e0ddf7888bfa9c62b77dea193577becc376",
     "6d36f4f5dd0ca985c4d8626ffa2552ddcbd4ff6a03b5b07559c3ef156d78814d",
-    "0c2801a4bdb1bbf98824b1539ee5c4fe3eef281062bc3a72f9725bb1a395acd6",
+    "e0bd70d65999951c715c0d320c2126ee08de8997eaa1f1326a978795e161d837",
     "65ad3670dcf01fa26b05897a5b72a398dae4349327c1323538ebbce8faf5661b",
     "445ed2947d58f4ee2fd9342cac476d9bb6ba4f82bec1cdc14e7603e1d16c2302",
     "b02b4a14675b221d66a5253a2ce4437b0bab92b1e2d4a55cbb7037dc7c982936"
   ],
   "not_opened": [
     "e8caaf13cd07a91156c83a8803a8f0523b84778e2e386caeef08f8b851ab5877",
-    "0d80dec0d019002ff4adf362bbd2fcb15bdf7f2857ad378651fc4ec28e310723"
+    "cfb2ccba13395310bf9651d547fedf7736c1254a367330fa2ec23b68b2122e28"
   ],
   "about": "9865373118193cc579addad5bc4717a0f5ab88f823145292d07f9fe24f82dd08",
   "statement": "Let ℓ be a prime with ℂ ≅ ℚ̄_ℓ fixed, E a field and E′ a number field in Ω = ℚ̄, ρ : Gal(Ω/E) → GL_I(ℚ̄_ℓ) and ρ′ : Gal(Ω/E′) → GL_I′(ℚ̄_ℓ) homomorphisms (I, I′ finite), and A a place of Ω. Let c be an automorphism of Ω, i : E → E′ a ring map with c(i(z)) = z on E, and φ : Gal(Ω/E′) → Gal(Ω/E) an open embedding with φ(g) ∘ c = c ∘ g. Let P, P′ be I′ × I and I × I′ matrices over ℚ̄_ℓ with P′P = 1 and ρ′(g)P = P ρ(φ(g)) for g in a neighbourhood S of 1; A′ = c⁻¹(A). Then (a) if ρ′ is of finite type at A′, so is ρ at A; (b) if also PP′ = 1, for all R ⊆ ℕ × ℕ and J mapping embeddings E → ℂ to integer multisets: if the Hodge–Tate jumps of ρ′ at A′ are R-related to σ ↦ J(σ ∘ i), so are those of ρ at A to J; (c) for s ∈ S, a polynomial over ℚ̄_ℓ killing s for ρ′ at A′ kills φ(s) for ρ at A.",
