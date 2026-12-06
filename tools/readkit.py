@@ -20,6 +20,10 @@ usage: readkit.py kit NAME --pub DIR --src DIR [--out DIR] [--repo DIR]
                                                              DIR/NAME.md (default DIR: drafts) as a skeleton: every free text is TODO
        readkit.py check FILE.md --pub DIR [--repo DIR]       the repository checker on one reading, then refuse any TODO left
        readkit.py doc NAME [NAME ...] --pub DIR              display name, file:first-last and the whole doc-string of each star
+       readkit.py cite FILE PATTERN [--src DIR] [--regex]    print `FILE:LINE: TEXT` for every line of FILE holding PATTERN (a literal
+                                                             substring; a Python regex with --regex), then `N matches`; exit 1 on none
+       readkit.py check-cites DRAFT --src DIR                check every `File.lean:N` or `File.lean:N-M` cite of a draft: the line exists
+                                                             and holds the words quoted on the draft line (see RK-CHECKCITES)
        readkit.py --selftest
        readkit.py --help
 NAME is a Lean full name, the public name of a `_private` declaration, or a star index (digits). Exit 0 done; 1 a refusal (an
@@ -127,6 +131,8 @@ BLOCK_STARS = 300          # records per lean/NNN.json
 USAGE = ("usage: readkit.py kit NAME --pub DIR --src DIR [--out DIR] [--repo DIR]\n"
          "       readkit.py check FILE.md --pub DIR [--repo DIR]\n"
          "       readkit.py doc NAME [NAME ...] --pub DIR\n"
+         "       readkit.py cite FILE PATTERN [--src DIR] [--regex]\n"
+         "       readkit.py check-cites DRAFT --src DIR\n"
          "       readkit.py --selftest")
 
 
@@ -769,10 +775,172 @@ def cmd_doc(names, pub):
     return status
 
 
+# ---------------------------------------------------------------- cite and check-cites
+
+CITE_RE = re.compile(r"(?<![\w/.-])([\w][\w./-]*\.lean):(\d+)(?:-(\d+))?")
+_SPAN_RES = (re.compile(r"`([^`]*)`"), re.compile(r'"([^"]*)"'))
+
+
+def _cite_parse(argv, valued, flags):
+    """(positionals, options) or an error string. `--` ends the options; a token `--` + a letter that is no known option is refused,
+    any other token starting with dashes (a Lean comment such as `-- Alpha`) is a positional."""
+    pos, opts, k = [], {}, 0
+    while k < len(argv):
+        x = argv[k]
+        if x == "--":
+            pos += argv[k + 1:]
+            break
+        if x in valued:
+            if k + 1 >= len(argv):
+                return "option %s needs a value" % x
+            opts[x] = argv[k + 1]
+            k += 2
+        elif x in flags:
+            opts[x] = True
+            k += 1
+        elif re.match(r"--[A-Za-z]", x):
+            return "unknown option %s" % x
+        else:
+            pos.append(x)
+            k += 1
+    return pos, opts
+
+
+def _file_lines(path):
+    """The lines of a UTF-8 file (no line ends); raises OSError or UnicodeDecodeError."""
+    with open(path, "rb") as f:
+        text = f.read().decode("utf-8")
+    lines = text.split("\n")
+    if lines and lines[-1] == "":
+        lines.pop()
+    return [ln[:-1] if ln.endswith("\r") else ln for ln in lines]
+
+
+def _collapse(s):
+    return " ".join(s.split())
+
+
+def _cite_refuse(msg):
+    _err("readkit: " + msg.replace("\n", " "))
+    return 2
+
+
+def cmd_cite(file, pattern, src, regex):
+    path = os.path.join(src, file) if src is not None and not os.path.isabs(file) else file
+    rx = None
+    if regex:
+        try:
+            rx = re.compile(pattern)
+        except re.error as e:
+            return _cite_refuse("bad regular expression %r: %s" % (pattern, e))
+    try:
+        lines = _file_lines(path)
+    except (OSError, UnicodeDecodeError) as e:
+        return _cite_refuse("cannot read %s: %s" % (file, e.strerror if isinstance(e, OSError) and e.strerror else type(e).__name__))
+    hits = [(k, ln) for k, ln in enumerate(lines, 1) if (rx.search(ln) if rx else pattern in ln)]
+    for k, ln in hits:
+        print("%s:%d: %s" % (file, k, ln.rstrip()))
+    print("%d match%s" % (len(hits), "" if len(hits) == 1 else "es"))
+    return 0 if hits else 1
+
+
+def _spans_of(line, cite_start, cite_end):
+    """The quoted words of one draft line for the cite at [cite_start, cite_end): backtick and double-quoted spans, in order of
+    position, without a span that contains the cite and without an empty span."""
+    found = []
+    for rx in _SPAN_RES:
+        for m in rx.finditer(line):
+            if m.start() <= cite_start and cite_end <= m.end():
+                continue
+            if _collapse(m.group(1)):
+                found.append((m.start(), m.group(1)))
+    return [text for _pos, text in sorted(found)]
+
+
+def _check_cite(src, path, n, m, spans, cache):
+    """(source text or None, status line) for one cite."""
+    full = os.path.join(src, path)
+    if not _inside(full, src):
+        return None, "FAIL path outside --src"
+    if not os.path.exists(full):
+        return None, "FAIL no such file"
+    if full not in cache:
+        try:
+            cache[full] = [_collapse(ln) for ln in _file_lines(full)]
+        except (OSError, UnicodeDecodeError):
+            cache[full] = None
+    lines = cache[full]
+    if lines is None:
+        return None, "FAIL unreadable"
+    hi = n if m is None else m
+    total = len(lines)
+    if hi < n:
+        return None, "FAIL bad range %d-%d" % (n, hi)
+    for end in (n, hi):
+        if end < 1 or end > total:
+            return None, "FAIL line %d beyond end (file has %d lines)" % (end, total)
+    source = " | ".join(lines[n - 1:hi])
+    if not spans:
+        return source, "unchecked (no quoted words on the draft line)"
+    label = str(n) if m is None else "%d-%d" % (n, m)
+    for sp in spans:
+        w = _collapse(sp)
+        if any(w in lines[k - 1] for k in range(n, hi + 1)):
+            continue
+        near = sorted((0 if n <= k <= hi else min(abs(k - n), abs(k - hi)), k) for k in range(1, total + 1) if w in lines[k - 1])
+        if near:
+            return source, "FAIL words not on line %s; found on line %d (words: %s)" % (label, near[0][1], sp)
+        return source, "FAIL words not on line %s; not found in file (words: %s)" % (label, sp)
+    return source, "ok"
+
+
+def cmd_check_cites(draft, src):
+    try:
+        dlines = _file_lines(draft)
+    except (OSError, UnicodeDecodeError) as e:
+        return _cite_refuse("cannot read %s: %s" % (draft, e.strerror if isinstance(e, OSError) and e.strerror else type(e).__name__))
+    cache, out, k_cites, failed, unchecked = {}, [], 0, 0, 0
+    for dl, line in enumerate(dlines, 1):
+        for cm in CITE_RE.finditer(line):
+            k_cites += 1
+            path, n, m = cm.group(1), int(cm.group(2)), (int(cm.group(3)) if cm.group(3) else None)
+            spans = _spans_of(line, cm.start(), cm.end())
+            source, status = _check_cite(src, path, n, m, spans, cache)
+            out.append("%d: %s" % (dl, cm.group(0)))
+            if source is not None:
+                out.append("  source: " + source)
+            out += ["  words: " + sp for sp in spans]
+            out.append("  " + status)
+            failed += status.startswith("FAIL")
+            unchecked += status.startswith("unchecked")
+    out.append("%d cites, %d failed, %d unchecked" % (k_cites, failed, unchecked) if k_cites else "0 cites")
+    print("\n".join(out))
+    return 1 if failed else 0
+
+
+def _main_cite(argv):
+    cmd = argv[0]
+    parsed = _cite_parse(argv[1:], ("--src",), ("--regex",) if cmd == "cite" else ())
+    if isinstance(parsed, str):
+        return _cite_refuse(parsed)
+    pos, opts = parsed
+    if cmd == "cite":
+        if len(pos) != 2 or not pos[1]:
+            return _cite_refuse("usage: readkit.py cite FILE PATTERN [--src DIR] [--regex] (FILE and a non-empty PATTERN)")
+        return cmd_cite(pos[0], pos[1], opts.get("--src"), "--regex" in opts)
+    if len(pos) != 1 or "--src" not in opts:
+        return _cite_refuse("usage: readkit.py check-cites DRAFT --src DIR")
+    if not os.path.isdir(opts["--src"]):
+        return _cite_refuse("--src is not a directory: %s" % opts["--src"])
+    return cmd_check_cites(pos[0], opts["--src"])
+
+
 def main(argv):
     if argv in (["--help"], ["-h"]):
         print(USAGE)
         return 0
+    if argv and argv[0] in ("cite", "check-cites"):
+        return _main_cite(argv)
     if not argv or argv[0] not in ("kit", "check", "doc"):
         _err(USAGE)
         return 2
