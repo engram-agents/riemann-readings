@@ -1,0 +1,43 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-06",
+  "order": "b14fa1a326e01ebfb8e1ba5014f8b66480168752893410a062d82af8dd4a7e98",
+  "steps": [
+    "d9f018f41addd3b8a7aee7c7a056b1cc20fefe5ee65a9a98768a2f90a80a5f12",
+    "6263c5d5f5a1341e9541fe0949cd8f5cb4d5e6e310938bccaf08da0626464dfa",
+    "da84ded653af83d85ab54c306d217695d70421819034d01f9c275f4c28746d78",
+    "e864759dddc0b28020ea9ad73ff6fd9808c4fd057ce61225da2b6f3bce6627fb",
+    "5a0368a6c04892518eb1a6d1f91c246a51e028318e69bc0a2279d9fb3f852be9"
+  ],
+  "uses": [
+    "61dd36516ab14d9fe8d9cbe6f9fadb58cc207958b99de3a4c69c2cfb0f423f21",
+    "b51f2d8d8306ee7e7639d00f070f230edc99a0104046f75732988e152d820ef1",
+    "a131564e4be4057ad6edaa9f061286a4fd7aaa5222542c9732f98ced117422b2",
+    "5601a3f53d8acce6dd518c12f7e55fc979df3d1337c87b6eb063307dc1819a1f",
+    "b126d650a302026d8656f044d026cb52643ea53c9d60a6d94da604e9ed94233b",
+    "cf1f5e837fce33991576c55d864c96058b81e071aa44c1ef04b4251229a124c7",
+    "f67b08c38475ace8cdbcdcf9130a14ee8f367b722f388b8accd457aa04952de1",
+    "934babc3b759cbddba9bcc6bb1d7b98b3e67fa524f934d015211e5256cbdfae3",
+    "3e16a2b5c297c79da60bb0136f89852a11d5e927817ff5ba0418ee1002ba78a7",
+    "ddbfbd83ee6605a85e88a391e961e82efcb9f568c7f3c39554ca2c71d79f17ee",
+    "8fbfeeb4e2a9e599e510200766c5474c9e2eb21f7e97578babf84234952d5954",
+    "8e41ed8204d2af9d17cbfb7ccfb00cc937eefe1955a16c0776b96a1230c10c9d",
+    "9a3e98aedc19b8331aaa198b31aadb45a71407273203ab6089b90b38419be514",
+    "1a34b17b88f664dbdf41476fca7d81bc80e1d86706e19885fd7c37e366e362f7",
+    "cf5b5236b7e6935fc2ca4279ae15f3c70ba76c8f62751e03a475fe268d91d70b",
+    "2899284d7fa1b5e21c827e426326364bfe965687e49240bf909e3ea2c42685ff",
+    "92c90b11f2fb112ad6aa01b782b7d54e467c9b520b8c95dc94ae4659dbc99138"
+  ],
+  "not_opened": [
+    "1177dc786358bff5307420f9900f010bc5be1e6aad7c488d159c9a007b2cfe32",
+    "f708c7036f60d2afcf266cf41873256f7e1aebffb4c5a649f6dff070e26e657a"
+  ],
+  "about": "6b555dfffeab267474fe922ff0b2eb17010e8bb0fc9d00cd9f538c9f0ad8bce2",
+  "statement": "Let ℓ be prime, R the integers of a finite extension of ℚ_ℓ, Γ a group, 𝒥 : Γ → Gal(Q̄_ℓ/ℚ_ℓ) a homomorphism and open embedding by which Γ acts on Q̄_ℓ, χ the cyclotomic character. Let L, L′ be potentially crystalline lattices (finite free over R, R-linear Γ-action), b : L′ ≅ Hom(L, ℤ_ℓ) ℤ_ℓ-linear with b(g u′, g u) = χ(g) b(u′, u). Let m ∈ ℕ, q : L → V ℤ_ℓ-linear, equivariant and onto a finite discrete Γ-module with kernel ℓ^m L, and r : L′ → V^∨ = Hom(V, Q̄_ℓ^×) (gψ = g∘ψ∘g⁻¹), additive and onto with kernel ℓ^m L′ and r(u′)(q u) = ζ^b(u′, u), ζ the fixed primitive ℓ^m-th root of 1. For a group Y of continuous cocycles Γ → V^∨ and Y^⊥ the cocycles Γ → V with evaluation cup product 0 in H²(Γ, Q̄_ℓ^×) against all of Y, #Y^⊥ · #Y divides ((ℓ^m)^δ)^(2 + ι), δ = rank_ℤ_ℓ L, ι = index of 𝒥(Γ).",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-06",
+    "sha256": "8c45a93253e9a23683b031cb267c08deb7988c2fec49db1a52bfb1d450e615dd"
+  }
+}
