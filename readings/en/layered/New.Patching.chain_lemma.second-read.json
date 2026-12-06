@@ -1,0 +1,40 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-06",
+  "order": "0ad728469b7b373492662fe7949c0e32ff0874ae3029ff0ae631262714de6959",
+  "steps": [
+    "f57f118b80a37ede96e929f43a8ee0dd7f6dc5f9ad4b4defd5b473c99cc4e7fe",
+    "fbdced0708a7dab2b91fce42352100b7c82f6880de3767b8b1d5804933a7fc05",
+    "d0d948b2217d35bba649a917cfd02aebf41dffdb9d7f0a0c6644b28828d75fa3",
+    "a82a7e7242358dbd89cd74f0f55a350a4f7f864b07981168c958b24b4097104c",
+    "d6cfeebae8f07a6b7c3eb2fee74fd67baf2e7e6250b3244e54df93fb8f81995d",
+    "859fae3288964ce893b8e759452a4e47dab103e185e9b2dd2082305b33203d5e",
+    "eb16495aad9c0ffb6e327be7498f071a31a800bb32e4a0d4e74abe1fbfffe111",
+    "fc1321189bb68366890d85c3917f4dcf942d8e5234c1d907e6a1762c85e18ac5",
+    "ec5bbd78ed450ce60e4d6a2d83dd63dbd42e741bbe20543f3b5ddbb241b8bb58"
+  ],
+  "uses": [
+    "935d558672d94bb35cef135700cb19add62db1dfb48115bf25de872893aba212",
+    "0540b10f5730627cc5c189432de38cc8cbae6955d8ec72ae4223f22afd1178f5",
+    "c7b5b7f99cf549d09d2ac1bcbc14561aee3f72f992c88ff73391a7e81e8878e5",
+    "4da4dcc4c1bbf32a8b026e7f3b9fd19ec68ac1a4187c3c3a253db1bdacfa14c7",
+    "53eba58d6a3132ba738a31b936bc0426718e4d7f449e111619bc48bf1eda87ee",
+    "af29260e36211607907b711a1736564969b4cf66fcb6dad2961b4f09bd5875c0",
+    "32975cf88a8379751633780f029ae2f96b619e4dcd9b5fa6402aaec0b45bbd9a",
+    "331f2aa979711e4964a6255a0998946d9b97b38538c3f48d0e9f44696b4defb3",
+    "b5cb407a760c24d967a4d250c323d71548bf3affdbb1fee33fc2a8b5e0b42f29",
+    "4582ac84eaa85d9fba3a3bb9cddab51fa764c6fb1d85ec5910a47ef7f9dd0ef1"
+  ],
+  "not_opened": [
+    "93fc2fd3fe631ef329093f00913aef4d12cf3085d46f7e58ba740922e01ba622",
+    "4c9098ba137bd56a97180b764b7b25b9c0ce40ed8b79f4a5766102acc810cd37"
+  ],
+  "about": "047912dc5595c9ddc8827aa57ea88d100e340a8d64e77b9c5cc948c1ca57b3b8",
+  "statement": "Let w be a finite place of a number field E, of norm q; N ≥ 1; ρ a smooth representation of GL_N(E_w) with a positive definite ρ-invariant sesquilinear form B; and v ≠ 0 a vector fixed by GL_N(O_w) with T_j v = λ_j v for the Hecke operators T_j at level GL_N(O_w). Let P = Σ_{j≤N} (−1)^j q^{j(j−1)/2} λ_j X^{N−j}. (a) If c is a root of P and qc is not, then |c|² ≥ q^N/q². (b) Let I be the pro-p Iwahori subgroup (matrices in GL_N(O_w), upper triangular with ones on the diagonal modulo the maximal ideal) and U the Hecke operator of I diag(ϖ, 1, …, 1) I, for a uniformiser ϖ. Let δ ≠ 0, k ∈ ℕ and R a polynomial with P(X/δ) = (X − 1)(X − q)⋯(X − q^k)·S for some S dividing R. Then B(v, ((δX − q^k)·R(δX))(U) y) = 0 for every y fixed by I.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-06",
+    "sha256": "104ba67470cb533a6fd5fe8e2cabc9f566879edd4ef8a2ef4e68d410dba23e17"
+  }
+}
