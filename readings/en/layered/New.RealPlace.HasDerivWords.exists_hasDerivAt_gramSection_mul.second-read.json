@@ -1,0 +1,30 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-06",
+  "order": "06f33edd83888dca69e9aa6c2f70eead6c76816ba0e90c1775e00ab48dba8fc5",
+  "steps": [
+    "2764a64f874dc212b139305211a8ceedc8e7780cfff62bba5a1cdc1756a40339",
+    "adbee2eaeff09683ce3cee43b0a2d905cad7180af3270ec4452f21ea21e24794",
+    "df9c854f551d544af83e9babaf531d8742d8da61732a3f85a5503cbc54b27065",
+    "ee5227bf6138b51331fd416d5511965b017853146598e151d9b045f2b0bbb57d"
+  ],
+  "uses": [
+    "c5e512e72db756d725878f8746028690b1084bb3e2bd3f2bb874ca1c08972505",
+    "51f3e1b735a6f0a2e349f90d82ab1b9985eefe4dec85f860465e20ad3ec0388c",
+    "41dbc76482ffbc401a6e4d836a978713e2cd21f9382a680fca76c71bfc573856",
+    "f76d1296ebe4eb726592575921361ee0a3da92546b7b45b3434c332f7ae417ec",
+    "37865c12496a4581760f19dd9c188fba68b2d15c6e2619820115180e40a3b2f5"
+  ],
+  "not_opened": [
+    "a1fe6e7d23494d2c1e6eed5235f31094ecc68b97a8a5282697047c0841aaf825",
+    "230dfcc50275fd162c96f4c41f7ea05f2586c3273f02a6251b1cf621bd97398f"
+  ],
+  "about": "9aca8b20026d721b463b180443311b1601261d8f86c9c609033525b2fd699ffe",
+  "statement": "Let G₁ be a shape's group, I and L finite types, and V w : G₁ → ℂ^I, one for each word w over L, with HasDerivWords V Λ: along a curve γ in G₁ with γ′ = γ X and ‖X‖ ≤ C near any time τ, V w ∘ γ is differentiable at τ, with derivative of norm at most Σ_l Λ C ‖V (l :: w)(γ(τ))‖. Let 8 ≤ P, Z a complex n × n matrix, n = ϱ + 1, and every Y at distance less than P⁻⁶ from Z be invertible with |ξ| < 1, ξ the last diagonal entry of Y⁻¹, and with ‖Y‖, ‖Y⁻¹‖ and (1 − |ξ|²)^(−1/2) at most P (operator norms). Let p be a curve of such matrices with constant derivative p′, 4 ‖p′‖ ≤ P², and p(s) that close to Z, and let k ∈ G₁ with ‖k‖ ≤ P^20. Then for every word w, σ ↦ V w(γ_{p(σ)} k) is differentiable at s, with derivative of norm at most Σ_l Λ P^85 ‖V (l :: w)(γ_{p(s)} k)‖, where γ_Y = gramSection Y.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-06",
+    "sha256": "1031017001e57f268d34fd46b11f63437f611fc89d8f4b8391b16921b377bb6a"
+  }
+}
