@@ -1,0 +1,40 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-06",
+  "order": "0766d373840376a1a8ee17b1a17c1648b217a2bb6fca8788745acd5fe0c49299",
+  "steps": [
+    "29be4826df6151d06ad7a8bd7ee15b5e98b02551380c0685d2d07e5b93fd121d",
+    "7e68d0dd213d2d953a4e4acc1c2baa17210105b890329244a252062a3d07024c",
+    "1605fd912ecc0755cef8dc07b5ccdb4f141045af5964d1901636735f8c4d76c7",
+    "3d4f34ecc7c8a61e8df8072af3d65191ca5466015d57f6cad44a26bec26fc1cb",
+    "ca9744db0a58acd0999e2cf22b05ec8a64eaedf06954fae274f45acffb9b58b8",
+    "06e2d6ac19fe476e3857de75993e98cc9443facca47ed82a8330fdd0766572fa",
+    "27e560cdb6cab52fd1128953b50e2c23bebcd3978485d946b03532789e0de431",
+    "b97874dcc530b040ba90570499950369163d2ecaecb2f86f34a1d586b6c87f69"
+  ],
+  "uses": [
+    "1abf10c43fd4302af199fd612c1694d37c7b4e4172f179b3b8a997268aafe8f1",
+    "dad34bc8621c3e8d931a4b92d06263f8496a620adf55b3296e356a211bcb5ea2",
+    "9d704db2762ef9fdd4909e32c4f1dc0713d16238bde42b28b47fa30b4dd5bb7d",
+    "efc04030ad1034e12d2d31954d329968868570311df3a47d2a30157c88bbc2f1",
+    "00da0f13c5db286bf730c0865bd74fa2805949bd6ed2e248e8a335374603d1dc",
+    "690164acf1a8ec7957734bcc4a367f46a27f50557fde3d60422cf599f6ab2746",
+    "077c280575269b8c6d1881891f5d222154e2364a09bff987b2de91c2b58253b1",
+    "3a874e32e2846fe55017a2cbcdb308c45237ce8ad21dfc72df63b0dcf45c365f",
+    "27cd2cb2127e559fbe00930c268e842239da7ebeb99289ac7e3d1760bc7b7b23",
+    "6e3cf18320f86ca5f6e567e8b6fa8ab7fd847aeaed827b218039c4112f051dfa",
+    "b2234ef0b5052b1a632543f3c392ec1a8a42fdf5bc21fe615285a49690895b4a"
+  ],
+  "not_opened": [
+    "eb983ac9d0aca8f28d462f47dc8bba67ac4536515315dbb20fb601f544cf85b7",
+    "cf075cb765c07acb21a376313330b4bf5ae382a682ffefd104576ea662021c0d"
+  ],
+  "about": "359ddfa512132b33c90404e6fd2111c9fca2aeff7ae46deda3ca7778a14d9f6b",
+  "statement": "Let E be a CM field with Weil data, κ a finite set with n = |κ| ≥ 3, G_f the unitary group of x* x over the finite adeles of E, Γ its rational points, K a level (an open subgroup of the stabiliser of Ôⁿ in G_f), Φ₀ ≥ 0 locally constant, K-invariant and of compact support on the finite vectors, and α ∈ E self-adjoint with α_v > 0 at every infinite place v, α_v the real part of its CM embedding at v. Then for every h ∈ G_f the sum of Φ₀(h⁻¹ ξ) over the ξ ∈ Eⁿ with ξ* ξ = α converges, and its class sum of level K (over the double cosets Γ g K, each weighted by the inverse order of Γ ∩ g K g⁻¹) is the class sum of 1 times |D_E|^(1/4) times the product over the infinite places of πⁿ α_v^(n−1)/(n − 1)! times the density of Φ₀ at α.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-06",
+    "sha256": "6b4f8f8de46bfa0d278052abe66cb31168aff645c048d461438d47810e2f3767"
+  }
+}
