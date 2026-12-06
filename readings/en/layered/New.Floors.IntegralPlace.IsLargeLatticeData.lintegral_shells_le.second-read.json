@@ -1,0 +1,41 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-06",
+  "order": "272a6796155168311f65da328c6d6b3f596ca7953e70cbba15c392340aa3376e",
+  "steps": [
+    "1f98a68a6b0afe5312a176649308b6a0327dab7dc66f8f1f508d034791135419",
+    "63debf43c5ec43ab2cfc8d3f2c39cf3fad7f565149c1972bfb5afcae4726f126",
+    "f5e997a81f47745ac5045530af42b997b62a51b1c26ff76c442ddb3c4886edd1",
+    "72c8c4a3c43be71c8e954278508da0cba71a8ae70d73bdfd76b09ac325fe39db",
+    "51718a751a6866826b3f88b9b04b8df16b798bf71fef39c6308b9797ddfbd44d",
+    "14892207590ad849a0a1c9376d77762d24486cf52e3e60fc26919a47ad145a97",
+    "d552887254c728acc1e0e4a797da93a69d3551ae13c4f74899d3520c6dd12106"
+  ],
+  "uses": [
+    "3b13ae41613c8f83994814c5f9db076bb93dd514e32f7d4809b6b7cdbd635032",
+    "9f74266bda6189a403b4806ced240d0efa0e2b9a578e21c4008db29d2b873736",
+    "43a0f4e89a0c6912242f3a9908d19c590b7755f1144020d88952c6628c17f778",
+    "9bf20cad8d50462b4a9ee925ca44b35cff63efd5f9d5fef0740441933d6f19c2",
+    "7b3b2fb04b1ba9fc707d0ad97ac89d9e12d663a410235e5364bc3c22f24e1516",
+    "af6ff633b415ab88013fd000e234b49d838c8b2a73794829310097817eec2e24",
+    "eeecde41d9a76d810f9d0d9f5bf81fcccc019c79b4f134503205d8810874a270",
+    "9bb4672f72837ec95895bfb58bdb65b5b68d6188d1d3bcf198aac72ab143606c",
+    "58e7962651000ada82ce490d625681e6b7e725f949c8d25456803f97dd36bfe2",
+    "bd879df84779ebd1f49281925b508e81f743b673caea6c484060efad216257aa",
+    "f26c0a631898414860af533e535fd496b38bba50d9ee38667d719f77215c9be6",
+    "0cc39105389c542f469a31c607deb96a65c859ec0543906ea7e7b0fe995b194d",
+    "55918523a190f59c343d2eb7ca4b3b93b8952d0883bef3e5c887e3b879ddf2e9"
+  ],
+  "not_opened": [
+    "ddac55520dfdfabbdfa488b82444904a932787eba3593898f9d93fbdd3fcfca3",
+    "cc3873caf53f02fd8e6902d1cb7a3b6ec6c580ec6bc97f955c0034255f4ef61f"
+  ],
+  "about": "5c327a6dec9a844f96360371e3d84a53996b259bf1d482ca47d097bb0c7cc927",
+  "statement": "Let F be a large lattice datum at a finite place, with level unit g, ring of integers R, unitary group G with its Haar measure, and a shape with ϱ hyperbolic planes, n = ϱ + 1 and definite rank k. Let Z be a group with K(g) ≤ Z ≤ K and W its Bessel vector. Let Γ be the gauge of scale α, for an integral self-conjugate unit α, with constant Λ. Let p, q be heads of length j ≤ ϱ for Γ, let g⁻¹ have size 1 if j ≠ 0, and let ℓ be a natural number with ℓ + 10⁸ n⁴ ≤ k. Let φ : G → [0, ∞] lie below the form majorant Φ of p, q, W, and let ε ∈ [0, ∞] be such that, if ε < 1, φ(y)² ≤ (ε^s)² P(y) at every position y, where s is the volume exponent and P the weighted square product of Γ, p, q, W. Then the head density of p, q times ∫ φ is at most min(1, ε)^ℓ · Z.massRatio · Λ^(10⁹ n⁴).",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-06",
+    "sha256": "c6443ed856899245fee7d1e8724d6ebdc93fced1352678a0546703b0215093d3"
+  }
+}
