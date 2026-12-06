@@ -2,21 +2,21 @@
   "by": "Borges",
   "second_read_by": "Halley",
   "date": "2026-12-06",
-  "order": "e3ee7b119c283f8e9774d34e0b2476da276f513689b2a6ad69f3f8318f287b41",
+  "order": "d3f4c318fa1744e3deaf390bc4d704648852a71a172419a6f66e451f35347858",
   "steps": [
     "e17178d75ddae3ea2842e7f21defd91cc274abd786ae4229260a2de75273cb36",
-    "a6c323a3052293199fd8cdb60b415d5fe259af7b8c65fc4fdd27ece33c4a7c8e",
-    "e961408b3626edd086b0e0b6a7a99bf5cad12c52bfec3d8eaf90500364fb8fab",
-    "ba0a1ab2d00be53c5cbef0ee3a4bc2047a8bd110da39e1cf7b88e8e2aa6e3119",
-    "5e989dd02e2346b5dbbb7aea07e416f92f28205a59b4781c4ee1d266c2013178",
+    "33ec132a1c8bf6ac72339e797055754ec2f46809f1b869ff5b01b8da173e309f",
+    "c9d4f2df7b3753f953b5470d289b6099ad1624eb01391b4e253508f0bc09402f",
+    "db052853b5686e319f75e7f1af1615a4856e34cd683119f311617b476d77c3a6",
+    "b015dcf6abd5483360a021c8ce2ef8cf96c65958f9c6dc069b38a682a0da71bd",
     "6e7686a97f9def7f63e336bfa7933320427b0e95f7491de871c35e657b89c4ed",
-    "ea09fd9aa88e772e1f1e8633d544937f10f1368b020127f70e4a581245a78445",
-    "8140ca129df3a5eaa63ee77690683cf700be7a0314f24a4e11598e1faafcc40e",
+    "07e15e10f1287be43bcec0bf3d6a10af6333e8d6e38cd5faef2115e01e8b5e73",
+    "655220a1deb8c3695d9aae7563b3e58020f7b303181d8d4c5ea5648a3538a7b8",
     "c53e6bace679967ab3cdd56b648a5e6dd8dd827407e02549c8d701afcc21d570"
   ],
   "uses": [
     "34d2fd210836d35048920fd4140f4df507baa0238ae006cd153f716cc6a0f40a",
-    "196681a0e2c7c102ffde5dbeb7100000b638dae82dc7e7b923bbb85c17180385",
+    "9df90afd8d48437f7a5320d5ebe638fe4716682796cbbb53c82cc1d1f376a3a7",
     "d93629b047ecb3759b6b386ff27482a32cb6d74b86fed7378e91f20de6a9a8fe",
     "bccc5f117b3473e1527fbe9b83b702f6522db21095abc97648a67f741ddb720c",
     "614ed5d9c3f66a4a55503f92126375a51508c5b963bef6abde614cc1492ba17b",
@@ -30,7 +30,7 @@
     "9721f6659e1f25005642851acffbf8c92c17a64813d4d3b1ce63016ac46ba5e6",
     "f06bba33481634ade3b21da7204dfac8bd22216748f7e93de99fddba8c03b30b",
     "c0cd07f8f0d49135b923adb4e3eda133c5c37be3420299d2dec7e6ede46964ff",
-    "a55e3fa85ccac1cf336dbe1d6c112a468258af28967271cae2e8f5bbf14775f5",
+    "f3cbc82b1eb14d70cd3603dd168d49abc4e42a903ce14c5e332417fda8579fc1",
     "e1e0ccb70d513860b8943b0d8123cfa4fe27146adfa7edf880ba473c8bb8a800",
     "bb98dc35770808166e05e6ab127b545769cdd19c4e048911f86a32e737669aa5",
     "e2551d127a594a461820a75ebb913757a4ac3b827d87ad0d06fd9c3864ae4c7e"
@@ -40,10 +40,10 @@
     "00aa53fafa3b238f516581e132bafb2e949eb9069fe311165d6a81044bd665e0"
   ],
   "about": "927c96514697764183b753dde4adbe59244737f9a9aec376c18bc9da929ed7a9",
-  "statement": "Let E be a CM field with a primitive root of unity of order 5040 and f infinite places, V a hermitian space over E with basis indices ι, and V ⊕ ⟨1⟩ its sum with a line of sign +1. Let F be automorphic on V, |F| ≤ S, of the principal level of 𝔞 ≠ 0, and let |Φ_w(𝔞)| ≥ R ≥ 0 at every infinite place w. Let each l_w, a parameter for V ⊕ ⟨1⟩ at the place w, have a large gap for 2A, with 2f(|ι| + 1) + 2 ≤ A and 8(|ι| + 1)² < A. Let z be a point of V with 𝔡² ≤ R λ(z), f ≤ 𝔡 and 10 ≤ 𝔡, and α, ω real points of V ⊕ ⟨1⟩. Then the slice ψ of the translated coefficient c of l, α, ω is integrable, and the period against F of the Poincaré series of c at the principal level of 𝔞, centred at z ⊕ 1, differs from μ (ψ ∗ F)(z) by at most μ 𝒞 S (10/𝔡), where μ is the volume of the principal level of 𝔞 on V.",
+  "statement": "Let E be a CM field with a primitive 5040th root of unity and f infinite places, V a hermitian space over E with basis indices ι, and V ⊕ ⟨1⟩ its sum with a line of sign +1. Let F be automorphic on V, |F| ≤ S, of principal level 𝔞 ≠ 0 on V, and |Φ_w(𝔞)| ≥ R ≥ 0 at each infinite place w. Let each l_w (a parameter for V ⊕ ⟨1⟩ at w) have a large gap for 2A, with 2f(|ι| + 1) + 2 ≤ A and 8(|ι| + 1)² < A. Let z be a point of V with 𝔡² ≤ R λ(z), f ≤ 𝔡 and 10 ≤ 𝔡, and α, ω real points of V ⊕ ⟨1⟩. Then the slice ψ of the translated coefficient c of l, α, ω is integrable, and the period against F of the Poincaré series of c at the principal level of 𝔞 on V ⊕ ⟨1⟩, centred at z ⊕ 1, differs from μ (ψ ∗ F)(z) by at most μ 𝒞 S (10/𝔡), with μ the volume of F's level and 𝒞 the slice constant of A, α, ω.",
   "statement_compared": {
     "by": "Halley",
     "date": "2026-12-06",
-    "sha256": "5955d9821e202358e12aa7f97c0c660dea52d2da5eda63d4b748fb49c3035370"
+    "sha256": "ddf53d6c074880c12010363d99516df1ab6e54f3fd9e86dc8a7d5b7e878821ed"
   }
 }
