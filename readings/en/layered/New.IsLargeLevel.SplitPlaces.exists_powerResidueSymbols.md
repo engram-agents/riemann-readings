@@ -12,7 +12,7 @@
 - Finitely many places: only finitely many finite places of a number field contain a given positive integer. {lean New.finite_natCast_mem}
 - Part (ii) (`snd_eq_zero_of_snd_generators_eq_zero`): with `γ_i` tame generators and `U` acting trivially on `V`, a trivialised cocycle `(F, z)` with every `z(γ_i) = 0` vanishes on `U`. {lean New.IsLargeLevel.SplitPlaces.snd_eq_zero_of_snd_generators_eq_zero}
 - Part (iii) (`sum_symbol_smul_snd_generators_eq_zero`): under the same hypotheses, if `ψ` has the Kummer property for `U` and an additive `λ : Y → (ℤ/ν)^ι` has property (i), every trivialised cocycle `(F, z)` satisfies relation (iii) for `λ`. {lean New.IsLargeLevel.SplitPlaces.sum_symbol_smul_snd_generators_eq_zero}
-- Part (iv) (`exists_mem_trivialisedCocycles_of_sum_symbol_mul_eq_zero`): if moreover `Ω^U` is totally complex and the converse half holds for `ψ` with `T` the places of `Ω^U` above `q`, then `λ` has property (iv). {lean New.IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_sum_symbol_mul_eq_zero}
+- Part (iv) (`exists_mem_trivialisedCocycles_of_sum_symbol_mul_eq_zero`): if moreover, with the same hypotheses on `ψ` and `λ`, `Ω^U` is totally complex and the converse half holds for `ψ` with `T` the places of `Ω^U` above `q`, then `λ` has property (iv). {lean New.IsLargeLevel.SplitPlaces.exists_mem_trivialisedCocycles_of_sum_symbol_mul_eq_zero}
 
 ## Proof
 1. Work over the field `Ω^U` of `U`, which contains the `ν`-th roots of unity, with the Kummer characters of its units: relation (iii) will be Artin's law for them, and (iv) its converse. {lean lines 875-880}
@@ -23,7 +23,7 @@
 6. For (iv), with `Ω^U` totally complex, part (iv) applies to `ψ` and (i), given the converse half for `T` the places above `q`: they are finitely many, contain those above `ν` as `ν ∣ q`, and with `(Ω^U)ˣ` generate the finite ideles by split places. {lean lines 899-901}
 
 ## About this proof
-The symbols are Kummer characters read at Frobenius elements: `λ(y)_i` records how the Frobenius `φ_i` moves a `ν`-th root of the `q`-unit `y`, which is property (i). Property (ii) concerns the cocycles alone; relation (iii) is Artin's reciprocity law for the character of `y`; and (iv) is the converse half of Kummer theory, which needs `Ω^U` totally complex and the class-group condition of split places. In the Greenberg–Wiles bounds the statement stands in for Poitou–Tate duality. Its user is `power_residue_reciprocity`, which writes the four properties out as one conjunction.
+The symbols are Kummer characters read at Frobenius elements: `λ(y)_i` records how the Frobenius `φ_i` moves a `ν`-th root of the `q`-unit `y`, which is property (i). Property (ii) concerns the cocycles and the `γ_i` only; relation (iii) is Artin's reciprocity law for the character of `y`; and (iv) is the converse half of Kummer theory, which needs `Ω^U` totally complex and the class-group condition of split places. In the Greenberg–Wiles bounds the statement stands in for Poitou–Tate duality. Its user is `power_residue_reciprocity`, which writes the four properties out as one conjunction.
 
 ## Not opened
 - The proofs of Kummer theory and of parts (ii), (iii) and (iv).
