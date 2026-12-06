@@ -1,7 +1,7 @@
 ## What this proof uses
 - Standing assumptions: a CM field `E` with Weil data, its finite adeles `𝔸_f` and adeles `𝔸`; a finite index set `κ`, `n = |κ|`; `G_f` the unitary group of `x* x` over `𝔸_f`, `K₀` its stabiliser of `Ôⁿ`, and `Γ` its rational points. {lean New.classSum_eq_mul_normDensity} {lean New.Gf}
 - The hypotheses: `n ≥ 3`; `K` is a level, an open subgroup of `K₀`; `Φ₀ ≥ 0` on the finite vectors is locally constant, of compact support and `K`-invariant; `α ∈ E` is self-adjoint with `α_v > 0` at every infinite place `v`, `α_v` the real part of its CM embedding at `v`. {lean New.IsLevel}
-- The class sum: for `f` on `G_f`, the class sum of level `K` is the sum over the double cosets `Γ g K`, at a chosen representative `g`, of `f(g)` divided by the order of `Γ ∩ g K g⁻¹`. {lean New.classSum}
+- The class sum: for `c` on `G_f`, the class sum of level `K` is the sum over the double cosets `Γ g K`, at a chosen representative `g`, of `c(g)` divided by the order of `Γ ∩ g K g⁻¹`. {lean New.classSum}
 - The density: the density of `Φ₀` at `α` is the integral over the self-adjoint finite adeles `z` of the integral of `Φ₀(x) ψ_f(z (x* x − α)/2)` over the finite vectors `x`, for the measures giving the codifferent the volume `1` and `Ô` the volume `volÔ`. {lean New.normDensity}
 - Norms kept: for `h` in the adelic unitary group and a rational vector `ξ`, the vector `h⁻¹ ξ` has the norm `ξ* ξ`. {lean New.star_adeleMatrix_mulVec_dotProduct}
 - The test function: for `Φ₀` Schwartz–Bruhat on the finite vectors, there is a datum `f` whose Schrödinger function is `Ψ(x) = exp(−Σ_v (x* x)_v) Φ₀(x_f)`, a Gaussian at the infinite places times `Φ₀`. {lean New.SiegelWeil.exists_mixedValue_eq_gaussian_mul} {lean New.IsSchwartzBruhat}
