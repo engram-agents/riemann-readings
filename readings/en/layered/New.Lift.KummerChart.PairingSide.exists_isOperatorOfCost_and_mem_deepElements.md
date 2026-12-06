@@ -11,12 +11,12 @@
 
 ## Proof
 1. Induct on the finite set `I` of steps, adding at each stage a step `(a, m)` not yet in `I` whose `m` is at least that of every step already in `I`. {lean lines 694-696}
-2. For `I` empty, take `A` the identity, of cost `0`. No step lies in `I`, so `o′(a, u) ≤ o(a, u)` at every jump `u` at the letter `a` steps before `i`, and by 7.6.33 the vectors `g y − y`, `g ∈ Γ′`, which have orders `o`, have orders `o′`, so `y` is deep for `o′`. {lean lines 697-701}
+2. For `I` empty, `A` is the identity, of cost `0`. No step lies in `I`, so `o′(a, u) ≤ o(a, u)` at every jump `u` at the letter `a` steps before `i`, and the vectors `g y − y` (`g ∈ Γ′`) have orders `o`, so `o′` (7.6.33); as `y` still lies over a constant, it is deep for `o′`. {lean lines 697-701}
 3. For `I` with `(a, m)` added, the operator is `B ∘ A`. {lean lines 702-725}
    1. Let `A` be the operator for `I` and `B` the operator of 7.6.221 for `(a, m)`; then `B ∘ A` has the cost of `(a, m)` plus that of `I` (7.6.209). {lean lines 702-706}
    2. Let `o″` agree with `o′`, except that `o″(a, u) = m` wherever `o′(a, u) = m + 1`. {lean lines 707-708}
    3. Let `o(a′, u) ≤ m′ < o″(a′, u)` at a jump `u` at the letter `a′` steps before `i`; as `o″ ≤ o′`, the hypothesis on `o′` puts `(a′, m′)` in `I` with `(a, m)` added. {lean lines 709-711}
-   4. If it were `(a, m)`, then `m < o″(a, u)` rules out `o′(a, u) = m + 1`, so `o′(a, u) > m + 1`; as `o(a, u) ≤ m + 1`, the hypothesis puts `(a, m + 1)` in `I` with `(a, m)` added, hence in `I`, beyond `m`. So it is not `(a, m)` and lies in `I`. {lean lines 712-716}
+   4. If it were `(a, m)`, then `m < o″(a, u)` rules out `o′(a, u) = m + 1`, so `o′(a, u) > m + 1`; as `o(a, u) ≤ m + 1`, the hypothesis puts `(a, m + 1)` in `I` with `(a, m)` added, hence in `I`, beyond `m`, which step 1 rules out. So it is not `(a, m)` and lies in `I`. {lean lines 712-716}
    5. So `I` covers the passage from `o` to `o″`, `A y` is deep for `o″`, and `B(A y)` is deep for `o″` by 7.6.208. {lean lines 717-719}
    6. By 7.6.32 it remains to raise `o″` to `o′` where they differ: at the level `a` on the jumps `u` with `o′(a, u) = m + 1`. {lean lines 720-722}
    7. There each form `μ` of type `u` is a form of the extension, and `μ(φ^(−a)(g(A y) − A y))` lies in `Fil^m` for all `g ∈ Γ′`, as `A y` is deep for `o″`. So 7.6.221 puts `μ(φ^(−a)(g B(A y) − B(A y)))` in `Fil^(m+1)`. {lean lines 723-725}
