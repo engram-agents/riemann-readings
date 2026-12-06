@@ -1,0 +1,24 @@
+## What this proof uses
+- Standing assumptions: a commutative domain `R` with an involution `s ↦ s̄`, finite over `ℤ`, acting through `F` on a finite-dimensional complex space `V` with a full-rank lattice `L` and a form `B` on it; `c` and `c̄` nonzero in `R`. {lean New.ThetaTori.IsHermitianAction.exists_theta_identity}
+- Hermitian data (`IsHermitianAction`): `B` is a positive definite hermitian form on `V` whose Riemann form is integral on `L`; each `F(s)` maps `L` into itself, with `F(s̄)` adjoint to `F(s)`; and a fixed `β ∈ R` has `β̄ = 1 − β`. {lean New.ThetaTori.IsHermitianAction}
+- Theta functions and translations: theta functions are those of type `B` with the canonical multiplier of `F(β)`; `S_u` is the translation by `u` twisted by `B` and normalised, and theta functions are the entire functions fixed by every `S_l`, `l ∈ L`. {lean New.RealComplexForm.thetaSpace} {lean New.ThetaTori.IsHermitianAction.multiplier} {lean New.ThetaTori.IsHermitianAction.normShift} {lean New.ThetaTori.mem_thetaSpace_iff_normalizedShift}
+- Kernels: for `s ≠ 0`, `s⁻¹L/L` is the kernel of `F(s)` on `V/L`, with chosen representatives, of order `det F(s) · conj det F(s)`; a representative lies in `L` only for the zero class. {lean New.ThetaTori.IsHermitianAction.MulKernel} {lean New.ThetaTori.IsHermitianAction.card_mulKernel} {lean New.ThetaTori.IsHermitianAction.out_mem_iff_eq_zero}
+- The Poincaré kernel: `P(x, y)` is the Poincaré series of these data, a sum over `L`, and `P(c x, c̄ x)` is the complex conjugate of `P(c̄ x, c x)`. {lean New.IsAppellHumbert.poincareSeries} {lean New.ThetaTori.IsHermitianAction.isAppellHumbert} {lean New.ThetaTori.IsHermitianAction.poincareSeries_eq_conj_poincareSeries_star}
+- Averaged pull-backs: if `d = c̄` and `F(c)`, `F(d)` are the identity on the dual lattice of `B` modulo `L`, some `μ`, the order of `d⁻¹L/L` times the mean over `V/L` of `x ↦ P(d x, c x)`, has `Σ_{z ∈ d⁻¹L/L} S_{d z}(θ ∘ F(c) ∘ F(d)⁻¹) = μ θ` for every theta function `θ`. {lean New.ThetaTori.IsHermitianAction.exists_sum_normShift_eq_smul} {lean New.quotMean} {lean New.RealComplexForm.dualLattice}
+- Translates: for `d = c̄`, translating `θ ∘ F(c) ∘ F(d)⁻¹` by `d w` gives the translate of `θ` by `c w`, composed with `F(c) ∘ F(d)⁻¹`. {lean New.ThetaTori.IsHermitianAction.normShift_comp_inverse_eq}
+- Vanishing sums: if `c` and `d = c̄` are coprime and `F(d)` is the identity on the dual lattice modulo `L`, then for a theta function `θ` and `z ≠ 0` in `d⁻¹L/L`, the sum `Σ_{k ∈ c⁻¹L/L} S_{c k} S_{c z} θ` vanishes. {lean New.ThetaTori.IsHermitianAction.sum_normShift_eq_zero}
+- A nonzero theta function: the data are of ample type, so their Riemann form is positive, and some theta function `θ` has `θ(x) ≠ 0` at some `x`. {lean New.IsAppellHumbert.exists_mem_thetaSpace_ne_zero} {lean New.ThetaTori.IsHermitianAction.isAmpleType}
+- A real fourth power: if `c ≠ c̄`, then `(m · conj det F(c̄))⁴` is real, where `m` is the mean over `V/L` of `x ↦ P(c̄ x, c x)`. {lean New.ThetaTori.IsHermitianAction.isSelfAdjoint_quotMean_pow}
+
+## Proof
+1. As `c ≠ c̄`, `c − c̄ ≠ 0`. Averaged pull-backs for `(c, c̄)` and `(c̄, c)` give `μ` and `ν` with `Σ_{z ∈ c̄⁻¹L/L} S_{c̄ z}(θ ∘ F(c) ∘ F(c̄)⁻¹) = μ θ` and `Σ_{k ∈ c⁻¹L/L} S_{c k}(θ ∘ F(c̄) ∘ F(c)⁻¹) = ν θ` for all theta functions `θ`. {lean lines 390-396}
+2. Let `m` be the mean of `x ↦ P(c̄ x, c x)` and `δ = det F(c̄)`. By the conjugate kernel `ν = #(c⁻¹L/L) · conj m`, and by the order of `c̄⁻¹L/L`, `μ = δ · conj δ · m`. {lean lines 397-404}
+3. Take `θ(x) ≠ 0`; applying the second identity to the first, `μ θ`, gives `Σ_k Σ_z (S_{c k} S_{c z} θ)(x) = ν μ θ(x)`. Only `z = 0` survives the vanishing sums, and its representative and each `k` give shifts in `L`, so `#(c⁻¹L/L) θ(x) = ν μ θ(x)`: `conj m · μ = 1` by Step 2. {lean lines 405-421}
+4. Let `a = m · conj δ`, so `μ = δ a`. Then `a · conj a = conj m · μ = 1` and `a⁴` is real, so `a⁸ = a⁴ · conj(a)⁴ = 1` and `μ⁸ = δ⁸`. {lean lines 422-435}
+
+## About this proof
+Averaging the pull-back of theta functions along `F(c) ∘ F(c̄)⁻¹` over the kernel of `c̄` multiplies them by a scalar `μ`, and this proof shows `μ` is `det F(c̄)` up to an eighth root of unity. With `m` the mean over `V/L` of `x ↦ P(c̄ x, c x)` and `δ = det F(c̄)`, composing the averages for `c` and for `c̄` leaves only the zero class, which gives `conj m · μ = 1`; a Gauss-sum computation makes `(m · conj δ)⁴` real, and the two together pin `μ⁸`. Its user, `New.ThetaTori.IsHermitianAction.hasShiftBound_one_of_ker`, needs the identity with a `μ` of the same valuation as `det F(c̄)`.
+
+## Not opened
+- The proofs of the averaged pull-backs, the vanishing sums, the conjugate kernel, the order of the kernels and the real fourth power.
+- The definitions of theta functions, the canonical multiplier, the normalised translations, the dual lattice and the Poincaré series, beyond the words above.

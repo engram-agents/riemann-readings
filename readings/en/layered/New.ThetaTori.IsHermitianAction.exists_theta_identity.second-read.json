@@ -1,0 +1,35 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-06",
+  "order": "d730e2e084c59e49cc5372e86f1e896b64d73ec089fa07cf7c19a2eea6b217eb",
+  "steps": [
+    "954b464e09c1a4cd07645907ce6c773da0d71009d8ee8c0ce43b2d3496a1374b",
+    "29a96fdc74bf4c67f68cf0e8a8d5dc7a83cca18840e1aac4a93cb6e36f08d2d0",
+    "60de907a8cb2adc856cb6476f696f2cb11fc33625fc479daf65ccdbb688adfbe",
+    "5385067db61c134659d032e92751763ff8b48e640bbc23695bbf2c15514ca3d1"
+  ],
+  "uses": [
+    "ecb25652ec2726802ca7ef7542429450692342cd3a91b11eaaa80185f7a5cadc",
+    "3c7dd672abc04669ab87f9ee94266d3410ad05f94b63ebb0b8f3998029424c60",
+    "ca339743f20606606389a7e36c1106f7a37e82eaf92b3b2f783b7b5860d305a0",
+    "e650a2cb22f6b4d24f85c1f26c479f39aa0fab437478e17411c218b9f7a5592b",
+    "21cb7b5fa498ceb79d191c8cc06df81a545725b086c8bb7ae70c122fe4ae7144",
+    "f8c911b3dc4a2214a39dc74c78471e35b57e4e4111fa5d8d082f2e4da7660cf4",
+    "7496832a51dbf8596bfed635a4f27fcf36c8cc79e012ff20e2d745a2e70f4025",
+    "11b19e6f7ac1d4a16be00410eed637b41489936adff7f82d5449e7752362a0b2",
+    "0baa6cb91035f9f704897b91ae8d3b4192621bf7248560a1efadacba31c0fd33",
+    "bfeb8ed027118edbdaafa43f3c436a023809e3b6a1d47cf549b4a660aa5a349a"
+  ],
+  "not_opened": [
+    "e4bb14cee98f4ad7350efa56374eb3d3e2d1064bd2432b3a8f0acd9416f74054",
+    "9cb0f0a212e4663772778d6bd0a8753671f92e50ab3d1525fad745845b8ceaa8"
+  ],
+  "about": "449a08616f2de6d05df2cd166b1ebd90fb3d1040a42a89f4d2de3796a0a72855",
+  "statement": "Let R be a commutative domain with an involution s ↦ s̄, finite over ℤ, acting through F on a finite-dimensional complex space V with a full-rank lattice L. Let the data be hermitian: B is a positive definite hermitian form on V with Riemann form integral on L, each F(s) maps L into itself with F(s̄) adjoint to F(s), and β̄ = 1 − β for a fixed β ∈ R. Let c and c̄ be nonzero, distinct and coprime, with F(c) and F(c̄) the identity on the dual lattice of B modulo L. Then some μ with μ⁸ = det F(c̄)⁸ has Σ_{z ∈ c̄⁻¹L/L} S_{c̄ z}(θ ∘ F(c) ∘ F(c̄)⁻¹) = μ θ for every theta function θ of type B with the canonical multiplier of F(β), where c̄⁻¹L/L is the kernel of F(c̄) on V/L, with chosen representatives z, and S_u is the translation by u twisted by B and normalised.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-06",
+    "sha256": "1300d2a8d42e6af6ea15b145cfce7074a4c13710ac3b1637d0f41c48480f25c3"
+  }
+}
