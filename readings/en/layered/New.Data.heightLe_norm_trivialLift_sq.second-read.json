@@ -1,0 +1,41 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-05",
+  "order": "dfa3d358bf1685b5207f1b00a9f0c20d791d06f2e56d12ba6202947ef2a70124",
+  "steps": [
+    "449f253d186bfef5de1f318fcd56eb5a4e937636e20321a089ebd3481f068ecb",
+    "c5ba6e03400b3749884d04d3ecf9f2428b4e4352749932464bbe62a9705cd68c",
+    "e8077a57dda2f2d518d69131feffa2845eb4f8782901a94eaaf11fe0a414b870",
+    "5749551896f72ab37084af0356a4e45b13332c8ce3d63346e7d19f66a88abc92"
+  ],
+  "uses": [
+    "44a45e805f476b0de8516e34e21212a6836f0f8cc67c8495584f34e2657ce8aa",
+    "d96c303254b890450bb1d8aaa5181703063ee528d7fd5e20b38b9c73ac9d7bd7",
+    "cff4d18516f43980d828a57409fe918846a7131f06b2db4eacd5623c53f9f3d9",
+    "0f245bdf074ce643cf9ae98c5d1b6eec90ac1ec5e8176e6907f789608c9c4b6e",
+    "4235b5ee54c33d5b5b5956c2d8c84d1597b94f773e17170f771c60076b97e6de",
+    "7e71da6d702baf00645b16f5240bdecd60638901a513b06b0b6af0bb4a3f7afe",
+    "7d80866edd95b51923cce765f9cff65f59da32becc231ac7d5aca690667a6508",
+    "e922441f977d0c7faf66d9e9365666946c1e366b0a58b846dfb4d1613ef59766",
+    "2768812b0c7a4a83155e14a894aa689fa7c984cfd4d299c8710a049646a7bbd5",
+    "5b9e2ff38d23d183ccd821be591320eab946ad143c7d3a787db56f472a9edfc4",
+    "fc1696fa20e8afe7c8fc972fb91301600a5c523d3448d88a6034d245272cc4e0",
+    "260f26fa314b27bedaa858407f4bcd4d3c50ef56efcd726373c07fa75470b1b5",
+    "7f31571374a322da592275a551042d5f552983ff38a6ce57e569618067837723",
+    "370e3a07fa5a5139b6f946ee3184087ed18cadc1762863e3ef8fc1ec1a54c492",
+    "68586489a542ff83611abb3accad1a9e0be94ec483fffc384f76ab978e72dbae",
+    "ede90376293dbfda2c6c172b4f93c3a7a766c216a9ba90d60d5f790d2f52f74c"
+  ],
+  "not_opened": [
+    "6f8732618879284635cbca90bbcf5cf3eb76eb96d3aadc38e30baaf610570140",
+    "d992b2d197129e0753fec2cf4e8ecc2a8fb7edf73de545457abef9f919919426"
+  ],
+  "about": "02d7430e8d4670d8bd3d6c2560c1011db39da1524743085a0dc5b27917d16921",
+  "statement": "Let D be admissible data with f infinite places τ, rank r, m lifts, t = 5r, k = r + 1 − m and size parameters x, a, b, and let p = (ν, z) be a main pair for a lift index j. Then the squared norm ‖φ‖² of the theta lift of ν to the definite U(2z), without twist, as a constant family over the pairs ι of a prime ℓ and an isomorphism ℂ ≅ ℚ̄_ℓ, has height at most f a log³ b / (m k) − Σ_τ jetSize κ(τ). Here κ is the weight of D, and jetSize i = log i! + i log(M/Ω) is the size of a derivative of order i, with M the product of the two level primes of D and Ω the real number 2π exp(γ − Re L′/L(1, χ_K)) / rd_E of the parameters.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-05",
+    "sha256": "b06b569e123f9fe0a5a8df3442b980053026531a433e783be92b27eb614d0ac1"
+  }
+}
