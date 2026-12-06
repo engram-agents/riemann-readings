@@ -1,0 +1,38 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-06",
+  "order": "6e403dee23811fbe8611ec0d0491b734d96a6da09f29423de43635e05f75697b",
+  "steps": [
+    "bf2db703920961d83d6520e3b8048545bb4b5f0295f049a7b22f36430a7d1ad3",
+    "6e6a3514611dada94e242b1c42cd0b51c6f72f7bd78f941df33e186ddbd35d2f",
+    "0499ba9e468848d8ea95fba35439777c349a96d4a1f34e212c30333e5736a1cf",
+    "472be9d104d4f513e6f0c16216e1c9c4b7b6d0d12b80963e961bad08b83c141f",
+    "64de47247f4daf8d0f1dd850fcfa329e00674ad8c61d8e5a2a8ff0a0544c26f1",
+    "9e0870305687e778dddbffb6c9c351088aadbb09dadcd7656afb45d0eac3af05",
+    "9b4c5b04d75b46fb59ff616c199f42b2af43de2d648a6c2e6717877bcee42876",
+    "65cdffd0676f44b46f577815ae534f869af7f56680a3025d264b1ceedec3bd9f"
+  ],
+  "uses": [
+    "d6f05c60379415ca3a1ab8c842b36ca12293985ba17a23836dbaf8e2398c07a5",
+    "3fcfd2e203c5383ad30b8dce85591c97407926fb9d7a45e8fb5282ef962adbf2",
+    "c611ff7341dc97e3e59ac77c5b2b0ffaa512b148ff48f7dd11e16e7c4287fc45",
+    "aa353616f8b68f1f59e97b68c91bff3273c618487e797d7f4b288cf5490ea1a7",
+    "91632f8cea064cd7f4c764d27f4ca9c9063be7ee0086683ee134d37f0157d425",
+    "f548f5aac0edc7f36d4d52dd1ff822dbd057ffd86366b270fe8c5c1bf18c5858",
+    "8799903730ff9e99665264a2fad5b4c0c69bc59665b4792f312b3d969203c77a",
+    "0677f3baf4e68c3e9e3713d1854ba4c5bf4421d348f578449b629b79c4dbd925",
+    "e40ba2aa1fe875e9b4672cbb415e314befc81e052c7939ed7bd1bf1d7bc5c3c6"
+  ],
+  "not_opened": [
+    "503e062189897e0ab82e34554cb3065b85c15e114b33492f6810e0b8f5f3c0ff",
+    "d0ae3b7940e0c72255ef428f40a78fd6f6be72a8db5476a25a8703da55a905b6"
+  ],
+  "about": "bc1ab14e0c6698287bffa34acd7398debffe005ec32cd5775e58701986b14763",
+  "statement": "For a Kummer chart over `Gal(ℚ̄_ℓ/ℚ_ℓ)`, `ℓ` prime, with group `Γ′`, let `S` be a side and `I` a finite set of steps `(a, m)`, `a ≥ 0` and `m` integers. Then there is an operator `A` of cost the sum over `I` of the costs of its steps such that, for every letter `i`, all orders `o` and `o′` and every `y` deep for `o` at `i`: if `I` contains every step `(a, m)` with `o(a, u) ≤ m < o′(a, u)` for some jump `u` at the letter `a` steps before `i`, then `A y` is deep for `o′` at `i`.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-06",
+    "sha256": "f2ed4f3fe16fc48b6ba586a7cb9db78a77348ef10ace2377ef12864443204d44"
+  }
+}
