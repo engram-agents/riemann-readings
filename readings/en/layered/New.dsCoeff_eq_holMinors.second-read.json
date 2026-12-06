@@ -1,0 +1,40 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-06",
+  "order": "a581e06dcc86a1ba7986f51cab0b59718f074878b7aa44e94e7fde4c0299d92f",
+  "steps": [
+    "97a50fd50d028381dc506932c0a0d954278fd05b04c90fe6dc331e94e0920a93",
+    "718d33134682fbc19b70034d321609338121a31d0f6f4b6762dacbdba69def54",
+    "515354027ffeee73d8b8218b9ee4b02ce8c157848f1b0f44d986eab4f73c4b4f",
+    "615f60a72e957e442352d6f424f3047bc9b27e35dcced187a61cfc78c74daaa5",
+    "3b684a8eefdb30ac520d4904808a65395ffae27812c6dc85b1b916dfb48b7ed5",
+    "aa628cbc59199d9b7b2ef73045562e6e6560e143c4c3835c0628a81540cac50d",
+    "5693d26534ed4be8f0873c9dc1195e073ce911db898dbb1722432432c8a086e8",
+    "6bafb2c0457955145d3b01d1e0220419a915089e44a01f7aa34e4ce4e2b000f5",
+    "481e7086aa84752fbfd4c2273dfcea598ff13b9dc5ec76c72b971b0bc25a8100"
+  ],
+  "uses": [
+    "c5a01e5417808e68e8cdac7bf023abc39f93f7a05fdef341794eeba34633b2f0",
+    "129447d4e1372ade7ee9f12787bc97f61f5267bf1c49f36634843a1426521a89",
+    "e4a95cdadd6f56afc6a9473291b9af92f23c859bf4164e36c6e2d83e58b73319",
+    "96f8a251cc7fba2252a5f009257b159e1573c601685638f1d3176ae8857c2d95",
+    "32de801528548eb9e443e1492b1b551ef2482a04d1ea16dca4dc3aa2a729a637",
+    "3d1e36acbd5377462111551366516ab89f7fc0a4c6b56b693ebc1d087a094b77",
+    "a3af1338bc459823fd03155f7bfa6a34a5d04d7b9fe9bf67ace3a142b640b107",
+    "e2187727389f9e193a8f619fadf355b9c4d25df97f5d03571f6bb94c2ac430e6",
+    "685976c42d67fb345daa7f18c9dd4660bee368705fee37ada5fe6813f985f5c3",
+    "5547324ae1798a3a9fe984a5d7ba4e505504481c70b8749fd3d1a1b3241bf239"
+  ],
+  "not_opened": [
+    "9b7b75ae5b18cf876caa03eea7deffa37bdd65eca90f22d05b43550255b3a7a6",
+    "adaac196d29597e61d5dc0b7a76f53db88e5ed0d49be4188f50a4beae8eb60c3"
+  ],
+  "about": "4a03dde1b202055d94386f80fe3c91e237d8a0ff8ba341222275654e3348c045",
+  "statement": "Let ε be signs ±1 on a finite nonempty set of n indices, and o distinct integer labels on the indices that put every index of sign 1 before every index of sign −1. Let A and γ be naturals with γ > 500 n³ + A + n + 1, and w an integer vector with w_j ≤ w_i when ε_i = ε_j and o_i < o_j, and w_i + γ ≤ w_j when ε_i = 1 and ε_j = −1. Let l = 2w + 2ρ, with 2ρ_a the number of j with o_a < o_j minus the number with o_j < o_a. Then l is a Harish-Chandra parameter for ε with gap 500 n³ + A: its entries are distinct, each has the parity of n − 1, and |l_i − l_j| ≥ 2(500 n³ + A) when ε_i ≠ ε_j. And at every g in the unitary group U(diag ε), the discrete-series coefficient of l (the normalised integral of Flensted-Jensen) equals holMinors ε w g, the quotient of products of principal minors of weight w.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-06",
+    "sha256": "ecf4b1178db3fcee63fcd71e7ced78709d91fa21a9ab4501c43783cb795f3bbc"
+  }
+}
