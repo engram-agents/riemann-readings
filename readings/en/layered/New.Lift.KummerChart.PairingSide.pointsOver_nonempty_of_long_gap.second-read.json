@@ -1,0 +1,40 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-06",
+  "order": "1dcd17e605a7c5945661a90b255f5e36f7637d9d191a2f8b6e7ec07881c332a9",
+  "steps": [
+    "ade25b7cdca167e7cec521af219843cecda3f882c4913036a5f0aadf86223d48",
+    "b74bdbe2a9811048fb4969e55470b324c21954977e0a4fb7de360dfc79b5c31a",
+    "f7906ac6a1f0e86a3bc4539c9b46404755fe123ab2dccfdc0e973a2513d00e24",
+    "5b7cdb0d82b828d2af0a0607d0475c3c7030e445c6f34ff64bf5b34a4597b6e1",
+    "421ccd6fe822e683aa40c098007ed5416ade3c9792ec37b059fabb0bd5c2fa0e",
+    "34782266e5cbc88d29b2022955a7d5b2b14a27c2269b265e6b1179daa4b4df3c",
+    "a41521235980f5ca01cdf4edce209378144767f7a6d4ea47785b87d290131127",
+    "6ced47038f134beb6de74fe1425cd01c3829cb70472ce7d0773387adb3957a37"
+  ],
+  "uses": [
+    "d9c9c2eba68676b5abcbd6f69c1673335a77cb1ef672e9e4d9608eccb8dee4e0",
+    "8d17b4d5ac9e9fadbcee6478b8c1b4f7aceb02e3036e49f91a74e7e73ee5e2b3",
+    "938edd59d95e120031f6d2188ee19a807e3040915feeca7543b210cc962e9e3a",
+    "0dc5c57f3e9269fb83f67e692b13f4394e58a4a40e470f0acecc07ef8479db56",
+    "74c0b4c8c018efdaa99ff3fee29beb113a49760e07b56dbba71aad7e96bd0eb1",
+    "5909bc3c059f4d2ffc96f66524dde12f841353f1f5eab9f015708cb1970a2e59",
+    "415dd767db4b4215f5f3b246c09c778ae197bb020d5cdb0ef4841d43469fc79c",
+    "807d71cb3e3189ef2f0b695c27d6ab0f3758a5c5c3372fd6c8c3edc65bddce6c",
+    "2c24459dadadfaad729576d8412f7f4d627072b489dcdecf3b7ef3c0a9ee1408",
+    "81cde0bdeb721d124d6f0e57d0e77a118f14a4ef47e866e520bfcbc767f97291",
+    "45e0fc12b2292f6dc3797dd54d720f8a47bbd2518742b26a9ad6793f7fea3310"
+  ],
+  "not_opened": [
+    "c49dd3f8707c97d3b3c577c8e9a807faedfe7beb0a0681e006aae429612257c2",
+    "9f9f78c93f01ede18a402db0cbeb807769f17561afdde39fd67f4267f6a36766"
+  ],
+  "about": "b5e5b419a5ecbbddbec247f487725becd29c6e72c9cf56425db27864e2d44dee",
+  "statement": "For a prime `ℓ`, a group `Γ` over `Gal(ℚ̄_ℓ/ℚ_ℓ)` and a Kummer chart of `Γ` with distinguished element `E`, let `S` be a side with parameter lattice `C` and finite jump sets, `j` a letter, and `L`, `A`, `κ`, `r`, `g`, `δ`, `N` natural numbers. Suppose that the chart is unramified, `3 ≤ ℓ^L` and `A ≤ ℓ^L δ`; that `ℓ^κ` kills the cokernel at the letter `L` steps before `j`, and `E^r` at `j`; that the jumps at the letters fewer than `L` steps before `j` are at most `g`; and that `N = r + g(1 + ℓ + ⋯ + ℓ^(L−1)) < A`. Then for every `c ∈ C`, `S` has a point over `ℓ^(κ+4δ) c` at `j` whose orders are the standard orders of level `L` raised by `A` at `E` on the jumps `u < −N`, and whose depth is the standard orders of level `L` raised by `A` at `E` on every jump.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-06",
+    "sha256": "b18397ccbf8686634751fdc483553e6224b1f18dd907af709d4e348f6c3935d7"
+  }
+}
