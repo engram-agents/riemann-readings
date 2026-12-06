@@ -24,11 +24,11 @@
     "97b13bf5c1cbba045ef20c5d96e4cc2eee9633952919478ce4cd5c8f56f7b9bb",
     "61a4151b3ba1fb5f9e5a5ffa0ca9312af04695d081e60342a406f844e5aa5ff5"
   ],
-  "about": "7b3e9918bc9f68e8368a56f2cfb7c471fe3262db144e490ebb859daecf93c1a7",
-  "statement": "Let ℓ be prime, K a number field in Ω = ℚ̄, and m > 0 with ℓ ∣ m. Take a relation setting over K with, among its data, a finite Gal(Ω/K)-module M killed by m, an open normal subgroup U fixing M, finitely many primes S and local conditions. Let M have exactly ℓ points killed by ℓ, K at least four infinite places, and ϰ : Gal(Ω/K) → ℤ_ℓ^× be continuous with ϰ ≡ 1 mod 4 where, for some c, ϰ(g) = 1 puts g or g c in U; let the condition at v allow functions vanishing where ϰ = 1 if v ∣ ℓ, and only 0 otherwise. Then for some finite T ⊇ S, the relations off T (continuous homomorphisms U → Hom(M, ℚ/ℤ), equivariant up to cyclotomic character mod m, zero off U, unramified off T, whose Frobenius values relate cocycle values at tame generators) have ≥ ℓ^(𝔨+1) reductions mod ℓ, 𝔨 = #{v ∈ S : v ∤ ℓ}.",
+  "about": "a1a6e9ea3b67ff29507d09c01aa9067650d6dfd83a1f4d3d1d0913dda89467c5",
+  "statement": "Let ℓ be prime, K a number field in Ω = ℚ̄, and m > 0 with ℓ ∣ m. Take a relation setting over K with, among its data, a finite Gal(Ω/K)-module M killed by m, an open normal subgroup U fixing M, finitely many primes S and local conditions. Let M have exactly ℓ points killed by ℓ, K at least four infinite places, and ϰ : Gal(Ω/K) → ℤ_ℓ^× be a continuous character with ϰ ≡ 1 mod 4 where, for some c, ϰ(g) = 1 puts g or g c in U; let the condition at v allow functions vanishing where ϰ = 1 if v ∣ ℓ, and only 0 otherwise. Then for some finite T ⊇ S, the relations off T (continuous homomorphisms U → Hom(M, ℚ/ℤ), equivariant up to cyclotomic character mod m, zero off U, unramified off T, satisfying reciprocity at split primes off T) have ≥ ℓ^(𝔨+1) reductions mod ℓ, 𝔨 = #{v ∈ S : v ∤ ℓ}.",
   "statement_compared": {
     "by": "Halley",
     "date": "2026-12-06",
-    "sha256": "bc3af077a34554e03ddb7bd4c1567231b926674932a905cf6c1ad72c1af64b67"
+    "sha256": "eaf605cac00206225383dbeade9bb2afde2717f015d9d3a487e5315588a5f6f0"
   }
 }

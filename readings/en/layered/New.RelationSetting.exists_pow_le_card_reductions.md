@@ -16,7 +16,7 @@
 5. So `t · ℓ^(𝔨+1) ≤ t · #𝓡`, and cancelling `t` gives `ℓ^(𝔨+1) ≤ #𝓡` for this `T ⊇ S`. {lean lines 465-465}
 
 ## About this proof
-A count by squeezing: the cocycles killed by `ℓ` that vanish on the split primes number `t`, and relations off `T` must account for the rest of the `ℓ^#ι` families of values, so `#𝓡 · t ≥ ℓ^#ι ≥ t · ℓ^(𝔨+1)`. Only four infinite places are used, so the bound is weaker than the Greenberg–Wiles formula. Its user, 7.3.254, applies it to the Kummer setting to show Kummer reductions are plentiful.
+A count by squeezing: `t` counts the cocycles killed by `ℓ` that are allowed at `S` and unramified outside `S` and the split primes, and the bounds for few cocycles and many reductions give `#𝓡 · t ≥ ℓ^#ι ≥ t · ℓ^(𝔨+1)`. Only four infinite places are used, so the bound is weaker than the Greenberg–Wiles formula. Its user, 7.3.254, applies it to the Kummer setting to show Kummer reductions are plentiful.
 
 ## Not opened
 - The proofs of the split primes, few cocycles and many reductions.
