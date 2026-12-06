@@ -2,25 +2,26 @@
   "by": "Halley",
   "second_read_by": "Borges",
   "date": "2026-12-06",
-  "order": "d519b1be3b62b4167a1241e4b22fa61f756136db1424363c54ddded358bef522",
+  "order": "205f517fae8ced86e29915edd9eba5463298d6fb37765139de42f1ccb11bf384",
   "steps": [
     "df1b59461258005e166a2cc38e018392d3eb764490946e7708e191fac04613c5",
     "f8f781689b7a3cc08f4b9d2e92bb86eca065943b1f06dcf6f9a8af2abf3583ad",
     "0653eee7c639f2ef36d9320ae2d97067fd98a857c78c63f340d84a94dd578a86",
     "e6b7161624a0af414ec04d1f8d8d1c773a9093bd0eb18f070ac0933b8629407a",
     "5a321bcf55669c1cbc057e654bfd8403d38f517c8d641899977ebfbd77a6b34e",
-    "9e0e01c5c83720bdd9d6d061f3941db4b93d490dae97af99a85c58854d57e790",
+    "c153052342596472ae9f21b53f95e315ec44e7833c31a765b7180fd0e8421881",
+    "523cd2f418997ed9d1818739bf94310e77578041c2df5d99bfe503ae7ebfebb8",
     "a0c5212b1b925208450f2670d5fac4cb1d35fe77fe19660b18754f7cc18ddf47",
     "48101cd80288443514fe42576074d0fa07a725195d2c82320834f59a178c12d5",
     "96b653966260e9b2d41143e7d812560dd4033167312f53f6b79a9370437c9e59",
-    "919a74d555a915e52ccec2f6218cb39bdb395d3e037132fef13d12390a5c3a5c"
+    "8cac2ca2f40eb74fe79ca26227dffe62f952f5114c083037064e1ee019a55fa6"
   ],
   "uses": [
     "513ed70a9efdda95cb67268f7b302db65c0212c7e149be869dc1c8d6d28adf7e",
     "563801857ade0ea55fc05bc4c3a00219585f8138ddd5884256aedef725fe56c1",
     "0ed79c2ce6d8c94b209769f082a3c2516a4baeb949bd8ada5d3900543b6d1aed",
     "52f0b61faf7b6310c6c82deb2c8595bdfa5a4abda1009abef6e32749261e50c1",
-    "f13eb1942e8ebee7b306b1a713aafe0f7a35a0a0d3da32a6d42c3937d8617a99",
+    "89f9beb01d2c93d30896f126994307fad82e58e76e2b15a0e421c545eb38d634",
     "611a52d6cceae0eea865fe3f0ab7336395c8dd4159c1eb5fa7cdb11cb3f6156a",
     "a230852f031f07bbc82198df844defbc28a5c48125b363832d6a497dae323f9b",
     "4becc07c20441d2b408c717aa7f1f0b88c47f05a2525bdff4901cc156bc23d63",
@@ -28,19 +29,19 @@
     "216a3db9dab6b52f42c1b6348618092b8c3bddfedf577e8bee8736c2757938f8",
     "cf60b67794bc96a73c3fd79c14e7814337487da8d3f17300c9643a4fc9f02e44",
     "40718866bf652d7c4d90c194064041b4e39de62ebde5ef6c09ab87ba4dfa40e2",
-    "5577844b5a5a292e7c7ce17ffd804f5b8d6d1d98fa5b4ab9f4cde329d0e70116",
+    "6bdea6cbd7cb417110a848691da80f635b69d7ccafb6ef419dd2b36c6920eea1",
     "2773da1b4f8d827e92f8ef5f2d859f98e7e5f59a5d26ab3fd3fd7ba8ffb406cf",
-    "27c85833c4915b9bacc907120a9c029e40140571ab4ea2cfd3e12a9f9587fdd3"
+    "a72c5f7a6a06121a3292a93200d360cf495b72b05579192f1854b337fcbaa3d8"
   ],
   "not_opened": [
     "6e66c7b9c2bd3f64da3e15e4070253c38a54050c32d6589a305005954442daf0",
     "19543e72cd9943a13f83b4e0dac37c65f58eca98cdee5b317cd43c15eece53d9"
   ],
-  "about": "bb3726a01e077a544dd1c2f0147189cf04579513534907465661b768f1b93f42",
-  "statement": "Let a field `F` have discrete valuation `v` and compact ring of integers `𝒪`, `ϖ ∈ Fˣ` with `v(ϖ) = exp(−1)`, `ρ` a smooth complex representation of `GL_𝔫(F)` with positive definite invariant form, and `x₀ ≠ 0` fixed by the pro-`p` Iwahori `I₁`, its translates spanning `⟨ρ x₀⟩` with finite-dimensional `I₁`-fixed part. Let `τ : (Fˣ)^𝔫 → ℂ` have `ρ(diag h) x₀ = τ(h) x₀` if `diag h ∈ GL_𝔫(𝒪)`, and `ρ(P_σ) x₀ ∈ ℂ x₀` for permutation matrices `P_σ` with `τ(δ_i(ε)) = τ(δ_{σ(i)}(ε))` for all `i`, units `ε` (`δ_i(ε)`: `ε` at `i`, else `1`). Then some characters `ξ_i` of `Fˣ` have: (i) an exponent `l` for the torus character `χ_ξ` with `l(x₀) ≠ 0`; (ii) `ξ_i(ε) = τ(δ_i(ε))` for units `ε`; (iii) a `σ` with `‖ξ_{σ(i)}(ϖ)‖` non-increasing and a pro-`p` Iwahori eigenvector in `⟨ρ x₀⟩` for `χ_{ξ∘σ}`.",
+  "about": "cc9bc57a2c564783026905f4f1beada04d8425d55f8e64bd78e9c95a61d74519",
+  "statement": "Let a field `F` have discrete valuation `v` and compact ring of integers `𝒪`, `ϖ ∈ Fˣ` with `v(ϖ) = exp(−1)`, `ρ` a smooth complex representation of `GL_𝔫(F)` with positive definite invariant form, and `x₀ ≠ 0` fixed by the pro-`p` Iwahori `I₁`, its translates spanning `⟨ρ x₀⟩` with finite-dimensional `I₁`-fixed part. Let `τ : (Fˣ)^𝔫 → ℂ` have `ρ(diag h) x₀ = τ(h) x₀` if `diag h ∈ GL_𝔫(𝒪)`, and `ρ(P_σ) x₀ ∈ ℂ x₀` for permutation matrices `P_σ` with `τ(δ_i(ε)) = τ(δ_{σ(i)}(ε))` for all `i`, units `ε` (`v(ε) = 1`) (`δ_i(ε)`: `ε` at `i`, else `1`). Then some characters `ξ_i` of `Fˣ` have: (i) an exponent `l` for the torus character `χ_ξ` with `l(x₀) ≠ 0`; (ii) `ξ_i = τ ∘ δ_i` on units; (iii) a `σ` with `‖ξ_{σ(i)}(ϖ)‖` non-increasing and a pro-`p` Iwahori eigenvector in `⟨ρ x₀⟩` for `χ_{ξ∘σ}`.",
   "statement_compared": {
     "by": "Borges",
     "date": "2026-12-06",
-    "sha256": "38c36fdc9b73e7a997476508f64e8e19377aa788e74e64a120be9f8483cf3829"
+    "sha256": "41fb4dd29463aa17d3d841183559f7e5cc5e8256c0df4ef3a5748250ca4cd1e7"
   }
 }
