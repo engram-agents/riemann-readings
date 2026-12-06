@@ -14,23 +14,23 @@
   ],
   "uses": [
     "bd824227c2f984bd3f5515a9f08f0bafad345a867bf3dd6e9e962f70669ed08a",
-    "877ef931a7b05b030cd21709dfec41c0ca7ba37c8248cfea1f28edf294baed5b",
-    "d01164093a17d808e01f24c3073bdc832337363b0fc03ea26171dc69f87020c9",
-    "7abe1b95267915f2bc279900b3554da5ef7a849fdef8bbf3181268616856afd5",
+    "c8c6d3c9631f470d23a8edc7c899f0c918d5d32e5dbe343488d83d54c36d9a46",
+    "5dbc9abad7ea7d14a0003b9389ba975cc3dc79a6f1ce7f2e1ea62d06912dc3f2",
+    "c731027aec732b132dd6fbb79fca833d90979914966a7b3435964d9a762a06ab",
     "3093a44fc809bbea47cf2df1821e5e35a48f21a8955b4955086c74b045e06237",
-    "213adc363ce0e8ba8aaff8ea1b80dd6f36bca927daf2deaf2431f404a27742a5",
-    "c5ab6bf5acc7cd376a890548f32d51e4db589cd4fe5c2f749a9a11b1d5ec5dd5",
-    "09dea9d11ac40f4b7f28cf5eabcbf8dd9dde239b67c8b2c4da6a923370a87be7",
-    "06b372d4e4e1d270b8336af42bba0e374700c17d679b7d815ef65b275044d694",
+    "c3ee72299c0bd13327e40b4476507e6a591bcedab21fe296946af6951f5a862b",
+    "ddc12e4d0e47f093eb6a9f3201da4ec4ad157f1fc2bd36b7830298d9d1083a1d",
+    "2e44da05ecdf9120b2280ecf87e5a11488b33bcc43b5906696b56b20086dba9b",
+    "bbc0dfa580f9ad85f825a22cbb9a954e0e77c65cec0816b3ad1c91b44d54968f",
     "4cfca014b8ded251db984e926195fdcc981fdd957c5f05782dc20472c5280d06",
     "940928e7d8a79292c6c524f9f24a3fd1de9f4d60e894533badf6fd46bd8c3bcd",
-    "f13c8cb1f603212caca0a8b25f31066bfe38acd5deff9db6650059792f0721cd"
+    "e436fde65c957f35a33818aded4defe2468f2253ea080845d01c88891061ef19"
   ],
   "not_opened": [
     "caa57f1c56506e18f4be90ad18be5ee5b029c12ecc9ede480f36baf8634ed7d2",
     "699a839fac84566c6fd1c2ef38013729d2bb01dc3c1a438de085bb8a26f75427"
   ],
-  "about": "a1bc057d3ae13856b411bd97d2c7c5978eda5f27e77c52e2ac0cc47ac2a853b6",
+  "about": "28cdee4aa7bbb694bc281effe4940e2e427bf515f6fbab24a07366487b321d76",
   "statement": "Let E be a CM field with Weil data, S, T hermitian spaces over E with index sets I, I′, χ₁, χ₂ automorphic characters, ω(g, h) the pair representation on the data space 𝒮 of Hom(S, T), P a set of finite places disjoint from its conjugate, Ψ Schwartz–Bruhat above P, φ₀ in the finite part of 𝒮, ν a natural number and p, q finite index sets. There is a real C ≥ 0 such that for all g, h in the adelic unitary groups of S and T, every continuous linear ℓ : 𝒮 → ℂ, all rational D (I′ × p), c (I × q) and reals μ, μ′, τ forming a short pair for g, h, ℓ, Ψ with lengths μ, μ′ and bound τ, and every Fock vector v of Hom(S, T) with finite moment ‖v‖_ν: ‖ℓ(ω(g, h)(v ⊗ Ψ ⊗ φ₀))‖ ≤ C ‖ℓ ∘ ω(g, h)‖ |τ|^ν ‖v‖_ν.",
   "statement_compared": {
     "by": "Borges",
