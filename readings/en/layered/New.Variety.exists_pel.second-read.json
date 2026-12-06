@@ -1,0 +1,29 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-06",
+  "order": "dcf10338d7df5d996bb8be0700d267cda8f6591cc37e5b1107d5fa067bd4efa6",
+  "steps": [
+    "ba5268d318baf2ae6260eb48b2d916298104c4fc95e42fa468995756a92f48ec",
+    "179afb43ab67b652be1a06db340f561d926da0cd7cc1d0ae16594f69207cdb99"
+  ],
+  "uses": [
+    "87d7b4aba8a702422202f24cc9218a876a4d737b309883f1e8ccc67e48ba731c",
+    "9259ed4c43c413beaaa452341a60a847e83df53523004123e62dfe979398e259",
+    "68b73b9056b3128e07de4c1cb9fbf59e97dde6fae1e39569103aaa975f8db749",
+    "bf1e7a67bd1c19f84cee2326192a74e9c6b04f611b0f428240f51c0cdcaf80e3",
+    "a74e6213d3fecbd6544c036aca163ae5d8bf697e4aafd392898d26b5b6ab56c1",
+    "a91f22bd3f22e5a2e8c6d2d99934cf5c2a40c1d62936b7f359c1b4bd6f129c75"
+  ],
+  "not_opened": [
+    "8feafe48bf4bfbdf5a8aff8a2f39a15308af755bb3650714c3a5ddda57165ede",
+    "c6371d37006fe2daed6a34cf49f29a022bdc2ff53840a8b46618fc20123cec03"
+  ],
+  "about": "50d79a2d9213ec6f03365a1c7374c63f523791e5a9ac630ba76a4147f35dc439",
+  "statement": "Let n ≠ 0 and d ≡ 3 mod 4 be natural numbers, let E be a CM number field containing ℚ(√−d) and a primitive 5040th root of unity, let σ : E → ℂ be an embedding, and let B be a finite set of finite places of E. Then some CM type of E, with embeddings Φ_v and a base place v₀, has Φ_{v₀} = σ and, at every infinite place v ≠ v₀, a Φ_v whose restriction to ℚ(√−d) differs from that of σ. And, for this CM type, some positive integer N lies in no place of B and is such that every nonzero level 𝔑 in the integers of E divisible by N carries PEL data over E of rank n and level 𝔑, with β = (1 + √−d)/2, with good reduction at every finite place w of E safe for 𝔑: the place u of ℚ(√−d) below w splits and is prime to the discriminant, and 𝔑 lies neither in w nor in any place above ū.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-06",
+    "sha256": "d94c87ef0a0ea3e52a447d3593f7ef00738b0e1005ae7f69a13ffd0266a2a1cc"
+  }
+}
