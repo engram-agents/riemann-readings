@@ -1,0 +1,34 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-06",
+  "order": "2c094811f380f9aa2665a90f841ccadcf2e6bac0380c8635c5a7338dc0514c84",
+  "steps": [
+    "ec02ba52c3ed8527869ac034ec043a4e1ef7e04e1a98755c8b83509b445e9acf",
+    "b10d8cd2623cb9e616824c7aed5f2c4f18b4d7595149c6271aa406392c0747e5",
+    "7555c7fc6c0320c0bfa3a6bc6976889e3336f42b6f445c97b9bc6cd5e3ac9590",
+    "01b74d50d289dffe255ad7e122234c490b41c1be84abe2e8672f05e7889fc1b0",
+    "087bdd9b31fc31a9594301177e337653ec74fb5fcdd5849f2319f3de40fac7d9",
+    "817fa1ce8350a71704b5ffbe7f2dcd52bc6a2b88841f534f4040447b79a9c015",
+    "d8a709883891d1d3b125fe11f93a344192ad712e43e6fafcfc5470e60ebe559b",
+    "4052317917b88d46b50f5b4ccc5f4411b7325539a8f43415ee91002feca776e2"
+  ],
+  "uses": [
+    "0b2ebd305fa018bd91b21e05240814ca96e2f12faa49e72e5675f808728766ab",
+    "bdd7a4ba3a140f0353e853507db0e1ebc31e880f8cc71e75b1eb464b74289404",
+    "8966df0979d1e14650b3dd85348dfca02cc8ffc71594318bc9cd8ade0099a4c1",
+    "20b472eec59891a4204ddd28cbcb69447331a057cbc18375973c180c612378ca",
+    "64bc8e2097a6f89e10abe08bdcf4b2ad631e6e6b9cd7ac8a5e020d89f1291ca7"
+  ],
+  "not_opened": [
+    "1e6e61558e966475256f79854ad145cfaaddea9be4b72df39fce6230a3f2e9b8",
+    "fb701a8375fb48113352df5f2d2612804c5f3bdce878f325b83bccf14283a4da"
+  ],
+  "about": "17ef5be4ae7963c6b291a46ff52fac66e07efc0f8604b946d643f452585d8d69",
+  "statement": "Let j ∈ {0, 1}, w(z) = z^j e^(−π z²) and δ > 0 a real; for a whole number q ≥ 1 let q° be its odd part, and let (−v/q°) be the Jacobi symbol. Then there is a summable real function K on the pairs (n, n′) of whole numbers n, n′ ≥ 1 such that, for every real T > 0, every real u ≥ 1/T and all such n, n′, u |w(n u)| |w(n′ u)| |Σ_v (−v/(n n′)°)| ≤ K(n, n′) T² u^(−2δ), where v runs over the whole numbers with 0 < v ≤ T².",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-06",
+    "sha256": "1bfd475090271b1266f04df35cbdd3b3da51654c42ade0c4bcb948b5acfe29d2"
+  }
+}
