@@ -19,7 +19,7 @@
    4. If it were `(a, m)`, then `m < o″(a, u)` rules out `o′(a, u) = m + 1`, so `o′(a, u) > m + 1`; as `o(a, u) ≤ m + 1`, the hypothesis puts `(a, m + 1)` in `I` with `(a, m)` added, hence in `I`, beyond `m`, which step 1 rules out. So it is not `(a, m)` and lies in `I`. {lean lines 712-716}
    5. So `I` covers the passage from `o` to `o″`, `A y` is deep for `o″`, and `B(A y)` is deep for `o″` by 7.6.208. {lean lines 717-719}
    6. By 7.6.32 it remains to raise `o″` to `o′` where they differ: at the level `a` on the jumps `u` with `o′(a, u) = m + 1`. {lean lines 720-722}
-   7. There each form `μ` of type `u` is a form of the extension, and `μ(φ^(−a)(g(A y) − A y))` lies in `Fil^m` for all `g ∈ Γ′`, as `A y` is deep for `o″`. So 7.6.221 puts `μ(φ^(−a)(g B(A y) − B(A y)))` in `Fil^(m+1)`. {lean lines 723-725}
+   7. There each form `μ` of type `u` is a form of the extension, and `μ(φ^(−a)(g(A y) − A y))` lies in `Fil^m` for all `g ∈ Γ′`, as `A y` is deep for `o″`. So 7.6.221 puts `μ(φ^(−a)(g B(A y) − B(A y)))` in `Fil^(m+1)`, so `B(A y)` is deep for `o′`. {lean lines 723-725}
 
 ## About this proof
 This is how depth is bought. Each step `(a, m)` raises by one, at the level `a`, the step of `Fil` that the values of the differences `g y − y` are known to lie in, at the price of a factor `ℓ` to the power of its cost. The operators for the steps compose and their costs add; taking the step with the largest `m` last lets the rest of `I` cover the orders lowered by one. Its users are 7.6.223, 7.6.363 and 7.6.365.
