@@ -1,0 +1,36 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "e6198c97d7111add4ab53eac30f3b99ce8c81f0cdb07b68ac368cb9db7f32480",
+  "steps": [
+    "4f3f99dfef2c6aca7de6648f021f4f1f6953ffffc8c195fcba488182c8cc6af4",
+    "3d85b1fbc6dbc2ba66ac289143e059b8fa41e156fd089f85142b1bdbefe2f0dd",
+    "365412abcc8e6366411423b6cc2c3a2b050bdad463818f43fa54f616a70e0d53"
+  ],
+  "uses": [
+    "a1a4b4e6bf40efb4c6efa9d105cbead87f8ae7435c07c3c6dd02cda2cbd30116",
+    "421cc4a80bf83d17e3ad6e50dfe2521e09f11df3e2e9a6824eaa5300d01bb924",
+    "e1eeacf7c6d2fdc5af13071e438e03b120b5b36ac778a95067dbd0cd6df7970d",
+    "b7548f9f1ede5e5285a30287ccdca4b7b3316c20e45ea87e061a0e9087cf535e",
+    "04d405c7eabbb5d4b4c1fd831f0cf5ad9bcbf7ca441799012c171bf45b127361",
+    "b5be7119a00ffaac0f8364bbf6d1053066e0d1a3c7c973acba392639942648eb",
+    "8cbad0c5e92f28ac6d8dcfc3c674a9bfd1922de4dc61e3b99440448a2655596f",
+    "cb78ef11634a182c5cfcb0dd3962e33e89e92c4007e092cc8b218e63b35ea0b0",
+    "7e5c0e65afe7c762086266c21d9ef9c2df570c1f5fb4344bab65460ac8379656",
+    "16704886187a1d46462770b65d442e6cd7d8f47b438b68dcd10cf619ccf19101",
+    "7cf00016f3fd5fc2a5d2a6ab2bb5fbbf14927334a0d1d53f01e578c2b28aed36"
+  ],
+  "not_opened": [
+    "6fe49d6d0c0ca721c82e37bcb61a22ade2786ed0afa27577d10ab6bce7302e7e",
+    "45d9799a8620dd3c44180bb84f83da05f3045a1b8ad5f0ab268f1a7a091d5292",
+    "0d43f32fca478bc52dcf6f60049ab6c5cd06389cbc67730175ec9efdb16aa0bc"
+  ],
+  "about": "a6e506e94621698a7cbecf115363df47981d4b245e42f57cdc545389bfcad975",
+  "statement": "Let 𝔽 ⊆ 𝔽′ be finite fields with [𝔽′ : 𝔽] prime, K an algebraically closed field over 𝔽′, with the two maps from 𝔽 to K compatible, and T : K → ℂ an injective multiplicative character. Let c ∈ 𝔽[X] be a label of degree ϱ: monic, squarefree, of degree ϱ, with c(0) ≠ 0. Then Green's character Ξ_c, formed with T over 𝔽, lifts by characters to Ξ_c formed over 𝔽′ (c read in 𝔽′[X]): for every j, some ℕ-combination of characters of GL_j(𝔽′) ⋊ Gal(𝔽′/𝔽) descends both to Ξ_c over 𝔽 and to Ξ_c over 𝔽′.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "ffb198e040b1ca6399e6fa3b1df17b3e01c91d352571d5e5d1bc37a17e22435a"
+  }
+}
