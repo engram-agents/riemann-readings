@@ -30,7 +30,7 @@
     "caa57f1c56506e18f4be90ad18be5ee5b029c12ecc9ede480f36baf8634ed7d2",
     "699a839fac84566c6fd1c2ef38013729d2bb01dc3c1a438de085bb8a26f75427"
   ],
-  "about": "28cdee4aa7bbb694bc281effe4940e2e427bf515f6fbab24a07366487b321d76",
+  "about": "07a4521a5121dd2ecd9a4bda4f0e6a5980ffddbd50afcb5f36e55a82b099b420",
   "statement": "Let E be a CM field with Weil data, S, T hermitian spaces over E with index sets I, I′, χ₁, χ₂ automorphic characters, ω(g, h) the pair representation on the data space 𝒮 of Hom(S, T), P a set of finite places disjoint from its conjugate, Ψ Schwartz–Bruhat above P, φ₀ in the finite part of 𝒮, ν a natural number and p, q finite index sets. There is a real C ≥ 0 such that for all g, h in the adelic unitary groups of S and T, every continuous linear ℓ : 𝒮 → ℂ, all rational D (I′ × p), c (I × q) and reals μ, μ′, τ forming a short pair for g, h, ℓ, Ψ with lengths μ, μ′ and bound τ, and every Fock vector v of Hom(S, T) with finite moment ‖v‖_ν: ‖ℓ(ω(g, h)(v ⊗ Ψ ⊗ φ₀))‖ ≤ C ‖ℓ ∘ ω(g, h)‖ |τ|^ν ‖v‖_ν.",
   "statement_compared": {
     "by": "Borges",

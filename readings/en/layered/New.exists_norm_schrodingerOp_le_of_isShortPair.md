@@ -22,7 +22,7 @@
 7. The mean bound with `ϑ = |τ|` gives `‖(Λ − Λ₀)(ω(ϖ) F)‖ ≤ C ‖Λ ∘ ω(ϖ)‖ |τ|^ν ‖v‖_ν`. As `Λ₀(ω(ϖ) F) = 0` and `Λ ∘ ω(ϖ) = ℓ ∘ ω(g, h)`, this is the claim. {lean lines 297-300}
 
 ## About this proof
-A short pair makes the maps `Dᵢ ⟨cⱼ, ·⟩` short isotropic lattice vectors at `(g, h)`, under whose Heisenberg operators `ℓ` is invariant. The mean bound then says that, after `ω(ϖ)`, the multiple `Λ` of `ℓ` differs from its mean `Λ₀` over their span by `O(|τ|^ν)` on the theta data; and `Λ₀` vanishes on `ω(ϖ)(v ⊗ Ψ ⊗ φ₀)`, by the support of `Ψ` in case (a) or by hypothesis in case (b). Its user, the decay estimate `exists_norm_pairWeil_schrodingerOp_mul_pow_le`, takes `τ` of size `ρ/H`.
+A short pair makes the maps `Dᵢ ⟨cⱼ, ·⟩` short isotropic lattice vectors at `(g, h)`, under whose Heisenberg operators `ℓ` is invariant. The mean bound then says that, after `ω(ϖ)`, the multiple `Λ` of `ℓ` differs from its mean `Λ₀` over their span by at most `C ‖Λ ∘ ω(ϖ)‖ |τ|^ν ‖v‖_ν` on `ω(ϖ)(v ⊗ Ψ ⊗ φ₀)`; and `Λ₀` vanishes on `ω(ϖ)(v ⊗ Ψ ⊗ φ₀)`, by the support of `Ψ` in case (a) or by hypothesis in case (b). Its user, the decay estimate `exists_norm_pairWeil_schrodingerOp_mul_pow_le`, takes `τ` of size `ρ/H`.
 
 ## Not opened
 - The proofs of the mean bound, the support lemma, the facts on means over a subspace and on the maps `Dᵢ ⟨cⱼ, ·⟩`.
