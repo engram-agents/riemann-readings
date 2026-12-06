@@ -805,7 +805,7 @@ def cmd_doc(names, pub):
 
 MARK_OPEN, MARK_CLOSE = "«", "»"     # the marker pair that holds the words of a cite (RK-CHECKCITES C7')
 CITE_RE = re.compile(r"(?<![\w/.-])([\w][\w./-]*\.lean):(\d+)(?:-(\d+))?")
-CITE_B_RE = re.compile(r"(?<![\w/.-])([\w.]+) (\d+)(?:-(\d+))?")        # FORM B: `Stem N[-M]`, a cite only when Stem.lean is one file under --src
+CITE_B_RE = re.compile(r"(?<![\w/.-])([\w.]+) (\d+)(?:-(\d+))?(?![\w]|[.-]\d)")        # FORM B: `Stem N[-M]`, a cite only when Stem.lean is one file under --src
 
 
 def _cite_parse(argv, valued, flags):
@@ -873,9 +873,10 @@ def cmd_cite(file, pattern, src, regex):
 
 def _stem_index(src):
     """{stem: [path relative to src, ...]} of every `Stem.lean` file under src, at any depth, sorted; files only, a symlinked directory is
-    not entered. Names only: no file is opened."""
+    not entered, nor is a directory whose name starts with `.`. Names only: no file is opened."""
     index = {}
-    for root, _dirs, files in os.walk(src):
+    for root, dirs, files in os.walk(src):
+        dirs[:] = [d for d in dirs if not d.startswith(".")]
         for f in files:
             if f.endswith(".lean") and len(f) > len(".lean"):
                 index.setdefault(f[:-len(".lean")], []).append(os.path.relpath(os.path.join(root, f), src).replace(os.sep, "/"))

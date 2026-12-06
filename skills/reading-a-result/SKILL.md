@@ -72,7 +72,8 @@ For one declaration you need five things. Get them all before writing a word.
   match, and `readkit.py check-cites DRAFT --src DIR` checks each cite of a draft
   (`path.lean:N`, or `Stem N` when one file `Stem.lean` exists) against the
   source. Put the words of a cite in a marker right after it, as
-  `Stem 684 «chart_over»`; a cite with no marker is `unchecked (no marker)`,
+  `Stem 684 «chart_over»` (at most one space between, no comma or
+  parenthesis: `Foo 684, «x»` has no marker); a cite with no marker is `unchecked (no marker)`,
   and a draft with no cite prints `0 cites` and exits 3. Paste a cite into a message or a reading
   from `cite` output; never type it.
   Check the statement/proof split it prints against the source's `:= by` line:
