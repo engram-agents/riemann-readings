@@ -1,0 +1,43 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-06",
+  "order": "f8dffb2ac2023870e16164ce1207a3b654a72283763ff908a947f11d6d51fc40",
+  "steps": [
+    "557e29a66d3332be57dc7811bfa0128a86d67c4673215c91df59fff21d0d3887",
+    "e702c66cc27e97e09c3c3c5d45c064041bcfb56d37864ece01b3656b396795c6",
+    "89fce8bb7b989e578d666bb6164f4284fd5d3c85d25a9697dc2f0f9ef5ec4dac",
+    "d4232ca1b2f40a5be6b69ef47d59536d7f5af0e789e1c2f1c0256b430e6073bd",
+    "7d89ee7708222538ce3510af2824ed31dbf6cabaffe3b10a0f428ace1b394b6b",
+    "7799209466b504cbefc62c3380179f047d7ba15da4c44b9f356591bf7e9e172c",
+    "5b01f80019e3c7e6abf74a6f9567cfe309d45ee88dcb64832342cdbd6bdcee1c",
+    "fe9f3b03aef8b77ea9070e6af76967162a3a930d0cc80356c6f80be905c50290",
+    "9a4d62d1ba0bb85d1591a523856b7f64a8119eae08b414e7ecc3c3b4b5043f3f"
+  ],
+  "uses": [
+    "0a6490ac00f283930c7587d1da9f3c0ff5aad6215d8c70993d2e18eccf74069a",
+    "afd6977b309f820a71f5c13390ea6a09de1f1b3bf21f6267797ea30c681837b5",
+    "8e480508c0d15e2e583998944c84a2fb17a9439c269e0a969495f69aa063c83d",
+    "57972020e00bf07eb06eed09aa7aa21217749510e0531ee2ac6adba08a056b1b",
+    "f693b9d089eba7bf8447265426a143d62235f4f491b50d51765b9749926b7e4e",
+    "02127641bdae6d00f1e497895238202932b095f549a9a527e9eecdfa55ab62a0",
+    "14a6a6bb6d3d83f6a5089640058580d9871594979324162d21dbf752ee1134b0",
+    "810def0c329f1676584e21ac7a61459f8d9d200b14aa89ac74fc8934fc3e80d3",
+    "aa24c3aeacbebcb3c498ae0b08dcc45af0fd39564804765b036bfeb77e357003",
+    "702585b341afa172d977a4333569ef687c1953a8d33e52bd24e0d320e927ee4a",
+    "d7733409e49d1365cbff137de4b33f300e0ccc14d8809326d837158ebaccc6f2",
+    "de1dcba24e4e089a9fa806b3d1a4d16f42646bca97985e91e1fa06d0985fea2c",
+    "29eb9967450d7afdb5458df2ac4f40a2f60f9a29f8c7073218033ededa756263"
+  ],
+  "not_opened": [
+    "f759c8d4289aee5386ba0e5064995c49505077c19da78bad9fb5c50f73b2d755",
+    "0833bdd2eabdc919b583f6f6ccac226d3735737b03997f919196c6cdc6da30ec"
+  ],
+  "about": "32de3707a5dc302f5287400e1f8942886f05239e7e0a2c7847301c202e37897a",
+  "statement": "Let s : X → Spec R be a map of schemes locally of finite type, with R a normal domain; let m ∈ ℕ, φ(w) for w ∈ ℂ^m complex points of X, w₀ ∈ ℂ^m, an arc a point of X with values in a valuation subring V of ℂ, and ϑ : V → k a local map to a field k, giving the k-point t of X at the closed point of the arc. Suppose the arc extends φ(w₀); all φ(w) lie over one injective ring map R → ℂ; φ(w₀) specialises to φ(w) for w near w₀; φ is a holomorphic immersion at w₀; and every deformation of t over k ⊕ L*, for a k-vector space L, constant over Spec R, whose pull-back to k[ε] along l ∈ L is constant only for l = 0, has finrank_k L ≤ m. Then the arc lands in an open U of X on which s is smooth of relative dimension m.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-06",
+    "sha256": "9d4fc70b8aeeaf92b49ae76444f4bbb8639073fd1845c198c1eaf05a2ee23515"
+  }
+}
