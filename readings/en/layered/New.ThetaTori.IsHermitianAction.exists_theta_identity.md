@@ -13,8 +13,9 @@
 ## Proof
 1. As `c ≠ c̄`, `c − c̄ ≠ 0`. Averaged pull-backs for `(c, c̄)` and `(c̄, c)` give `μ` and `ν` with `Σ_{z ∈ c̄⁻¹L/L} S_{c̄ z}(θ ∘ F(c) ∘ F(c̄)⁻¹) = μ θ` and `Σ_{k ∈ c⁻¹L/L} S_{c k}(θ ∘ F(c̄) ∘ F(c)⁻¹) = ν θ` for all theta functions `θ`. {lean lines 390-396}
 2. Let `m` be the mean of `x ↦ P(c̄ x, c x)` and `δ = det F(c̄)`. By the conjugate kernel `ν = #(c⁻¹L/L) · conj m`, and by the order of `c̄⁻¹L/L`, `μ = δ · conj δ · m`. {lean lines 397-404}
-3. Take `θ(x) ≠ 0`; applying the second identity to the first, `μ θ`, gives `Σ_k Σ_z (S_{c k} S_{c z} θ)(x) = ν μ θ(x)`. Only `z = 0` survives the vanishing sums, and its representative and each `k` give shifts in `L`, so `#(c⁻¹L/L) θ(x) = ν μ θ(x)`: `conj m · μ = 1` by Step 2. {lean lines 405-421}
-4. Let `a = m · conj δ`, so `μ = δ a`. Then `a · conj a = conj m · μ = 1` and `a⁴` is real, so `a⁸ = a⁴ · conj(a)⁴ = 1` and `μ⁸ = δ⁸`. {lean lines 422-435}
+3. Take `θ(x) ≠ 0` and apply the second identity to `μ θ`, written by the first as a sum over `z`. By the Translates fact each term composed with `F(c̄) ∘ F(c)⁻¹` is `S_{c z} θ`, so `Σ_k Σ_z (S_{c k} S_{c z} θ)(x) = ν μ θ(x)`. {lean lines 405-417}
+4. Only `z = 0` survives the vanishing sums, and its representative and each `k` give shifts in `L`, so `#(c⁻¹L/L) θ(x) = ν μ θ(x)`. The order is nonzero, so `conj m · μ = 1` by Step 2. {lean lines 418-421}
+5. Let `a = m · conj δ`, so `μ = δ a`. Then `a · conj a = conj m · μ = 1` and `a⁴` is real, so `a⁸ = a⁴ · conj(a)⁴ = 1` and `μ⁸ = δ⁸`. {lean lines 422-435}
 
 ## About this proof
 Averaging the pull-back of theta functions along `F(c) ∘ F(c̄)⁻¹` over the kernel of `c̄` multiplies them by a scalar `μ`, and this proof shows `μ` is `det F(c̄)` up to an eighth root of unity. With `m` the mean over `V/L` of `x ↦ P(c̄ x, c x)` and `δ = det F(c̄)`, composing the averages for `c` and for `c̄` leaves only the zero class, which gives `conj m · μ = 1`; a Gauss-sum computation makes `(m · conj δ)⁴` real, and the two together pin `μ⁸`. Its user, `New.ThetaTori.IsHermitianAction.hasShiftBound_one_of_ker`, needs the identity with a `μ` of the same valuation as `det F(c̄)`.
