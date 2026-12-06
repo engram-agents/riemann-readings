@@ -1,0 +1,33 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-06",
+  "order": "245021b3054c4a0bcc9ac56634d77aa896f1ab30277bc80430acf20a48ff1116",
+  "steps": [
+    "10722710e828c65784e9240c215bb5b1f7bb175727e76e08171d01d1199df374",
+    "b75f43ab8a37239da0acb5d91bce5342f0bd2f7030446c2f47f775ebc2f18aac",
+    "045b6f82af4e967a1644b526338ef94cd1b9522e7a288e9bac26977a6b01eda5",
+    "cc169ba5922eb878c03a64013484b45a7056422effdc5fa6251d46634b96e19b"
+  ],
+  "uses": [
+    "6a76fa58dea3fc8cbb61d48e80474dfbadcbc7c2001f83bc645933738ae989c4",
+    "e75db3b5a083e755b2a66bcc8df7c2dfb3d8e2080763d9ece0e5990d87ad5f32",
+    "d4f977d1e9f3b6eeaeaaca84a1c403092af92ff1253e71d94a63f034ff0c5665",
+    "88cede67e9342b2abe1a14656442294421c8756b26aa782211f59ab79b756f65",
+    "bc3e9c0a76ba50e1831008a288639780b2e8bde190b7a943ace1e681b337207e",
+    "3c2e36fffd5b6569afb9cf6442a16901fe1c5172ca2e182d1e6df015571ce1bd",
+    "9d5c5648624994894ed2c4e417dc10a12002cb9ed49a34ef70e740fb35c68a38",
+    "60181d18ae08ab92a1d75575115a788fade94bd1dae400b3dfba2f4ed3c42be9"
+  ],
+  "not_opened": [
+    "1f7942202ac671e29472ed414e423eeba2188b351d9c529ac7463f54db83300e",
+    "b080a73ca10f9104942d2622f3f5e6512647a0b42d0488ddd9e739bf38bccdaa"
+  ],
+  "about": "308cf35b028598f17d11a7101a19bf0da8af224060d11f35ee0b53847945a61e",
+  "statement": "Let E be a CM field and V a hermitian space over E with a point, of rank n and matrix J, with adelic unitary group G = G_∞ × G_f, into which V embeds U(J); we write γ also for its image in G. For y in G let ‖y_∞‖ be the product over the infinite places of the operator norms of y_∞. Let φ be a test function on G_f and 𝔨 a function on G_∞ with |𝔨(h)| ‖h‖^B bounded, for naturals B, j with B ≥ 8n² + 1 + j. Then there is C ≥ 0 such that, for every set Z ⊆ U(J), all g, z in G and every ρ ≥ 0 with 1 ≤ ρ ‖(g⁻¹γz)_∞‖ for all γ ∈ Z with φ((g⁻¹γz)_f) ≠ 0, the sum over γ ∈ U(J) of |1_Z(γ) 𝔨((g⁻¹γz)_∞) φ((g⁻¹γz)_f)| is at most C ρ^j ht(z)^(4ℓn²), where ℓ is the number of infinite places of E and ht(z) is the inverse of the first minimum, cut off at 1, of V with its point moved by z.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-06",
+    "sha256": "3947191288cff964eeda14e1949490e6967fc5625d446fe10949c33841cbf5d5"
+  }
+}
