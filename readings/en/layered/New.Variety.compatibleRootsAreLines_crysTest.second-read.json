@@ -1,0 +1,39 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-06",
+  "order": "c52a51eaf7a03e1e724c232ddb22fb04f4ed1a89fdb0c6a274cf1b17c3eec4ef",
+  "steps": [
+    "56d102915bc85104409ec18785a82f2db8ea873715724a7e6243e6f2b16b18c4",
+    "dcc00b4c0eb3bcad65f32c0d690cd260fb8cbe0a64e838dd213f2a57025eed49",
+    "058113f62ec28a663a886dcb16a461514c0ac49dced27f66372d00f77a7959fb",
+    "77a5cef1d5ed8eda8e12d25528837e25990b0a4eff64cc72cca86e3ecacd4e57"
+  ],
+  "uses": [
+    "87c2959d1ba4ebf09f095812b56820a98ff2856edf9b7495cf843565b646f1c2",
+    "256b34e9c554de13bb72adacb0387c8e80cbc23e9fb727421e28fe20aa7545d0",
+    "3d0944762ff314a9713c05f9bb4dbe01677a29f6e43763b1faab8257c720c67a",
+    "6069bbc97a74917cb5bd4d3aba906942cb002cb1adca3b9ca52c4ca5be600289",
+    "b3094d2f7be16d3d709e6be63627ffd12a49283d3cee85820d2bbe243ad884c8",
+    "b47366b7b71a88c2926e91c527d21d9dad449f1e02607cd65c30259213cebadd",
+    "e4697686867641572c23d144485ec2a12a88a6170cb9779fda7f9280eb6aa2c9",
+    "f0fb50303451dc1f46a028232b2caef8643f6dcac1d674161b3aa2a7e5cf8b83",
+    "bb838edd6cb756aac0010502952c261a658391b95115afd16d390dfda9d14281",
+    "4d7504d02e525250c5730ceef1a8aceebf5f59526bee155199a0cf9456f09904",
+    "be5f793a302b8e2180fe96cfe275069d8598aeb10b3fe557fdd0b9b648041adc",
+    "d1db6977a585868090913e8cd1d36bcc5a123f9bc5c0ed1e186d45983a285392",
+    "81fc3ae0ae4a90e3081283801b3717faeb94f38434cbfd0c9287d4c6ef835ff2",
+    "334f61156ca55cfb0ab7857d8f453f4d91b0a30fa8bd5bbdcf12a6b3ed362621"
+  ],
+  "not_opened": [
+    "1ca818b6abae30d73ddaf8bc1db17a1687a01a709c6ca36da5393c54415e5216",
+    "7a3e7f051a765a88aab82f1698b21ef26a5cbdf9b3a2bf2a4c292033b190a049"
+  ],
+  "about": "55989bb2875de1838512ce115af7cb7c55f8e41d293527d11dc34494f2eb48fb",
+  "statement": "Let p be prime, O_C the integers of ℂ_p, and A_max, with algebra B_max, carry CrysPeriodAlgebra. Let c ↦ ε^c be the chosen homomorphism (ℚ, +) → (O^♭, ·) whose untilt (ε^c)^♯ ∈ O_C is a primitive den(c)-th root of unity. Call p-torsion-free p-complete A_max-algebras tests, let 𝔡(D) be the ideal pdIdeal of a test D, with D/𝔡(D) an O_C-algebra through integersToPdQuotient. Let A be a test and y a unit of A/𝔡(A). On tests D, let Y(D) be pairs of a map f : A → D and a monoid map s : (ℚ≥0, +) → (D/𝔡(D), ·) with s(1) the image of y under f, the generator of ℕ fixing f and multiplying s by c ↦ (ε^c)^♯. Then forgetting s induces, in every degree, a bijection from the cohomology of Hom(A, −) to that of Y on tests × Bℕ (the homotopy quotient by the twist), with coefficients D ↦ B_max ⊗_{A_max} D.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-06",
+    "sha256": "23d107568657eeeb853e4d099ec9b72683e896b9b72b690e39fe14d40fa1c0e9"
+  }
+}
