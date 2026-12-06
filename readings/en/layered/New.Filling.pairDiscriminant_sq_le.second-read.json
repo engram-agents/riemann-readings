@@ -1,0 +1,30 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-06",
+  "order": "5d26e44134a64d0f212a67cb2590817c04974de8efbe2a38094ae9e6a3d05b08",
+  "steps": [
+    "6592b9199171fb90871ff9c00aa4521bdc265c535b7389566f92e831feb0bb36",
+    "dcba97bac105633c5f30601acb23fbd3e6d90d8df146840a0ad2c2d3f974d744",
+    "26afdd04ba8653466c96fce58cbf67e780bf78ffd8f2fac4f5871a35d6a2f20f"
+  ],
+  "uses": [
+    "1d2fab91be44509f283632f576555273a14361004051c1607c7702f03d920946",
+    "06432f02f3c9831db9bed4c33f1ac4eb4d0400d33bd90c25da2f12983b8fa215",
+    "9ce9c8595690511ef6a54b19c03e7de0b34e33d570699f461a118d56f9d860d5",
+    "a8de1c2b34a555923e06ade54914f2d23a1df439e08b5f5fb4cd2b28315f7e53",
+    "22f349850268855580321df4869574ebe5ef9faf88290895f335218d9d351bce",
+    "6c2fd4084cd0120960be1ee6355a3810a094c116c0eca71d12e3654f7d1c9925"
+  ],
+  "not_opened": [
+    "434ced490e228180c2c4475f1910bdfe7252b3d8033a87b6f30f387afd1631cc",
+    "c8e8d11083bc58a3e720cf61d67058f92725cc29df3303058682d147c3730303"
+  ],
+  "about": "f2ef0d20e592ef94ecd77ea72deaac8bba4c4afea66151864938e456be4cedde",
+  "statement": "Let E be a CM field with a primitive 5040th root of unity and f infinite places, and S filling data over E with level M and ϱ hyperbolic planes. Let γ, γ′ be terms over one block (c, s, c′) with s agreeing, of cell ranks j, j′ ≤ ϱ + 1, and let h ∈ ℕ, h ≤ S.meetNorm s, the product of the norms of the places at which s meets. Let disc(γ, γ′) be the discriminant of their common lattice, the part of L_γ ∩ L_γ′ in commonLink(γ, γ′), where L_γ is the lattice of the term γ and commonLink(γ, γ′) is the set of first entries in X₀ of pairs orthogonal to z lying in both links; let c⁺ be the codimension of link γ ∩ link γ′ in each link, and 𝗀*(γ), 𝗀*(γ′) the level gauges of the terms at j, j′. Then (disc(γ, γ′) η)² ≤ (2/M)^(2 c⁺ f) 𝗀*(γ) 𝗀*(γ′), where η = h if c⁺ = 0 and ϱ < j, and η = 1 otherwise.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-06",
+    "sha256": "fc4c41dbec894deb8a41028263c1d8209a6b8e1642fdafe97ab2af9d80afa496"
+  }
+}
