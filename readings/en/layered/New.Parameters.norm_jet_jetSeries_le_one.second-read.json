@@ -1,0 +1,36 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-06",
+  "order": "fe77daf4a92799b0f4cb1efa2f52df707b895cc78d162827219692ad36916ce0",
+  "steps": [
+    "d48cb768c18dbc1683836210f4d2b61ba99726f7461d85d1657bcf1aa2fd2926",
+    "d5b01d05193e2a8877c554001b398203d3144bc556bcb5c2b7ed985f9da253e3",
+    "e47086702f5054bbf95ab61be57ba8315ebf8b8ddcdb3ba032238f605b4a46e0",
+    "de8e027aed34f238538db28634bd12609421a767d5c6169d59de5dac31933cc1",
+    "b896e937d2b98cbb98a6964a5686945f1fc571b14e8b804877b3a04cfcc3a07e"
+  ],
+  "uses": [
+    "bceae7f7823de412f9428821028a71d78094b6eeeb22903e7880859f29f0ede4",
+    "46478a96e96a35df1865e79f590afd1796b3af9ddde1630a0986d527fefa28f8",
+    "89d691b0d2728edf1e731709f3fdd36a87a216e13973a0f6aa9c663fffc16afe",
+    "e9f927bb767e3030955890e58566cebee1142d82e2b747f9b93167e9cf8c0155",
+    "2c56a2735257b030e8c52dcb3f1e77e52afc947e67f236731239b46216850cea",
+    "1172af5810dd4aa4c41c3b55d9fd3eaebc2f1961ae1d06da58946374e59cc166",
+    "a85708c84792fb5bd68107f86a4da5d7ec02bae119532d0c47c996e9c226f5b6",
+    "b9099d97bb5e42c4632855609a1d880ecf4fce73dd864d510af55295ea670ff4",
+    "c41f5972ae7b799927bfb4254d1f39dc7f1b720ad97e33bd34dd3363daeff9e3",
+    "aaa7fe379557ecd67304020b63d7c54298728ebf2b3b65f8bcc94164bce7cb69"
+  ],
+  "not_opened": [
+    "5ea805aa0a64681c897c08ec27f5fae576dfef0d6ff53c3654a18806eb3d1527",
+    "d253cd62f666673f1d140ec391c08ce320629038ba4b6c5baa3d06a8a40bcb26"
+  ],
+  "about": "ca85975ef4f102db9d98a7a326bb95ffd015f6325ed8cb67a658b5f3ab54a4a0",
+  "statement": "Let P be parameters, s a tower exponent, V a standard hermitian space of rank 𝔫 over E = E_s, and p a prime with an embedding ιₚ of ℂ in ℂ_p. Let δ ≠ 0 be an integer of K = ℚ(√−d), 𝔣 standard data of level δ at p on V, and F the Taylor series at 0, in z, of the theta function of 𝔣 at δ̄ d ϖ ς z, where ς = √(2π / √d) / Ω₀, Ω₀ the fixed period of K, and ϖ is the period factor of the parameters at s. Let G be a polynomial in variables indexed by pairs of an infinite place of E and a coordinate, with coefficients complex numbers that ιₚ makes integral. Then the jet G(∂)F(0), read in ℂ_p, has absolute value at most 1.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-06",
+    "sha256": "7369c453dcb35faff29e6c78b13e2d3bb8bd2153e0d5671a4257ed5dafece2fc"
+  }
+}
