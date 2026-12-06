@@ -1,0 +1,34 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-06",
+  "order": "89f8d06c354826160f755d0db64f33c5d4539a52d5123998caa40dcbc438ee3d",
+  "steps": [
+    "6da636df28b5d94abc9e8e303da378dbf7a2fdd90e35c77188a53111d2df786a",
+    "a6cf32a4c0b429f713f4f2616719b4bc73692213d8779e3a98108b0a7aa7ac80",
+    "abe2113e8f2c1eb911976f77145650e88f80a3d45866a71cdf71b95784d34788",
+    "a6cbe4f9b24b8f4f4fb81d7d8eb791fc088337412bb843d6df8b73fbbe137be1",
+    "e8bbd94d1cfba9e8bfc772e2ddee45a0d9a88ea37433755127ddf83faff9844f"
+  ],
+  "uses": [
+    "521ef1c0145a2b5ba2eeeaea4cbd5b2a4088d81a255db14b55ceb0970b047e15",
+    "8be40c28d9d8613bc5270240b225880b2bc94e7583045c2b4a13fd4beec4caf9",
+    "bf36514d48cc647185c45526772846f742b37506d55d460e50e7b248b19135bb",
+    "91d5629bc3da06a106fae1acd6677c6c67797211d31db77acd9a70f863680dff",
+    "08e619960d5188bec45c0505972ff55a7385384d307f2ecd01f51b5c2f936def",
+    "876c10e1e1fd3a3f0341c42f2eaab108dd05d4fabb8e90baa499b35662145d45",
+    "4a696e0f0930c6ccdb8c59c41ef8dfa9e8a394bf3a5d7e52e23047c831eb08c6",
+    "b6d12e1a33ce6da8e9cf6c6e1e8a3f56ae955ba72dfff5b0cce3cbe4faf248f0"
+  ],
+  "not_opened": [
+    "97b13bf5c1cbba045ef20c5d96e4cc2eee9633952919478ce4cd5c8f56f7b9bb",
+    "61a4151b3ba1fb5f9e5a5ffa0ca9312af04695d081e60342a406f844e5aa5ff5"
+  ],
+  "about": "a1a6e9ea3b67ff29507d09c01aa9067650d6dfd83a1f4d3d1d0913dda89467c5",
+  "statement": "Let ℓ be prime, K a number field in Ω = ℚ̄, and m > 0 with ℓ ∣ m. Take a relation setting over K with, among its data, a finite Gal(Ω/K)-module M killed by m, an open normal subgroup U fixing M, finitely many primes S and local conditions. Let M have exactly ℓ points killed by ℓ, K at least four infinite places, and ϰ : Gal(Ω/K) → ℤ_ℓ^× be a continuous character with ϰ ≡ 1 mod 4 where, for some c, ϰ(g) = 1 puts g or g c in U; let the condition at v allow functions vanishing where ϰ = 1 if v ∣ ℓ, and only 0 otherwise. Then for some finite T ⊇ S, the relations off T (continuous homomorphisms U → Hom(M, ℚ/ℤ), equivariant up to cyclotomic character mod m, zero off U, unramified off T, satisfying reciprocity at split primes off T) have ≥ ℓ^(𝔨+1) reductions mod ℓ, 𝔨 = #{v ∈ S : v ∤ ℓ}.",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-06",
+    "sha256": "eaf605cac00206225383dbeade9bb2afde2717f015d9d3a487e5315588a5f6f0"
+  }
+}
