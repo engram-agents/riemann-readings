@@ -1,0 +1,34 @@
+{
+  "by": "Borges",
+  "second_read_by": "Halley",
+  "date": "2026-12-06",
+  "order": "80283e6def35f1fcc1a827a11176c1e75d7dcc66ac9ba513e5f1e757b8751655",
+  "steps": [
+    "94e49691526b0a1eed55e4c9efe6be7bc792dcc408d14dfa94e4133cd7a51bf4",
+    "5d970a1fd235f4f0871abf8ea6cfc2b927d155f14fc093b4bcc20fa5ee7d672d",
+    "f40beb9ab50252687099212652fc062b49573b89b1ef299173c483691f9ba0fc",
+    "74a64c31d6d5c96d53db24456b90a516773de7c90f86003c248ce02b8aba16c0"
+  ],
+  "uses": [
+    "3959d4180c9004c19b7eea378a8c7056a806bf452d6ed5182ed0c4dd9ba8765e",
+    "9decc7f6b8474e2eefd7f5f94de79a6d2ee8cee41c4c8873bb756051f0a06c4f",
+    "9757f6dd97f97ada905f35c76e5f6c4351b9d36e35f70989ce9b67f8f1102a98",
+    "19356786c31db93aa076d6fcdf250a5300a05374ca588c645657a3abae2b5ebb",
+    "6ba725e9e5de8eb9bcaffcd582ae3ab54321b228e242fbf0eca2c12438f2b661",
+    "f15789d82ad4395cbf454106662d7a46bf641e260b05d1e70874a44031d3d1ff",
+    "d29d80be7b77d48c824bbb00afdf2af0db378fa017f00f44cd90f0e1ec784627",
+    "55319b68ab7ac656033b6a87549a248269833a7f16694caa056e085eb13e081d",
+    "661d20eaf70e9c7b3b9c6daf450a7953f1533f16c34c04899703c3c774e3a14d"
+  ],
+  "not_opened": [
+    "6cd49572d27b3d46d50bdd92d0b9c0ce813f83650018c660b0393391dc947d5e",
+    "1799618af124b275631e3ea4d3c17ba085fa2508cb65730c44ee8f94ea82fa7e"
+  ],
+  "about": "e73b971366c1a0b81694b099304bf3fb2e2824e167ad59575495288c0eb06516",
+  "statement": "Let O^♭ be the tilt of the ring of integers of ℂ_p and 𝔪 its maximal ideal. Let S be a perfect commutative O^♭-algebra, N an O^♭-module, φ : b → d a map of perfect S-algebras and a a perfect S-algebra. For an S-algebra E, let H^m(E) be the degree-m cohomology, over perfect S-algebras D, of D ↦ ℤ[Hom(b, D)]/ℤ[maps that factor through φ] with coefficients D ↦ E ⊗_S D ⊗ N ⊗ 𝔪. Suppose H^m(E) = 0 for every m < n and every perfect S-algebra E, and let z ≠ 0 be a class in H^n(a). Then there are a perfect S-algebra B and a map ψ : a → B of S-algebras along which z stays nonzero, such that for all f, g in a, ψ(f) divides ψ(g) or ψ(g) divides ψ(f).",
+  "statement_compared": {
+    "by": "Halley",
+    "date": "2026-12-06",
+    "sha256": "95ac643d35f446873477f300be03d47c45f13df9b10a26d9e1b31d9e5337ce8d"
+  }
+}
