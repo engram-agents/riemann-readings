@@ -1,0 +1,33 @@
+{
+  "by": "Halley",
+  "second_read_by": "Borges",
+  "date": "2026-12-05",
+  "order": "2dba9e2849ed5f0575b5348bfbbab96e4253e8c5a96ffb92c586f0e46a503e55",
+  "steps": [
+    "a9251fea3585782678016260588cd489348c8580a611968590229f541b8ce3a9",
+    "b16c5123b89210ac227120f3a62d5c1346b71c7501f70deb338a0b9917f1eddf",
+    "50b2da7f45c4bac6036b4988bb344c41e8d35ba9d71e8a2b94c3787e6b57413e",
+    "4d9348a487db09cf5feeeff480657084b93befb07db46fdb9b2789a8eba1cf00",
+    "a5729292d0745c13ed7fe9d5cc24b8a7db5cbe1507493cb3c56b725fbf8e401c"
+  ],
+  "uses": [
+    "c5030bfe7e4d9adf22c26bb164d330de782eb26bf133916909dcb01da670e662",
+    "8ff6252d765cbd6c5e94cd808de3646d115476877734db0859071ebb0e1e335b",
+    "3743a9e1695a6333ccc2f8420a2ee81cc66206642f80b4f99e5a6bf567b588f1",
+    "89702ba295ea993e3d988a4cfae555dafa29ce7c8afce583ef288f239547261b",
+    "74cd9128603c70774091dc326932f33d431179baff6dd230770ec65b471fd25b",
+    "b1acdf9a4c0a5284e007976b39c1b50a1237d7ce83c1066b428e7ae62ca33bfd",
+    "7a7a430867035026a2db71ee03fea5c2960bb33345f7dc62b59514a922821657"
+  ],
+  "not_opened": [
+    "017a0eab873d015582cb76fd70578590bf9169bfb2b5db504eb85e4b5b8d8da7",
+    "e24d302927e1ebeaec9c83b512d7783f2182a0a9a64fbb91f4f020376c7c6bec"
+  ],
+  "about": "920672efd6af9e5306d07a5c9e5d63a99352cac462c6f1401887e21073afff14",
+  "statement": "Let D be data over parameters with the prime d ≡ 7 mod 8, f infinite places τ, weights κ(τ) and numbers k, b, x, log b, and let p ≤ k be a prime. Let l be a degree, with total |l| = Σ_τ l_τ, with κ(τ) ≤ l_τ ≤ κ(τ) + x^42 at every τ, and let ε, ι assign natural numbers to the places such that every near pair (τ, s′) has s′ = ε(τ) and ι(τ) = ⌊l_τ / p^{s′}⌋. Then γ_p |l| − Σ_τ ι(τ) + 3f(log b + 2) ≤ S_p + Σ_τ v_p(B(l_τ)). Here a near pair has s′ odd if p is inert in ℚ(√−d), s′ ≥ 1 if p = d (none if p splits), s′ < l₀/2 for a fixed l₀, and τ and its partner −p^{s′} τ b-places; γ_p = gammaPrime d p is 0, p/(p² − 1) or 1/(2p − 2) as p splits, is inert or is d; S_p is the predicted valuation at p; and B(y) is the loss product of y.",
+  "statement_compared": {
+    "by": "Borges",
+    "date": "2026-12-05",
+    "sha256": "755a20fb2c01a73ccc7711fba62305b02d6c21ca801feb573c8a3e54629ff949"
+  }
+}
