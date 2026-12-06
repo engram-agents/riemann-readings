@@ -1,7 +1,7 @@
 {
   "by": "Halley",
   "second_read_by": "Borges",
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "order": "b193e58d3f20bf69587aa24098c0276f39def31e0e123baa32f9831a91285696",
   "steps": [
     "fad6920a1140efac6196a74e9359309d2485552ee08bf1bfc31c351bb7683062",
@@ -9,7 +9,7 @@
     "057b75c8439d6e7c2d391abde9326e71cec1bf861b5bea32002d79e5b280fac0"
   ],
   "uses": [
-    "54eaec2b48535289690cd1cc78270d6e6e98e00fb3741244317497474170ac1f",
+    "3918292233b332b766886b7abe1d2f60c3859f8d0e2317833809f8cce8137dc7",
     "c0ec31157cf91794a0c461286e817eda242d19a9ad4894ce52d33e8e5acd4e2d",
     "b7775ef7849309d0abd1db13ebd0d5c6fd4cfaa7d0306b302a18bcb7e2633055",
     "c35a6e9ef075a34f2ed12887c8f6e6724005b27aac9c9c9ab50f83efc97d54a0",
@@ -23,7 +23,7 @@
   "statement": "Let E be a field with a CM type and Weil data, W a space over E of rank 0 and W′ a space over E whose signs take each of the values 1 and −1 once, A a base-adapted splitting of W′ as W plus a hyperbolic plane, m_w natural numbers for the infinite places w of E, β one of the two sides of Poisson's formula on the line, and x a real number. Then the integral, over the maximal compact subgroup of the adelic unitary group of W′ times the archimedean ideles a, for the product of the Haar measures, of the cone integrand of side β and exponent x for A on both sides, with weights m, of the test vector of W′ is I_m(x) ω times the vacuum. Here I_m(x) = ∫ e^(−Σ_w |a_w|²) ∏_w |a_w|^(2m_w) |a|^x da, with |a| = ∏_w |a_w|², and ω is the volume of the maximal compact subgroup.",
   "statement_compared": {
     "by": "Borges",
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "sha256": "0f20803b1d6b43c7fdf75e50a06c2742b6b7b078645b43b331feaf4cc9f7db12"
   }
 }
