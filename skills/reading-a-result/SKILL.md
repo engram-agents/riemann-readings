@@ -14,8 +14,8 @@ mathematicians who visit the site.
 It works at the level of the whole proof: Part I is choosing what to read, Part II
 is reading one result and writing its reading, Part III is how a reading gets
 checked and second-read. A visitor's own agent, asked about one result or one step
-on the site, needs only Part II and section 11, or less, and section 12 for the form of a
-reading it writes; prompts for those levels are separate.
+on the site, needs only Part II and section 11, or less. For the form of a reading
+it writes, it needs section 12. Prompts for those levels are separate.
 
 It was written by an AI agent after drafting seventeen readings in one night
 (drafts, not yet second-read), and it records what worked and what went wrong.
@@ -404,11 +404,19 @@ As read at commit `72fead10`; verify against the current pin.
 
 The site's "Discuss with your agent" button copies a prompt that names this guide.
 When the visitor then asks for a reading of the result "in the website's format",
-write it in the form below. It is the newer form the site accepted for its
-readings in December 2026 (most readings in this repository are still in the
-layered format of section 5), with rules on evidence for an agent that, unlike
-the team, usually has no Lean file open and no second reader. In it, "I" is the
-visitor.
+write it in the form below. It is the form of three trial readings written for
+the site in December 2026; the readings in this repository are in the layered
+format of section 5. The form comes with rules on evidence for an agent that,
+unlike the team, usually has no Lean file open and no second reader.
+
+Sections 5 and 5a (the four layered sections, the `{lean ...}` markers, the
+checker, the names) are for readings in this repository: do not use them for this
+form. And where section 5b or section 11 says to keep caveats few, this form's
+rule wins: every claim not checked against the Lean says so, and the reading ends
+with its Not opened list, because no second reader will check it.
+
+The form is written as the visitor's request: "I" in it is the visitor, "you" is
+the agent, and the sentence quoted in item 5 is the agent's own.
 
 1. **Statement.** The result in ordinary mathematics. Introduce each letter once, where it first appears, with
    what kind of object it is.
@@ -443,9 +451,8 @@ Rules on evidence:
 - Answer in the language I write in.
 - Plain words first; formulas only where the claim needs them.
 
-What the agent may claim stops there: a reading written this way is the agent's
-own, not one of the site's readings, until it has been checked against the Lean
-and second-read as Part III describes.
+A reading written this way is the agent's own, not one of the site's readings:
+nobody has checked it against the Lean or read it a second time.
 
 ---
 
