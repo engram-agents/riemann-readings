@@ -452,7 +452,8 @@ Rules on evidence:
 - Plain words first; formulas only where the claim needs them.
 
 A reading written this way is the agent's own, not one of the site's readings:
-nobody has checked it against the Lean or read it a second time.
+it has had no second reader, and it is checked against the Lean only where it
+cites lines the agent opened.
 
 ---
 
