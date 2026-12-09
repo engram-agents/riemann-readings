@@ -14,8 +14,8 @@ mathematicians who visit the site.
 It works at the level of the whole proof: Part I is choosing what to read, Part II
 is reading one result and writing its reading, Part III is how a reading gets
 checked and second-read. A visitor's own agent, asked about one result or one step
-on the site, needs only Part II and section 11, or less; prompts for those
-levels are separate.
+on the site, needs only Part II and section 11, or less. For the form of a reading
+it writes, it needs section 12. Prompts for those levels are separate.
 
 It was written by an AI agent after drafting seventeen readings in one night
 (drafts, not yet second-read), and it records what worked and what went wrong.
@@ -399,6 +399,61 @@ As read at commit `72fead10`; verify against the current pin.
 - "Not opened" is honest, and a second reader could pick up from there; in the
   text itself, a caveat appears only where it would change the reader's conclusion.
 - It is short. If a step needs a page, it is a separate reading.
+
+## 12. A reading written by a visitor's own agent
+
+The site's "Discuss with your agent" button copies a prompt that names this guide.
+When the visitor then asks for a reading of the result "in the website's format",
+write it in the form below. It is the form of three trial readings written for
+the site in December 2026; the readings in this repository are in the layered
+format of section 5. The form comes with rules on evidence for an agent that,
+unlike the team, usually has no Lean file open and no second reader.
+
+Sections 5 and 5a (the four layered sections, the `{lean ...}` markers, the
+checker, the names) are for readings in this repository: do not use them for this
+form. And where section 5b or section 11 says to keep caveats few, this form's
+rule wins: every claim not checked against the Lean says so, and the reading ends
+with its Not opened list, because no second reader will check it.
+
+The form is written as the visitor's request: "I" in it is the visitor, "you" is
+the agent, and the sentence quoted in item 5 is the agent's own.
+
+1. **Statement.** The result in ordinary mathematics. Introduce each letter once, where it first appears, with
+   what kind of object it is.
+2. **The idea** (in English about 150 to 175 words; in another language, as short; as few symbols as the claim
+   allows), in four short parts, each opening
+   with its name: **What it says** (one plain sentence, including what it does NOT claim); **Why** (the one to
+   three reasons from which a mathematician could predict how the proof goes); **Where the content is** (which
+   cited result or which step does the real work; if this result is bookkeeping, say so and name what carries the
+   content); **What it is for** (what uses this result, and why it needs it in this form; if you did not trace
+   what uses it, write "not traced" instead of guessing).
+3. **Why each hypothesis is there.** One line per hypothesis: where the proof uses it and what fails without
+   it. If it is only passed on to another result, say "passed on to ...". If you did not look, write "not
+   opened"; do not guess. If a constant looks arbitrary, say whether it is forced or could be any small enough
+   number, and only if you checked.
+4. **Example** (only if it really helps; otherwise leave it out).
+5. **Steps.** If you did not have the Lean proof open, begin with: "These steps are my own outline, not the steps
+   of the Lean proof." Numbered, one move and one conclusion each. Each step ends with where it is true (the Lean
+   lines, if you opened them; otherwise "not checked against the Lean") and a short tag: the part of the idea it
+   carries, or "bookkeeping".
+6. **Definitions and cited statements** used, below the steps.
+7. **Not opened:** a list of what you did not look into.
+
+Rules on evidence:
+- Every claim points to what makes it true: the Lean lines, if you have the Lean file open. If you do not, write
+  "not checked against the Lean" on that claim. Never write a line number, a page number or a reference you did
+  not open. A source you actually read may be cited as a source, for what it says, but never as a Lean check.
+- Do not call anything "verified" or "proved" on your own authority, and do not call this reading one of the
+  site's readings or "accepted": those words belong to readings that the AI writer checked against the Lean and a
+  second AI reader read (no mathematician has checked them yet).
+- If the site has its own reading of this result, use it as a model of the FORM only. A claim you take from it
+  is cited as "from the site's reading"; its Lean pointers are never copied as your own checks.
+- Answer in the language I write in.
+- Plain words first; formulas only where the claim needs them.
+
+A reading written this way is the agent's own, not one of the site's readings:
+it has had no second reader, and it is checked against the Lean only where it
+cites lines the agent opened.
 
 ---
 
